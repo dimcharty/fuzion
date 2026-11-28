@@ -1,5 +1,49 @@
 [
  {
+  "id": "4e283f45608a",
+  "source": "MarketWatch",
+  "lang": "en",
+  "weight": 6,
+  "title": "My husband spent $80,000 on a boat, yet says my plans for a $100,000 pottery studio are irresponsible. Who’s right?",
+  "teaser": "“We have $2.9 million in retirement accounts. That includes some money that we inherited about 10 years ago.”",
+  "link": "https://www.marketwatch.com/story/my-husband-spent-80-000-on-a-boat-yet-says-my-plans-for-a-100-000-pottery-studio-are-irresponsible-whos-right-1a69436a?mod=mw_rss_topstories",
+  "published": "2026-11-28T18:15:00+00:00",
+  "seen": "2026-11-28T20:30:08+00:00"
+ },
+ {
+  "id": "66fd01e6662e",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Netanyahu offers Eisenkot first turn as prime minister in grand coalition bid",
+  "teaser": "Israeli premier presents rival with a potential compromise as he attempts to cling to power after inconclusive election results",
+  "link": "https://www.ft.com/content/26da81df-9d4c-48d4-b72b-081090948649?syn-25a6b1a6=1",
+  "published": "2026-11-28T18:05:51+00:00",
+  "seen": "2026-11-28T20:30:08+00:00"
+ },
+ {
+  "id": "f6fa5fc5ef41",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "The Russian billionaire with a secret stake in Tether",
+  "teaser": "Little-known venture capitalist Vitaly Bezrodnykh was an early investor in the private crypto giant",
+  "link": "https://www.ft.com/content/260cdf2f-f878-4b00-9ea3-5253d7697d13?syn-25a6b1a6=1",
+  "published": "2026-11-28T17:00:05+00:00",
+  "seen": "2026-11-28T20:30:08+00:00"
+ },
+ {
+  "id": "e575831d2ae1",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Busiest Weekend For Holiday Shopping",
+  "teaser": "The news doesn’t stop when markets close. Hosts David Gura, Christina Ruffini and Lisa Mateo bring clarity, context and a bit of humor to the weekend’s biggest headlines, LIVE from New York. Joined by Walmart Chief Merchant Julie Barber, “Vodka Politics” Author Mark Lawrence…",
+  "link": "https://www.bloomberg.com/news/videos/2026-11-28/bloomberg-this-weekend-11-28-2026-video",
+  "published": "2026-11-28T16:16:58+00:00",
+  "seen": "2026-11-28T20:30:08+00:00"
+ },
+ {
   "id": "aed167976779",
   "source": "MarketWatch",
   "lang": "en",
@@ -119,6 +163,17 @@
   "link": "https://www.bloomberg.com/news/articles/2026-11-28/norway-s-wealth-fund-again-votes-no-to-musk-s-tesla-pay-package",
   "published": "2026-11-28T10:15:53+00:00",
   "seen": "2026-11-28T12:30:38+00:00"
+ },
+ {
+  "id": "6887ada5c5a4",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Israeli strike kills two Médecins Sans Frontières workers in Gaza",
+  "teaser": "Medical charity calls for accountability as Israeli military claims men were involved in Hamas",
+  "link": "https://www.ft.com/content/b50e55af-58a3-452b-a282-4d4be735229c?syn-25a6b1a6=1",
+  "published": "2026-11-28T10:14:12+00:00",
+  "seen": "2026-11-28T20:30:08+00:00"
  },
  {
   "id": "334a3b60a045",
@@ -1197,6 +1252,17 @@
   "link": "https://www.marketwatch.com/story/clearing-out-my-parents-house-was-a-legal-nightmare-how-can-i-downsize-without-putting-my-children-through-the-same-ordeal-6537d804?mod=mw_rss_topstories",
   "published": "2026-11-27T10:15:00+00:00",
   "seen": "2026-11-27T12:27:27+00:00"
+ },
+ {
+  "id": "5a078100a79c",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "He Lost His Wife—Then Devised an Estate-Planning Fix Anyone Can Do",
+  "teaser": "Grieving heirs often find themselves chasing down critical family information when their loved ones die. Enter the “death box.”",
+  "link": "https://www.wsj.com/personal-finance/death-box-estate-planning-b1c9c7d8?mod=rss_markets_main",
+  "published": "2026-11-27T10:00:00+00:00",
+  "seen": "2026-11-28T20:30:08+00:00"
  },
  {
   "id": "cbbfc2be54eb",
@@ -3232,71 +3298,5 @@
   "link": "https://www.bloomberg.com/news/articles/2026-11-26/tim-hortons-china-is-said-to-weigh-options-including-stake-sale",
   "published": "2026-11-26T06:19:08+00:00",
   "seen": "2026-11-26T08:30:33+00:00"
- },
- {
-  "id": "83d94840410d",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Chinese Carmakers Double Sales in Europe on Hybrid Demand",
-  "teaser": "Chinese automakers maintained their rapid advance in Europe last month, with registrations more than doubling ahead of a cap on hybrid vehicle imports from the country.",
-  "link": "https://www.bloomberg.com/news/articles/2026-11-26/chinese-carmakers-double-sales-in-europe-on-hybrid-demand",
-  "published": "2026-11-26T06:15:00+00:00",
-  "seen": "2026-11-26T08:30:33+00:00"
- },
- {
-  "id": "5bfa4d5f1dbd",
-  "source": "CNBC",
-  "lang": "en",
-  "weight": 6,
-  "title": "Beware higher correlation but nab high U.S. credit yields, fund managers say",
-  "teaser": "The AI boom could trigger a recession, but data centers remain an attractive investment opportunity, a hedge fund manager said.",
-  "link": "https://www.cnbc.com/2026/11/26/mispricing-risk-fund-managers-ai-volatility.html",
-  "published": "2026-11-26T05:36:01+00:00",
-  "seen": "2026-11-28T08:30:38+00:00"
- },
- {
-  "id": "e935c4593137",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Indonesia Must Grow Faster as Its Population Ages, OECD Says",
-  "teaser": "Indonesia will need to grow faster over the next two decades to become a high-income country by 2045, a task that will get harder as its population ages, according to the OECD.",
-  "link": "https://www.bloomberg.com/news/articles/2026-11-26/indonesia-must-grow-faster-as-its-population-ages-oecd-says",
-  "published": "2026-11-26T05:28:06+00:00",
-  "seen": "2026-11-26T05:44:45+00:00"
- },
- {
-  "id": "b0de9391458f",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Canada Pitches Infrastructure Plan to UAE Investors",
-  "teaser": "Canada is entering a shifting global order from a position of strength, Finance Minister François-Philippe Champagne told Bloomberg TV in Dubai. He’s urging Middle Eastern investors to deploy long-term capital into the country’s infrastructure plan. (Source: Bloomberg)",
-  "link": "https://www.bloomberg.com/news/videos/2026-11-26/canada-pitches-infrastructure-plan-to-uae-investors-video",
-  "published": "2026-11-26T05:16:18+00:00",
-  "seen": "2026-11-26T05:44:45+00:00"
- },
- {
-  "id": "9adde10cda38",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "DHL's Venter: Supply Chain Resilience Is Key to Growth",
-  "teaser": "DHL Supply Chain CEO Hendrik Venter says resilience is becoming a strategic advantage, as tariffs and geopolitical disruptions make global supply chains more complex. He says first-time outsourcing accounted for more than 40 percent of DHL’s 12 percent year-on-year growth in the…",
-  "link": "https://www.bloomberg.com/news/videos/2026-11-26/dhl-s-venter-supply-chain-resilience-is-key-to-growth-video",
-  "published": "2026-11-26T05:15:33+00:00",
-  "seen": "2026-11-26T05:44:45+00:00"
- },
- {
-  "id": "4848fbad2662",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "The ICE raids ‘wreaking havoc’ across American academia",
-  "teaser": "Critics say detention of PhD student Eva Yi Xie and others shows how the Trump administration has escalated its crackdown",
-  "link": "https://www.ft.com/content/125e9b6d-4e45-4554-9a86-a3ce172bcf65?syn-25a6b1a6=1",
-  "published": "2026-11-26T05:01:09+00:00",
-  "seen": "2026-11-26T16:31:02+00:00"
  }
 ]
