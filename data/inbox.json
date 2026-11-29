@@ -1,5 +1,71 @@
 [
  {
+  "id": "21179dfd0be8",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "Opinion | Huang 2.0, AI Stocks Yo-Yo, Oh My",
+  "teaser": "The Nvidia selloff could be an early warning of financial trouble ahead.",
+  "link": "https://www.wsj.com/opinion/huang-2-0-ai-stocks-yo-yo-oh-my-55c48e0f?mod=rss_markets_main",
+  "published": "2026-11-29T20:27:00+00:00",
+  "seen": "2026-11-29T20:31:05+00:00"
+ },
+ {
+  "id": "11fed7578b0c",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "Opinion | Jensen Huang Bails Out Zohran Mamdani",
+  "teaser": "The securities industry accounts for roughly a quarter of New York City income tax revenue.",
+  "link": "https://www.wsj.com/opinion/jensen-huang-bails-out-zohran-mamdani-6ea0aa7d?mod=rss_markets_main",
+  "published": "2026-11-29T20:23:00+00:00",
+  "seen": "2026-11-29T20:31:05+00:00"
+ },
+ {
+  "id": "7f06c079c8bb",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "Opinion | Capping Credit-Card Interest Rates Will Hurt the Poor Most",
+  "teaser": "The political push to make borrowing cheaper could make it harder for some people to get credit.",
+  "link": "https://www.wsj.com/opinion/capping-credit-card-interest-rates-will-hurt-the-poor-most-63368a84?mod=rss_markets_main",
+  "published": "2026-11-29T20:18:00+00:00",
+  "seen": "2026-11-29T20:31:05+00:00"
+ },
+ {
+  "id": "f0b246552aff",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Israel to Allow First Foreign Peacekeepers to Deploy in Gaza",
+  "teaser": "Israel will admit a first contingent of the International Stabilization Force to Gaza, the Foreign Ministry in Jerusalem said Sunday, a move that followed pressure to unblock progress in US President Donald Trump’s peace plan.",
+  "link": "https://www.bloomberg.com/news/articles/2026-11-29/israel-to-allow-first-foreign-peacekeepers-to-operate-in-gaza",
+  "published": "2026-11-29T20:04:13+00:00",
+  "seen": "2026-11-29T20:31:05+00:00"
+ },
+ {
+  "id": "f188054b6015",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Bond Traders Look to Jobs Data for Clues on Fed’s Rate-Hike Path",
+  "teaser": "Bond traders are looking to this week’s employment report for guidance on how much further the Federal Reserve is likely to raise interest rates.",
+  "link": "https://www.bloomberg.com/news/articles/2026-11-29/bond-traders-look-to-jobs-data-for-clues-on-fed-s-rate-hike-path",
+  "published": "2026-11-29T20:00:00+00:00",
+  "seen": "2026-11-29T20:31:05+00:00"
+ },
+ {
+  "id": "bb104dcfe119",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Brazil’s Wall Street Revels in Getting Its Banker on the Inside",
+  "teaser": "After weeks of brushing aside warnings — from investors, economists and even some of his closest advisers — as Brazil’s financial markets cratered, President Luiz Inacio Lula da Silva couldn’t afford to stand by any longer.",
+  "link": "https://www.bloomberg.com/news/articles/2026-11-29/brazil-s-wall-street-revels-in-getting-its-banker-on-the-inside",
+  "published": "2026-11-29T20:00:00+00:00",
+  "seen": "2026-11-29T20:31:05+00:00"
+ },
+ {
   "id": "ef09250015f0",
   "source": "Bloomberg",
   "lang": "en",
@@ -3231,72 +3297,6 @@
   "teaser": "The UK is the latest major European country to report faltering sales of diesel fuel amid sky-high prices triggered by conflicts in the Middle East and Ukraine.",
   "link": "https://www.bloomberg.com/news/articles/2026-11-26/uk-is-latest-big-european-economy-to-report-diesel-demand-slump",
   "published": "2026-11-26T13:51:48+00:00",
-  "seen": "2026-11-26T16:31:02+00:00"
- },
- {
-  "id": "ae432f29cbda",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Australia Passes Gas Reserve Law in Upset to LNG Exporters",
-  "teaser": "Australia adopted a law requiring liquefied natural gas exporters to reserve as much as a fifth of their supply for the domestic market.",
-  "link": "https://www.bloomberg.com/news/articles/2026-11-26/australia-set-to-pass-gas-reserve-law-in-upset-to-lng-exporters",
-  "published": "2026-11-26T13:31:00+00:00",
-  "seen": "2026-11-27T00:30:21+00:00"
- },
- {
-  "id": "c9eb4c2d4059",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Nigeria Boosts Retail Supply of Dollars to Curb Naira Volatility",
-  "teaser": "The Central Bank of Nigeria approved a large increase in the sale of dollars to retail customers as it sought to boost local liquidity and ease pressure on the naira, which has lost ground this month.",
-  "link": "https://www.bloomberg.com/news/articles/2026-11-26/nigeria-boosts-retail-supply-of-dollars-to-curb-naira-volatility",
-  "published": "2026-11-26T13:29:55+00:00",
-  "seen": "2026-11-26T16:31:02+00:00"
- },
- {
-  "id": "ddbdf946d167",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "Roth IRA conversions aren’t free money. Watch out for these 5 costly mistakes.",
-  "teaser": "Do it poorly, and you trigger taxes you didn’t even know existed.",
-  "link": "https://www.marketwatch.com/story/roth-ira-conversions-arent-free-money-watch-out-for-these-5-costly-mistakes-39b182d3?mod=mw_rss_topstories",
-  "published": "2026-11-26T13:24:00+00:00",
-  "seen": "2026-11-26T16:31:02+00:00"
- },
- {
-  "id": "37c53964f6b5",
-  "source": "CNBC",
-  "lang": "en",
-  "weight": 6,
-  "title": "Semiconductor chips are the new oil. Here's why",
-  "teaser": "Semiconductor exports overtook oil and gas for the first time in 2026, as the AI boom fueled chip demand.",
-  "link": "https://www.cnbc.com/2026/11/26/semiconductor-chips-are-the-new-oil-heres-why.html",
-  "published": "2026-11-26T13:19:25+00:00",
-  "seen": "2026-11-26T16:31:02+00:00"
- },
- {
-  "id": "4063c5e83742",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Altria, Japan Tobacco Explore Takeover of Imperial Brands",
-  "teaser": "Altria Group Inc. and Japan Tobacco Inc. are exploring a potential takeover of British cigarette maker Imperial Brands Plc, accelerating consolidation in the declining cigarette market in what would be one of the biggest UK acquisitions in a decade.",
-  "link": "https://www.bloomberg.com/news/articles/2026-11-26/altria-studies-deal-for-cigarette-maker-imperial-brands",
-  "published": "2026-11-26T13:08:53+00:00",
-  "seen": "2026-11-26T16:31:02+00:00"
- },
- {
-  "id": "99178be3d95f",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "UBS Vows to Remain Global as Swiss Capital Outlook Darkens",
-  "teaser": "UBS Group AG’s top leadership sought to reassure staff that Switzerland’s effort to tighten regulation won’t take away something the bank has been building for decades — a truly global business.",
-  "link": "https://www.bloomberg.com/news/articles/2026-11-26/ubs-vows-to-remain-global-as-swiss-capital-outlook-darkens",
-  "published": "2026-11-26T13:08:31+00:00",
   "seen": "2026-11-26T16:31:02+00:00"
  }
 ]
