@@ -1,5 +1,60 @@
 [
  {
+  "id": "6682068c573f",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "China’s green energy trading revolution",
+  "teaser": "Beijing is building a national market to trade solar and wind power in real time and cut coal consumption",
+  "link": "https://www.ft.com/content/7b8a9115-6d0a-4678-ac78-7fda5b8b7217?syn-25a6b1a6=1",
+  "published": "2026-11-29T01:16:40+00:00",
+  "seen": "2026-11-29T02:06:49+00:00"
+ },
+ {
+  "id": "73d86fad5a12",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Options Show Skepticism in World’s Best Stock Market This Month",
+  "teaser": "India’s stock market is roaring back. But beneath the surface, traders are showing signs of caution.",
+  "link": "https://www.bloomberg.com/news/articles/2026-11-29/options-show-skepticism-in-world-s-best-stock-market-this-month",
+  "published": "2026-11-29T01:00:00+00:00",
+  "seen": "2026-11-29T02:06:49+00:00"
+ },
+ {
+  "id": "da86c464833d",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Korean Stocks’ 116% Run Gives Way to a Bust With Few Parallels",
+  "teaser": "Even in the ever-volatile world of stock markets, few benchmark indexes have soared and crashed within a single year to the extent the Kospi has in 2026.",
+  "link": "https://www.bloomberg.com/news/articles/2026-11-29/korean-stocks-116-run-gives-way-to-a-bust-with-few-parallels",
+  "published": "2026-11-29T00:00:00+00:00",
+  "seen": "2026-11-29T02:06:49+00:00"
+ },
+ {
+  "id": "82f6427a553c",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Brazil’s Police Arrest Banker With Ties to Banco Master Case",
+  "teaser": "Brazil’s Federal Police arrested a former partner at Banco Master SA as part of its Compliance Zero probe, according to a person familiar with the matter.",
+  "link": "https://www.bloomberg.com/news/articles/2026-11-28/brazil-s-police-arrests-banker-with-ties-to-banco-master-case",
+  "published": "2026-11-28T23:40:22+00:00",
+  "seen": "2026-11-29T02:06:49+00:00"
+ },
+ {
+  "id": "347d1fcca6a3",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Israeli-Arab Leader Indicates He Sees Hamas as a Terrorist Group",
+  "teaser": "Israel’s Mansour Abbas, head of the Arab Ra’am party, indicated in a television interview that he sees Hamas as a terrorist organization, amid Gadi Eisenkot’s attempts to form a government and unseat Prime Minister Benjamin Netanyahu.",
+  "link": "https://www.bloomberg.com/news/articles/2026-11-28/israeli-arab-leader-indicates-he-sees-hamas-as-a-terrorist-group",
+  "published": "2026-11-28T21:37:26+00:00",
+  "seen": "2026-11-29T02:06:49+00:00"
+ },
+ {
   "id": "4e283f45608a",
   "source": "MarketWatch",
   "lang": "en",
@@ -3242,61 +3297,6 @@
   "teaser": "\"Bloomberg: The Asia Trade\" brings you everything you need to know to get ahead as the trading day begins in Asia. Bloomberg TV is live from Sydney and Singapore with Haidi Stroud-Watts and Avril Hong, getting insight and analysis from newsmakers and industry leaders on the…",
   "link": "https://www.bloomberg.com/news/videos/2026-11-26/the-asia-trade-11-26-2026-video",
   "published": "2026-11-26T06:40:13+00:00",
-  "seen": "2026-11-26T08:30:33+00:00"
- },
- {
-  "id": "b461ce9483f9",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Vietnam Weighs Delaying Nuclear Power Plants Beyond 2035 Target",
-  "teaser": "Vietnam may be forced to delay its first nuclear power plants until after 2035, complicating efforts to boost energy security and economic growth.",
-  "link": "https://www.bloomberg.com/news/articles/2026-11-26/vietnam-weighs-delaying-nuclear-power-plants-beyond-2035-target",
-  "published": "2026-11-26T06:32:14+00:00",
-  "seen": "2026-11-26T08:30:33+00:00"
- },
- {
-  "id": "c257a83d1cb8",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Oil Rises as Houthis Attack Two Saudi Ports on Red Sea",
-  "teaser": "Oil extended gains as Iran-backed Houthi rebels continued to target Saudi Arabia, including a refinery at Ras Tanura and the Red Sea ports of Jeddah and Jazan. Meanwhile, the United Arab Emirates said it plans to expand power and water desalination on its eastern coast, beyond…",
-  "link": "https://www.bloomberg.com/news/videos/2026-11-26/oil-rises-as-houthis-attack-two-saudi-ports-on-red-sea-video",
-  "published": "2026-11-26T06:31:16+00:00",
-  "seen": "2026-11-26T08:30:33+00:00"
- },
- {
-  "id": "6ab6418fee3d",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "US Tariff Plan Raises Stakes for India to Clinch Trade Deal",
-  "teaser": "The US plans to impose a 17% tariff on Indian goods, lower than regional peers like Vietnam, Malaysia and Bangladesh. The rate would be hiked to 25% if the country fails to secure a deal, according to a statement from the US Trade Representative. This puts pressure on India to…",
-  "link": "https://www.bloomberg.com/news/videos/2026-11-26/us-tariffs-raise-stakes-for-india-to-clinch-trade-deal-video",
-  "published": "2026-11-26T06:28:58+00:00",
-  "seen": "2026-11-26T08:30:33+00:00"
- },
- {
-  "id": "24d6938a78fe",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Guinea Lawmakers Approve Law to Establish Sovereign Wealth Fund",
-  "teaser": "Guinea’s National Assembly approved a law authorizing the establishment of a sovereign wealth fund that will derive part of its income from the West African nation’s mining industry.",
-  "link": "https://www.bloomberg.com/news/articles/2026-11-26/guinea-lawmakers-approve-law-to-establish-sovereign-wealth-fund",
-  "published": "2026-11-26T06:27:47+00:00",
-  "seen": "2026-11-26T08:30:33+00:00"
- },
- {
-  "id": "37ae3e361346",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Tim Hortons China Is Said to Weigh Options Including Stake Sale",
-  "teaser": "TH International Ltd., which operates Tim Hortons coffee shops in Greater China, is exploring options that may lead to a stake sale, according to people familiar with the matter.",
-  "link": "https://www.bloomberg.com/news/articles/2026-11-26/tim-hortons-china-is-said-to-weigh-options-including-stake-sale",
-  "published": "2026-11-26T06:19:08+00:00",
   "seen": "2026-11-26T08:30:33+00:00"
  }
 ]
