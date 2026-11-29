@@ -1,5 +1,36 @@
 [
  {
+  "id": "digest-2026-11-29",
+  "kind": "digest",
+  "category": "digest",
+  "title_uk": "Ранковий дайджест: 29 листопада",
+  "summary_uk": "Три головні події фінансового світу за минулу добу.",
+  "source": "Fuzion Societe",
+  "link": "https://t.me/fuzionsoc",
+  "items": [
+   {
+    "title_uk": "Корейський Kospi: після злету на 116% настав різкий обвал",
+    "summary_uk": "Південнокорейський біржовий індекс Kospi за 2026 рік устиг і стрімко злетіти, і так само стрімко впасти — рідкісний випадок навіть для ринків акцій.",
+    "source": "Bloomberg",
+    "link": "https://www.bloomberg.com/news/articles/2026-11-29/korean-stocks-116-run-gives-way-to-a-bust-with-few-parallels"
+   },
+   {
+    "title_uk": "Світові ціни на пальне стрімко знижуються",
+    "summary_uk": "За кілька тижнів світовий ринок пального вийшов зі стану кризи, що полегшує становище водіїв і центробанків — принаймні наразі.",
+    "source": "Bloomberg",
+    "link": "https://www.bloomberg.com/news/articles/2026-11-28/plunging-fuel-prices-bring-relief-for-drivers-and-central-banks"
+   },
+   {
+    "title_uk": "FT: російський мільярдер таємно володіє часткою в Tether",
+    "summary_uk": "Маловідомий венчурний інвестор Віталій Безродних, за даними FT, був одним із ранніх інвесторів приватного криптогіганта Tether.",
+    "source": "Financial Times",
+    "link": "https://www.ft.com/content/260cdf2f-f878-4b00-9ea3-5253d7697d13?syn-25a6b1a6=1"
+   }
+  ],
+  "published": "2026-11-29T05:44:31+00:00",
+  "added": "2026-11-29T05:44:31+00:00"
+ },
+ {
   "id": "82f6427a553c",
   "source": "Bloomberg",
   "link": "https://www.bloomberg.com/news/articles/2026-11-28/brazil-s-police-arrests-banker-with-ties-to-banco-master-case",
@@ -1271,16 +1302,6 @@
   "summary_uk": "Штат Юта відмовився від кримінального переслідування співзасновників платформи ринків прогнозів Kalshi після того, як компанія призупинила роботу в штаті. У грудні вони мали з'явитися в окружному суді.",
   "category": "companies",
   "published": "2026-11-24T18:28:33+00:00",
-  "added": "2026-11-25T00:29:47+00:00"
- },
- {
-  "id": "55f1d79b591e",
-  "source": "MarketWatch",
-  "link": "https://www.marketwatch.com/story/a-bipartisan-backlash-is-hitting-nvidia-in-washington-in-the-wake-of-trumps-push-for-huangs-return-565626f2?mod=mw_rss_topstories",
-  "title_uk": "У Вашингтоні наростає двопартійний тиск на Nvidia після повернення Хуанга",
-  "summary_uk": "Після того як Трамп підтримав повернення Дженсена Хуанга на посаду CEO Nvidia, конгресмени обох партій критикують компанію. Імовірність ухвалення нових обмежень на її бізнес у Китаї зросла, а законодавці вимагають додаткових розслідувань, слухань і брифінгів.",
-  "category": "policy",
-  "published": "2026-11-24T20:42:00+00:00",
   "added": "2026-11-25T00:29:47+00:00"
  }
 ]
