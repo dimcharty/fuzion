@@ -1,5 +1,49 @@
 [
  {
+  "id": "7349624d7528",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Rwanda Plans Motorsport Academy, Bets on F1 for Jobs",
+  "teaser": "Rwanda is planning a motorsport academy alongside its Formula 1 circuit, with Sports Minister Nelly Mukazayire pointing to potential jobs in engineering, technology and hospitality. She says partners and designs are in place, with funding to be assembled as the project advances.…",
+  "link": "https://www.bloomberg.com/news/videos/2026-11-29/rwanda-plans-motorsport-academy-alongside-f1-circuit-video",
+  "published": "2026-11-29T05:03:34+00:00",
+  "seen": "2026-11-29T05:44:53+00:00"
+ },
+ {
+  "id": "fc51d02288e4",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Scheckter Urges Government Backing for South African F1 Race",
+  "teaser": "Jody Scheckter says it is \"madness\" that South Africa is missing out on Formula 1’s return to Africa after Rwanda was chosen to host. The 1979 F1 world champion says Johannesburg and Kyalami could accommodate a Grand Prix with upgrades and argues that government backing is…",
+  "link": "https://www.bloomberg.com/news/videos/2026-11-29/scheckter-urges-government-backing-for-south-africa-f1-video",
+  "published": "2026-11-29T05:03:00+00:00",
+  "seen": "2026-11-29T05:44:53+00:00"
+ },
+ {
+  "id": "bcd907c1e09f",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Australia’s Home Auction Clearance Rate Drops to Six-Year Low",
+  "teaser": "Australia’s home auction clearance rate fell to its lowest level in more than six years as the slump in the nation’s once-booming housing market continues.",
+  "link": "https://www.bloomberg.com/news/articles/2026-11-29/australia-s-home-auction-clearance-rate-drops-to-six-year-low",
+  "published": "2026-11-29T04:48:39+00:00",
+  "seen": "2026-11-29T05:44:53+00:00"
+ },
+ {
+  "id": "2360829e29d6",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Binance Widens Stock Trading in Push Into Traditional Finance",
+  "teaser": "Binance plans to offer trading in Hong Kong-listed equities and exchange-traded funds, deepening its push into traditional finance as the world’s largest cryptocurrency exchange seeks to expand beyond digital assets.",
+  "link": "https://www.bloomberg.com/news/articles/2026-11-29/binance-widens-stock-trading-in-push-into-traditional-finance",
+  "published": "2026-11-29T04:10:17+00:00",
+  "seen": "2026-11-29T05:44:53+00:00"
+ },
+ {
   "id": "6682068c573f",
   "source": "Financial Times",
   "lang": "en",
@@ -110,6 +154,28 @@
   "seen": "2026-11-28T16:30:32+00:00"
  },
  {
+  "id": "c1eed19c283c",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Мінфін попередив, що Україна може залишитися без \"фінансового безвізу\"",
+  "teaser": "",
+  "link": "https://epravda.com.ua/finances/minfin-poperediv-pro-rizik-uhvaliti-zakon-bez-priyednannya-do-sepa-828147/",
+  "published": "2026-11-28T16:00:00+00:00",
+  "seen": "2026-11-29T05:44:53+00:00"
+ },
+ {
+  "id": "5fb6e27ba92d",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Удари по НПЗ обвалили продажі дизелю у РФ втричі",
+  "teaser": "",
+  "link": "https://epravda.com.ua/energetika/u-rosiji-birzhovi-prodazhi-benzinu-vpali-na-33-dizelyu-na-67-828146/",
+  "published": "2026-11-28T14:50:00+00:00",
+  "seen": "2026-11-29T05:44:53+00:00"
+ },
+ {
   "id": "bbb348cc29ff",
   "source": "Bloomberg",
   "lang": "en",
@@ -143,6 +209,17 @@
   "seen": "2026-11-28T16:30:32+00:00"
  },
  {
+  "id": "7321a78aefd6",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Командир отримав п'ять років умовно за втрату 84 дронів на 1,4 мільйона",
+  "teaser": "",
+  "link": "https://epravda.com.ua/oborona/sud-poltavi-5-rokiv-umovno-komandiru-zsu-za-vtratu-84-droniv-na-1-46-mln-grn-828145/",
+  "published": "2026-11-28T13:40:00+00:00",
+  "seen": "2026-11-29T05:44:53+00:00"
+ },
+ {
   "id": "89df906a8992",
   "source": "Bloomberg",
   "lang": "en",
@@ -163,6 +240,17 @@
   "link": "https://www.marketwatch.com/story/these-tech-stocks-may-let-you-play-defense-without-giving-up-on-ai-523ce26d?mod=mw_rss_topstories",
   "published": "2026-11-28T12:30:00+00:00",
   "seen": "2026-11-28T13:03:11+00:00"
+ },
+ {
+  "id": "a771b7794e4a",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "\"Кернел\" розповів, що сталося з його доходами після зупинки заводів",
+  "teaser": "",
+  "link": "https://epravda.com.ua/biznes/kernel-otrimav-143-mln-zbitku-cherez-problemi-z-eksportom-828144/",
+  "published": "2026-11-28T12:30:00+00:00",
+  "seen": "2026-11-29T05:44:53+00:00"
  },
  {
   "id": "fcc949566973",
@@ -198,6 +286,17 @@
   "seen": "2026-11-28T12:30:38+00:00"
  },
  {
+  "id": "05cd851ed829",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Уряд затвердив майже нульове зростання економіки на 2027 рік",
+  "teaser": "",
+  "link": "https://epravda.com.ua/finances/kabmin-zatverdiv-prognoz-zrostannya-vvp-na-2027-rik-do-0-4-828143/",
+  "published": "2026-11-28T11:20:00+00:00",
+  "seen": "2026-11-29T05:44:53+00:00"
+ },
+ {
   "id": "7b894838f703",
   "source": "Bloomberg",
   "lang": "en",
@@ -229,6 +328,17 @@
   "link": "https://www.ft.com/content/b50e55af-58a3-452b-a282-4d4be735229c?syn-25a6b1a6=1",
   "published": "2026-11-28T10:14:12+00:00",
   "seen": "2026-11-28T20:30:08+00:00"
+ },
+ {
+  "id": "5ba29e3bbead",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "У Росії запровадять податок на смартфони та ноутбуки",
+  "teaser": "",
+  "link": "https://epravda.com.ua/svit/u-rosiji-zaprovadyat-noviy-zbir-zi-smartfoniv-ta-noutbukiv-828142/",
+  "published": "2026-11-28T10:10:00+00:00",
+  "seen": "2026-11-29T05:44:53+00:00"
  },
  {
   "id": "334a3b60a045",
@@ -264,6 +374,17 @@
   "seen": "2026-11-28T12:30:38+00:00"
  },
  {
+  "id": "aff1717173e1",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "В одній з областей перейшли на графіки відключень для кожного будинку: як це працює",
+  "teaser": "",
+  "link": "https://epravda.com.ua/energetika/na-dnipropetrovshchini-zminili-grafiki-vidklyuchen-svitla-828141/",
+  "published": "2026-11-28T09:00:00+00:00",
+  "seen": "2026-11-29T05:44:53+00:00"
+ },
+ {
   "id": "5084671fc64d",
   "source": "European Central Bank",
   "lang": "en",
@@ -273,6 +394,28 @@
   "link": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261128~10e11f78f1.en.html",
   "published": "2026-11-28T08:00:00+00:00",
   "seen": "2026-11-28T08:30:38+00:00"
+ },
+ {
+  "id": "ab09137b595e",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "На Київщині діють аварійні відключення через обстріли та перевантаження обладнання",
+  "teaser": "",
+  "link": "https://epravda.com.ua/energetika/na-kijivshchini-diyut-avariyni-vidklyuchennya-svitla-828140/",
+  "published": "2026-11-28T08:00:00+00:00",
+  "seen": "2026-11-29T05:44:53+00:00"
+ },
+ {
+  "id": "20f3dc253546",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Вино як мовчазний вибір залишитися. Як подружжя з Бердянська заснувало виноробню на київських дачах",
+  "teaser": "",
+  "link": "https://epravda.com.ua/biznes/vinorobnya-unat-rozvitok-kraftovogo-vinorobstva-v-kiyevi-828134/",
+  "published": "2026-11-28T07:00:00+00:00",
+  "seen": "2026-11-29T05:44:53+00:00"
  },
  {
   "id": "fd2fa9204da0",
@@ -517,6 +660,28 @@
   "seen": "2026-11-27T20:30:38+00:00"
  },
  {
+  "id": "4a0feec065d7",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Новини 27 листопада: бюджет без підвищення ПДВ та акцизів, зупинка експорту електрики",
+  "teaser": "",
+  "link": "https://epravda.com.ua/finances/podatkovi-nadhodzhennya-eksport-elektroenergiji-ta-nafta-klyuchovi-zmini-828138/",
+  "published": "2026-11-27T19:00:00+00:00",
+  "seen": "2026-11-29T05:44:53+00:00"
+ },
+ {
+  "id": "61289c1c2c0a",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Росія на пів року закриває експорт гречки на тлі стрибка цін",
+  "teaser": "Росія запроваджує шестимісячну заборону на експорт гречихи на тлі подорожчання крупи та скорочення запасів.",
+  "link": "https://epravda.com.ua/svit/rosiya-zaboronit-eksport-grechki-na-piv-roku-cherez-zrostannya-cin-828137/",
+  "published": "2026-11-27T18:45:00+00:00",
+  "seen": "2026-11-29T05:44:53+00:00"
+ },
+ {
   "id": "9167f9651ab5",
   "source": "Bloomberg",
   "lang": "en",
@@ -572,6 +737,17 @@
   "seen": "2026-11-27T20:30:38+00:00"
  },
  {
+  "id": "efe3c8403ae5",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Світові загрожує новий дефіцит дизелю у 2027 році",
+  "teaser": "",
+  "link": "https://epravda.com.ua/energetika/svitovi-zagrozhuye-deficit-dizelyu-u-drugomu-kvartali-2027-roku-828136/",
+  "published": "2026-11-27T18:20:00+00:00",
+  "seen": "2026-11-29T05:44:53+00:00"
+ },
+ {
   "id": "8a6da2f85aad",
   "source": "Financial Times",
   "lang": "en",
@@ -592,6 +768,17 @@
   "link": "https://www.ft.com/content/1a29e62d-b18d-4bad-937d-34f3eae0587a?syn-25a6b1a6=1",
   "published": "2026-11-27T18:16:51+00:00",
   "seen": "2026-11-28T00:30:28+00:00"
+ },
+ {
+  "id": "555b3f6b3de0",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Укренерго оголосило цілодобові графіки відключень світла на суботу",
+  "teaser": "",
+  "link": "https://epravda.com.ua/energetika/elektroenergiya-grafiki-vidklyuchen-ta-obmezhennya-u-regionah-ukrajini-828135/",
+  "published": "2026-11-27T17:50:00+00:00",
+  "seen": "2026-11-29T05:44:53+00:00"
  },
  {
   "id": "6d4f53a9b1df",
@@ -625,6 +812,17 @@
   "link": "https://www.bloomberg.com/news/videos/2026-11-27/hong-kong-is-selling-the-city-it-used-to-be-video",
   "published": "2026-11-27T17:23:53+00:00",
   "seen": "2026-11-27T20:30:38+00:00"
+ },
+ {
+  "id": "64575ec61a4f",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Три великі банки із грудня уріжуть ліміти переказів для частини ФОПів",
+  "teaser": "",
+  "link": "https://epravda.com.ua/finances/monobank-pumb-ta-a-bank-zmenshat-limiti-perekaziv-dlya-chastini-fopiv-828133/",
+  "published": "2026-11-27T17:20:00+00:00",
+  "seen": "2026-11-29T05:44:53+00:00"
  },
  {
   "id": "b9512f54630d",
@@ -3100,203 +3298,5 @@
   "link": "https://www.bloomberg.com/news/audio/2026-11-26/odd-lots-levinson-on-how-ups-created-modern-logistics-podcast",
   "published": "2026-11-26T09:00:00+00:00",
   "seen": "2026-11-26T09:33:34+00:00"
- },
- {
-  "id": "b92f0ff8c09b",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "UniCredit Clears Final Hurdle to Take Over Commerzbank",
-  "teaser": "UniCredit cleared the final regulatory hurdle to take control of Commerzbank, and plans to propose its CEO, Andrea Orcel, as chairman of the German bank’s supervisory board. Bloomberg's Steven Arons reports. (Source: Bloomberg)",
-  "link": "https://www.bloomberg.com/news/videos/2026-11-26/unicredit-clears-final-hurdle-to-take-over-commerzbank-video",
-  "published": "2026-11-26T08:50:20+00:00",
-  "seen": "2026-11-26T09:33:34+00:00"
- },
- {
-  "id": "c95932322ee0",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Global stocks steady after volatile US trading over AI risks",
-  "teaser": "Tech shares hit this month by fears over whether an AI boom can be sustained",
-  "link": "https://www.ft.com/content/6e217409-9fbb-456c-b405-2eb15bb69679?syn-25a6b1a6=1",
-  "published": "2026-11-26T08:31:48+00:00",
-  "seen": "2026-11-26T09:33:34+00:00"
- },
- {
-  "id": "9414d048288a",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Asian Stock Markets Are Cheap Enough Now: Market Analysis",
-  "teaser": "Tom Mackenzie, Skylar Montgomery Koning and Mark Cudmore break down today's key themes for analysts and investors on \"Bloomberg: The Opening Trade.\" (Source: Bloomberg)",
-  "link": "https://www.bloomberg.com/news/videos/2026-11-26/asian-stock-markets-are-cheap-enough-now-3-minutes-mliv-video",
-  "published": "2026-11-26T08:29:51+00:00",
-  "seen": "2026-11-26T09:33:34+00:00"
- },
- {
-  "id": "b6330985e09f",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Trump Riles Trade Partners With Tariffs That Undercut ‘China+1’",
-  "teaser": "President Donald Trump’s latest tariff push risks undercutting one of the signature shifts in global manufacturing since the US-China trade war began: the movement of supply chains out of China.",
-  "link": "https://www.bloomberg.com/news/articles/2026-11-26/trump-riles-trade-partners-with-tariffs-that-undercut-china-1",
-  "published": "2026-11-26T08:05:24+00:00",
-  "seen": "2026-11-26T08:30:33+00:00"
- },
- {
-  "id": "286fac798fe6",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "China hits back at Trump tariff threat",
-  "teaser": "Levies follow investigation into whether countries give their own companies unfair subsidies",
-  "link": "https://www.ft.com/content/31ae0162-f946-4e2c-b656-1930baea19d0?syn-25a6b1a6=1",
-  "published": "2026-11-26T08:02:13+00:00",
-  "seen": "2026-11-26T08:30:33+00:00"
- },
- {
-  "id": "632c7354c635",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "Eurozone Bond Yields Rise in Quiet Thanksgiving Trade",
-  "teaser": "Eurozone government bond yields rose in early trade without any impetus from Treasurys due to Thanksgiving.",
-  "link": "https://www.wsj.com/finance/long-term-jgb-yields-rise-as-chip-stocks-rebound-c8e82816?mod=rss_markets_main",
-  "published": "2026-11-26T07:59:00+00:00",
-  "seen": "2026-11-26T08:30:33+00:00"
- },
- {
-  "id": "d7a226edbc23",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Houthis Target Jeddah and Jazan Ports as Attacks on Saudi Arabia Intensify",
-  "teaser": "Horizons Middle East & Africa is your daily spotlight on one of the world's fastest-growing regions. Live from Dubai, we bring you the latest global markets and analysis, plus news-making interviews, with a special focus on MEA. All that and more, as you head to the office in…",
-  "link": "https://www.bloomberg.com/news/videos/2026-11-26/horizons-middle-east-africa-11-26-2026-video",
-  "published": "2026-11-26T07:41:56+00:00",
-  "seen": "2026-11-26T08:30:33+00:00"
- },
- {
-  "id": "19a1b4bb798b",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "FTSE 100 Eyes Rebound as Shift to UK Gilts Pauses",
-  "teaser": "Plus, a closer look at the UK consumer puzzle",
-  "link": "https://www.bloomberg.com/news/newsletters/2026-11-26/ftse-100-eyes-rebound-as-shift-to-uk-gilts-pauses",
-  "published": "2026-11-26T07:37:50+00:00",
-  "seen": "2026-11-26T08:30:33+00:00"
- },
- {
-  "id": "9327a647c67d",
-  "source": "CNBC",
-  "lang": "en",
-  "weight": 6,
-  "title": "Robots could be doing household chores in just 1-2 years, Chinese EV firm says",
-  "teaser": "Xpeng Co-President Brian Gu shared his humanoid robot predictions with CNBC in an interview Thursday.",
-  "link": "https://www.cnbc.com/2026/11/26/china-ev-xpeng-humanoid-robots-household-chores.html",
-  "published": "2026-11-26T07:30:11+00:00",
-  "seen": "2026-11-26T08:30:33+00:00"
- },
- {
-  "id": "a4a19c0cdbc8",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Diesel-Carrying Ship Sinks Off Spanish Island of Ibiza, One Dead",
-  "teaser": "A ship carrying diesel has sunk off the coast of the Spanish island of Ibiza, according to the Balearic Islands emergency service.",
-  "link": "https://www.bloomberg.com/news/articles/2026-11-26/diesel-carrying-ship-sinks-off-spanish-island-of-ibiza-one-dead",
-  "published": "2026-11-26T07:24:28+00:00",
-  "seen": "2026-11-26T08:30:33+00:00"
- },
- {
-  "id": "2523ee0ca5d5",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "China Tech Stocks Rebound From Record Slump",
-  "teaser": "\"Bloomberg: The China Show is your definitive source for news and analysis on the world's second-biggest economy. From politics and policy to tech and trends, Yvonne Man gives global investors unique insight, delivering in-depth discussions with the newsmakers who matter.\"…",
-  "link": "https://www.bloomberg.com/news/videos/2026-11-26/the-china-show-11-26-2026-video",
-  "published": "2026-11-26T07:16:06+00:00",
-  "seen": "2026-11-26T08:30:33+00:00"
- },
- {
-  "id": "32b53fdfdec0",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "Is the stock market open for Thanksgiving? The answer might surprise you.",
-  "teaser": "The answer to the question of whether the stock market is open on Thanksgiving isn’t a simple yes or no, as the major exchanges are closed, but trading of equity futures is open for part of the day.",
-  "link": "https://www.marketwatch.com/story/is-the-stock-market-open-for-thanksgiving-the-answer-might-surprise-you-e68114d4?mod=mw_rss_topstories",
-  "published": "2026-11-26T07:16:00+00:00",
-  "seen": "2026-11-26T08:30:33+00:00"
- },
- {
-  "id": "8c7961a12ead",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Banks Seek RBI FX Swaps After Record Inflows Into Indian Stocks",
-  "teaser": "Some Indian lenders have asked the central bank to carry out foreign-exchange swaps to help ease rising hedging costs as banks deal with an influx of dollars, according to people familiar with the matter.",
-  "link": "https://www.bloomberg.com/news/articles/2026-11-26/banks-seek-rbi-fx-swaps-after-record-inflows-into-indian-stocks",
-  "published": "2026-11-26T07:10:15+00:00",
-  "seen": "2026-11-26T08:30:33+00:00"
- },
- {
-  "id": "6e938d50bd37",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Qatar Has Boosted LNG Exports to Their Highest Since February",
-  "teaser": "Qatar’s liquefied natural gas exports have risen to the highest since the start of the US-Iran war, overcoming disruptions in the Strait of Hormuz and boosting supply to Europe and Asia as the regions enter the peak winter demand season.",
-  "link": "https://www.bloomberg.com/news/articles/2026-11-26/qatar-has-boosted-lng-exports-to-their-highest-since-february",
-  "published": "2026-11-26T07:08:15+00:00",
-  "seen": "2026-11-26T09:33:34+00:00"
- },
- {
-  "id": "0225853f8e30",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "UK Faces Third Day of Strained Electricity Supplies on Cold Snap",
-  "teaser": "The UK faces another squeeze on electricity supplies on Thursday, extending a run of tight conditions as a cold snap boosts demand.",
-  "link": "https://www.bloomberg.com/news/articles/2026-11-26/uk-faces-third-day-of-strained-electricity-supplies-on-cold-snap",
-  "published": "2026-11-26T07:05:06+00:00",
-  "seen": "2026-11-26T08:30:33+00:00"
- },
- {
-  "id": "c7dca903d462",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Why the AI Panic May Be Premature",
-  "teaser": "Markets are in a panic over the AI trade. So why is ex-trader and Bloomberg macro strategist Mark Cudmore so bullish on stocks? (Source: Bloomberg)",
-  "link": "https://www.bloomberg.com/news/videos/2026-11-26/why-the-ai-panic-may-be-premature-video",
-  "published": "2026-11-26T06:46:26+00:00",
-  "seen": "2026-11-26T08:30:33+00:00"
- },
- {
-  "id": "4dd605648b5d",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "FTSE 100 Live Updates: UK Stocks Jump as Volatile Stock Markets Cool",
-  "teaser": "",
-  "link": "https://www.bloomberg.com/news/live-blog/2026-11-26/ftse-100-live-updates-pound-bonds-dollar-ai-stocks-gold-prices-tube-strike-boe-report-what-s-moving-uk-markets-right-now-markets-today",
-  "published": "2026-11-26T06:45:44+00:00",
-  "seen": "2026-11-26T08:30:33+00:00"
- },
- {
-  "id": "917685b8a001",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "US Proposes New Tariffs, Asian Stocks Rise As AI Trade Rebounds",
-  "teaser": "\"Bloomberg: The Asia Trade\" brings you everything you need to know to get ahead as the trading day begins in Asia. Bloomberg TV is live from Sydney and Singapore with Haidi Stroud-Watts and Avril Hong, getting insight and analysis from newsmakers and industry leaders on the…",
-  "link": "https://www.bloomberg.com/news/videos/2026-11-26/the-asia-trade-11-26-2026-video",
-  "published": "2026-11-26T06:40:13+00:00",
-  "seen": "2026-11-26T08:30:33+00:00"
  }
 ]
