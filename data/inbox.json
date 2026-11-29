@@ -1,5 +1,27 @@
 [
  {
+  "id": "0c57616593bd",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Росіяни атакували фермерське господарство на Одещині",
+  "teaser": "Внаслідок російської атаки на Одеську область, пошкоджень зазнало, зокрема, фермерське господарство.",
+  "link": "https://epravda.com.ua/biznes/rosiyski-zagarbniki-atakuvali-fermeriv-na-odeshchini-828148/",
+  "published": "2026-11-29T08:00:00+00:00",
+  "seen": "2026-11-29T08:30:36+00:00"
+ },
+ {
+  "id": "4ac79fe63233",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "South Korea Stock Rescue Fund May Double as Talks Said to Begin",
+  "teaser": "South Korea’s stock rescue fund could roughly double to 20 trillion won ($15 billion) as the financial industry weighs increasing its commitments and prepares for talks with financial regulators, local media reported.",
+  "link": "https://www.bloomberg.com/news/articles/2026-11-29/south-korea-stock-rescue-fund-may-double-as-talks-said-to-begin",
+  "published": "2026-11-29T06:41:13+00:00",
+  "seen": "2026-11-29T08:30:36+00:00"
+ },
+ {
   "id": "7349624d7528",
   "source": "Bloomberg",
   "lang": "en",
@@ -20,6 +42,72 @@
   "link": "https://www.bloomberg.com/news/videos/2026-11-29/scheckter-urges-government-backing-for-south-africa-f1-video",
   "published": "2026-11-29T05:03:00+00:00",
   "seen": "2026-11-29T05:44:53+00:00"
+ },
+ {
+  "id": "58ebb5fe7807",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "AI disruption prompts US law firms to delay private equity deals",
+  "teaser": "Investors seek assurance that firms will adapt to the technology with new billing practices",
+  "link": "https://www.ft.com/content/efad50b4-5d99-4472-9ea8-896f7602e958?syn-25a6b1a6=1",
+  "published": "2026-11-29T05:01:08+00:00",
+  "seen": "2026-11-29T08:30:36+00:00"
+ },
+ {
+  "id": "7c7a880a721f",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Spain’s far right edges towards power as voters go to the polls",
+  "teaser": "Vox party likely to emerge as the junior partner in a People’s Party-led government",
+  "link": "https://www.ft.com/content/f795cbde-b564-4956-a537-cbef747bd0e8?syn-25a6b1a6=1",
+  "published": "2026-11-29T05:00:18+00:00",
+  "seen": "2026-11-29T08:30:36+00:00"
+ },
+ {
+  "id": "e891c82628a9",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Back when Big Tech was good",
+  "teaser": "Adriano Olivetti saw a ‘technological republic’ as a means of social emancipation — not a tool to mine and monetise data",
+  "link": "https://www.ft.com/content/3abe586a-1fc0-4f8d-8509-a29928c5b8da",
+  "published": "2026-11-29T05:00:11+00:00",
+  "seen": "2026-11-29T08:30:36+00:00"
+ },
+ {
+  "id": "f3fd19239f75",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Russian attacks on Ukraine’s steel plants prompt fears of ‘zombie cities’",
+  "teaser": "Bombings halt production in Ukraine for first time in the country’s post-Soviet history",
+  "link": "https://www.ft.com/content/f58be509-0b9a-48b2-abc3-afe88b876c6a",
+  "published": "2026-11-29T05:00:11+00:00",
+  "seen": "2026-11-29T08:30:36+00:00"
+ },
+ {
+  "id": "f411ba12a8bc",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Google DeepMind chief says recent leap in AI capabilities is from self-improvement",
+  "teaser": "Kavukcuoglu tells the FT the success of its latest models has put the group back on the map as a leader in frontier AI",
+  "link": "https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1?syn-25a6b1a6=1",
+  "published": "2026-11-29T05:00:11+00:00",
+  "seen": "2026-11-29T08:30:36+00:00"
+ },
+ {
+  "id": "5ab04141aeb7",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Eli Lilly spends obesity windfall on $34bn dealmaking spree",
+  "teaser": "US drugmaker acquires a diverse array of assets as it seeks to secure its future beyond weight-loss treatments",
+  "link": "https://www.ft.com/content/a03029d1-93ae-4dd7-b2e5-9078f130ef91?syn-25a6b1a6=1",
+  "published": "2026-11-29T05:00:11+00:00",
+  "seen": "2026-11-29T08:30:36+00:00"
  },
  {
   "id": "bcd907c1e09f",
@@ -3210,93 +3298,5 @@
   "link": "https://www.bloomberg.com/news/articles/2026-11-26/german-bond-haven-trade-shifts-as-investors-turn-to-asset-swaps",
   "published": "2026-11-26T09:52:35+00:00",
   "seen": "2026-11-26T12:30:57+00:00"
- },
- {
-  "id": "f31285075dbe",
-  "source": "The Economist",
-  "lang": "en",
-  "weight": 9,
-  "title": "History’s warning lesson for Anthropic",
-  "teaser": "As tech stocks plunge, recall the fate of the East India Company",
-  "link": "https://www.economist.com/finance-and-economics/2026/11/26/historys-warning-lesson-for-anthropic",
-  "published": "2026-11-26T09:49:07+00:00",
-  "seen": "2026-11-26T12:30:57+00:00"
- },
- {
-  "id": "915275fcbb81",
-  "source": "The Economist",
-  "lang": "en",
-  "weight": 9,
-  "title": "The fall of China’s most trusted wealth manager",
-  "teaser": "A hard landing for CreditEase",
-  "link": "https://www.economist.com/finance-and-economics/2026/11/26/the-fall-of-chinas-most-trusted-wealth-manager",
-  "published": "2026-11-26T09:47:52+00:00",
-  "seen": "2026-11-26T12:30:57+00:00"
- },
- {
-  "id": "b740b788b61d",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "U.S. Stock Futures Higher as AI Trade Steadies for Thanksgiving Break",
-  "teaser": "Sentiment was helped by an upward revision to third-quarter GDP and clarification that new U.S. tariffs on China and dozens of other nations will replace rather than add to previous ones.",
-  "link": "https://www.wsj.com/finance/stocks/u-s-stock-futures-higher-as-ai-trade-steadies-for-thanksgiving-break-8f712d82?mod=rss_markets_main",
-  "published": "2026-11-26T09:47:00+00:00",
-  "seen": "2026-11-26T12:30:57+00:00"
- },
- {
-  "id": "9e763a1fa70e",
-  "source": "The Economist",
-  "lang": "en",
-  "weight": 9,
-  "title": "Mexico’s export boom is real—and disappointing",
-  "teaser": "AI servers are no pickup trucks",
-  "link": "https://www.economist.com/finance-and-economics/2026/11/26/mexicos-export-boom-is-real-and-disappointing",
-  "published": "2026-11-26T09:45:41+00:00",
-  "seen": "2026-11-26T12:30:57+00:00"
- },
- {
-  "id": "910c140987a5",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Can Trump Gain Any Leverage Over China With the 40% Tariff Threat?",
-  "teaser": "Insight with Haslinda Amin, a daily news program featuring in-depth, high-profile interviews and analysis to give viewers the complete picture on the stories that matter. The show features prominent leaders spanning the worlds of business, finance, politics and culture. (Source:…",
-  "link": "https://www.bloomberg.com/news/videos/2026-11-26/insight-with-haslinda-amin-11-26-2026-video",
-  "published": "2026-11-26T09:09:16+00:00",
-  "seen": "2026-11-26T12:30:57+00:00"
- },
- {
-  "id": "f4adc197f060",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Marc Levinson on How UPS Created Modern Logistics",
-  "teaser": "The forgotten history of one of the world's most important companies.",
-  "link": "https://www.bloomberg.com/news/articles/2026-11-26/marc-levinson-on-how-ups-created-modern-logistics",
-  "published": "2026-11-26T09:00:22+00:00",
-  "seen": "2026-11-26T09:33:34+00:00"
- },
- {
-  "id": "e07d972099b1",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Turkey’s Defense Chief to Meet Hegseth to Discuss Russian S-400s",
-  "teaser": "Turkey’s Defense Minister Yasar Guler will meet his American counterpart Pete Hegseth in the US next week, as Ankara steps up efforts to resolve tensions over its purchase of a Russian air defense system.",
-  "link": "https://www.bloomberg.com/news/articles/2026-11-26/turkey-s-defense-chief-to-meet-hegseth-to-discuss-russian-s-400s",
-  "published": "2026-11-26T09:00:01+00:00",
-  "seen": "2026-11-26T09:33:34+00:00"
- },
- {
-  "id": "3d4535f17565",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Odd Lots: Levinson on How UPS Created Modern Logistics (Podcast)",
-  "teaser": "UPS was founded nearly a century ago in the basement of a Seattle saloon by James E. Casey and his business partner Claude Ryan. They initially called the company American Messenger Company, and the first iteration of the firm that became UPS was a bike courier service. It is…",
-  "link": "https://www.bloomberg.com/news/audio/2026-11-26/odd-lots-levinson-on-how-ups-created-modern-logistics-podcast",
-  "published": "2026-11-26T09:00:00+00:00",
-  "seen": "2026-11-26T09:33:34+00:00"
  }
 ]
