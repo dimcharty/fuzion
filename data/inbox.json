@@ -1,5 +1,126 @@
 [
  {
+  "id": "165274b9e7e5",
+  "source": "MarketWatch",
+  "lang": "en",
+  "weight": 6,
+  "title": "Salesforce earnings will give a status check on how software stocks are coping with AI turmoil",
+  "teaser": "A good quarter from Adobe and Salesforce could show investors that the tech sector is about more than just artificial intelligence, analyst says.",
+  "link": "https://www.marketwatch.com/story/salesforce-earnings-will-give-a-status-check-on-how-software-stocks-are-coping-with-ai-turmoil-fcd62871?mod=mw_rss_topstories",
+  "published": "2026-11-29T12:26:00+00:00",
+  "seen": "2026-11-29T12:30:17+00:00"
+ },
+ {
+  "id": "f5475672dfda",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Російська атака знову зупинила завод British American Tobacco у Прилуках",
+  "teaser": "Вночі 28 та вранці 29 листопада росіяни атакували промислове підприємство у місті Прилуки, внаслідок влучання виникла пожежа.",
+  "link": "https://epravda.com.ua/biznes/rosiyani-znovu-atakuvali-tyutyunovu-fabriku-u-prilukah-828152/",
+  "published": "2026-11-29T12:22:00+00:00",
+  "seen": "2026-11-29T12:30:17+00:00"
+ },
+ {
+  "id": "9266a4621cdc",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Democrats to target tax loophole beloved by US tech billionaires",
+  "teaser": "Jensen Huang, Elon Musk, Satya Nadella and Lisa Su have all used the ‘grantor retained annuity trusts’ that could be shut down",
+  "link": "https://www.ft.com/content/725ecfa0-e894-449c-816d-180cb0e1b408?syn-25a6b1a6=1",
+  "published": "2026-11-29T12:01:40+00:00",
+  "seen": "2026-11-29T12:30:17+00:00"
+ },
+ {
+  "id": "3f450c1793ee",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Eisenkot and Netanyahu Hold Talks as Coalition Deadline Nears",
+  "teaser": "Benjamin Netanyahu and Gadi Eisenkot met Sunday to discuss a possible unity deal in which Netanyahu would agree to forgo the role of prime minister and serve under Eisenkot, in a final effort by Israeli’s long-time leader to avoid being left out of the next ruling coalition.",
+  "link": "https://www.bloomberg.com/news/articles/2026-11-29/eisenkot-and-netanyahu-hold-talks-as-coalition-deadline-nears",
+  "published": "2026-11-29T11:24:45+00:00",
+  "seen": "2026-11-29T12:30:17+00:00"
+ },
+ {
+  "id": "a262cd552fd8",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Merz Welcomes EU Delay on Stricter CO2 Rules for Plug-In Hybrids",
+  "teaser": "German Chancellor Friedrich Merz said the European Union’s move to suspend stricter emissions rules for certain plug-in hybrids gives carmakers more clarity as they rebalance their fleets to comply.",
+  "link": "https://www.bloomberg.com/news/articles/2026-11-29/merz-welcomes-eu-delay-on-stricter-co2-rules-for-plug-in-hybrids",
+  "published": "2026-11-29T11:06:03+00:00",
+  "seen": "2026-11-29T12:30:17+00:00"
+ },
+ {
+  "id": "3e4043140a7c",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "У Сумах ворог атакував склад",
+  "teaser": "У місті Суми реактивний БпЛА влучив у промзоні та спричинив пожежу, пошкоджено складське приміщення.",
+  "link": "https://epravda.com.ua/infrastruktura/vorog-atakuvav-infrastrukturu-sum-828151/",
+  "published": "2026-11-29T11:05:00+00:00",
+  "seen": "2026-11-29T12:30:17+00:00"
+ },
+ {
+  "id": "a447e5938727",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Niger Dispute With Chinese Oil Firms Escalates Over Payments",
+  "teaser": "Niger said it will penalize Chinese oil companies and shift the cost of maintaining and financing its crude export pipeline onto them, escalating a disagreement over the terms of the country’s oil partnership.",
+  "link": "https://www.bloomberg.com/news/articles/2026-11-29/niger-dispute-with-chinese-oil-firms-escalates-over-payments",
+  "published": "2026-11-29T10:53:53+00:00",
+  "seen": "2026-11-29T12:30:17+00:00"
+ },
+ {
+  "id": "fb47a9a3ffb5",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "Biology Is Outsmarting Investors Betting Billions on AI Drugs",
+  "teaser": "The tech industry’s recent history is fueling hopes that as AI models become more powerful, intractable problems will become solvable. But drug discovery is messier than that.",
+  "link": "https://www.wsj.com/tech/biotech/biology-is-outsmarting-investors-betting-billions-on-ai-drugs-24e835d8?mod=rss_markets_main",
+  "published": "2026-11-29T10:30:00+00:00",
+  "seen": "2026-11-29T12:30:17+00:00"
+ },
+ {
+  "id": "8d3641f15b5c",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "Gold, Bonds, Toothpaste—Everything Is an AI Trade Now",
+  "teaser": "The artificial-intelligence trade has infected other markets through how it influences the economy and how it affects what investors do.",
+  "link": "https://www.wsj.com/finance/stocks/gold-bonds-toothpasteeverything-is-an-ai-trade-now-922527d6?mod=rss_markets_main",
+  "published": "2026-11-29T10:30:00+00:00",
+  "seen": "2026-11-29T12:30:17+00:00"
+ },
+ {
+  "id": "f579fa62637a",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Israeli Prosecutors Seek Pause in Netanyahu Trial, Open to Talks",
+  "teaser": "State prosecutors are seeking a week-long pause in Prime Minister Benjamin Netanyahu’s criminal trial, the Israeli Justice Ministry says in a statement, following judges’ comments and proposals regarding the charges at a Nov. 25 hearing.",
+  "link": "https://www.bloomberg.com/news/articles/2026-11-29/israeli-prosecutes-seek-pause-in-netanyahu-trial-open-to-talks",
+  "published": "2026-11-29T10:24:45+00:00",
+  "seen": "2026-11-29T12:30:17+00:00"
+ },
+ {
+  "id": "24a91edbe1ae",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Криворіжсталь зупинять наприкінці грудня: 14,5 тисяч людей відправлять додому",
+  "teaser": "\"АрселорМіттал Кривий Ріг\" планує зупинити виробництво наприкінці грудня, залишивши 14,5 працівників з 2/3 заробітної плати.",
+  "link": "https://epravda.com.ua/biznes/u-arselormittal-rozpovili-yak-zakrivatimut-kombinat-u-krivomu-rozi-828150/",
+  "published": "2026-11-29T09:54:00+00:00",
+  "seen": "2026-11-29T12:30:17+00:00"
+ },
+ {
   "id": "6dd447ee3de0",
   "source": "Bloomberg",
   "lang": "en",
@@ -20,6 +141,17 @@
   "link": "https://www.bloomberg.com/news/articles/2026-11-29/china-s-military-conducts-patrols-near-scarborough-shoal",
   "published": "2026-11-29T09:32:01+00:00",
   "seen": "2026-11-29T10:28:16+00:00"
+ },
+ {
+  "id": "c43cac09e27b",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Іран використовував Starlink для атак проти США, Маск був розлючений – ЗМІ",
+  "teaser": "Іран використовував систему супутникового зв'язку Starlink Ілона Маска для ведення військової кампанії проти американських сил на Близькому Сході. Після виявлення випадків несанкціонованого використання системи в компанії звільнили щонайменше двох керівників.",
+  "link": "https://epravda.com.ua/biznes/iran-vikoristovuvav-starlink-dlya-atak-proti-ssha-mask-buv-rozlyucheniy-zmi-828149/",
+  "published": "2026-11-29T08:58:00+00:00",
+  "seen": "2026-11-29T12:30:17+00:00"
  },
  {
   "id": "0c57616593bd",
@@ -3165,138 +3297,6 @@
   "teaser": "Find insight on Hannover Re, AXA, Bitcoin and more in the latest Market Talks covering Financial Services.",
   "link": "https://www.wsj.com/business/financial-services-roundup-market-talk-7d2d237c?mod=rss_markets_main",
   "published": "2026-11-26T11:49:00+00:00",
-  "seen": "2026-11-26T12:30:57+00:00"
- },
- {
-  "id": "cb32a7cde938",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Turkey Plans Lower Taxes on Lira Deposits to Support Currency",
-  "teaser": "Turkey is planning to lower taxes on interest from lira deposits to support demand for the currency following a sharp decline in official foreign-exchange reserves, according to people familiar with the matter.",
-  "link": "https://www.bloomberg.com/news/articles/2026-11-26/turkey-plans-lower-taxes-on-lira-deposits-to-support-currency",
-  "published": "2026-11-26T11:41:33+00:00",
-  "seen": "2026-11-26T12:30:57+00:00"
- },
- {
-  "id": "0e9d34054d5a",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "AlexForbes Sees More Growth After Assets Hit $45 Billion",
-  "teaser": "South Africa’s biggest commercial retirement-fund administrator boosted assets under management 13% in the first half and expects to maintain that pace for the rest of the year.",
-  "link": "https://www.bloomberg.com/news/articles/2026-11-26/alexforbes-sees-more-growth-after-assets-hit-45-billion",
-  "published": "2026-11-26T11:28:44+00:00",
-  "seen": "2026-11-26T12:30:57+00:00"
- },
- {
-  "id": "afa32a73cf80",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Malaysia Says May Intervene If AirAsia’s Financial Woes Worsen",
-  "teaser": "Malaysia may consider stepping in to support AirAsia Group Bhd. if the airline’s financial difficulties worsen, Second Finance Minister Amir Hamzah Azizan said, as the government seeks to protect domestic air connectivity.",
-  "link": "https://www.bloomberg.com/news/articles/2026-11-26/malaysia-says-may-intervene-if-airasia-s-financial-woes-worsen",
-  "published": "2026-11-26T11:22:52+00:00",
-  "seen": "2026-11-26T12:30:57+00:00"
- },
- {
-  "id": "c08369443df2",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "UniCredit Clears Final Hurdle to Take Over Commerzbank",
-  "teaser": "UniCredit proposed CEO Andrea Orcel as Commerzbank chairman, as the Italian lender moves to take control of its German rival in one of Europe’s largest banking deals in decades. Bloomberg's Steven Arons reports. (Source: Bloomberg)",
-  "link": "https://www.bloomberg.com/news/videos/2026-11-26/unicredit-clears-final-hurdle-to-take-over-commerzbank-video-mwxge90q",
-  "published": "2026-11-26T11:12:46+00:00",
-  "seen": "2026-11-26T12:30:57+00:00"
- },
- {
-  "id": "65cd6c7896af",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Couche-Tard Sees Zabka Model Expanding Beyond Poland, Romania",
-  "teaser": "Alimentation Couche-Tard Inc. envisions taking Zabka Group SA’s convenience-store model into more European markets as the Canadian retailer prepares to complete its biggest-ever acquisition.",
-  "link": "https://www.bloomberg.com/news/articles/2026-11-26/couche-tard-sees-zabka-model-expanding-beyond-poland-romania",
-  "published": "2026-11-26T11:00:00+00:00",
-  "seen": "2026-11-26T12:30:57+00:00"
- },
- {
-  "id": "4d1ac2c70c4f",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Wall Street Flips From AI Euphoria to Gloom",
-  "teaser": "US stocks haven’t been this volatile in years.",
-  "link": "https://www.bloomberg.com/news/newsletters/2026-11-26/wall-street-flips-from-ai-euphoria-to-gloom",
-  "published": "2026-11-26T10:56:52+00:00",
-  "seen": "2026-11-26T12:30:57+00:00"
- },
- {
-  "id": "b585a72ffe41",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "Lilly, Novo Supplier Bachem Hit by Share Drop After Growth Plans Disappoint",
-  "teaser": "Bachem Holding shares fell after the Swiss peptide maker, a supplier to both Novo Nordisk and Eli Lilly, outlined plans to boost spending and issued new targets that analysts saw as weaker than anticipated.",
-  "link": "https://www.wsj.com/business/earnings/lilly-novo-supplier-bachem-hit-by-share-drop-after-growth-plans-disappoint-d3bcf6fa?mod=rss_markets_main",
-  "published": "2026-11-26T10:55:00+00:00",
-  "seen": "2026-11-26T12:30:57+00:00"
- },
- {
-  "id": "219d18a1b8f8",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Coris’ Ivory Coast Bank Unit Plans IPO in Push for Top Five",
-  "teaser": "Coris Holding SA’s Ivory Coast unit plans a 62.7 billion CFA franc ($105 million) initial public offering as the lender seeks to broaden its investor base and break into the country’s top five banks.",
-  "link": "https://www.bloomberg.com/news/articles/2026-11-26/coris-ivory-coast-bank-unit-plans-ipo-in-push-for-top-five",
-  "published": "2026-11-26T10:49:19+00:00",
-  "seen": "2026-11-26T12:30:57+00:00"
- },
- {
-  "id": "4b612de6188d",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Romanian Far-Right Leader Simion Charged With Inciting Violence",
-  "teaser": "Romanian far-right leader George Simion was charged with public incitement by prosecutors for allegedly urging violence against election bureau justices last year following the highly-contested 2024 presidential election.",
-  "link": "https://www.bloomberg.com/news/articles/2026-11-26/romanian-far-right-leader-simion-charged-with-inciting-violence",
-  "published": "2026-11-26T10:49:18+00:00",
-  "seen": "2026-11-26T12:30:57+00:00"
- },
- {
-  "id": "438eb0460449",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "Futures point to Black Friday gains for Wall Street as global markets welcome U.S. resilience.",
-  "teaser": "A rebound off lows for the S&P 500 on Wednesday calms bourses after AI wash out",
-  "link": "https://www.marketwatch.com/story/futures-point-to-black-friday-gains-for-wall-street-as-global-markets-welcome-u-s-resilience-ad6bcef2?mod=mw_rss_topstories",
-  "published": "2026-11-26T10:37:00+00:00",
-  "seen": "2026-11-26T12:30:57+00:00"
- },
- {
-  "id": "79f99db5750f",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Franco-German clash over ‘Made in Europe’ in EU defence budget",
-  "teaser": "Berlin leads pushback against French demands for European preference in buying military equipment",
-  "link": "https://www.ft.com/content/c9e569cd-d9c7-43ea-877e-7fa6d1e91ea7?syn-25a6b1a6=1",
-  "published": "2026-11-26T10:11:49+00:00",
-  "seen": "2026-11-26T12:30:57+00:00"
- },
- {
-  "id": "1df0807b87ed",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "The tech rout should bottom soon, with a 25% rally for the S&P 500 to follow, says Deutsche Bank",
-  "teaser": "Deutsche Bank sees the benchmark index reaching 9,000 points by the end of 2027 as focus shifts from capital expenditure to monetization from artificial intelligence.",
-  "link": "https://www.marketwatch.com/story/the-tech-rout-should-bottom-soon-with-a-25-rally-for-the-s-p-500-to-follow-says-deutsche-bank-c9070bf6?mod=mw_rss_topstories",
-  "published": "2026-11-26T10:11:00+00:00",
   "seen": "2026-11-26T12:30:57+00:00"
  }
 ]
