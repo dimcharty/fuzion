@@ -1,5 +1,115 @@
 [
  {
+  "id": "c985b6367571",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Margaret Atwood takes on trading titan in flap over ‘bird sushi’ radio tower",
+  "teaser": "Author says Donald Wilson’s plan to speed up data transmission threatens a key migratory habitat on Canadian island",
+  "link": "https://www.ft.com/content/4b9127cc-6c87-433d-821e-54b307de681e?syn-25a6b1a6=1",
+  "published": "2026-11-29T15:52:17+00:00",
+  "seen": "2026-11-29T16:31:13+00:00"
+ },
+ {
+  "id": "7ff0c8fc767d",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "No breakthrough in Israel unity government talks",
+  "teaser": "Benjamin Netanyahu and Gadi Eisenkot reach no agreement at meeting on Sunday as rival parties battle to cobble together a parliamentary majority",
+  "link": "https://www.ft.com/content/1931a57e-1696-4f69-b118-5d42c5a0a840?syn-25a6b1a6=1",
+  "published": "2026-11-29T15:46:19+00:00",
+  "seen": "2026-11-29T16:31:13+00:00"
+ },
+ {
+  "id": "2fe39f4738b3",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Switzerland votes to ease strict arms export laws",
+  "teaser": "More than 54% vote to relax rules on where weapons can be sold and how buyers can use them",
+  "link": "https://www.ft.com/content/5aefef8f-a0f8-4345-8b51-3b2fd07893ef?syn-25a6b1a6=1",
+  "published": "2026-11-29T14:57:07+00:00",
+  "seen": "2026-11-29T16:31:13+00:00"
+ },
+ {
+  "id": "217f84b3476d",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Baked by Melissa Expands Beyond the Bakery",
+  "teaser": "Baked by Melissa co-founder and President Melissa Ben-Ishay is on Bloomberg This Weekend to discuss the company’s expansion beyond its signature cupcakes with at-home baking kits now sold at Target nationwide. She tells hosts David Gura and Lisa Mateo how the 18-year-old company…",
+  "link": "https://www.bloomberg.com/news/videos/2026-11-29/baked-by-melissa-expands-beyond-the-bakery-video",
+  "published": "2026-11-29T14:39:23+00:00",
+  "seen": "2026-11-29T16:31:13+00:00"
+ },
+ {
+  "id": "231eb5d336c6",
+  "source": "MarketWatch",
+  "lang": "en",
+  "weight": 6,
+  "title": "A stock-market bottom could be forming — but the Fed remains a wild card",
+  "teaser": "Stock-market rebounds tend to give way to lower lows if they happen while the Fed is raising interest rates.",
+  "link": "https://www.marketwatch.com/story/a-stock-market-bottom-could-be-forming-but-the-fed-remains-a-wild-card-d777b6b8?mod=mw_rss_topstories",
+  "published": "2026-11-29T14:00:00+00:00",
+  "seen": "2026-11-29T16:31:13+00:00"
+ },
+ {
+  "id": "7e6e670e28f8",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Europe needs to learn to choose greed over fear",
+  "teaser": "Both China and the US demonstrate how eminently possible it is to break new ground in industry and technology",
+  "link": "https://www.ft.com/content/99ba356f-6c2f-4459-bf63-a413af583214?syn-25a6b1a6=1",
+  "published": "2026-11-29T13:00:00+00:00",
+  "seen": "2026-11-29T16:31:13+00:00"
+ },
+ {
+  "id": "6c3831c6e5c6",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Emerging-Market Bonds Prove Their Mettle as AI Trade Cracks",
+  "teaser": "Emerging-market bonds — usually among the biggest losers when stocks wilt — have been an unlikely rock of stability as the AI rout whipsaws global markets.",
+  "link": "https://www.bloomberg.com/news/articles/2026-11-29/emerging-market-bonds-prove-their-mettle-as-ai-trade-cracks",
+  "published": "2026-11-29T13:00:00+00:00",
+  "seen": "2026-11-29T16:31:13+00:00"
+ },
+ {
+  "id": "f4d2de4f6aef",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Czech President Calls Defense Minister’s Actions ‘Destructive’",
+  "teaser": "Czech President Petr Pavel said he views Defense Minister Jaromir Zuna’s actions as “destructive” and damaging to the country.",
+  "link": "https://www.bloomberg.com/news/articles/2026-11-29/czech-president-calls-defense-minister-s-actions-destructive",
+  "published": "2026-11-29T12:59:06+00:00",
+  "seen": "2026-11-29T16:31:13+00:00"
+ },
+ {
+  "id": "742a473957ab",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Entertainment Giants Double Down on Scale",
+  "teaser": "Caleb Silver, chief business editor at People Inc. and editor in chief of Investopedia, is on Bloomberg This Weekend to discuss Hollywood’s push toward bigger budgets, blockbuster franchises and live streaming, alongside renewed interest in independent films and human-made…",
+  "link": "https://www.bloomberg.com/news/videos/2026-11-29/entertainment-giants-double-down-on-scale-video",
+  "published": "2026-11-29T12:57:44+00:00",
+  "seen": "2026-11-29T16:31:13+00:00"
+ },
+ {
+  "id": "f8e4a0f8d822",
+  "source": "MarketWatch",
+  "lang": "en",
+  "weight": 6,
+  "title": "How to spot online shopping scams like ‘bogus boutiques’ and AI-generated product images",
+  "teaser": "AI tools have made it even easier for scammers to create fake storefronts and misleading product listings this holiday shopping season.",
+  "link": "https://www.marketwatch.com/story/how-to-spot-bogus-boutiques-and-other-black-friday-shopping-scams-86cc182d?mod=mw_rss_topstories",
+  "published": "2026-11-29T12:36:00+00:00",
+  "seen": "2026-11-29T16:31:13+00:00"
+ },
+ {
   "id": "165274b9e7e5",
   "source": "MarketWatch",
   "lang": "en",
@@ -20,6 +130,28 @@
   "link": "https://epravda.com.ua/biznes/rosiyani-znovu-atakuvali-tyutyunovu-fabriku-u-prilukah-828152/",
   "published": "2026-11-29T12:22:00+00:00",
   "seen": "2026-11-29T12:30:17+00:00"
+ },
+ {
+  "id": "76c07efd2844",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Louis Vuitton Said to Plan China CEO Change as Sales Weaken",
+  "teaser": "Louis Vuitton is preparing to part ways with its regional head for China less than two years into the job, according to people familiar with the matter, a change of guard at a time when the luxury giant is grappling with a steep sales decline in the key market.",
+  "link": "https://www.bloomberg.com/news/articles/2026-11-29/louis-vuitton-said-to-plan-china-chief-change-after-sales-plunge",
+  "published": "2026-11-29T12:12:46+00:00",
+  "seen": "2026-11-29T16:31:13+00:00"
+ },
+ {
+  "id": "03ff8822af08",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "IEA Head Says Rosebank Isn’t a ‘Gamechanger’ for UK Energy",
+  "teaser": "The head of the International Energy Agency waded into the debate about the controversial Rosebank oil field in the UK, saying that developing the reserves wouldn’t be a “gamechanger” for the country’s energy needs.",
+  "link": "https://www.bloomberg.com/news/articles/2026-11-29/iea-head-says-rosebank-isn-t-a-gamechanger-for-uk-energy",
+  "published": "2026-11-29T12:09:27+00:00",
+  "seen": "2026-11-29T16:31:13+00:00"
  },
  {
   "id": "9266a4621cdc",
@@ -3166,137 +3298,5 @@
   "link": "https://www.bloomberg.com/news/articles/2026-11-26/brazil-tightens-consumer-lending-rules-as-household-debt-soars",
   "published": "2026-11-26T12:54:50+00:00",
   "seen": "2026-11-26T16:31:02+00:00"
- },
- {
-  "id": "50d90e37fb90",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "Capital preservation rather than chasing the market is how hedge funds are negotiating this volatility",
-  "teaser": "After a strong first half, performance for the hedge fund sector has dipped in the second half, and Goldman Sachs expects the investor class to try and hold onto what they have for now.",
-  "link": "https://www.marketwatch.com/story/capital-preservation-rather-than-chasing-the-market-higher-is-how-hedge-funds-are-negotiating-market-volatility-f4288b71?mod=mw_rss_topstories",
-  "published": "2026-11-26T12:37:00+00:00",
-  "seen": "2026-11-26T16:31:02+00:00"
- },
- {
-  "id": "d5bf32fe1c07",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Can AI replace economics PhDs?",
-  "teaser": "An interview with Jason Furman, economics professor at Harvard University and former chair of President Obama’s Council of Economic Advisors",
-  "link": "https://www.ft.com/content/e4d14f96-c223-4c80-ad93-28a8a545beb1?syn-25a6b1a6=1",
-  "published": "2026-11-26T12:30:06+00:00",
-  "seen": "2026-11-27T02:52:22+00:00"
- },
- {
-  "id": "ce9f98e7b7b2",
-  "source": "European Central Bank",
-  "lang": "en",
-  "weight": 8,
-  "title": "Meeting of 28-29 October 2026",
-  "teaser": "",
-  "link": "https://www.ecb.europa.eu//press/accounts/2026/html/ecb.mg261126~ccf28c8071.en.html",
-  "published": "2026-11-26T12:30:00+00:00",
-  "seen": "2026-11-26T12:30:57+00:00"
- },
- {
-  "id": "d06b8119c980",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "BBVA Eyes Hedge for About $500 million in Data Center Loans",
-  "teaser": "BBVA SA is considering a deal that would offload risk on about €500 million ($547 million) of data center loans, as banks worldwide explore multiple ways to hedge their exposure to artificial intelligence-related infrastructure.",
-  "link": "https://www.bloomberg.com/news/articles/2026-11-26/bbva-weighs-srt-to-hedge-about-500-million-of-data-center-loans",
-  "published": "2026-11-26T12:27:00+00:00",
-  "seen": "2026-11-26T16:31:02+00:00"
- },
- {
-  "id": "498e9cc67df4",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Inflation-Wary Shoppers Prepare for Black Friday",
-  "teaser": "Retailers had plenty of reasons to be worried about this year’s holiday season, but the latest round of earnings, from Dick’s Sporting Goods Inc. to Kohl’s Corp. and Dollar Tree Inc., show that shoppers are still spending briskly, despite their concerns about rising costs.…",
-  "link": "https://www.bloomberg.com/news/videos/2026-11-26/inflation-wary-shoppers-prepare-for-black-friday-video",
-  "published": "2026-11-26T12:18:13+00:00",
-  "seen": "2026-11-26T12:30:57+00:00"
- },
- {
-  "id": "1fa0a97b6858",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "China’s Copper Crunch Hides a Fragile Demand Outlook",
-  "teaser": "A near-term supply squeeze is more easily fixed than weaker economic growth.",
-  "link": "https://www.bloomberg.com/news/newsletters/2026-11-26/china-s-copper-crunch-hides-a-fragile-demand-outlook",
-  "published": "2026-11-26T12:15:01+00:00",
-  "seen": "2026-11-26T12:30:57+00:00"
- },
- {
-  "id": "fe9ed0887c27",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "Health Care Roundup: Market Talk",
-  "teaser": "Find insight on Bayer, Sandoz Group, Hikma Pharmaceuticals and more in the latest Market Talks covering Health Care.",
-  "link": "https://www.wsj.com/business/health-care-roundup-market-talk-b4d17b6e?mod=rss_markets_main",
-  "published": "2026-11-26T12:11:00+00:00",
-  "seen": "2026-11-26T12:30:57+00:00"
- },
- {
-  "id": "c8625761938a",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "Auto & Transport Roundup: Market Talk",
-  "teaser": "Find insight on Renault, easyJet, Capital A and more in the latest Market Talks covering Auto and Transport.",
-  "link": "https://www.wsj.com/business/auto-transport-roundup-market-talk-7aa75f48?mod=rss_markets_main",
-  "published": "2026-11-26T12:06:00+00:00",
-  "seen": "2026-11-26T12:30:57+00:00"
- },
- {
-  "id": "6fbb0db038b0",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "Basic Materials Roundup: Market Talk",
-  "teaser": "Find insight on Tata Steel, Horizon Gold and more in the latest Market Talks covering Basic Materials.",
-  "link": "https://www.wsj.com/business/basic-materials-roundup-market-talk-fd3f4387?mod=rss_markets_main",
-  "published": "2026-11-26T12:00:00+00:00",
-  "seen": "2026-11-26T12:30:57+00:00"
- },
- {
-  "id": "bf83decbdba7",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Trump’s China Tariffs Threaten Fresh Trade Tensions",
-  "teaser": "China has vowed to defend its interests after the US unveiled new tariffs on Chinese goods and warned the rate could double if trade talks collapse, injecting fresh tension ahead of a planned meeting between Donald Trump and Xi Jinping. Stocks rose as investors in Europe and…",
-  "link": "https://www.bloomberg.com/news/videos/2026-11-26/the-pulse-with-francine-lacqua-11-26-2026-video",
-  "published": "2026-11-26T11:56:51+00:00",
-  "seen": "2026-11-26T12:30:57+00:00"
- },
- {
-  "id": "129167c75f9d",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "Energy & Utilities Roundup: Market Talk",
-  "teaser": "Find insight on BP, Tullow Oil, Beijing Enterprises Water and more in the latest Market Talks covering Energy and Utilities.",
-  "link": "https://www.wsj.com/business/energy-utilities-roundup-market-talk-635bd624?mod=rss_markets_main",
-  "published": "2026-11-26T11:54:00+00:00",
-  "seen": "2026-11-26T12:30:57+00:00"
- },
- {
-  "id": "aca874f7fa32",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "Financial Services Roundup: Market Talk",
-  "teaser": "Find insight on Hannover Re, AXA, Bitcoin and more in the latest Market Talks covering Financial Services.",
-  "link": "https://www.wsj.com/business/financial-services-roundup-market-talk-7d2d237c?mod=rss_markets_main",
-  "published": "2026-11-26T11:49:00+00:00",
-  "seen": "2026-11-26T12:30:57+00:00"
  }
 ]
