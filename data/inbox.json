@@ -1,5 +1,27 @@
 [
  {
+  "id": "6dd447ee3de0",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "OPEC+ to Keep Oil Quotas Flat in Early 2027, Delegates Say",
+  "teaser": "OPEC+ has an agreement in principle to keep oil production quotas unchanged during the first quarter, according to two delegates who asked not to be identified.",
+  "link": "https://www.bloomberg.com/news/articles/2026-11-29/opec-to-keep-output-quotas-flat-in-first-quarter-delegates-say",
+  "published": "2026-11-29T09:43:48+00:00",
+  "seen": "2026-11-29T10:28:16+00:00"
+ },
+ {
+  "id": "2b30fac7ed0f",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "China’s Military Conducts Patrols Near Scarborough Shoal",
+  "teaser": "China’s People’s Liberation Army Southern Theater Command conducted naval and air readiness patrols in the waters and airspace around Scarborough Shoal on Nov. 29, according to a military statement Sunday.",
+  "link": "https://www.bloomberg.com/news/articles/2026-11-29/china-s-military-conducts-patrols-near-scarborough-shoal",
+  "published": "2026-11-29T09:32:01+00:00",
+  "seen": "2026-11-29T10:28:16+00:00"
+ },
+ {
   "id": "0c57616593bd",
   "source": "Економічна правда",
   "lang": "uk",
@@ -3275,28 +3297,6 @@
   "teaser": "Deutsche Bank sees the benchmark index reaching 9,000 points by the end of 2027 as focus shifts from capital expenditure to monetization from artificial intelligence.",
   "link": "https://www.marketwatch.com/story/the-tech-rout-should-bottom-soon-with-a-25-rally-for-the-s-p-500-to-follow-says-deutsche-bank-c9070bf6?mod=mw_rss_topstories",
   "published": "2026-11-26T10:11:00+00:00",
-  "seen": "2026-11-26T12:30:57+00:00"
- },
- {
-  "id": "563b558d6fd2",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "South Africa’s IDC in Talks for $257 Million Stake in Sugar Firm",
-  "teaser": "South Africa’s biggest development-finance institution plans to take a 4.5 billion-rand ($257 million) stake in an investment firm that’s looking to buy a holding in Tongaat Hulett Sugar SA Ltd., South Africa’s top refiner of the sweetener.",
-  "link": "https://www.bloomberg.com/news/articles/2026-11-26/south-africa-s-idc-in-talks-for-257-million-stake-in-sugar-firm",
-  "published": "2026-11-26T09:55:38+00:00",
-  "seen": "2026-11-26T12:30:57+00:00"
- },
- {
-  "id": "b55531e81d4e",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "German Bond Haven Trade Shifts as Investors Turn to Asset Swaps",
-  "teaser": "Investors are changing how they trade German government bonds, Europe’s go-to haven in times of stress.",
-  "link": "https://www.bloomberg.com/news/articles/2026-11-26/german-bond-haven-trade-shifts-as-investors-turn-to-asset-swaps",
-  "published": "2026-11-26T09:52:35+00:00",
   "seen": "2026-11-26T12:30:57+00:00"
  }
 ]
