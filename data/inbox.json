@@ -1,5 +1,27 @@
 [
  {
+  "id": "ef09250015f0",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Holiday Box Office, Leadership In Time of AI",
+  "teaser": "The news doesn’t stop when markets close. Hosts David Gura, Christina Ruffini and Lisa Mateo bring clarity, context and a bit of humor to the weekend’s biggest headlines, LIVE from New York. Joined by Investopedia Editor-in-Chief & People, Inc. Chief Business Editor Caleb…",
+  "link": "https://www.bloomberg.com/news/videos/2026-11-29/bloomberg-this-weekend-11-29-2026-video",
+  "published": "2026-11-29T17:36:43+00:00",
+  "seen": "2026-11-29T19:16:51+00:00"
+ },
+ {
+  "id": "49f04d404877",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "World Liberty Crypto Token Crashes 50% In Fresh Blow to Trump Venture",
+  "teaser": "World Liberty’s USD1 stablecoin also briefly traded as low as 94 cents, below its peg to the dollar, before recovering.",
+  "link": "https://www.wsj.com/finance/currencies/world-liberty-crypto-token-crashes-50-in-fresh-blow-to-trump-venture-c467a1c0?mod=rss_markets_main",
+  "published": "2026-11-29T17:07:00+00:00",
+  "seen": "2026-11-29T19:16:51+00:00"
+ },
+ {
   "id": "c985b6367571",
   "source": "Financial Times",
   "lang": "en",
@@ -3275,28 +3297,6 @@
   "teaser": "UBS Group AG’s top leadership sought to reassure staff that Switzerland’s effort to tighten regulation won’t take away something the bank has been building for decades — a truly global business.",
   "link": "https://www.bloomberg.com/news/articles/2026-11-26/ubs-vows-to-remain-global-as-swiss-capital-outlook-darkens",
   "published": "2026-11-26T13:08:31+00:00",
-  "seen": "2026-11-26T16:31:02+00:00"
- },
- {
-  "id": "761ad9ae0373",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "‘I felt so seen’: Why families across America are laughing — and crying — over SNL’s ‘Sister’ sketch",
-  "teaser": "The late-night comedy sketch does the impossible by making female caregivers feel seen.",
-  "link": "https://www.marketwatch.com/story/so-sad-and-so-true-has-your-family-talked-about-snls-sister-sketch-yet-19bf9d67?mod=mw_rss_topstories",
-  "published": "2026-11-26T13:06:00+00:00",
-  "seen": "2026-11-26T16:31:02+00:00"
- },
- {
-  "id": "e87e0ee21f06",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Brazil Tightens Consumer Lending Rules as Family Debt Soars",
-  "teaser": "Brazil’s central bank unveiled measures to curb excessive consumer borrowing as President Luiz Inácio Lula da Silva grows concerned about soaring household debt.",
-  "link": "https://www.bloomberg.com/news/articles/2026-11-26/brazil-tightens-consumer-lending-rules-as-household-debt-soars",
-  "published": "2026-11-26T12:54:50+00:00",
   "seen": "2026-11-26T16:31:02+00:00"
  }
 ]
