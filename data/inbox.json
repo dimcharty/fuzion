@@ -1,5 +1,291 @@
 [
  {
+  "id": "f269c0820d40",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Test Your ETF Knowledge In Our IQ Test",
+  "teaser": "Bloomberg’s Joel Weber puts Scarlet Fu, Eric Balchunas, and Johnny Wu, CEO of xETFs, to the test on “Bloomberg ETF IQ” in this week’s edition of “IQ Test.” (Source: Bloomberg)",
+  "link": "https://www.bloomberg.com/news/videos/2026-11-30/test-your-etf-knowledge-in-our-iq-test-video",
+  "published": "2026-11-30T20:16:52+00:00",
+  "seen": "2026-11-30T20:30:40+00:00"
+ },
+ {
+  "id": "a88bcd436db3",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "A Play For Samsung’s Ecosystem: xETFs’ Wu",
+  "teaser": "Johnny Wu, CEO of xETFs, joins Scarlet Fu and Eric Balchunas on “Bloomberg ETF IQ.” They discuss the xETFs Samsung Group ETF (ticker: SMNG) and how he aims to provide easier access to Korean stocks for US investors. (Source: Bloomberg)",
+  "link": "https://www.bloomberg.com/news/videos/2026-11-30/a-play-for-samsung-s-ecosystem-xetfs-wu-video",
+  "published": "2026-11-30T20:14:34+00:00",
+  "seen": "2026-11-30T20:30:40+00:00"
+ },
+ {
+  "id": "1a8954df3796",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "US Gasoline Demand Dipped During Peak Driving Season, EIA Says",
+  "teaser": "Gasoline demand fell during the US’s peak summer driving season compared to last year, indicating drivers modified their fuel buying habits as prices soared amid the US-Iran war.",
+  "link": "https://www.bloomberg.com/news/articles/2026-11-30/us-gasoline-demand-dipped-during-peak-driving-season-eia-says",
+  "published": "2026-11-30T20:12:41+00:00",
+  "seen": "2026-11-30T20:30:40+00:00"
+ },
+ {
+  "id": "7f0c8f71b2f4",
+  "source": "MarketWatch",
+  "lang": "en",
+  "weight": 6,
+  "title": "Bond traders are betting on more Fed rate hikes beyond December",
+  "teaser": "Friday’s jobs report for November and a more stable backdrop for stocks could open the door to more Fed rate hikes",
+  "link": "https://www.marketwatch.com/story/bond-traders-are-betting-on-more-fed-rate-hikes-beyond-december-06a06c4e?mod=mw_rss_topstories",
+  "published": "2026-11-30T20:03:00+00:00",
+  "seen": "2026-11-30T20:30:40+00:00"
+ },
+ {
+  "id": "f1f48da3687f",
+  "source": "MarketWatch",
+  "lang": "en",
+  "weight": 6,
+  "title": "A SpaceX-Tesla merger would finally give Musk the control he seeks",
+  "teaser": "Elon Musk doesn’t have majority voting control of Tesla, but he likely would gain control over a combined entity, analysts say.",
+  "link": "https://www.marketwatch.com/story/a-spacex-tesla-merger-would-finally-give-musk-the-control-he-seeks-596cffa6?mod=mw_rss_topstories",
+  "published": "2026-11-30T19:47:00+00:00",
+  "seen": "2026-11-30T20:30:40+00:00"
+ },
+ {
+  "id": "c8cb181a92c3",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Manufacturing Association Head Urges Permitting Bill Passage",
+  "teaser": "Jay Timmons, CEO of the National Association of Manufacturers, said that the US manufacturers could immediately save $4 billion on lost energy costs if Congress passes the permitting reform bill that is about to be taken up by the House Rules Committee. Timmons highlighted the…",
+  "link": "https://www.bloomberg.com/news/videos/2026-11-30/manufacturing-group-head-urges-permitting-bill-passage-video",
+  "published": "2026-11-30T19:29:20+00:00",
+  "seen": "2026-11-30T20:30:40+00:00"
+ },
+ {
+  "id": "239637c019dd",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Netflix hires ex-Warner Bros executives to lead new film production unit",
+  "teaser": "Pam Abdy and Mike De Luca to join streaming group as it seeks to boost revenue growth and recapture viewer attention",
+  "link": "https://www.ft.com/content/9b7e22a0-abbe-4929-ac11-dd3e754b7021?syn-25a6b1a6=1",
+  "published": "2026-11-30T19:28:24+00:00",
+  "seen": "2026-11-30T20:30:40+00:00"
+ },
+ {
+  "id": "02ed01647053",
+  "source": "MarketWatch",
+  "lang": "en",
+  "weight": 6,
+  "title": "New proposal ‘would fundamentally change Medicare as we now know it’",
+  "teaser": "Some seniors would be auto-enrolled in Medicare Advantage under Trump administration plan",
+  "link": "https://www.marketwatch.com/story/new-proposal-would-fundamentally-change-medicare-as-we-now-know-it-26de6152?mod=mw_rss_topstories",
+  "published": "2026-11-30T19:19:00+00:00",
+  "seen": "2026-11-30T20:30:40+00:00"
+ },
+ {
+  "id": "5a85dcbfd0a6",
+  "source": "The Economist",
+  "lang": "en",
+  "weight": 9,
+  "title": "Meat is getting more expensive—except pork",
+  "teaser": "Pigs no longer bring home the bacon",
+  "link": "https://www.economist.com/finance-and-economics/2026/11/30/meat-is-getting-more-expensive-except-pork",
+  "published": "2026-11-30T19:14:44+00:00",
+  "seen": "2026-11-30T20:30:40+00:00"
+ },
+ {
+  "id": "59e721e77f45",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Bloomingdale's CEO Says Top Customers Are Spending More",
+  "teaser": "Bloomingdale’s CEO Olivier Bron talks about the upcoming holiday shopping season, spending habits of customers, holiday decorations at the flagship store in New York, working with legacy brands, how AI is impacting shopping and growth of the parent company Macy's. He speaks to…",
+  "link": "https://www.bloomberg.com/news/videos/2026-11-30/bloomingdale-s-ceo-says-top-customers-are-spending-more-video",
+  "published": "2026-11-30T19:04:22+00:00",
+  "seen": "2026-11-30T20:30:40+00:00"
+ },
+ {
+  "id": "1e1b7a493c47",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "CVS CEO David Joyner on Health Care, Drug Costs | The David Rubenstein Show",
+  "teaser": "CVS Health President and CEO David Joyner sits down with David Rubenstein to discuss the future of US health care and the evolving role of pharmacists. Joyner explains how CVS is bringing together its pharmacy, insurance and health care businesses and how technology could help…",
+  "link": "https://www.bloomberg.com/news/videos/2026-11-30/cvs-ceo-david-joyner-the-david-rubenstein-show-video",
+  "published": "2026-11-30T18:41:06+00:00",
+  "seen": "2026-11-30T20:30:40+00:00"
+ },
+ {
+  "id": "646e1f48226b",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "American Dream Bondholders to Get 37% of Interest Due Dec. 1",
+  "teaser": "Holders of about $800 million of municipal bonds issued to finance the American Dream megamall and entertainment complex in New Jersey will receive about 37% of interest due Tuesday, after the venue’s valued was slashed in half last year.",
+  "link": "https://www.bloomberg.com/news/articles/2026-11-30/american-dream-bondholders-to-get-37-of-interest-due-on-nj-mall",
+  "published": "2026-11-30T18:39:39+00:00",
+  "seen": "2026-11-30T20:30:40+00:00"
+ },
+ {
+  "id": "fb0972e34517",
+  "source": "MarketWatch",
+  "lang": "en",
+  "weight": 6,
+  "title": "Bloom Energy’s stock could more than double from here, this analyst says",
+  "teaser": "More regulation is not necessarily a negative for Bloom, according to UBS.",
+  "link": "https://www.marketwatch.com/story/bloom-energys-stock-could-more-than-double-from-here-this-analyst-says-ee63879f?mod=mw_rss_topstories",
+  "published": "2026-11-30T18:24:00+00:00",
+  "seen": "2026-11-30T20:30:40+00:00"
+ },
+ {
+  "id": "abc05f6d7b45",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "Opinion | Who’s an ‘Accredited Investor’?",
+  "teaser": "A proposed SEC rule would qualify people by gauging their investment knowledge and not net worth.",
+  "link": "https://www.wsj.com/opinion/whos-an-accredited-investor-0a1124ac?mod=rss_markets_main",
+  "published": "2026-11-30T18:23:00+00:00",
+  "seen": "2026-11-30T20:30:40+00:00"
+ },
+ {
+  "id": "cbc9b66dd456",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "California Targets Private Equity as Youth Sports Costs Soar",
+  "teaser": "California officials have opened an investigation into private equity’s role in youth sports, examining whether investment firms may have played in driving up participation costs for families.",
+  "link": "https://www.bloomberg.com/news/articles/2026-11-30/california-targets-private-equity-as-youth-sports-costs-soar",
+  "published": "2026-11-30T18:22:36+00:00",
+  "seen": "2026-11-30T20:30:40+00:00"
+ },
+ {
+  "id": "72be191bd12f",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "The Hottest Trade Is to Ship Tons of Copper From the U.S. to China",
+  "teaser": "Traders are filling containers with the metal and sending it across the world where buyers pay more.",
+  "link": "https://www.wsj.com/finance/commodities-futures/the-hottest-trade-is-to-ship-tons-of-copper-from-the-u-s-to-china-a22ffe4e?mod=rss_markets_main",
+  "published": "2026-11-30T18:22:00+00:00",
+  "seen": "2026-11-30T20:30:40+00:00"
+ },
+ {
+  "id": "93c935905538",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Spain’s conservatives need to hold the line against Vox",
+  "teaser": "Ousting Sánchez is not a mandate for radical nationalism or defiance of the EU",
+  "link": "https://www.ft.com/content/46322e64-6180-43e6-8c87-72b1d4324887?syn-25a6b1a6=1",
+  "published": "2026-11-30T18:13:50+00:00",
+  "seen": "2026-11-30T20:30:40+00:00"
+ },
+ {
+  "id": "3a3d1b5525b5",
+  "source": "MarketWatch",
+  "lang": "en",
+  "weight": 6,
+  "title": "This chip stock is Morgan Stanley’s new top pick — after Nvidia got the boot",
+  "teaser": "Broadcom’s stock has had a rough year, but Morgan Stanley thinks it could rally more than 50% from current levels.",
+  "link": "https://www.marketwatch.com/story/this-chip-stock-is-morgan-stanleys-new-top-pick-after-nvidia-got-the-boot-0522f036?mod=mw_rss_topstories",
+  "published": "2026-11-30T18:05:00+00:00",
+  "seen": "2026-11-30T20:30:40+00:00"
+ },
+ {
+  "id": "76d7ecf89ac8",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "LVMH Appoints Deputy Damien Bertrand as Louis Vuitton’s CEO",
+  "teaser": "LVMH Moët Hennessy Louis Vuitton SE appointed Damien Bertrand as chief executive officer of Louis Vuitton, part of a wider reorganization at the conglomerate’s biggest label that’s suffering from a slump in demand from Chinese customers.",
+  "link": "https://www.bloomberg.com/news/articles/2026-11-30/lvmh-appoints-deputy-damien-bertrand-as-louis-vuitton-s-ceo",
+  "published": "2026-11-30T17:56:04+00:00",
+  "seen": "2026-11-30T20:30:40+00:00"
+ },
+ {
+  "id": "f24598b255e3",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "German Coalition Agrees on Reform of Renewable Energy Subsidies",
+  "teaser": "Germany’s ruling coalition agreed in principle to reform the country’s renewable energy subsidies after months of wrangling over which areas to cut.",
+  "link": "https://www.bloomberg.com/news/articles/2026-11-30/german-coalition-agrees-on-reform-of-renewable-energy-subsidies",
+  "published": "2026-11-30T17:55:33+00:00",
+  "seen": "2026-11-30T20:30:40+00:00"
+ },
+ {
+  "id": "3192fd1b6ef5",
+  "source": "MarketWatch",
+  "lang": "en",
+  "weight": 6,
+  "title": "I’m 73 and have $88,000 in required minimum distributions coming next year. How can I keep my taxes low?",
+  "teaser": "“Last year, our joint income was $188,000 from Social Security, investments and a small business.”",
+  "link": "https://www.marketwatch.com/story/im-73-and-have-88-000-in-required-minimum-distributions-coming-next-year-how-can-i-keep-my-taxes-low-10a2bf0a?mod=mw_rss_topstories",
+  "published": "2026-11-30T17:40:00+00:00",
+  "seen": "2026-11-30T20:30:40+00:00"
+ },
+ {
+  "id": "7d463e985155",
+  "source": "MarketWatch",
+  "lang": "en",
+  "weight": 6,
+  "title": "How copper cables became a multibillion-dollar battleground for the future of AI",
+  "teaser": "Marvell and Credo have made very different bets on chip connectivity within data centers.",
+  "link": "https://www.marketwatch.com/story/how-copper-cables-became-a-multibillion-dollar-battleground-for-the-future-of-ai-81bdec7f?mod=mw_rss_topstories",
+  "published": "2026-11-30T17:26:00+00:00",
+  "seen": "2026-11-30T20:30:40+00:00"
+ },
+ {
+  "id": "fb18fd8b1386",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Nvidia launches new measures to better comply with US export controls",
+  "teaser": "The tech giant has created three senior roles to improve its image in Washington and fend off scrutiny of its export practices",
+  "link": "https://www.ft.com/content/694649bf-6a63-4159-8aa4-51f06c3c5054?syn-25a6b1a6=1",
+  "published": "2026-11-30T17:14:49+00:00",
+  "seen": "2026-11-30T20:30:40+00:00"
+ },
+ {
+  "id": "88a8eadf1a7b",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "The US financial system needs updating for the AI revolution",
+  "teaser": "It is increasingly clear that we need to devise new checks and balances to provide safety while protecting innovation",
+  "link": "https://www.ft.com/content/eb2b3434-5e23-4483-bcd7-9896971ce8f2",
+  "published": "2026-11-30T17:04:52+00:00",
+  "seen": "2026-11-30T20:30:40+00:00"
+ },
+ {
+  "id": "df343b5e7437",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Accenture buys majority stake in Volkswagen-backed engineering group",
+  "teaser": "Acquisition is latest by 800,000-person consulting firm, which plans to integrate its AI into German business",
+  "link": "https://www.ft.com/content/fadfdf44-69c4-40e7-8bc5-5b2c92166490?syn-25a6b1a6=1",
+  "published": "2026-11-30T17:01:41+00:00",
+  "seen": "2026-11-30T20:30:40+00:00"
+ },
+ {
+  "id": "5fc3adfb814e",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Connecticut Sets $1.2 Billion Debt Sale for Transit Upgrades",
+  "teaser": "Connecticut is looking to sell $1.2 billion of bonds this week to help fund transportation infrastructure upgrades.",
+  "link": "https://www.bloomberg.com/news/articles/2026-11-30/connecticut-plans-1-2-billion-debt-sale-for-transit-upgrades",
+  "published": "2026-11-30T17:01:22+00:00",
+  "seen": "2026-11-30T20:30:40+00:00"
+ },
+ {
   "id": "9c9a6a2ccaab",
   "source": "Bloomberg",
   "lang": "en",
@@ -176,6 +462,17 @@
   "seen": "2026-11-30T16:30:39+00:00"
  },
  {
+  "id": "1b0115e655e7",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Trump family’s WLFI token sinks to record low amid scrutiny of financing",
+  "teaser": "Cryptocurrency issued by World Liberty Financial has plunged 69% over past week as venture sold other tokens to pay down debt",
+  "link": "https://www.ft.com/content/e88ef6dd-2cfe-425e-9e27-e8927443e031?syn-25a6b1a6=1",
+  "published": "2026-11-30T14:53:05+00:00",
+  "seen": "2026-11-30T20:30:40+00:00"
+ },
+ {
   "id": "8573d869acc0",
   "source": "MarketWatch",
   "lang": "en",
@@ -196,6 +493,17 @@
   "link": "https://www.marketwatch.com/story/my-wealthy-brother-and-i-split-a-6-000-bill-to-host-our-parents-for-christmas-50-50-is-that-fair-6064feca?mod=mw_rss_topstories",
   "published": "2026-11-30T14:49:00+00:00",
   "seen": "2026-11-30T16:30:39+00:00"
+ },
+ {
+  "id": "8fbdf7b9f16d",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "US Natural Gas Falls for Third Straight Session on Warm Outlooks",
+  "teaser": "US natural gas futures declined for the third consecutive session as forecasts showed warmer weather through mid-December. Milder temperatures during the winter heating season decrease demand for the furnace and power-plant fuel as consumers dial back their heating needs.",
+  "link": "https://www.bloomberg.com/news/articles/2026-11-30/us-natural-gas-drop-on-warmer-forecasts-in-midwest-northeast",
+  "published": "2026-11-30T14:41:01+00:00",
+  "seen": "2026-11-30T20:30:40+00:00"
  },
  {
   "id": "cab1d3303d16",
@@ -242,6 +550,17 @@
   "seen": "2026-11-30T16:30:39+00:00"
  },
  {
+  "id": "5f1c7e564967",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "S&P 500 November Rout: Insider Buying Surges to Highest Since 2025",
+  "teaser": "At least one group on Wall Street has been frantically buying stocks during this month’s rout: corporate insiders.",
+  "link": "https://www.bloomberg.com/news/articles/2026-11-30/insider-buying-hits-highest-since-trade-war-as-us-stocks-swoon",
+  "published": "2026-11-30T13:33:57+00:00",
+  "seen": "2026-11-30T20:30:40+00:00"
+ },
+ {
   "id": "b1b0800364b7",
   "source": "Bloomberg",
   "lang": "en",
@@ -251,6 +570,17 @@
   "link": "https://www.bloomberg.com/news/articles/2026-11-30/futures-climb-as-bulls-buy-tech-stocks-holiday-shopping-surges",
   "published": "2026-11-30T13:10:50+00:00",
   "seen": "2026-11-30T16:30:39+00:00"
+ },
+ {
+  "id": "ad2be8c3876d",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "CoreWeave’s $4.3 Billion Meta-Tied Loan Revives High-Grade Goals",
+  "teaser": "CoreWeave Inc. is close to clinching another $4.3 billion in new loans, seizing on an investment-grade structure to win over investors growing uneasy about the AI borrowing binge it has helped lead.",
+  "link": "https://www.bloomberg.com/news/articles/2026-11-30/coreweave-kicks-off-sale-of-4-3-billion-chip-loan-tied-to-meta",
+  "published": "2026-11-30T12:49:26+00:00",
+  "seen": "2026-11-30T20:30:40+00:00"
  },
  {
   "id": "8ebb5af5d6ff",
@@ -1507,6 +1837,17 @@
   "seen": "2026-11-30T00:30:46+00:00"
  },
  {
+  "id": "6d798d60ad7d",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "SpaceX and Tesla Close In on Merger to Consolidate Musk’s Empire",
+  "teaser": "The deal, which would be the biggest ever, could come before the end of the year.",
+  "link": "https://www.wsj.com/business/deals/spacex-and-tesla-close-in-on-merger-to-consolidate-musks-empire-3c294f3e?mod=rss_markets_main",
+  "published": "2026-11-29T21:38:00+00:00",
+  "seen": "2026-11-30T20:30:40+00:00"
+ },
+ {
   "id": "7f5cbb4f415d",
   "source": "Financial Times",
   "lang": "en",
@@ -2717,6 +3058,17 @@
   "seen": "2026-11-27T21:59:09+00:00"
  },
  {
+  "id": "5cb3c226a2dc",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "Tech Stocks Jump as Investors Take a Break From AI Jitters",
+  "teaser": "The Nasdaq composite finished its best week since April, while the Dow and S&P 500 also ended the week strong.",
+  "link": "https://www.wsj.com/finance/stocks/stocks-poised-to-end-week-strong-as-investors-take-break-from-ai-jitters-ce6b2846?mod=rss_markets_main",
+  "published": "2026-11-27T21:16:00+00:00",
+  "seen": "2026-11-30T20:30:40+00:00"
+ },
+ {
   "id": "580178b767ab",
   "source": "Bloomberg",
   "lang": "en",
@@ -2946,357 +3298,5 @@
   "link": "https://www.marketwatch.com/story/12-days-of-sardines-and-croc-charms-are-advent-calendars-getting-out-of-control-81f24548?mod=mw_rss_topstories",
   "published": "2026-11-27T17:04:00+00:00",
   "seen": "2026-11-27T20:30:38+00:00"
- },
- {
-  "id": "d943bd807472",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Black Friday 2026: Shoppers Try to Cut Back, Hunt for Deals",
-  "teaser": "Black Friday spending is projected to rise in 2026 as wary shoppers stock up early on essentials and lean into deals. Bloomberg’s Annie Bang reports. (Source: Bloomberg)",
-  "link": "https://www.bloomberg.com/news/videos/2026-11-27/black-friday-2026-shoppers-cut-back-hunt-for-deals-video",
-  "published": "2026-11-27T17:02:24+00:00",
-  "seen": "2026-11-27T20:30:38+00:00"
- },
- {
-  "id": "c96034373447",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Anthropic Shares Jump After Volatile First Week Since IPO",
-  "teaser": "Anthropic PBC shares climbed above their $83 initial public offering price as the artificial intelligence lab finished its first calendar week on the Nasdaq after its record-setting debut on a positive note.",
-  "link": "https://www.bloomberg.com/news/articles/2026-11-27/anthropic-shares-jump-after-volatile-first-week-since-record-ipo",
-  "published": "2026-11-27T16:49:08+00:00",
-  "seen": "2026-11-27T20:30:38+00:00"
- },
- {
-  "id": "f3f9f603acf7",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Mélenchon takes aim at Germany in Berlin campaign stop",
-  "teaser": "Far-left presidential candidate has increased his attacks on France’s neighbour and closest ally",
-  "link": "https://www.ft.com/content/6689598a-47f2-41b3-92d7-e5c234914c5b?syn-25a6b1a6=1",
-  "published": "2026-11-27T16:45:39+00:00",
-  "seen": "2026-11-27T20:30:38+00:00"
- },
- {
-  "id": "240a605baa26",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "UK Steel Sector Says UK-EU Agreement Gives Rivals Unfair Edge",
-  "teaser": "Britain’s steel sector wants the government to reverse part of its recent deal with the European Union, which it says gives the bloc’s steel exporters an unfair advantage over their UK peers.",
-  "link": "https://www.bloomberg.com/news/articles/2026-11-27/uk-steel-sector-says-uk-eu-agreement-gives-rivals-unfair-edge",
-  "published": "2026-11-27T16:43:13+00:00",
-  "seen": "2026-11-27T20:30:38+00:00"
- },
- {
-  "id": "43afa7acadff",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Colombia Peso Stumbles as Mounting Risks Test Carry-Fueled Rally",
-  "teaser": "The Colombian peso is headed for its worst month in more than four years as a toxic mix of trouble at home and abroad takes the shine off one of the year’s most resilient currencies.",
-  "link": "https://www.bloomberg.com/news/articles/2026-11-27/colombia-peso-stumbles-as-mounting-risks-test-carry-fueled-rally",
-  "published": "2026-11-27T16:37:27+00:00",
-  "seen": "2026-11-27T20:30:38+00:00"
- },
- {
-  "id": "c9873acb438c",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Lula escolhe Trabuco para acalmar mercado",
-  "teaser": "Martha Beck fala da escolha de Lula por Trabuco para a Fazenda. Edição de Patricia Xavier. (Source: Bloomberg)",
-  "link": "https://www.bloomberg.com/news/videos/2026-11-27/lula-escolhe-trabuco-para-acalmar-mercado-video",
-  "published": "2026-11-27T16:24:06+00:00",
-  "seen": "2026-11-27T16:31:14+00:00"
- },
- {
-  "id": "26ee11701418",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Wave of cyber incidents rattles western economies",
-  "teaser": "UK Department for Work and Pensions, Fifa and the US Treasury among institutions hit by outages as concerns grow over threat from AI",
-  "link": "https://www.ft.com/content/6ab1172b-4f27-49f5-ad53-b384df82da77?syn-25a6b1a6=1",
-  "published": "2026-11-27T16:19:21+00:00",
-  "seen": "2026-11-27T20:30:38+00:00"
- },
- {
-  "id": "19c7379e79a7",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Anterix Could Be SpaceX’s Next Deal for Mobile Network Access",
-  "teaser": "In SpaceX’s insatiable hunt for wireless spectrum as it marches toward becoming a full-fledged mobile service provider, there’s a likely motherlode in its sights: Anterix Inc.",
-  "link": "https://www.bloomberg.com/news/articles/2026-11-27/anterix-could-be-spacex-s-next-deal-for-mobile-network-access",
-  "published": "2026-11-27T15:58:46+00:00",
-  "seen": "2026-11-27T16:31:14+00:00"
- },
- {
-  "id": "d85f266d1a09",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "AI Tools Reshape the Black Friday Experience",
-  "teaser": "As the holiday shopping season ramps up, retail sales are expected to top $1 trillion for the first time, with shoppers indicating they will spend more this year than last. They are also expected to give AI more say over what they buy. Anjee Solanki, National Director of Retail,…",
-  "link": "https://www.bloomberg.com/news/videos/2026-11-27/ai-tools-reshape-the-black-friday-experience-video",
-  "published": "2026-11-27T15:54:40+00:00",
-  "seen": "2026-11-27T16:31:14+00:00"
- },
- {
-  "id": "d37a903891bd",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "The Big Pressures Facing the Fed",
-  "teaser": "And the hard question they have to answer.",
-  "link": "https://www.bloomberg.com/news/newsletters/2026-11-27/the-big-pressures-facing-the-fed",
-  "published": "2026-11-27T15:53:26+00:00",
-  "seen": "2026-11-27T16:31:14+00:00"
- },
- {
-  "id": "c26728ea18ee",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "These stocks soared the most during a wild week highlighted by Huang’s return to Nvidia",
-  "teaser": "Nvidia’s stock soared this week, but was still down nearly 28% for November and 21% for 2026.",
-  "link": "https://www.marketwatch.com/story/these-stocks-soared-the-most-during-a-wild-week-highlighted-by-huangs-return-to-nvidia-578b3f9a?mod=mw_rss_topstories",
-  "published": "2026-11-27T15:52:00+00:00",
-  "seen": "2026-11-27T16:31:14+00:00"
- },
- {
-  "id": "6c3765051a78",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "I’ve been married for 58 years. It’s ‘our’ money, not ‘his’ and ‘hers.’ Why do so many couples keep their finances separate?",
-  "teaser": "“My wife stopped working outside the home in 1970.”",
-  "link": "https://www.marketwatch.com/story/ive-been-married-for-58-years-its-our-money-not-his-and-hers-why-dont-others-feel-the-same-c5745889?mod=mw_rss_topstories",
-  "published": "2026-11-27T15:45:00+00:00",
-  "seen": "2026-11-27T21:59:09+00:00"
- },
- {
-  "id": "7d5842d87536",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Brick-and-Mortar Making a Comeback on Experience, Says Dana Telsey",
-  "teaser": "Black Friday got off to a gloomy start on the East Coast, as the stormy weather that postponed the Macy’s Thanksgiving Parade dragged into the early morning and subdued lines for some of the biggest in-person deals of the year. Dana Telsey, CEO at Telsey Advisory Group,…",
-  "link": "https://www.bloomberg.com/news/videos/2026-11-27/brick-and-mortar-making-a-comeback-says-dana-telsey-video",
-  "published": "2026-11-27T15:42:25+00:00",
-  "seen": "2026-11-27T16:31:14+00:00"
- },
- {
-  "id": "b8a214136d8b",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Rains Ease El Niño Crop Fears in Brazil’s Top Soybean Region",
-  "teaser": "A sea of vigorous, leafy green plants deep inside Brazil’s top soybean region is easing fears that El Niño would bring crop losses to the world’s top producer.",
-  "link": "https://www.bloomberg.com/news/articles/2026-11-27/rains-ease-el-nino-crop-fears-in-brazil-s-top-soybean-region",
-  "published": "2026-11-27T15:42:01+00:00",
-  "seen": "2026-11-27T16:31:14+00:00"
- },
- {
-  "id": "636640124d90",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "Private-Equity Firms Have a Surprising New Source for Debt: the Nordic Bond Market",
-  "teaser": "Fast closings and minimal paperwork make Scandinavian financing an unexpectedly attractive alternative to the U.S.",
-  "link": "https://www.wsj.com/finance/investing/private-equity-firms-have-a-surprising-new-source-for-debt-the-nordic-bond-market-24163a71?mod=rss_markets_main",
-  "published": "2026-11-27T15:30:00+00:00",
-  "seen": "2026-11-27T16:31:14+00:00"
- },
- {
-  "id": "81b97ad62cf0",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "From Jobs to Jensen: tech’s metamorphosis",
-  "teaser": "The Nvidia saga is part of a bigger, stranger story about Silicon Valley’s political transformation",
-  "link": "https://www.ft.com/content/5b10a0e6-aad6-403b-9f2e-23b5ca78897d",
-  "published": "2026-11-27T15:10:17+00:00",
-  "seen": "2026-11-27T16:31:14+00:00"
- },
- {
-  "id": "b884ffffafde",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "AI Can Level Playing Field for Travelers, Kelly Says",
-  "teaser": "Brian Kelly, \"The Points Guy,\" says AI can help level the playing field for airline travelers, and he says use those airline miles as fast as you can. He speaks on \"Bloomberg Surveillance.\" (Source: Bloomberg)",
-  "link": "https://www.bloomberg.com/news/videos/2026-11-27/ai-can-level-playing-field-for-travelers-kelly-says-video",
-  "published": "2026-11-27T15:07:24+00:00",
-  "seen": "2026-11-27T16:31:14+00:00"
- },
- {
-  "id": "318419487d82",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "My friends play ‘credit-card roulette’ to see who pays for dinner — but one ‘winner’ still Venmoed me afterward. Should I say something?",
-  "teaser": "‘I was stunned! I’ve lost my fair share, and won my fair share, and truly believe it all evens out over time.’",
-  "link": "https://www.marketwatch.com/story/my-friends-play-credit-card-roulette-to-see-who-pays-for-dinner-but-one-winner-still-venmoed-me-afterward-should-i-say-something-0a657eee?mod=mw_rss_topstories",
-  "published": "2026-11-27T15:04:00+00:00",
-  "seen": "2026-11-27T16:31:14+00:00"
- },
- {
-  "id": "9372a375c03d",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "How an Aluminum Squeeze Brought the LME to the Brink of Crisis Again",
-  "teaser": "As a historic supply squeeze started to take hold of the global aluminum market in early November, the London Metal Exchange began receiving increasingly desperate calls pleading for it to step in.",
-  "link": "https://www.bloomberg.com/news/articles/2026-11-27/how-an-aluminum-squeeze-brought-the-lme-to-the-brink-of-crisis-again",
-  "published": "2026-11-27T15:01:52+00:00",
-  "seen": "2026-11-27T16:31:14+00:00"
- },
- {
-  "id": "9489fb207bf2",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "Artificial intelligence usage is exploding, yet spending is stalling. Why a foundational rule of economics is breaking.",
-  "teaser": "For frontier model lab developers, the increased consumption of AI tokens (the means by which they get paid for their compute) is a positive. However, they don’t seem to be generating revenues from it at the same rate.",
-  "link": "https://www.marketwatch.com/story/artificial-intelligence-usage-is-exploding-yet-spending-is-stalling-why-a-foundational-rule-of-economics-is-breaking-9c7ad4b3?mod=mw_rss_topstories",
-  "published": "2026-11-27T15:01:00+00:00",
-  "seen": "2026-11-27T16:31:14+00:00"
- },
- {
-  "id": "b9cab496ee69",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Can Russia Ever Change From Within",
-  "teaser": "Vladimir Putin’s system is bound to fail, Marina Litvinenko says. She tells Mishal Husain why — and explains what might come next. (Source: Bloomberg)",
-  "link": "https://www.bloomberg.com/news/videos/2026-11-27/can-russia-ever-change-from-within-video",
-  "published": "2026-11-27T14:54:25+00:00",
-  "seen": "2026-11-27T16:31:14+00:00"
- },
- {
-  "id": "1c0729417f14",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "US Storm Triggers East Coast Power Outages",
-  "teaser": "More than 500,000 homes and businesses along the East Coast are without power after an explosive storm uprooted trees in parts of New York City and inundated commuter rail lines in New Jersey on Thanksgiving Day. (Source: Various via AP)",
-  "link": "https://www.bloomberg.com/news/videos/2026-11-27/us-storm-triggers-east-coast-power-outages-video",
-  "published": "2026-11-27T14:47:10+00:00",
-  "seen": "2026-11-27T16:31:14+00:00"
- },
- {
-  "id": "352d8d1b0c96",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "U.S. Natural Gas Futures Fall as Front Month Shifts to January",
-  "teaser": "U.S. natural gas futures were lower as the Nymex January contract debuted at the front of the curve with the market anticipating a relatively mild winter.",
-  "link": "https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-fall-as-front-month-shifts-to-january-3b1ef621?mod=rss_markets_main",
-  "published": "2026-11-27T14:35:00+00:00",
-  "seen": "2026-11-27T16:31:14+00:00"
- },
- {
-  "id": "fe5626924d60",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Russia to Ban Exports of Key Staple Buckwheat to Protect Supply",
-  "teaser": "Russia will temporarily ban buckwheat exports as it seeks to protect supplies of the key foodstuff amid accelerating inflation.",
-  "link": "https://www.bloomberg.com/news/articles/2026-11-27/russia-to-ban-exports-of-key-staple-buckwheat-to-protect-supply",
-  "published": "2026-11-27T14:33:28+00:00",
-  "seen": "2026-11-27T16:31:14+00:00"
- },
- {
-  "id": "86c87194c7be",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Nvidia Pares Gains on Blackwell Report; Altria Lower | Stock Movers",
-  "teaser": "Today's biggest winners and losers in the stock market. On this episode of Stock Movers: - Nvidia (NVDA) shares are higher even though news broke this morning that a pair of Chinese firms installed Nvidia Corp's powerful Blackwell semiconductors in a Shanghai data center linked…",
-  "link": "https://www.bloomberg.com/news/videos/2026-11-27/nvidia-pares-gains-altria-moves-lower-stock-movers-video",
-  "published": "2026-11-27T14:33:01+00:00",
-  "seen": "2026-11-27T16:31:14+00:00"
- },
- {
-  "id": "15160fa00a4a",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "How much more are richest Americans spending on the holidays compared to everyone else?",
-  "teaser": "Most households are getting “squeezed by rising costs of everyday goods,” according to Teneo, but upper-income households “are showing resilience.”",
-  "link": "https://www.marketwatch.com/story/see-how-much-more-money-the-richest-americans-are-spending-on-the-holidays-compared-to-everyone-else-f0ff3f4b?mod=mw_rss_topstories",
-  "published": "2026-11-27T14:23:00+00:00",
-  "seen": "2026-11-27T16:31:14+00:00"
- },
- {
-  "id": "44e4968e424f",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Power Outages, Flood Risks Linger After Storm Wallops East Coast",
-  "teaser": "More than 500,000 homes and businesses along the East Coast are without power after an explosive storm uprooted trees in Queens and inundated commuter rail lines in New Jersey on Thanksgiving Day.",
-  "link": "https://www.bloomberg.com/news/articles/2026-11-27/dangerous-nor-easter-storm-triggers-widespread-power-outages",
-  "published": "2026-11-27T14:20:06+00:00",
-  "seen": "2026-11-27T16:31:14+00:00"
- },
- {
-  "id": "d7910a53402b",
-  "source": "European Central Bank",
-  "lang": "en",
-  "weight": 8,
-  "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
-  "teaser": "",
-  "link": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261127~13ecadc0f2.en.html",
-  "published": "2026-11-27T14:00:00+00:00",
-  "seen": "2026-11-27T16:31:14+00:00"
- },
- {
-  "id": "ba36a6a35e4c",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Bank Indonesia Says 2027 Focus to Be on Stability, Inflation",
-  "teaser": "Bank Indonesia will stay focused on stability next year as it pursues monetary policy that keeps inflation within its target range, while confronting sustained pressure on the rupiah.",
-  "link": "https://www.bloomberg.com/news/articles/2026-11-27/bank-indonesia-says-policy-focus-on-stability-inflation-in-2027",
-  "published": "2026-11-27T13:31:11+00:00",
-  "seen": "2026-11-27T16:31:14+00:00"
- },
- {
-  "id": "966d3dee8dbe",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "Renters are now a national political constituency that can influence elections",
-  "teaser": "Renters backed Democrats 61% to 31% in the midterms, a 30-point margin, according to YouGov.",
-  "link": "https://www.marketwatch.com/story/renters-are-now-a-national-political-constituency-that-can-influence-elections-8f028445?mod=mw_rss_topstories",
-  "published": "2026-11-27T13:30:00+00:00",
-  "seen": "2026-11-27T16:31:14+00:00"
- },
- {
-  "id": "41209e3c7e99",
-  "source": "CNBC",
-  "lang": "en",
-  "weight": 6,
-  "title": "Liesman: Nvidia whiplash tests Kevin Warsh’s push to read market signals",
-  "teaser": "The extreme market gyrations and the drama surrounding Nvidia this past week have highlighted the dilemma facing Federal Reserve Chairman Kevin Warsh.",
-  "link": "https://www.cnbc.com/2026/11/25/nvidia-kevin-warsh-fed-market-signals.html",
-  "published": "2026-11-27T13:29:43+00:00",
-  "seen": "2026-11-27T16:31:14+00:00"
- },
- {
-  "id": "4cc4ced7263c",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "Swiss Bourse to Launch IPO Academy in Bid to Encourage European Listings",
-  "teaser": "Exchange operator SIX plans to launch an incubator for hot European companies to raise money on the continent instead of crossing the Atlantic.",
-  "link": "https://www.wsj.com/finance/swiss-bourse-to-launch-ipo-academy-in-bid-to-encourage-european-listings-d98da166?mod=rss_markets_main",
-  "published": "2026-11-27T13:03:00+00:00",
-  "seen": "2026-11-27T16:31:14+00:00"
  }
 ]
