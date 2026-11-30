@@ -1,5 +1,148 @@
 [
  {
+  "id": "21d16dd6fc39",
+  "source": "MarketWatch",
+  "lang": "en",
+  "weight": 6,
+  "title": "Stocks just had their best Thanksgiving week since 2008. Back then, the S&P 500 plunged on Cyber Monday.",
+  "teaser": "Jensen Huang heads to Capitol Hill, Salesforce reports earnings and Friday’s jobs report lands ahead of the Fed’s December decision. Plus, why holiday shoppers shouldn’t count on a 10% credit-card interest rate.",
+  "link": "https://www.marketwatch.com/story/stocks-just-had-their-best-thanksgiving-week-since-2008-back-then-the-s-p-500-plunged-on-cyber-monday-ea623627?mod=mw_rss_topstories",
+  "published": "2026-11-30T12:26:00+00:00",
+  "seen": "2026-11-30T12:30:33+00:00"
+ },
+ {
+  "id": "5ef9621cf152",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Cobre y dólar motivaría bajas en bonos en pesos chilenos",
+  "teaser": "Ante la caída del peso y las persistentes presiones inflacionarias, los traders chilenos buscan refugio en bonos denominados en UF mientras se vuelven bajistas con la deuda nominal.",
+  "link": "https://www.bloomberg.com/news/articles/2026-11-30/cobre-y-dolar-motivaria-bajas-en-bonos-en-pesos-chilenos",
+  "published": "2026-11-30T12:11:36+00:00",
+  "seen": "2026-11-30T12:30:33+00:00"
+ },
+ {
+  "id": "79dd1be8b8b3",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Trafigura Traders Set for Windfall Payout as Shares Rise by 242%",
+  "teaser": "Trafigura Group’s top traders and executives are set to reap a bumper payout after the company’s shares they own jumped by 242% in the financial year through September.",
+  "link": "https://www.bloomberg.com/news/articles/2026-11-30/trafigura-traders-set-for-windfall-payout-as-shares-rise-by-242",
+  "published": "2026-11-30T12:10:00+00:00",
+  "seen": "2026-11-30T12:30:33+00:00"
+ },
+ {
+  "id": "425a3af38730",
+  "source": "MarketWatch",
+  "lang": "en",
+  "weight": 6,
+  "title": "After nearly going bust in the summer, this AI hedge fund is backing Anthropic and betting on these stocks for a 2027 boom",
+  "teaser": "The founding partner and chief executive of the Situational Awareness AI hedge fund predicts superhuman AI researchers by end 2027 and full-on superintelligence by 2028. Investors are in danger of underestimating the growth in AI, rather than its opposite.",
+  "link": "https://www.marketwatch.com/story/after-nearly-going-bust-in-the-summer-this-ai-hedge-fund-is-backing-anthropic-and-betting-on-these-stocks-for-a-2027-boom-d3829684?mod=mw_rss_topstories",
+  "published": "2026-11-30T12:09:00+00:00",
+  "seen": "2026-11-30T12:30:33+00:00"
+ },
+ {
+  "id": "9fb571f2f508",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "BYD Slashes Prices Nearly 40% in Germany on Europe Sales Push",
+  "teaser": "BYD Co. used Black Friday to mark down prices on some cars in Germany by almost 40% before government subsidies, intensifying its drive for market share as Chinese automakers gain ground in Europe’s biggest car market.",
+  "link": "https://www.bloomberg.com/news/articles/2026-11-30/byd-slashes-prices-nearly-40-in-germany-on-europe-sales-push",
+  "published": "2026-11-30T12:02:34+00:00",
+  "seen": "2026-11-30T12:30:33+00:00"
+ },
+ {
+  "id": "f18de3e6980b",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Bond Investors Stick With Spain After Conservative Election Win",
+  "teaser": "Big bond investors are sticking with Spanish debt after the election, betting they will continue to outperform regional peers despite the change in government.",
+  "link": "https://www.bloomberg.com/news/articles/2026-11-30/bond-investors-stick-with-spain-after-conservative-election-win",
+  "published": "2026-11-30T12:02:34+00:00",
+  "seen": "2026-11-30T12:30:33+00:00"
+ },
+ {
+  "id": "97d2a448f777",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Congo State Gold Trader Wants to Double Purchases Next Year",
+  "teaser": "Democratic Republic of Congo’s state gold trader intends to more than double purchases next year as the country steps up efforts to curb smuggling and bring its vast artisanal gold industry into the formal economy.",
+  "link": "https://www.bloomberg.com/news/articles/2026-11-30/congo-state-gold-trader-wants-to-double-purchases-next-year",
+  "published": "2026-11-30T11:54:51+00:00",
+  "seen": "2026-11-30T12:30:33+00:00"
+ },
+ {
+  "id": "38a15b711c3f",
+  "source": "MarketWatch",
+  "lang": "en",
+  "weight": 6,
+  "title": "The next phase of the bull market is about to begin. Here’s what to buy, according to Morgan Stanley’s Mike Wilson.",
+  "teaser": "A team at the investment bank recommends increasing exposure to quality cyclical stocks and selectively buying beneficiaries of artificial-intelligence capital expenditure.",
+  "link": "https://www.marketwatch.com/story/the-next-phase-of-the-bull-market-is-about-to-begin-heres-what-to-buy-according-to-morgan-stanleys-mike-wilson-59e032ac?mod=mw_rss_topstories",
+  "published": "2026-11-30T11:51:00+00:00",
+  "seen": "2026-11-30T12:30:33+00:00"
+ },
+ {
+  "id": "b7858fd3e198",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Inflation-Linked Bond Bets Sour as Returns Lag Most Since 2022",
+  "teaser": "Bonds designed to shield investors from inflation underperformed conventional government debt this month by the widest margin in four years as talk of an economic slowdown supplants fear of rising prices.",
+  "link": "https://www.bloomberg.com/news/articles/2026-11-30/inflation-linked-bond-bets-sour-as-returns-lag-most-since-2022",
+  "published": "2026-11-30T11:50:55+00:00",
+  "seen": "2026-11-30T12:30:33+00:00"
+ },
+ {
+  "id": "f6ed321de2b4",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Nvidia’s Jensen Huang To Face Congress Over China Chip Questions",
+  "teaser": "\"The Pulse With Francine Lacqua\" is all about conversations with high profile guests in the beating heart of global business, economics, finance and politics. Based in London, we go wherever the story is, bringing you exclusive interviews and market-moving scoops. Today's…",
+  "link": "https://www.bloomberg.com/news/videos/2026-11-30/the-pulse-11-30-2026-video",
+  "published": "2026-11-30T11:49:39+00:00",
+  "seen": "2026-11-30T12:30:33+00:00"
+ },
+ {
+  "id": "1d6c4d424b72",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Spain's Sanchez Defeated; Jensen Huang to Appear Before Congress",
+  "teaser": "Spain is set for a change of government. Alberto Núñez Feijóo’s conservative People’s Party and the far-right Vox won enough seats for a parliamentary majority, delivering a resounding defeat to Pedro Sánchez’s Socialists. A coalition would bring the far right into Spain’s…",
+  "link": "https://www.bloomberg.com/news/videos/2026-11-30/the-opening-trade-11-30-2026-video",
+  "published": "2026-11-30T11:43:56+00:00",
+  "seen": "2026-11-30T12:30:33+00:00"
+ },
+ {
+  "id": "0462dd2e44de",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Russian Oil in India Trades at Widest Discount Since July",
+  "teaser": "Russian oil sent to India is trading at the steepest discount to international prices in more than four months as it competes with swelling supplies from the Middle East.",
+  "link": "https://www.bloomberg.com/news/articles/2026-11-30/russian-oil-in-india-trades-at-widest-discount-since-july",
+  "published": "2026-11-30T11:37:04+00:00",
+  "seen": "2026-11-30T12:30:33+00:00"
+ },
+ {
+  "id": "2dd79fb53b45",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Africa’s Eurobond Issuers Face Tougher 2027 Debt Market, Fitch Says",
+  "teaser": "Sub-Saharan African nations planning to tap global bond markets in 2027 will face a tougher financing environment than in recent years, Fitch Ratings says, citing rising borrowing costs and the prospect of election-linked turmoil in some countries.",
+  "link": "https://www.bloomberg.com/news/articles/2026-11-30/africa-s-eurobond-issuers-face-tougher-2027-debt-market-fitch-says",
+  "published": "2026-11-30T11:30:57+00:00",
+  "seen": "2026-11-30T12:30:33+00:00"
+ },
+ {
   "id": "f76aac234b88",
   "source": "The Wall Street Journal",
   "lang": "en",
@@ -3069,6 +3212,17 @@
   "seen": "2026-11-27T12:27:27+00:00"
  },
  {
+  "id": "effe755380f5",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "ECB Leadership Change Has No Material Impact on Euro",
+  "teaser": "The euro was flat against the dollar and Brown Brothers Harriman said the ECB leadership change was unlikely to alter the near-term policy outlook had no material implication for the currency.",
+  "link": "https://www.wsj.com/finance/currencies/australia-dollars-weakness-to-extend-into-2027-0354864b?mod=rss_markets_main",
+  "published": "2026-11-27T10:49:00+00:00",
+  "seen": "2026-11-30T12:30:33+00:00"
+ },
+ {
   "id": "95adeb853e5f",
   "source": "MarketWatch",
   "lang": "en",
@@ -3144,159 +3298,5 @@
   "link": "https://www.wsj.com/personal-finance/death-box-estate-planning-b1c9c7d8?mod=rss_markets_main",
   "published": "2026-11-27T10:00:00+00:00",
   "seen": "2026-11-28T20:30:08+00:00"
- },
- {
-  "id": "cbbfc2be54eb",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Russia Extends Jet Fuel Export Ban to March on Refinery Attacks",
-  "teaser": "Russia extended a ban on most jet fuel exports by four months through March to keep its domestic market supplied as Ukraine continues to attack the country’s refineries.",
-  "link": "https://www.bloomberg.com/news/articles/2026-11-27/russia-extends-jet-fuel-export-ban-to-march-on-refinery-attacks",
-  "published": "2026-11-27T09:54:59+00:00",
-  "seen": "2026-11-27T12:27:27+00:00"
- },
- {
-  "id": "eed4dfdba3ab",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Rwanda Wins F1 Hosting Rights in Bet on Tourism",
-  "teaser": "Rwanda has been chosen to host Formula 1’s return to Africa, beating competition from South Africa and Morocco. With the first Grand Prix planned for the early 2030s, the country is betting on a new circuit, airport and hotels to drive tourism, create jobs and boost its economy.…",
-  "link": "https://www.bloomberg.com/news/videos/2026-11-27/rwanda-wins-f1-hosting-rights-in-bet-on-tourism-video",
-  "published": "2026-11-27T09:54:26+00:00",
-  "seen": "2026-11-27T12:27:27+00:00"
- },
- {
-  "id": "3250cb3dfcee",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Kospi Rout Wipes $151 Billion From Korea Pension Fund’s Assets",
-  "teaser": "South Korea’s National Pension Service saw its assets shrink by about 202 trillion won ($151.4 billion) in the third quarter as a stock-market retreat eroded some of the out-sized gains accumulated earlier this year.",
-  "link": "https://www.bloomberg.com/news/articles/2026-11-27/kospi-rout-wipes-151-billion-from-korea-pension-fund-s-assets",
-  "published": "2026-11-27T09:53:15+00:00",
-  "seen": "2026-11-27T12:27:27+00:00"
- },
- {
-  "id": "5a638f87d0a7",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "Precious Metals Rally as AI Trade Revives Risk Appetite",
-  "teaser": "Precious-metal prices surged as investors returned to the AI trade and global stocks rebounded, boosting risk appetite and easing pressure on assets that had been sold to meet liquidity needs.",
-  "link": "https://www.wsj.com/finance/commodities-futures/precious-metals-rally-as-ai-trade-revives-risk-appetite-86477a98?mod=rss_markets_main",
-  "published": "2026-11-27T09:49:00+00:00",
-  "seen": "2026-11-27T12:27:27+00:00"
- },
- {
-  "id": "667cca2a2652",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "Stock Futures Jump as AI Trade Set for Rebound",
-  "teaser": "Nasdaq futures traded 2.7% higher, while contracts tied to the S&P 500 and the Dow Jones Industrial Average also rose ahead of a shortened trading session Friday.",
-  "link": "https://www.wsj.com/finance/stocks/stock-futures-jump-as-ai-trade-set-for-rebound-98318fc0?mod=rss_markets_main",
-  "published": "2026-11-27T09:34:00+00:00",
-  "seen": "2026-11-27T12:27:27+00:00"
- },
- {
-  "id": "d4ec3631a117",
-  "source": "European Central Bank",
-  "lang": "en",
-  "weight": 8,
-  "title": "ECB Consumer Expectations Survey results – October 2026",
-  "teaser": "",
-  "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261127~2e53af695e.en.html",
-  "published": "2026-11-27T09:00:00+00:00",
-  "seen": "2026-11-27T12:27:27+00:00"
- },
- {
-  "id": "9207a2e593c5",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "US Investors Will Have to Chase Rally: Market Analysis",
-  "teaser": "Guy Johnson, Tom Mackenzie and Mark Cudmore break down today's key themes for analysts and investors on \"Bloomberg: The Opening Trade.\" (Source: Bloomberg)",
-  "link": "https://www.bloomberg.com/news/videos/2026-11-27/us-investors-will-have-to-chase-rally-3-minutes-mliv-video",
-  "published": "2026-11-27T08:22:28+00:00",
-  "seen": "2026-11-27T08:30:33+00:00"
- },
- {
-  "id": "5fb3c6972bb7",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Qatar’s LNG Export Push Provides Lifeline to South Asian Buyers",
-  "teaser": "Qatar’s efforts to export more liquefied natural gas through the Strait of Hormuz are already saving money for South Asia’s cash-strapped importers of the super-chilled fuel.",
-  "link": "https://www.bloomberg.com/news/articles/2026-11-27/qatar-s-lng-export-push-provides-lifeline-to-south-asian-buyers",
-  "published": "2026-11-27T08:16:09+00:00",
-  "seen": "2026-11-27T08:30:33+00:00"
- },
- {
-  "id": "e4bbbf9cec2b",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "US Stocks Set to Bounce as Risk Appetite Returns After Holiday",
-  "teaser": "US stocks are poised to rebound, with risk appetite returning after a selloff that brought the Nasdaq 100 index to the brink of a bear market.",
-  "link": "https://www.bloomberg.com/news/articles/2026-11-27/us-stocks-set-to-bounce-as-risk-appetite-returns-after-holiday",
-  "published": "2026-11-27T07:56:20+00:00",
-  "seen": "2026-11-27T08:30:33+00:00"
- },
- {
-  "id": "3ef2f2a7a56b",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Kuwait Says Iranian Drone Strike Kills Two as Houthi Attack Hits Jazan Refinery",
-  "teaser": "Horizons Middle East & Africa is your daily spotlight on one of the world's fastest-growing regions. Live from Dubai, we bring you the latest global markets and analysis, plus news-making interviews, with a special focus on MEA. All that and more, as you head to the office in…",
-  "link": "https://www.bloomberg.com/news/videos/2026-11-27/horizons-middle-east-africa-11-27-2026-video",
-  "published": "2026-11-27T07:52:46+00:00",
-  "seen": "2026-11-27T08:30:33+00:00"
- },
- {
-  "id": "ba90d83b2e2c",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Watch Stockpiling in Oil Markets in 2027: Energy Aspects",
-  "teaser": "Oil stockpiling will be important factor for the next couple of years, potentially tightening the market and aiding prices even with a projected global surplus, according to Energy Aspects Ltd. (Source: Bloomberg)",
-  "link": "https://www.bloomberg.com/news/videos/2026-11-27/watch-stockpiling-in-oil-markets-in-2027-energy-aspects-video",
-  "published": "2026-11-27T07:45:20+00:00",
-  "seen": "2026-11-27T08:30:33+00:00"
- },
- {
-  "id": "c71cc368776b",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Pay Policy at South Africa’s Momentum Passes With 51% Support",
-  "teaser": "Shareholders in Momentum Group Ltd. narrowly approved the South African insurer’s remuneration policy as new rules give investors in the nation’s firms greater say over compensation.",
-  "link": "https://www.bloomberg.com/news/articles/2026-11-27/pay-policy-at-south-africa-s-momentum-passes-with-51-support",
-  "published": "2026-11-27T07:42:09+00:00",
-  "seen": "2026-11-27T08:30:33+00:00"
- },
- {
-  "id": "e5fd71093664",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "U.S. Treasury Yields Rise in Shortened Post-Thanksgiving Trade",
-  "teaser": "Treasury yields climbed on Friday as markets reopened for a shortened session following the Thanksgiving holiday.",
-  "link": "https://www.wsj.com/finance/investing/u-s-treasury-yields-rise-in-shortened-post-thanksgiving-trade-f0822039?mod=rss_markets_main",
-  "published": "2026-11-27T07:36:00+00:00",
-  "seen": "2026-11-27T08:30:33+00:00"
- },
- {
-  "id": "96b82943a69a",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Imperial Brands Attracts Suitors as UK Stock Market Set to Shrink Further",
-  "teaser": "Plus, warnings from the BOE on the dangers of AI",
-  "link": "https://www.bloomberg.com/news/newsletters/2026-11-27/imperial-brands-attracts-suitors-as-uk-stock-market-set-to-shrink-further",
-  "published": "2026-11-27T07:31:46+00:00",
-  "seen": "2026-11-27T08:30:33+00:00"
  }
 ]
