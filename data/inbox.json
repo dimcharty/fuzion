@@ -1,5 +1,60 @@
 [
  {
+  "id": "c7adae368f08",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "Oil Prices Mixed; May Be Buoyed by Supply Concerns",
+  "teaser": "Oil prices were mixed in early Asian trade, but may be buoyed by supply concerns.",
+  "link": "https://www.wsj.com/finance/commodities-futures/oil-prices-mixed-may-be-buoyed-by-supply-concerns-bc5f4300?mod=rss_markets_main",
+  "published": "2026-11-30T01:21:00+00:00",
+  "seen": "2026-11-30T01:28:47+00:00"
+ },
+ {
+  "id": "27876bbcf1c8",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Tech stocks climb as South Korea prepares $15bn backstop fund",
+  "teaser": "Gains spurred by renewed optimism over AI trades followed rebound in US shares on Friday",
+  "link": "https://www.ft.com/content/b6501c1e-5296-4214-925a-55032304816a?syn-25a6b1a6=1",
+  "published": "2026-11-30T01:15:29+00:00",
+  "seen": "2026-11-30T01:28:47+00:00"
+ },
+ {
+  "id": "5813ab5d7225",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "Gold’s Rebound Likely to Remain Uneven",
+  "teaser": "Gold’s rebound could remain uneven as high inflation-adjusted U.S. yields and a firm dollar limit gains, OCBC said.",
+  "link": "https://www.wsj.com/finance/commodities-futures/golds-rebound-likely-to-remain-uneven-7e11b5f6?mod=rss_markets_main",
+  "published": "2026-11-30T01:15:00+00:00",
+  "seen": "2026-11-30T01:28:47+00:00"
+ },
+ {
+  "id": "e66f03e853ef",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "India Growth Seen Near 8% Again With More Rate Hikes Ahead",
+  "teaser": "India’s economy is set to deliver another quarter of near-8% growth, extending a run of strong expansion that faces a test from rising interest rates and persistent inflation.",
+  "link": "https://www.bloomberg.com/news/articles/2026-11-30/india-growth-seen-near-8-again-with-more-rate-hikes-ahead",
+  "published": "2026-11-30T01:00:00+00:00",
+  "seen": "2026-11-30T01:28:47+00:00"
+ },
+ {
+  "id": "0463c18dba66",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "U.S. Dollar Seen Supported Unless Jobs Data Cools",
+  "teaser": "A stronger payroll figure in Friday’s November jobs report would raise the risk of more aggressive tightening and support the dollar, OCBC said.",
+  "link": "https://www.wsj.com/finance/currencies/u-s-dollar-seen-supported-unless-jobs-data-cools-df5e421d?mod=rss_markets_main",
+  "published": "2026-11-30T00:59:00+00:00",
+  "seen": "2026-11-30T01:28:47+00:00"
+ },
+ {
   "id": "cc7e41f36244",
   "source": "The Wall Street Journal",
   "lang": "en",
@@ -9,6 +64,17 @@
   "link": "https://www.wsj.com/finance/stocks/nikkei-rises-1-5-led-by-chip-stocks-27f714ce?mod=rss_markets_main",
   "published": "2026-11-30T00:24:00+00:00",
   "seen": "2026-11-30T00:30:46+00:00"
+ },
+ {
+  "id": "f5008a2a314e",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Spanish rightward shift sets tone for Europe’s election supercycle",
+  "teaser": "Rightwing victory in general election will embolden nationalists and conservatives elsewhere in EU",
+  "link": "https://www.ft.com/content/f101d0d7-e80d-4d80-be8c-9eb175ad751a?syn-25a6b1a6=1",
+  "published": "2026-11-30T00:14:52+00:00",
+  "seen": "2026-11-30T01:28:47+00:00"
  },
  {
   "id": "dd692f39ebdd",
@@ -284,6 +350,17 @@
   "link": "https://epravda.com.ua/energetika/stalo-vidomo-chi-zminit-opek-pokazniki-vidobutku-nafti-828156/",
   "published": "2026-11-29T15:15:00+00:00",
   "seen": "2026-11-30T00:30:46+00:00"
+ },
+ {
+  "id": "60114b342dae",
+  "source": "MarketWatch",
+  "lang": "en",
+  "weight": 6,
+  "title": "My husband secretly sends his ex-wife $1,500 a month after she lost her job. We have $2.4 million saved. Has he lied by omission?",
+  "teaser": "“He explained that he wasn’t trying to hide the payment, but his former wife lost her job in a medical billing company.”",
+  "link": "https://www.marketwatch.com/story/my-husband-secretly-sends-his-ex-wife-1-500-a-month-after-she-lost-her-job-we-have-2-4-million-saved-has-he-lied-by-omission-ede1972a?mod=mw_rss_topstories",
+  "published": "2026-11-29T15:15:00+00:00",
+  "seen": "2026-11-30T01:28:47+00:00"
  },
  {
   "id": "2fe39f4738b3",
@@ -3221,82 +3298,5 @@
   "link": "https://www.ft.com/content/450920b9-82b8-4a66-960b-5740aa7f94ae?syn-25a6b1a6=1",
   "published": "2026-11-26T17:13:40+00:00",
   "seen": "2026-11-26T19:38:29+00:00"
- },
- {
-  "id": "25bf36ef95bc",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Two Italians killed in Iranian strike on Kuwait",
-  "teaser": "Rheinmetall workers are the first reported deaths from Iranian attacks since Washington and Tehran restarted exchanging fire this month",
-  "link": "https://www.ft.com/content/e5f3128d-5f8b-416c-90d1-2549175cb091?syn-25a6b1a6=1",
-  "published": "2026-11-26T16:57:26+00:00",
-  "seen": "2026-11-26T19:38:29+00:00"
- },
- {
-  "id": "993efd22d9be",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Israel’s Eisenkot takes steps towards replacing Netanyahu",
-  "teaser": "Opposition leader’s deals with two parties advance plans to oust prime minister",
-  "link": "https://www.ft.com/content/a0731abb-c7bf-421b-9486-682114c705ff",
-  "published": "2026-11-26T16:51:18+00:00",
-  "seen": "2026-11-26T19:38:29+00:00"
- },
- {
-  "id": "afcad6da2704",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Stellantis to Pause More Europe Plants as Chinese Rivals Advance",
-  "teaser": "Stellantis NV is planning further plant stoppages in Europe in the coming weeks as the carmaker grapples with mounting competition, high costs and weak demand for some models.",
-  "link": "https://www.bloomberg.com/news/articles/2026-11-26/stellantis-to-pause-more-europe-plants-as-chinese-rivals-advance",
-  "published": "2026-11-26T16:49:16+00:00",
-  "seen": "2026-11-26T19:38:29+00:00"
- },
- {
-  "id": "4d86bdfc16bf",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Trans-Oil Warns of Going-Concern Risk Pending Debt Waiver",
-  "teaser": "Trans-Oil Group has yet to secure a waiver after breaching financial covenants on a key export facility, adding to liquidity pressure at the agricultural commodities firm.",
-  "link": "https://www.bloomberg.com/news/articles/2026-11-26/trans-oil-warns-of-going-concern-risk-pending-debt-waiver",
-  "published": "2026-11-26T16:39:29+00:00",
-  "seen": "2026-11-26T19:38:29+00:00"
- },
- {
-  "id": "23e8b9bfb1a8",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Wall Street se vuelve más cauteloso con el carry trade",
-  "teaser": "La operación llegó a generar retornos cercanos a 20% y resistió guerras, intervenciones y crisis políticas. Ahora, la volatilidad obliga a repensar una de las maniobras favoritas del mercado.",
-  "link": "https://www.bloomberg.com/news/articles/2026-11-26/wall-street-se-vuelve-mas-cauteloso-con-el-carry-trade-mwxrpht6",
-  "published": "2026-11-26T16:29:26+00:00",
-  "seen": "2026-11-26T16:31:02+00:00"
- },
- {
-  "id": "478ef0312369",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Do voters want vision or concision from politicians?",
-  "teaser": "Their flowery flights of rhetoric used to go on forever. Now they keep it brief",
-  "link": "https://www.ft.com/content/af51083d-f076-44c0-8858-c9e9d4487fcc?syn-25a6b1a6=1",
-  "published": "2026-11-26T16:16:34+00:00",
-  "seen": "2026-11-27T00:30:21+00:00"
- },
- {
-  "id": "9404c60dfd39",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Congo Gold Trader Plans Two Refineries with 68-Ton Capacity",
-  "teaser": "Democratic Republic of Congo’s state gold trader plans to build two refineries with capacity for 68 tons as the country looks to curb smuggling and profit more from its reserves of the precious metal.",
-  "link": "https://www.bloomberg.com/news/articles/2026-11-26/congo-gold-trader-plans-two-refineries-with-68-ton-capacity",
-  "published": "2026-11-26T16:15:54+00:00",
-  "seen": "2026-11-26T16:31:02+00:00"
  }
 ]
