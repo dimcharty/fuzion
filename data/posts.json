@@ -1,5 +1,55 @@
 [
  {
+  "id": "727666c38760",
+  "source": "The Wall Street Journal",
+  "link": "https://www.wsj.com/finance/investing/u-s-treasury-yields-rise-as-risk-sentiment-improves-oil-gains-c8506af2?mod=rss_markets_main",
+  "title_uk": "Дохідність трежерис зросла на тлі покращення настроїв інвесторів",
+  "summary_uk": "Під час азійських торгів дохідність державних облігацій США підвищилася: апетит до ризику зріс, акції подорожчали, а попит на захисні активи знизився. Нафта також додала в ціні, пише The Wall Street Journal.",
+  "category": "markets",
+  "published": "2026-11-30T07:21:00+00:00",
+  "added": "2026-11-30T16:30:27+00:00"
+ },
+ {
+  "id": "3a650bbc2474",
+  "source": "The Wall Street Journal",
+  "link": "https://www.wsj.com/finance/investing/arcelormittal-to-sell-majority-stake-in-south-african-unit-to-state-owned-idc-1468695c?mod=rss_markets_main",
+  "title_uk": "ArcelorMittal продасть контрольний пакет південноафриканського підрозділу державній IDC",
+  "summary_uk": "Сталеливарний гігант ArcelorMittal домовився продати більшість акцій своєї південноафриканської компанії державній Корпорації промислового розвитку (IDC). За словами компанії, угода має зміцнити баланс підрозділу та зберегти його фінансову й операційну стійкість у довгостроковій перспективі.",
+  "category": "companies",
+  "published": "2026-11-30T07:48:00+00:00",
+  "added": "2026-11-30T16:30:27+00:00"
+ },
+ {
+  "id": "15840498dcf0",
+  "source": "Financial Times",
+  "link": "https://www.ft.com/content/ceb9b791-b771-44d5-9b79-39f11c67af47?syn-25a6b1a6=1",
+  "title_uk": "Голова Nvidia Дженсен Хуанг постане перед Конгресом США",
+  "summary_uk": "Генеральний директор Nvidia Дженсен Хуанг вирушає до Вашингтона, де законодавці мають розпитати його, зокрема, про те, як Китай отримав передові ШІ-чипи компанії. Слухання відбуваються на тлі суперечок щодо експорту американських чипів до Китаю, пише Financial Times.",
+  "category": "companies",
+  "published": "2026-11-30T11:00:04+00:00",
+  "added": "2026-11-30T16:30:27+00:00"
+ },
+ {
+  "id": "f18de3e6980b",
+  "source": "Bloomberg",
+  "link": "https://www.bloomberg.com/news/articles/2026-11-30/bond-investors-stick-with-spain-after-conservative-election-win",
+  "title_uk": "Великі інвестори не виходять з іспанських облігацій після перемоги консерваторів",
+  "summary_uk": "Після виборів в Іспанії, на яких перемогли консерватори, великі інвестори в облігації зберігають позиції в іспанському держборгу. Вони розраховують, що ці папери й надалі показуватимуть кращий результат, ніж борг інших країн регіону, попри зміну уряду.",
+  "category": "world",
+  "published": "2026-11-30T12:02:34+00:00",
+  "added": "2026-11-30T16:30:27+00:00"
+ },
+ {
+  "id": "0462dd2e44de",
+  "source": "Bloomberg",
+  "link": "https://www.bloomberg.com/news/articles/2026-11-30/russian-oil-in-india-trades-at-widest-discount-since-july",
+  "title_uk": "Знижка на російську нафту в Індії стала найбільшою з липня",
+  "summary_uk": "Російська нафта, яку постачають до Індії, торгується з найглибшою за понад чотири місяці знижкою до світових цін, повідомляє Bloomberg. Причина — конкуренція зі зростаючими поставками з Близького Сходу. Для України це сигнал про тиск на нафтові доходи Росії на одному з її ключових ринків.",
+  "category": "energy",
+  "published": "2026-11-30T11:37:04+00:00",
+  "added": "2026-11-30T16:30:27+00:00"
+ },
+ {
   "id": "cbdb3d49884c",
   "source": "Financial Times",
   "link": "https://www.ft.com/content/7629f8ea-daa6-4e9d-a91a-4f48b1e1235f?syn-25a6b1a6=1",
@@ -1253,55 +1303,5 @@
   ],
   "published": "2026-11-26T05:44:31+00:00",
   "added": "2026-11-26T05:44:31+00:00"
- },
- {
-  "id": "19c7121dfc34",
-  "source": "MarketWatch",
-  "link": "https://www.marketwatch.com/story/elon-musk-and-spacex-to-donate-roughly-17-8-billion-to-trump-accounts-071c12e1?mod=mw_rss_topstories",
-  "title_uk": "SpaceX і Маск передадуть близько $17,8 млрд на «рахунки Трампа»",
-  "summary_uk": "SpaceX надасть по одній новій акції класу A кожному активному «рахунку Трампа», а Ілон Маск подвоїть цей внесок власним подарунком. Загальна сума пожертви оцінюється приблизно в $17,8 млрд.",
-  "category": "companies",
-  "published": "2026-11-25T21:50:00+00:00",
-  "added": "2026-11-26T04:29:54+00:00"
- },
- {
-  "id": "67b851b23834",
-  "source": "Bloomberg",
-  "link": "https://www.bloomberg.com/news/articles/2026-11-25/targa-is-said-in-talks-to-buy-kinetik-in-major-pipeline-tie-up",
-  "title_uk": "Targa Resources веде переговори про купівлю трубопровідної компанії Kinetik",
-  "summary_uk": "Американська Targa Resources обговорює придбання публічної компанії Kinetik Holdings, що володіє трубопроводами і частково належить Blackstone, повідомляє Bloomberg з посиланням на обізнані джерела. Угода стала б великим об'єднанням у трубопровідному секторі США.",
-  "category": "companies",
-  "published": "2026-11-25T21:00:57+00:00",
-  "added": "2026-11-26T04:29:54+00:00"
- },
- {
-  "id": "4fb96ec4ffd7",
-  "source": "The Wall Street Journal",
-  "link": "https://www.wsj.com/finance/commodities-futures/gold-edges-lower-amid-rate-hike-bets-1d4057c0?mod=rss_markets_main",
-  "title_uk": "Золото дешевшає через очікування нового підвищення ставки ФРС",
-  "summary_uk": "На початку азійських торгів ціна золота трохи знизилася. Свіжі дані про інфляцію у США посилили очікування, що Федеральна резервна система й надалі підвищуватиме процентні ставки.",
-  "category": "markets",
-  "published": "2026-11-26T00:24:00+00:00",
-  "added": "2026-11-26T04:29:54+00:00"
- },
- {
-  "id": "8fadf88ff4d4",
-  "source": "Bloomberg",
-  "link": "https://www.bloomberg.com/news/articles/2026-11-25/stock-market-today-dow-s-p-live-updates",
-  "title_uk": "Азійські акції зростають після пізнього відновлення на Wall Street",
-  "summary_uk": "Фондові ринки Азії пішли вгору слідом за США, де наприкінці сесії покупці скористалися просіданням цін і відіграли частину втрат. Водночас сумніви щодо стійкості буму довкола штучного інтелекту підштовхують інвесторів до безпечніших казначейських облігацій США.",
-  "category": "markets",
-  "published": "2026-11-25T22:10:42+00:00",
-  "added": "2026-11-26T04:29:54+00:00"
- },
- {
-  "id": "7b6b3f78a654",
-  "source": "MarketWatch",
-  "link": "https://www.marketwatch.com/story/the-fed-says-inflation-hasnt-gotten-any-better-ahead-of-its-key-december-vote-to-raise-rates-65024d33?mod=mw_rss_topstories",
-  "title_uk": "ФРС: інфляція у США не послаблюється напередодні грудневого рішення щодо ставки",
-  "summary_uk": "Федеральна резервна система в середу повідомила, що стійка інфляція й надалі залишається проблемою для економіки, яка продовжує зростати. Ця оцінка з'явилася перед грудневим засіданням, на якому розглядатиметься підвищення процентних ставок у США.",
-  "category": "economy",
-  "published": "2026-11-25T19:39:00+00:00",
-  "added": "2026-11-26T04:29:54+00:00"
  }
 ]
