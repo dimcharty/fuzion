@@ -1,5 +1,55 @@
 [
  {
+  "id": "8573d869acc0",
+  "source": "MarketWatch",
+  "link": "https://www.marketwatch.com/story/this-biotechs-stock-rocketed-68-after-lung-cancer-drug-outperforms-mercks-keytruda-3e0823c6?mod=mw_rss_topstories",
+  "title_uk": "Акції Summit Therapeutics злетіли на 69% після успіху препарату проти раку легень",
+  "summary_uk": "Біотехнологічна компанія Summit Therapeutics повідомила, що її експериментальний препарат перевершив Keytruda від Merck у подовженні часу життя пацієнтів без прогресування раку легень. На цій новині акції компанії подорожчали на 69%.",
+  "category": "companies",
+  "published": "2026-11-30T14:51:00+00:00",
+  "added": "2026-11-30T20:30:25+00:00"
+ },
+ {
+  "id": "213f2e21830b",
+  "source": "The Wall Street Journal",
+  "link": "https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-extend-losses-on-weather-outlook-1788d1f7?mod=rss_markets_main",
+  "title_uk": "Ф'ючерси на природний газ у США продовжують дешевшати через теплий прогноз",
+  "summary_uk": "Котирування ф'ючерсів на американський газ знову знизилися. Прогноз м'якої погоди в грудні зменшує очікування щодо попиту на опалення. Ціни в США впливають на вартість скрапленого газу, який імпортує Європа.",
+  "category": "energy",
+  "published": "2026-11-30T14:18:00+00:00",
+  "added": "2026-11-30T20:30:25+00:00"
+ },
+ {
+  "id": "3a7ae375f9d4",
+  "source": "The Wall Street Journal",
+  "link": "https://www.wsj.com/finance/stocks/u-s-stocks-set-to-extend-rally-with-nvidia-conference-in-focus-967eeb68?mod=rss_markets_main",
+  "title_uk": "Американські фондові індекси готуються продовжити ралі, у фокусі конференція Nvidia",
+  "summary_uk": "Основні фондові індекси США перед відкриттям торгів указували на зростання. Відновлення попиту на акції компаній, пов'язаних зі штучним інтелектом, яке почалося в п'ятницю, перейшло і на новий тиждень.",
+  "category": "markets",
+  "published": "2026-11-30T10:00:00+00:00",
+  "added": "2026-11-30T20:30:25+00:00"
+ },
+ {
+  "id": "87281dee63d3",
+  "source": "Bloomberg",
+  "link": "https://www.bloomberg.com/news/videos/2026-11-30/lagarde-ecb-will-maintain-measured-approach-to-policy-video",
+  "title_uk": "Лагард: ЄЦБ і далі діятиме виважено в монетарній політиці",
+  "summary_uk": "Президентка Європейського центробанку Крістін Лагард заявила депутатам Європарламенту в Брюсселі, що регулятор зберігатиме обережний підхід до рішень щодо ставок, оскільки невизначеність досі висока. Політика ЄЦБ впливає на курс євро, а отже й на гривню та європейське фінансування для України.",
+  "category": "policy",
+  "published": "2026-11-30T15:08:32+00:00",
+  "added": "2026-11-30T20:30:25+00:00"
+ },
+ {
+  "id": "2289ff4e2c85",
+  "source": "Bloomberg",
+  "link": "https://www.bloomberg.com/news/articles/2026-11-30/treasuries-fall-as-traders-look-ahead-to-jobs-data-fed-meeting",
+  "title_uk": "Трежерис дешевшають напередодні даних про ринок праці та засідання ФРС",
+  "summary_uk": "Ціни американських держоблігацій знизилися. Зростання акцій і нафти в США посилює тиск на Федрезерв, від якого ринок чекає підвищення ставки щонайменше на чверть пункту вже наступного тижня. Перед цим інвестори зважатимуть на свіжу статистику зайнятості.",
+  "category": "markets",
+  "published": "2026-11-30T16:01:11+00:00",
+  "added": "2026-11-30T20:30:25+00:00"
+ },
+ {
   "id": "727666c38760",
   "source": "The Wall Street Journal",
   "link": "https://www.wsj.com/finance/investing/u-s-treasury-yields-rise-as-risk-sentiment-improves-oil-gains-c8506af2?mod=rss_markets_main",
@@ -1232,76 +1282,5 @@
   "category": "energy",
   "published": "2026-11-26T01:27:00+00:00",
   "added": "2026-11-26T08:30:19+00:00"
- },
- {
-  "id": "f573af37d31b",
-  "source": "Bloomberg",
-  "link": "https://www.bloomberg.com/news/articles/2026-11-26/australia-firms-see-inflation-holding-over-4-for-next-12-months",
-  "title_uk": "Бізнес Австралії чекає інфляції понад 4% упродовж наступного року",
-  "summary_uk": "Австралійські компанії очікують, що в найближчі 12 місяців інфляція триматиметься значно вище цільового діапазону Резервного банку в 2–3%. Такі оцінки з'явилися попри п'ять підвищень ставки, які центробанк провів цього року.",
-  "category": "economy",
-  "published": "2026-11-26T04:30:00+00:00",
-  "added": "2026-11-26T08:30:19+00:00"
- },
- {
-  "id": "68a261b4e172",
-  "source": "Bloomberg",
-  "link": "https://www.bloomberg.com/news/articles/2026-11-26/hawkish-bank-of-japan-member-seeks-quick-rate-hikes-on-inflation",
-  "title_uk": "Член ради Банку Японії закликав швидко підвищувати ставку через інфляцію",
-  "summary_uk": "Один із «яструбиних» членів правління Банку Японії виступив за якнайшвидше продовження підвищення базової ставки. Його позиція підкріплює очікування ринку, що регулятор підніме ставку вже наступного місяця.",
-  "category": "banks",
-  "published": "2026-11-26T02:28:30+00:00",
-  "added": "2026-11-26T08:30:19+00:00"
- },
- {
-  "id": "b63ff3c4fd00",
-  "source": "Financial Times",
-  "link": "https://www.ft.com/content/7838a715-07d4-4605-aa60-21f5af2b2370?syn-25a6b1a6=1",
-  "title_uk": "Nvidia зупинила відвантаження чипів до Південно-Східної Азії",
-  "summary_uk": "Nvidia призупинила постачання своїх чипів до країн Південно-Східної Азії. Це відбувається на тлі посилення експортного контролю США, який має закрити Китаю доступ до обчислювальних потужностей для штучного інтелекту.",
-  "category": "companies",
-  "published": "2026-11-26T05:00:19+00:00",
-  "added": "2026-11-26T08:30:19+00:00"
- },
- {
-  "id": "29a4517b0de1",
-  "source": "Financial Times",
-  "link": "https://www.ft.com/content/823af978-e22b-49a4-a2a1-52867a6520fa",
-  "title_uk": "Банк Кореї підвищив облікову ставку до 3,25% на тлі буму ШІ-чипів",
-  "summary_uk": "Центробанк Південної Кореї втретє цього року підняв ставку на чверть процентного пункту — до 3,25%. Рішення ухвалено на хвилі буму у виробництві чипів для штучного інтелекту, який підживлює корейську економіку.",
-  "category": "banks",
-  "published": "2026-11-26T02:27:04+00:00",
-  "added": "2026-11-26T08:30:19+00:00"
- },
- {
-  "id": "digest-2026-11-26",
-  "kind": "digest",
-  "category": "digest",
-  "title_uk": "Ранковий дайджест: 26 листопада",
-  "summary_uk": "Три головні події фінансового світу за минулу добу.",
-  "source": "Fuzion Societe",
-  "link": "https://t.me/fuzionsoc",
-  "items": [
-   {
-    "title_uk": "Тодд Боелі домовився про купівлю закордонних активів «Лукойлу»",
-    "summary_uk": "Продаж міжнародного бізнесу російської нафтової компанії став наслідком санкцій США, запроваджених для тиску на Москву в переговорах щодо війни в Україні.",
-    "source": "The Wall Street Journal",
-    "link": "https://www.wsj.com/business/deals/dodgers-owner-todd-boehly-clinches-deal-for-overseas-assets-of-russias-lukoil-9679356a?mod=rss_markets_main"
-   },
-   {
-    "title_uk": "Nasdaq 100 підійшов до межі ведмежого ринку, але відіграв більшість втрат",
-    "summary_uk": "Через сумніви щодо буму ШІ техакції різко падали, проте покупці на просіданні допомогли індексу завершити день зниженням лише на 1%.",
-    "source": "Bloomberg",
-    "link": "https://www.bloomberg.com/news/videos/2026-11-25/stocks-pare-ai-driven-losses-as-dip-buyers-emerge-video"
-   },
-   {
-    "title_uk": "Перегляд ВВП США зберігає шанси на підвищення ставки ФРС у грудні",
-    "summary_uk": "За уточненими даними BEA, у третьому кварталі економіка США зростала на 4,3% у річному вимірі замість попередньо оцінених 3,4%.",
-    "source": "Financial Times",
-    "link": "https://www.ft.com/content/a1aaf5be-176c-4c4c-99d6-00875f6933f3?syn-25a6b1a6=1"
-   }
-  ],
-  "published": "2026-11-26T05:44:31+00:00",
-  "added": "2026-11-26T05:44:31+00:00"
  }
 ]
