@@ -1,5 +1,104 @@
 [
  {
+  "id": "d5557fa4a31d",
+  "source": "MarketWatch",
+  "lang": "en",
+  "weight": 6,
+  "title": "Corporate insiders are buying the dip again — and that’s a good sign for the stock market",
+  "teaser": "Executives bought stocks in their own companies in November at the highest rate in three years",
+  "link": "https://www.marketwatch.com/story/corporate-insiders-are-buying-the-dip-again-and-thats-a-good-sign-for-the-stock-market-84557ecf?mod=mw_rss_topstories",
+  "published": "2026-12-01T20:11:00+00:00",
+  "seen": "2026-12-01T20:30:41+00:00"
+ },
+ {
+  "id": "2ebe373afde7",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "NYC Approves Bonds to Raze and Rebuild Chelsea Public Housing",
+  "teaser": "A New York City agency approved the first in a series of bond sales to rebuild an aging 2,000-unit public-housing complex in Manhattan’s Chelsea neighborhood.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-01/nyc-approves-bonds-to-raze-and-rebuild-chelsea-public-housing",
+  "published": "2026-12-01T20:09:57+00:00",
+  "seen": "2026-12-01T20:30:41+00:00"
+ },
+ {
+  "id": "6d5d07c6e393",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "CD&R’s Cornerstone Eyes Chapter 11 to Execute Restructuring Plan",
+  "teaser": "Cornerstone Building Brands Inc. is weighing filing for bankruptcy as part of a deal with lenders that would slash the embattled company’s debt load and raise fresh cash, according to people with knowledge of the matter.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-01/cd-r-s-cornerstone-eyes-chapter-11-to-execute-restructuring-plan",
+  "published": "2026-12-01T20:07:04+00:00",
+  "seen": "2026-12-01T20:30:41+00:00"
+ },
+ {
+  "id": "c40192b3dbfb",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "South Africa Central Bank Moves to Unlock Billions for Short-Term Funding",
+  "teaser": "South Africa’s central bank plans to speed up efforts to free up hundreds of billions of rand in assets, making it easier for financial institutions to borrow and lend in short-term funding markets.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-01/south-africa-central-bank-to-free-up-billions-to-boost-short-term-funding",
+  "published": "2026-12-01T20:02:27+00:00",
+  "seen": "2026-12-01T20:30:41+00:00"
+ },
+ {
+  "id": "4dc03bdb44a6",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "It’s Prime Time for Charity Scams. Here’s How to Spot Them.",
+  "teaser": "Technology has made it easy for swindlers to prey on Americans’ largess, but there are still signs to look out for.",
+  "link": "https://www.wsj.com/personal-finance/charity-scams-holidays-1fb1905f?mod=rss_markets_main",
+  "published": "2026-12-01T20:00:00+00:00",
+  "seen": "2026-12-01T20:30:41+00:00"
+ },
+ {
+  "id": "b5c9a7addccd",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "BlackRock revives positive outlook on US stocks following tech sell-off",
+  "teaser": "World’s biggest investment group downgraded its view in October but now thinks broader adoption of AI has boosted appeal",
+  "link": "https://www.ft.com/content/de7565ef-fda3-454b-9ca0-894ae2c43bda?syn-25a6b1a6=1",
+  "published": "2026-12-01T19:50:34+00:00",
+  "seen": "2026-12-01T20:30:41+00:00"
+ },
+ {
+  "id": "be9274c77119",
+  "source": "The Economist",
+  "lang": "en",
+  "weight": 9,
+  "title": "Youngsters are AI-proofing their future careers",
+  "teaser": "Even before the technology disrupts the jobs market, they are changing what they learn",
+  "link": "https://www.economist.com/finance-and-economics/2026/12/01/youngsters-are-ai-proofing-their-future-careers",
+  "published": "2026-12-01T19:47:54+00:00",
+  "seen": "2026-12-01T20:30:41+00:00"
+ },
+ {
+  "id": "10df05408f33",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Massive LA Storm Charged by El Niño Threatens Deadly Floods",
+  "teaser": "A powerful Pacific storm is bringing torrential rain to Los Angeles, forcing evacuations and putting fire-scarred neighborhoods at risk of dangerous mudslides. (Source: Bloomberg)",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-01/massive-la-storm-fueled-by-el-nino-risks-deadly-floods-video",
+  "published": "2026-12-01T19:47:20+00:00",
+  "seen": "2026-12-01T20:30:41+00:00"
+ },
+ {
+  "id": "a5887e82b62b",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "California accuses Berkshire truck stop unit of inflating petrol prices",
+  "teaser": "State sues Pilot Travel Centers for what it claims were its actions in artificially driving up petrol prices in 2023",
+  "link": "https://www.ft.com/content/20b1cb0f-9ddf-42fe-9157-350d51481574?syn-25a6b1a6=1",
+  "published": "2026-12-01T19:28:34+00:00",
+  "seen": "2026-12-01T20:30:41+00:00"
+ },
+ {
   "id": "7b1ce1aeab8d",
   "source": "MarketWatch",
   "lang": "en",
@@ -86,6 +185,17 @@
   "link": "https://www.bloomberg.com/news/articles/2026-12-01/stubborn-funding-costs-boost-odds-fed-will-resume-bill-purchases",
   "published": "2026-12-01T18:49:10+00:00",
   "seen": "2026-12-01T19:27:22+00:00"
+ },
+ {
+  "id": "868100f86ab2",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "US borrowing costs rise to highest level in two weeks",
+  "teaser": "Data release sends price of two-year Treasury note lower as its yield jumps 0.11 percentage points",
+  "link": "https://www.ft.com/content/f8b93c1d-c545-442e-83ee-8a20b19e60fc?syn-25a6b1a6=1",
+  "published": "2026-12-01T18:41:37+00:00",
+  "seen": "2026-12-01T20:30:41+00:00"
  },
  {
   "id": "128f661976c0",
@@ -273,6 +383,17 @@
   "link": "https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-rebound-with-help-from-weather-8119d62e?mod=rss_markets_main",
   "published": "2026-12-01T16:08:00+00:00",
   "seen": "2026-12-01T16:30:50+00:00"
+ },
+ {
+  "id": "2968a855915a",
+  "source": "MarketWatch",
+  "lang": "en",
+  "weight": 6,
+  "title": "Most Americans believe their finances will get better next year. Here’s how to make that happen.",
+  "teaser": "Even though more than half of people feel overwhelmed by their money worries right now, nearly 7 in 10 expect a turnaround in 2027.",
+  "link": "https://www.marketwatch.com/story/most-americans-believe-their-finances-will-get-better-next-year-heres-how-to-make-that-happen-d61f21d6?mod=mw_rss_topstories",
+  "published": "2026-12-01T16:08:00+00:00",
+  "seen": "2026-12-01T20:30:41+00:00"
  },
  {
   "id": "e9e8acefd4f6",
@@ -3176,127 +3297,6 @@
   "teaser": "Siemens chair Jim Snabe points to continent’s manufacturing expertise as an advantage for practical application of AI",
   "link": "https://www.ft.com/content/102b6f9e-6351-4b8d-9931-8ba61f9dcdc8?syn-25a6b1a6=1",
   "published": "2026-11-30T10:00:03+00:00",
-  "seen": "2026-11-30T11:40:20+00:00"
- },
- {
-  "id": "3a7ae375f9d4",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "U.S. Stocks Set to Extend Rally With Nvidia Conference in Focus",
-  "teaser": "Major U.S. stock indexes were on course to open in the green, as Friday’s rebound in the AI trade continued into the new week.",
-  "link": "https://www.wsj.com/finance/stocks/u-s-stocks-set-to-extend-rally-with-nvidia-conference-in-focus-967eeb68?mod=rss_markets_main",
-  "published": "2026-11-30T10:00:00+00:00",
-  "seen": "2026-11-30T11:40:20+00:00"
- },
- {
-  "id": "2bbfa26bc9b5",
-  "source": "European Central Bank",
-  "lang": "en",
-  "weight": 8,
-  "title": "Piero Cipollone: Interview with The Asian Banker",
-  "teaser": "",
-  "link": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261130~cc79fb101a.en.html",
-  "published": "2026-11-30T10:00:00+00:00",
-  "seen": "2026-11-30T11:40:20+00:00"
- },
- {
-  "id": "52a2e3c8d60e",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "The Tech Comeback Trade Is Roaring Again: Market Analysis",
-  "teaser": "Guy Johnson, Tom Mackenzie and Paul Dobson break down today's key themes for analysts and investors on \"Bloomberg: The Opening Trade.\" For up to the minute market intelligence and insight, click MLIV . (Source: Bloomberg)",
-  "link": "https://www.bloomberg.com/news/videos/2026-11-30/the-tech-comeback-trade-is-roaring-again-3-minutes-mliv-video",
-  "published": "2026-11-30T09:59:57+00:00",
-  "seen": "2026-11-30T11:40:20+00:00"
- },
- {
-  "id": "96af5c5ea7a6",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Morgan Stanley’s Wilson Says Buy Stocks Before Fed Risks Clear",
-  "teaser": "Investors should buy US stocks now, according to Morgan Stanley strategists, who see a rally coming because the Federal Reserve isn’t likely to raise interest interest by as much as markets expect.",
-  "link": "https://www.bloomberg.com/news/articles/2026-11-30/morgan-stanley-s-wilson-says-buy-stocks-before-fed-risks-clear",
-  "published": "2026-11-30T09:46:25+00:00",
-  "seen": "2026-11-30T11:40:20+00:00"
- },
- {
-  "id": "ebee8b700fcb",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Pakistan sends first troops to Saudi Arabia under defence pact",
-  "teaser": "Deployment comes as Yemen-based Houthi militants step up missile and drone attacks",
-  "link": "https://www.ft.com/content/71c53886-fd98-4818-9fea-ca4e912d42ba?syn-25a6b1a6=1",
-  "published": "2026-11-30T09:30:31+00:00",
-  "seen": "2026-11-30T11:40:20+00:00"
- },
- {
-  "id": "76958e6273cf",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Bond Yields Surge in India as Bets Grow on Larger RBI Rate Hike",
-  "teaser": "India’s 10-year bond yield climbed to a two-week high on growing expectations for the central bank to deliver a bigger-than-expected interest rate increase to tame inflation.",
-  "link": "https://www.bloomberg.com/news/articles/2026-11-30/bond-yields-surge-in-india-as-bets-grow-on-larger-rbi-rate-hike",
-  "published": "2026-11-30T09:13:22+00:00",
-  "seen": "2026-11-30T11:40:20+00:00"
- },
- {
-  "id": "ada20eea8b44",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Bain, GIC-Backed WHI Downsizes Biggest 2026 Japan IPO",
-  "teaser": "WHI Holdings Inc. and its backers are downsizing the biggest initial public offering in Japan in a year, a sign of subdued demand for the human resources software developer’s shares.",
-  "link": "https://www.bloomberg.com/news/articles/2026-11-30/bain-gic-backed-whi-downsizes-japan-s-biggest-ipo-of-2026",
-  "published": "2026-11-30T09:02:56+00:00",
-  "seen": "2026-11-30T11:40:20+00:00"
- },
- {
-  "id": "092dd892087c",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Louis-Vincent Gave on the New State of US-China Relations",
-  "teaser": "Can policymakers revive the stock market boom?",
-  "link": "https://www.bloomberg.com/news/articles/2026-11-30/louis-vincent-gave-on-the-new-state-of-us-china-relations-mx31f230",
-  "published": "2026-11-30T09:00:07+00:00",
-  "seen": "2026-11-30T11:40:20+00:00"
- },
- {
-  "id": "d9fea04d7ebd",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Louis Vincent-Gave on the New State of US-China Relations",
-  "teaser": "Before Jensen Huang's reinstatement as CEO of Nvidia, the China hawks in DC were ascendant. But that no longer seems to be the case — US government officials reportedly told Nvidia's board that his “reinstatement poses no national security risk” and President Trump has…",
-  "link": "https://www.bloomberg.com/news/audio/2026-11-30/louis-vincent-gave-on-the-new-state-of-us-china-relations",
-  "published": "2026-11-30T09:00:00+00:00",
-  "seen": "2026-11-30T11:40:20+00:00"
- },
- {
-  "id": "93129ef915ac",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "India Gold Lenders Muthoot, Manappuram Drop as RBI Steps Up Loan Risk Checks",
-  "teaser": "Shares of Indian gold lenders fell after the country’s central bank stepped up scrutiny of the sector as a sharp decline in bullion prices erodes the value of collateral backing their loans.",
-  "link": "https://www.bloomberg.com/news/articles/2026-11-30/india-gold-lenders-muthoot-manappuram-drop-as-rbi-steps-up-loan-risk-checks",
-  "published": "2026-11-30T08:56:58+00:00",
-  "seen": "2026-11-30T11:40:20+00:00"
- },
- {
-  "id": "0a0b30d51c39",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "Oil Prices Rise as Traders Assess OPEC+ Decision, Supply Outlook",
-  "teaser": "Oil prices rose as traders assessed OPEC+’s decision to defer key production discussions until next year, amid growing concerns over a global supply surplus.",
-  "link": "https://www.wsj.com/business/energy-oil/oil-prices-rise-as-traders-assess-opec-decision-supply-outlook-778ed06c?mod=rss_markets_main",
-  "published": "2026-11-30T08:41:00+00:00",
   "seen": "2026-11-30T11:40:20+00:00"
  }
 ]
