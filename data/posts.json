@@ -1,5 +1,65 @@
 [
  {
+  "id": "76d7ecf89ac8",
+  "source": "Bloomberg",
+  "link": "https://www.bloomberg.com/news/articles/2026-11-30/lvmh-appoints-deputy-damien-bertrand-as-louis-vuitton-s-ceo",
+  "title_uk": "LVMH призначила Даміана Бертрана гендиректором Louis Vuitton",
+  "summary_uk": "Заступник Даміан Бертран очолить Louis Vuitton у межах ширшої реорганізації найбільшого бренду концерну LVMH. Зміни відбуваються на тлі падіння попиту на люксові товари з боку китайських покупців.",
+  "category": "companies",
+  "published": "2026-11-30T17:56:04+00:00",
+  "added": "2026-12-01T00:30:46+00:00"
+ },
+ {
+  "id": "f24598b255e3",
+  "source": "Bloomberg",
+  "link": "https://www.bloomberg.com/news/articles/2026-11-30/german-coalition-agrees-on-reform-of-renewable-energy-subsidies",
+  "title_uk": "Уряд Німеччини погодив реформу субсидій для відновлюваної енергетики",
+  "summary_uk": "Правляча коаліція Німеччини в принципі домовилася про реформу підтримки відновлюваних джерел енергії. Рішення ухвалили після кількамісячних суперечок про те, які напрями субсидування скоротити. Німеччина є найбільшою економікою ЄС і ключовим гравцем європейського енергоринку.",
+  "category": "energy",
+  "published": "2026-11-30T17:55:33+00:00",
+  "added": "2026-12-01T00:30:46+00:00"
+ },
+ {
+  "id": "72be191bd12f",
+  "source": "The Wall Street Journal",
+  "link": "https://www.wsj.com/finance/commodities-futures/the-hottest-trade-is-to-ship-tons-of-copper-from-the-u-s-to-china-a22ffe4e?mod=rss_markets_main",
+  "title_uk": "Трейдери масово везуть мідь зі США до Китаю, де за неї платять більше",
+  "summary_uk": "Відправлення міді з Америки до Китаю стало однією з найпопулярніших торговельних операцій. Трейдери заповнюють металом контейнери й перевозять його через півсвіту, бо китайські покупці готові платити вищу ціну.",
+  "category": "markets",
+  "published": "2026-11-30T18:22:00+00:00",
+  "added": "2026-12-01T00:30:46+00:00"
+ },
+ {
+  "id": "1b0115e655e7",
+  "source": "Financial Times",
+  "link": "https://www.ft.com/content/e88ef6dd-2cfe-425e-9e27-e8927443e031?syn-25a6b1a6=1",
+  "title_uk": "Токен WLFI, пов'язаний із родиною Трампа, впав до рекордного мінімуму",
+  "summary_uk": "Криптовалюта World Liberty Financial подешевшала на 69% за тиждень. Падіння відбувається на тлі уваги до того, як фінансується проєкт: він продавав інші токени, щоб погасити борги.",
+  "category": "crypto",
+  "published": "2026-11-30T14:53:05+00:00",
+  "added": "2026-12-01T00:30:46+00:00"
+ },
+ {
+  "id": "f1f48da3687f",
+  "source": "MarketWatch",
+  "link": "https://www.marketwatch.com/story/a-spacex-tesla-merger-would-finally-give-musk-the-control-he-seeks-596cffa6?mod=mw_rss_topstories",
+  "title_uk": "Злиття SpaceX і Tesla може дати Маску контроль над об'єднаною компанією",
+  "summary_uk": "За оцінкою аналітиків, у разі об'єднання SpaceX і Tesla Ілон Маск, імовірно, отримав би контроль над новою компанією. Наразі він не має більшості голосів у Tesla. Раніше повідомлялося, що компанії наближаються до угоди про злиття.",
+  "category": "companies",
+  "published": "2026-11-30T19:47:00+00:00",
+  "added": "2026-12-01T00:30:46+00:00"
+ },
+ {
+  "id": "7f0c8f71b2f4",
+  "source": "MarketWatch",
+  "link": "https://www.marketwatch.com/story/bond-traders-are-betting-on-more-fed-rate-hikes-beyond-december-06a06c4e?mod=mw_rss_topstories",
+  "title_uk": "Ринок облігацій закладає нові підвищення ставки ФРС і після грудня",
+  "summary_uk": "Трейдери на ринку облігацій США ставлять на те, що Федрезерв підвищуватиме ставку й після грудневого засідання. Підґрунтям для таких очікувань можуть стати листопадовий звіт про ринок праці, що вийде в п'ятницю, та стабільніша ситуація на фондовому ринку.",
+  "category": "markets",
+  "published": "2026-11-30T20:03:00+00:00",
+  "added": "2026-12-01T00:30:46+00:00"
+ },
+ {
   "id": "8573d869acc0",
   "source": "MarketWatch",
   "link": "https://www.marketwatch.com/story/this-biotechs-stock-rocketed-68-after-lung-cancer-drug-outperforms-mercks-keytruda-3e0823c6?mod=mw_rss_topstories",
@@ -1222,65 +1282,5 @@
   "category": "markets",
   "published": "2026-11-26T09:47:00+00:00",
   "added": "2026-11-26T16:30:49+00:00"
- },
- {
-  "id": "bf83decbdba7",
-  "source": "Bloomberg",
-  "link": "https://www.bloomberg.com/news/videos/2026-11-26/the-pulse-with-francine-lacqua-11-26-2026-video",
-  "title_uk": "США оголосили нові мита на китайські товари, Пекін обіцяє захищати свої інтереси",
-  "summary_uk": "Вашингтон запровадив нові мита на товари з Китаю й попередив, що ставку можуть подвоїти, якщо торговельні переговори зірвуться. Китай заявив, що захищатиме свої інтереси. Нове загострення відбувається напередодні запланованої зустрічі Дональда Трампа та Сі Цзіньпіна.",
-  "category": "world",
-  "published": "2026-11-26T11:56:51+00:00",
-  "added": "2026-11-26T16:30:49+00:00"
- },
- {
-  "id": "a2fc05a9164d",
-  "source": "Financial Times",
-  "link": "https://www.ft.com/content/3f577839-deed-40f4-af9f-bf8fb54890e3?syn-25a6b1a6=1",
-  "title_uk": "Париж і Берлін хочуть захистити бюджет ЄС від можливих дій Марін Ле Пен",
-  "summary_uk": "Франція просить додаткові €35 млрд для фермерів у майбутньому бюджеті Євросоюзу, повідомляє Financial Times. Мета — зробити для Ле Пен дорожчим перегляд бюджетної угоди, якщо вона стане президенткою. Ініціативу Франція та Німеччина просувають разом.",
-  "category": "policy",
-  "published": "2026-11-26T05:00:19+00:00",
-  "added": "2026-11-26T12:30:41+00:00"
- },
- {
-  "id": "0769f64cce62",
-  "source": "Financial Times",
-  "link": "https://www.ft.com/content/90b82a64-4f58-45d7-8a6a-4c2730545b65?syn-25a6b1a6=1",
-  "title_uk": "Акції розробників ПЗ вистояли під час розпродажу в техсекторі",
-  "summary_uk": "Інвестори переглядають, хто виграє і хто програє від штучного інтелекту, і софтверні компанії цього разу постраждали менше, ніж виробники чипів, пише Financial Times. За підсумками 2026 року акції обох груп тепер ідуть майже врівень.",
-  "category": "markets",
-  "published": "2026-11-26T05:00:29+00:00",
-  "added": "2026-11-26T12:30:41+00:00"
- },
- {
-  "id": "6e938d50bd37",
-  "source": "Bloomberg",
-  "link": "https://www.bloomberg.com/news/articles/2026-11-26/qatar-has-boosted-lng-exports-to-their-highest-since-february",
-  "title_uk": "Катар наростив експорт СПГ до максимуму від лютого",
-  "summary_uk": "Експорт зрідженого газу з Катару піднявся до найвищого рівня від початку війни США з Іраном, попри перебої в Ормузькій протоці, пише Bloomberg. Додаткові обсяги йдуть до Європи та Азії саме тоді, коли там настає пік зимового попиту на газ.",
-  "category": "energy",
-  "published": "2026-11-26T07:08:15+00:00",
-  "added": "2026-11-26T12:30:41+00:00"
- },
- {
-  "id": "b92f0ff8c09b",
-  "source": "Bloomberg",
-  "link": "https://www.bloomberg.com/news/videos/2026-11-26/unicredit-clears-final-hurdle-to-take-over-commerzbank-video",
-  "title_uk": "UniCredit отримав останній регуляторний дозвіл на поглинання Commerzbank",
-  "summary_uk": "Італійський UniCredit подолав фінальну регуляторну перепону й може взяти під контроль німецький Commerzbank, повідомляє Bloomberg. Банк планує запропонувати свого CEO Андреа Орчеля на посаду голови наглядової ради Commerzbank.",
-  "category": "banks",
-  "published": "2026-11-26T08:50:20+00:00",
-  "added": "2026-11-26T12:30:41+00:00"
- },
- {
-  "id": "69234fb136ff",
-  "source": "The Wall Street Journal",
-  "link": "https://www.wsj.com/finance/commodities-futures/oil-rises-amid-ongoing-middle-east-tensions-c730426d?mod=rss_markets_main",
-  "title_uk": "Нафта дорожчає через напруженість на Близькому Сході",
-  "summary_uk": "На початку азійських торгів ціни на нафту пішли вгору через триваючу напруженість на Близькому Сході. Цей чинник поки переважає очікування надлишку пропозиції на ринку. Ціни на нафту впливають і на вартість пального в Україні.",
-  "category": "energy",
-  "published": "2026-11-26T01:27:00+00:00",
-  "added": "2026-11-26T08:30:19+00:00"
  }
 ]
