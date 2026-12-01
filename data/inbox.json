@@ -1,5 +1,115 @@
 [
  {
+  "id": "d5fa02cdc74f",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Kim Jong Un Heads to China for State Visit at Xi’s Invite",
+  "teaser": "North Korean leader Kim Jong Un left Pyongyang on his private train for a state visit to China at the invitation of President Xi Jinping. Bloomberg's Minmin Low has more. (Source: Bloomberg)",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-01/kim-jong-un-heads-to-china-for-state-visit-video",
+  "published": "2026-12-01T04:21:03+00:00",
+  "seen": "2026-12-01T04:30:02+00:00"
+ },
+ {
+  "id": "e19c28555956",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Не лише ПДВ для ФОПів: уряд оголошує війну дробленню бізнесу. Що відбувається?",
+  "teaser": "Мінфін пропонує боротися з дробленням бізнесу на ФОПи та зробити їх платниками ПДВ. Що чекає на малий бізнес і для кого податки зростуть удвічі?",
+  "link": "https://epravda.com.ua/finances/pdv-dlya-fopiv-kriteriji-limiti-administruvannya-ta-borotba-z-droblennyam-828203/",
+  "published": "2026-12-01T04:00:00+00:00",
+  "seen": "2026-12-01T04:30:02+00:00"
+ },
+ {
+  "id": "5330717aa05b",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "AI boom boosts South Korea’s annual exports to $1tn for first time",
+  "teaser": "Soaring demand for chips from Samsung and SK Hynix helps country join ranks of US, China and Germany",
+  "link": "https://www.ft.com/content/bf82d588-e242-433a-a6cd-bad504bd8eb8",
+  "published": "2026-12-01T03:42:20+00:00",
+  "seen": "2026-12-01T04:30:02+00:00"
+ },
+ {
+  "id": "b12f78661aaa",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Wheat Rebounds as Black Sea Disruptions Offset Weak US Exports",
+  "teaser": "Wheat futures rose on Tuesday, rebounding from a 0.3% drop the prior session, as the market weighs continued export disruptions from the Black Sea against slack demand for US grain.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-01/wheat-rebounds-as-black-sea-disruptions-offset-weak-us-exports",
+  "published": "2026-12-01T03:24:34+00:00",
+  "seen": "2026-12-01T04:30:02+00:00"
+ },
+ {
+  "id": "103a6592808e",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Chinese Stock Margin Purchases Rise at Fastest Pace Since 2024",
+  "teaser": "Chinese investors ramped up leveraged stock bets at the fastest pace in over two years, displaying stronger risk appetite following easier margin-borrowing rules and broader policy support.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-01/chinese-stock-margin-purchases-rise-at-fastest-pace-since-2024",
+  "published": "2026-12-01T03:24:33+00:00",
+  "seen": "2026-12-01T04:30:02+00:00"
+ },
+ {
+  "id": "bf7a847ad83d",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "BNP Strategist Chi Lo on Global Volatility",
+  "teaser": "Chi Lo, Senior APAC Market Strategist at BNP Paribas Asset Management, assesses some of the factors weighing on investors and the outlook for markets amid shifting rate expectations, geopolitical tensions and ongoing trade fragmentation. (Source: Bloomberg)",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-01/bnp-strategist-chi-lo-on-global-volatility-video",
+  "published": "2026-12-01T03:10:54+00:00",
+  "seen": "2026-12-01T04:30:02+00:00"
+ },
+ {
+  "id": "ff1a5d92515c",
+  "source": "CNBC",
+  "lang": "en",
+  "weight": 6,
+  "title": "China restricts exports of humanoid robots — and underlying tech",
+  "teaser": "The export controls focus on the most powerful robots, and are China's latest measures aimed at restricting the country's tech from going overseas.",
+  "link": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html",
+  "published": "2026-12-01T02:56:04+00:00",
+  "seen": "2026-12-01T04:30:02+00:00"
+ },
+ {
+  "id": "1c4eb17d9a37",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Rupee Bulls Bet on More Gains as RBI Looks Set to Hike Rates",
+  "teaser": "The Indian currency capped its best month in eight years against the dollar in November.",
+  "link": "https://www.bloomberg.com/news/newsletters/2026-12-01/rupee-bulls-bet-on-more-gains-as-rbi-looks-set-to-hike-rates",
+  "published": "2026-12-01T02:31:47+00:00",
+  "seen": "2026-12-01T04:30:02+00:00"
+ },
+ {
+  "id": "f624241ffde7",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "PAG Agrees to Acquire Majority Stake in Australia’s Aidacare",
+  "teaser": "Asian investment firm PAG agreed to buy a majority stake in Australian healthcare equipment supplier Aidacare from Quadrant Private Equity.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-01/pag-agrees-to-acquire-majority-stake-in-australia-s-aidacare",
+  "published": "2026-12-01T02:25:18+00:00",
+  "seen": "2026-12-01T04:30:02+00:00"
+ },
+ {
+  "id": "e517abea737f",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "Asian Currencies Broadly Weaker Ahead of U.S. Data",
+  "teaser": "Asian currencies were broadly weaker against the dollar in early trade, ahead of the U.S. labor and manufacturing data due later Tuesday.",
+  "link": "https://www.wsj.com/finance/currencies/asian-currencies-broadly-weaker-ahead-of-u-s-data-c718fdc8?mod=rss_markets_main",
+  "published": "2026-12-01T02:16:00+00:00",
+  "seen": "2026-12-01T04:30:02+00:00"
+ },
+ {
   "id": "9ed62258bb0f",
   "source": "The Wall Street Journal",
   "lang": "en",
@@ -11,6 +121,17 @@
   "seen": "2026-12-01T02:13:28+00:00"
  },
  {
+  "id": "65d0deb88bc1",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Anthropic discovers theoretical way to solve complex maths used in encryption",
+  "teaser": "AI start-up’s announcement sparks security concerns from global cryptographers",
+  "link": "https://www.ft.com/content/525a1f3d-6348-4b15-8f0f-d36919c108e7?syn-25a6b1a6=1",
+  "published": "2026-12-01T02:05:39+00:00",
+  "seen": "2026-12-01T04:30:02+00:00"
+ },
+ {
   "id": "61be85dd5171",
   "source": "The Wall Street Journal",
   "lang": "en",
@@ -20,6 +141,17 @@
   "link": "https://www.wsj.com/real-estate/an-upside-down-lending-trap-is-punishing-apartment-investors-de68b9ae?mod=rss_markets_main",
   "published": "2026-12-01T02:00:00+00:00",
   "seen": "2026-12-01T02:13:28+00:00"
+ },
+ {
+  "id": "17d31aadccb2",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Indonesian Dollar Bonds Lose Most in Asia as Headwinds Mount",
+  "teaser": "Indonesian bonds, pressured by concerns about government policy shifts, led declines among Asian investment-grade dollar notes in November, as risk premiums over regional peers widened to their most in four years.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-01/indonesian-dollar-bonds-lose-most-in-asia-as-headwinds-mount",
+  "published": "2026-12-01T01:51:58+00:00",
+  "seen": "2026-12-01T04:30:02+00:00"
  },
  {
   "id": "92abc4d12e77",
@@ -561,6 +693,17 @@
   "seen": "2026-11-30T20:30:40+00:00"
  },
  {
+  "id": "67cbe5d24820",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Новини 30 листопада: зерно через Білорусь, відключення світла та оборонний банк",
+  "teaser": "",
+  "link": "https://epravda.com.ua/finances/novini-30-listopada-zerno-cherez-bilorus-vidklyuchennya-svitla-ta-oboronniy-bank-828202/",
+  "published": "2026-11-30T19:00:00+00:00",
+  "seen": "2026-12-01T04:30:02+00:00"
+ },
+ {
   "id": "51e4780a2ad5",
   "source": "Financial Times",
   "lang": "en",
@@ -570,6 +713,17 @@
   "link": "https://www.ft.com/content/a5c0cc66-5367-4ec4-8026-a728a9271d7d?syn-25a6b1a6=1",
   "published": "2026-11-30T18:51:35+00:00",
   "seen": "2026-12-01T00:31:04+00:00"
+ },
+ {
+  "id": "5fdac0012bbd",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Держстат розповів, хто скільки заробляє в Україні та в кого падають зарплати",
+  "teaser": "",
+  "link": "https://epravda.com.ua/finances/zarplati-v-ukrajini-zhovtnevi-pokazniki-ta-riznicya-u-galuzyah-828201/",
+  "published": "2026-11-30T18:45:00+00:00",
+  "seen": "2026-12-01T04:30:02+00:00"
  },
  {
   "id": "1e1b7a493c47",
@@ -592,6 +746,17 @@
   "link": "https://www.bloomberg.com/news/articles/2026-11-30/american-dream-bondholders-to-get-37-of-interest-due-on-nj-mall",
   "published": "2026-11-30T18:39:39+00:00",
   "seen": "2026-11-30T20:30:40+00:00"
+ },
+ {
+  "id": "fcd9b219954f",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Майже 40% керівників фінустанов очікують погіршення ситуації у фінсекторі",
+  "teaser": "",
+  "link": "https://epravda.com.ua/finances/mayzhe-40-kerivnikiv-finustanov-ochikuyut-pogirshennya-stanu-finsektoru-828200/",
+  "published": "2026-11-30T18:25:00+00:00",
+  "seen": "2026-12-01T04:30:02+00:00"
  },
  {
   "id": "fb0972e34517",
@@ -693,6 +858,17 @@
   "seen": "2026-11-30T20:30:40+00:00"
  },
  {
+  "id": "f64a5079dbbf",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "У перший день зими світло можуть вимикати до 14 годин",
+  "teaser": "",
+  "link": "https://epravda.com.ua/energetika/vidklyuchennya-svitla-1-grudnya-ukrenergo-ogolosilo-vid-1-do-3-5-chergi-828199/",
+  "published": "2026-11-30T17:45:00+00:00",
+  "seen": "2026-12-01T04:30:02+00:00"
+ },
+ {
   "id": "3192fd1b6ef5",
   "source": "MarketWatch",
   "lang": "en",
@@ -713,6 +889,17 @@
   "link": "https://www.marketwatch.com/story/how-copper-cables-became-a-multibillion-dollar-battleground-for-the-future-of-ai-81bdec7f?mod=mw_rss_topstories",
   "published": "2026-11-30T17:26:00+00:00",
   "seen": "2026-11-30T20:30:40+00:00"
+ },
+ {
+  "id": "fa6ecdcf6f1e",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Італія вимагала від UniCredit піти з РФ, а тепер сама ризикує отримати штрафи",
+  "teaser": "",
+  "link": "https://epravda.com.ua/svit/bankivski-zlittya-yevrokomisiya-proti-uryadovih-obmezhen-v-italiji-828197/",
+  "published": "2026-11-30T17:20:00+00:00",
+  "seen": "2026-12-01T04:30:02+00:00"
  },
  {
   "id": "fb18fd8b1386",
@@ -757,6 +944,17 @@
   "link": "https://www.bloomberg.com/news/articles/2026-11-30/connecticut-plans-1-2-billion-debt-sale-for-transit-upgrades",
   "published": "2026-11-30T17:01:22+00:00",
   "seen": "2026-11-30T20:30:40+00:00"
+ },
+ {
+  "id": "29eab102d6ee",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Ворог понад 30 разів атакував Дніпропетровщину: які наслідки",
+  "teaser": "На Дніпропетровщині росіяни за день понад 30 разів атакували шість районів безпілотниками, пошкодивши житло та інфраструктуру, є поранені.",
+  "link": "https://epravda.com.ua/biznes/vorog-ponad-30-raziv-atakuvav-dnipropetrovshchinu-yaki-naslidki-828196/",
+  "published": "2026-11-30T16:54:00+00:00",
+  "seen": "2026-12-01T04:30:02+00:00"
  },
  {
   "id": "13785f5647e1",
@@ -812,6 +1010,28 @@
   "link": "https://www.bloomberg.com/news/videos/2026-11-30/black-friday-s-big-winners",
   "published": "2026-11-30T16:14:24+00:00",
   "seen": "2026-11-30T16:30:39+00:00"
+ },
+ {
+  "id": "003d09884789",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Зеленський розповів про вплив \"далекобійних санкцій\" на Росію",
+  "teaser": "З січня до листопада цього року Україна пошкодила 20 найбільших підприємств російської нафтопереробки.",
+  "link": "https://epravda.com.ua/biznes/zelenskiy-rozpoviv-pro-vpliv-dalekobiynih-sankciy-na-rosiyu-828195/",
+  "published": "2026-11-30T16:13:00+00:00",
+  "seen": "2026-12-01T04:30:02+00:00"
+ },
+ {
+  "id": "3cd6e87fbbe4",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Нацбанк показав курс валют у перший день зими",
+  "teaser": "",
+  "link": "https://epravda.com.ua/finances/kursi-valyut-oficiyniy-kurs-dolara-zris-do-45-07-grn-yevro-49-16-grn-828192/",
+  "published": "2026-11-30T16:10:00+00:00",
+  "seen": "2026-12-01T04:30:02+00:00"
  },
  {
   "id": "6319fa5a044b",
@@ -891,6 +1111,17 @@
   "seen": "2026-11-30T16:30:39+00:00"
  },
  {
+  "id": "17c1da85f596",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Україна думає вивозити зерно через країну, з якої РФ наступала на Київ – Reuters",
+  "teaser": "",
+  "link": "https://epravda.com.ua/svit/ukrajina-rozglyadaye-tranzit-zerna-cherez-bilorus-do-baltiji-828193/",
+  "published": "2026-11-30T15:40:00+00:00",
+  "seen": "2026-12-01T04:30:02+00:00"
+ },
+ {
   "id": "7b0f427fae17",
   "source": "MarketWatch",
   "lang": "en",
@@ -924,6 +1155,17 @@
   "seen": "2026-11-30T16:30:39+00:00"
  },
  {
+  "id": "efd9f820eb1f",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "У Києві рух поїздів \"зеленої\" лінії метро продовжать до станції \"Славутич\"",
+  "teaser": "Із 1 грудня рух поїздів на лівобережній ділянці \"зеленої\" лінії метро продовжать до станції \"Славутич\".",
+  "link": "https://epravda.com.ua/biznes/u-kiyevi-ruh-pojizdiv-zelenoji-liniji-metro-prodovzhat-do-stanciji-slavutich-828191/",
+  "published": "2026-11-30T15:10:00+00:00",
+  "seen": "2026-12-01T04:30:02+00:00"
+ },
+ {
   "id": "87281dee63d3",
   "source": "Bloomberg",
   "lang": "en",
@@ -944,6 +1186,17 @@
   "link": "https://www.ft.com/content/834ac613-74c9-411c-b8a8-5c7ad8e27c73?syn-25a6b1a6=1",
   "published": "2026-11-30T15:02:53+00:00",
   "seen": "2026-11-30T16:30:39+00:00"
+ },
+ {
+  "id": "d7ffffaecc0d",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Внески у Фонд підтримки енергетики цьогоріч встановили новий рекорд – Шмигаль",
+  "teaser": "До Фонду підтримки енергетики України у 2026 році залучили понад 868 млн євро – це найбільший річний обсяг внесків за весь час існування фонду.",
+  "link": "https://epravda.com.ua/energetika/fond-pidtrimki-energetiki-zaluchiv-rekordni-868-mln-yevro-u-2026-828190/",
+  "published": "2026-11-30T15:00:00+00:00",
+  "seen": "2026-12-01T04:30:02+00:00"
  },
  {
   "id": "1b0115e655e7",
@@ -990,6 +1243,17 @@
   "seen": "2026-11-30T20:30:40+00:00"
  },
  {
+  "id": "082a70b1fbf0",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "У Києві монтують ще одне мобільне укриття на зупинці транспорту",
+  "teaser": "У Києві на станції швидкісного трамвая \"Старовокзальна\" облаштовують мобільне укриття.",
+  "link": "https://epravda.com.ua/biznes/u-kiyevi-montuyut-shche-odne-mobilne-ukrittya-na-zupinci-transportu-828189/",
+  "published": "2026-11-30T14:34:00+00:00",
+  "seen": "2026-12-01T04:30:02+00:00"
+ },
+ {
   "id": "cab1d3303d16",
   "source": "European Central Bank",
   "lang": "en",
@@ -1023,6 +1287,17 @@
   "seen": "2026-11-30T16:30:39+00:00"
  },
  {
+  "id": "177e938346f6",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Україна та ще 8 країн заснували міжнародний оборонний банк на 100 мільярдів євро",
+  "teaser": "Україна, Албанія, Бельгія, Канада, Греція, Латвія, Люксембург, Румунія та Туреччина підписали Угоду про заснування Банку оборони, безпеки та стійкості (Defence, Security and Resilience Bank, DSRB) у Люксебмургу.",
+  "link": "https://epravda.com.ua/finances/ukrajina-stala-spivzasnovniceyu-oboronnogo-banku-na-100-mlrd-yevro-828188/",
+  "published": "2026-11-30T14:05:00+00:00",
+  "seen": "2026-12-01T04:30:02+00:00"
+ },
+ {
   "id": "46f045fd6a31",
   "source": "CNBC",
   "lang": "en",
@@ -1054,6 +1329,17 @@
   "link": "https://www.bloomberg.com/news/articles/2026-11-30/futures-climb-as-bulls-buy-tech-stocks-holiday-shopping-surges",
   "published": "2026-11-30T13:10:50+00:00",
   "seen": "2026-11-30T16:30:39+00:00"
+ },
+ {
+  "id": "94aa54bc95e6",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "India’s BPCL Plans to Raise $9 Billion Debt for New Refinery",
+  "teaser": "Bharat Petroleum Corp. plans to raise about 823 billion rupees ($9 billion) through loans to build its first new refinery in 15 years, betting on India’s growing fuel demand even as global consumption nears a peak.",
+  "link": "https://www.bloomberg.com/news/articles/2026-11-30/india-s-bpcl-plans-to-raise-9-billion-debt-for-new-refinery",
+  "published": "2026-11-30T13:03:31+00:00",
+  "seen": "2026-12-01T04:30:02+00:00"
  },
  {
   "id": "ad2be8c3876d",
@@ -3012,291 +3298,5 @@
   "link": "https://www.bloomberg.com/news/articles/2026-11-28/israeli-arab-leader-indicates-he-sees-hamas-as-a-terrorist-group",
   "published": "2026-11-28T21:37:26+00:00",
   "seen": "2026-11-29T02:06:49+00:00"
- },
- {
-  "id": "4e283f45608a",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "My husband spent $80,000 on a boat, yet says my plans for a $100,000 pottery studio are irresponsible. Who’s right?",
-  "teaser": "“We have $2.9 million in retirement accounts. That includes some money that we inherited about 10 years ago.”",
-  "link": "https://www.marketwatch.com/story/my-husband-spent-80-000-on-a-boat-yet-says-my-plans-for-a-100-000-pottery-studio-are-irresponsible-whos-right-1a69436a?mod=mw_rss_topstories",
-  "published": "2026-11-28T18:15:00+00:00",
-  "seen": "2026-11-28T20:30:08+00:00"
- },
- {
-  "id": "66fd01e6662e",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Netanyahu offers Eisenkot first turn as prime minister in grand coalition bid",
-  "teaser": "Israeli premier presents rival with a potential compromise as he attempts to cling to power after inconclusive election results",
-  "link": "https://www.ft.com/content/26da81df-9d4c-48d4-b72b-081090948649?syn-25a6b1a6=1",
-  "published": "2026-11-28T18:05:51+00:00",
-  "seen": "2026-11-28T20:30:08+00:00"
- },
- {
-  "id": "f6fa5fc5ef41",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "The Russian billionaire with a secret stake in Tether",
-  "teaser": "Little-known venture capitalist Vitaly Bezrodnykh was an early investor in the private crypto giant",
-  "link": "https://www.ft.com/content/260cdf2f-f878-4b00-9ea3-5253d7697d13?syn-25a6b1a6=1",
-  "published": "2026-11-28T17:00:05+00:00",
-  "seen": "2026-11-28T20:30:08+00:00"
- },
- {
-  "id": "e575831d2ae1",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Busiest Weekend For Holiday Shopping",
-  "teaser": "The news doesn’t stop when markets close. Hosts David Gura, Christina Ruffini and Lisa Mateo bring clarity, context and a bit of humor to the weekend’s biggest headlines, LIVE from New York. Joined by Walmart Chief Merchant Julie Barber, “Vodka Politics” Author Mark Lawrence…",
-  "link": "https://www.bloomberg.com/news/videos/2026-11-28/bloomberg-this-weekend-11-28-2026-video",
-  "published": "2026-11-28T16:16:58+00:00",
-  "seen": "2026-11-28T20:30:08+00:00"
- },
- {
-  "id": "aed167976779",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "We are living in perilous times if Nvidia CEO Jensen Huang dictates your 401(k) balance",
-  "teaser": "Why did a futurist with Huang’s prescient vision build a company where all roads lead to him?",
-  "link": "https://www.marketwatch.com/story/we-are-living-in-perilous-times-if-nvidias-jensen-huang-dictates-your-401-k-balance-e0942d1e?mod=mw_rss_topstories",
-  "published": "2026-11-28T16:00:00+00:00",
-  "seen": "2026-11-28T16:30:32+00:00"
- },
- {
-  "id": "c1eed19c283c",
-  "source": "Економічна правда",
-  "lang": "uk",
-  "weight": 7,
-  "title": "Мінфін попередив, що Україна може залишитися без \"фінансового безвізу\"",
-  "teaser": "",
-  "link": "https://epravda.com.ua/finances/minfin-poperediv-pro-rizik-uhvaliti-zakon-bez-priyednannya-do-sepa-828147/",
-  "published": "2026-11-28T16:00:00+00:00",
-  "seen": "2026-11-29T05:44:53+00:00"
- },
- {
-  "id": "5fb6e27ba92d",
-  "source": "Економічна правда",
-  "lang": "uk",
-  "weight": 7,
-  "title": "Удари по НПЗ обвалили продажі дизелю у РФ втричі",
-  "teaser": "",
-  "link": "https://epravda.com.ua/energetika/u-rosiji-birzhovi-prodazhi-benzinu-vpali-na-33-dizelyu-na-67-828146/",
-  "published": "2026-11-28T14:50:00+00:00",
-  "seen": "2026-11-29T05:44:53+00:00"
- },
- {
-  "id": "bbb348cc29ff",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Nigeria Central Bank Plans 2027 Launch of Repo and Swap Markets",
-  "teaser": "Nigeria’s central bank is targeting the launch of a repo and overnight index swap market in the first quarter of 2027, as it seeks to strengthen liquidity management and improve the transmission of policy decisions.",
-  "link": "https://www.bloomberg.com/news/articles/2026-11-28/nigeria-central-bank-plans-2027-launch-of-repo-and-swap-markets",
-  "published": "2026-11-28T14:39:36+00:00",
-  "seen": "2026-11-28T16:30:32+00:00"
- },
- {
-  "id": "b40cb0c1c8f3",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "What’s the most tax-efficient way to donate to charity?",
-  "teaser": "How to make your donations beneficial for both you and the recipient",
-  "link": "https://www.marketwatch.com/story/whats-the-most-tax-efficient-way-to-donate-to-charity-3f5864bb?mod=mw_rss_topstories",
-  "published": "2026-11-28T14:27:00+00:00",
-  "seen": "2026-11-28T16:30:32+00:00"
- },
- {
-  "id": "b303e5a6e91a",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Travel Demand Holds Despite Higher Prices",
-  "teaser": "Travelers are heading into 2027 facing higher airfares and hotel rates, as strong demand boosts cruises and changing travel patterns put pressure on theme parks. On Bloomberg This Weekend, senior credit analyst of Bloomberg Intelligence Jody Lurie and aviation and travel…",
-  "link": "https://www.bloomberg.com/news/videos/2026-11-28/travel-demand-holds-despite-higher-prices-video",
-  "published": "2026-11-28T14:08:59+00:00",
-  "seen": "2026-11-28T16:30:32+00:00"
- },
- {
-  "id": "7321a78aefd6",
-  "source": "Економічна правда",
-  "lang": "uk",
-  "weight": 7,
-  "title": "Командир отримав п'ять років умовно за втрату 84 дронів на 1,4 мільйона",
-  "teaser": "",
-  "link": "https://epravda.com.ua/oborona/sud-poltavi-5-rokiv-umovno-komandiru-zsu-za-vtratu-84-droniv-na-1-46-mln-grn-828145/",
-  "published": "2026-11-28T13:40:00+00:00",
-  "seen": "2026-11-29T05:44:53+00:00"
- },
- {
-  "id": "89df906a8992",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Higher Prices Test Holiday Shoppers",
-  "teaser": "Holiday sales are expected to rise this season, but inflation means shoppers may be spending more without bringing home more goods, while value and convenience remain key drivers. On Bloomberg This Weekend, Bloomberg Intelligence Senior Retail Analyst Poonam Goyal tells hosts…",
-  "link": "https://www.bloomberg.com/news/videos/2026-11-28/higher-prices-test-holiday-shoppers-video",
-  "published": "2026-11-28T13:04:58+00:00",
-  "seen": "2026-11-28T16:30:32+00:00"
- },
- {
-  "id": "82a337625c7f",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "These tech stocks may let you play defense without giving up on AI",
-  "teaser": "Amphenol, CDW, Sensata Technologies and TE Connectivity stood out when an Evercore analyst did a stress test of the hardware-related stocks he covers.",
-  "link": "https://www.marketwatch.com/story/these-tech-stocks-may-let-you-play-defense-without-giving-up-on-ai-523ce26d?mod=mw_rss_topstories",
-  "published": "2026-11-28T12:30:00+00:00",
-  "seen": "2026-11-28T13:03:11+00:00"
- },
- {
-  "id": "a771b7794e4a",
-  "source": "Економічна правда",
-  "lang": "uk",
-  "weight": 7,
-  "title": "\"Кернел\" розповів, що сталося з його доходами після зупинки заводів",
-  "teaser": "",
-  "link": "https://epravda.com.ua/biznes/kernel-otrimav-143-mln-zbitku-cherez-problemi-z-eksportom-828144/",
-  "published": "2026-11-28T12:30:00+00:00",
-  "seen": "2026-11-29T05:44:53+00:00"
- },
- {
-  "id": "fcc949566973",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "Americans Have More Riding on the Stock Market Than Ever",
-  "teaser": "Plus, a family feud as big as Texas hangs over Houston’s NFL team, and inside China’s $4 billion secondhand luxury boom.",
-  "link": "https://www.wsj.com/world/americans-have-more-riding-on-the-stock-market-than-ever-69846861?mod=rss_markets_main",
-  "published": "2026-11-28T12:02:00+00:00",
-  "seen": "2026-11-28T12:30:38+00:00"
- },
- {
-  "id": "a42919f6405b",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "The outsider from Cannes shaking up France’s presidential race",
-  "teaser": "Rightwing mayor David Lisnard has surged in polls with punchy attacks on the bloated state and promises of radical spending cuts",
-  "link": "https://www.ft.com/content/7f3900c2-bce6-495e-a6c4-e1133a3c46e9?syn-25a6b1a6=1",
-  "published": "2026-11-28T12:00:03+00:00",
-  "seen": "2026-11-28T16:30:32+00:00"
- },
- {
-  "id": "0eefb7e97aaf",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "India’s SEBI Weighs Exchange Platform for Pre-IPO Shares",
-  "teaser": "India’s markets regulator is weighing a specialized trading platform as part of efforts to rein in the grey market for shares of companies headed for initial public offerings.",
-  "link": "https://www.bloomberg.com/news/articles/2026-11-28/india-s-sebi-weighs-exchange-platform-for-pre-ipo-shares",
-  "published": "2026-11-28T11:56:38+00:00",
-  "seen": "2026-11-28T12:30:38+00:00"
- },
- {
-  "id": "05cd851ed829",
-  "source": "Економічна правда",
-  "lang": "uk",
-  "weight": 7,
-  "title": "Уряд затвердив майже нульове зростання економіки на 2027 рік",
-  "teaser": "",
-  "link": "https://epravda.com.ua/finances/kabmin-zatverdiv-prognoz-zrostannya-vvp-na-2027-rik-do-0-4-828143/",
-  "published": "2026-11-28T11:20:00+00:00",
-  "seen": "2026-11-29T05:44:53+00:00"
- },
- {
-  "id": "7b894838f703",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Modi Nears Majority Needed to Increase India’s Parliament Seats",
-  "teaser": "Prime Minister Narendra Modi’s government moved closer to clearing a contentious law to expand the size of India’s parliament after a regional opposition party declared support for the legislation.",
-  "link": "https://www.bloomberg.com/news/articles/2026-11-28/modi-nears-majority-needed-to-increase-india-s-parliament-seats",
-  "published": "2026-11-28T10:17:39+00:00",
-  "seen": "2026-11-28T12:30:38+00:00"
- },
- {
-  "id": "419616c44472",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Norway’s Wealth Fund Again Votes No to Musk’s Tesla Pay Package",
-  "teaser": "Norway’s $2.2 trillion sovereign wealth fund said it is voting against Elon Musk’s 2025 pay package at Tesla Inc.’s annual meeting next week.",
-  "link": "https://www.bloomberg.com/news/articles/2026-11-28/norway-s-wealth-fund-again-votes-no-to-musk-s-tesla-pay-package",
-  "published": "2026-11-28T10:15:53+00:00",
-  "seen": "2026-11-28T12:30:38+00:00"
- },
- {
-  "id": "6887ada5c5a4",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Israeli strike kills two Médecins Sans Frontières workers in Gaza",
-  "teaser": "Medical charity calls for accountability as Israeli military claims men were involved in Hamas",
-  "link": "https://www.ft.com/content/b50e55af-58a3-452b-a282-4d4be735229c?syn-25a6b1a6=1",
-  "published": "2026-11-28T10:14:12+00:00",
-  "seen": "2026-11-28T20:30:08+00:00"
- },
- {
-  "id": "5ba29e3bbead",
-  "source": "Економічна правда",
-  "lang": "uk",
-  "weight": 7,
-  "title": "У Росії запровадять податок на смартфони та ноутбуки",
-  "teaser": "",
-  "link": "https://epravda.com.ua/svit/u-rosiji-zaprovadyat-noviy-zbir-zi-smartfoniv-ta-noutbukiv-828142/",
-  "published": "2026-11-28T10:10:00+00:00",
-  "seen": "2026-11-29T05:44:53+00:00"
- },
- {
-  "id": "334a3b60a045",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "Long-Term-Care Insurance Promised Them Peace of Mind. It Became a Nightmare.",
-  "teaser": "The policies were pitched as a salve for aging Americans worried about care costs. Except many insurers flubbed the math.",
-  "link": "https://www.wsj.com/personal-finance/long-term-care-insurance-is-it-worth-it-d1e9f610?mod=rss_markets_main",
-  "published": "2026-11-28T10:00:00+00:00",
-  "seen": "2026-11-28T12:30:38+00:00"
- },
- {
-  "id": "bf313b1d4694",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Plunging Fuel Prices Bring Relief for Drivers and Central Banks",
-  "teaser": "In a few short weeks, global fuel markets have lurched out of crisis, for now at least.",
-  "link": "https://www.bloomberg.com/news/articles/2026-11-28/plunging-fuel-prices-bring-relief-for-drivers-and-central-banks",
-  "published": "2026-11-28T10:00:00+00:00",
-  "seen": "2026-11-28T12:30:38+00:00"
- },
- {
-  "id": "b27da26b0ff3",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Eisenkot Edging Closer to Leading Israel With Talks Progressing",
-  "teaser": "With just over a week to go, Gadi Eisenkot is within striking distance of a coalition breakthrough that could secure him a parliamentary majority and loosen Benjamin Netanyahu’s three-decade grip on Israeli politics.",
-  "link": "https://www.bloomberg.com/news/articles/2026-11-28/eisenkot-edging-closer-to-leading-israel-with-talks-progressing",
-  "published": "2026-11-28T09:00:00+00:00",
-  "seen": "2026-11-28T12:30:38+00:00"
- },
- {
-  "id": "aff1717173e1",
-  "source": "Економічна правда",
-  "lang": "uk",
-  "weight": 7,
-  "title": "В одній з областей перейшли на графіки відключень для кожного будинку: як це працює",
-  "teaser": "",
-  "link": "https://epravda.com.ua/energetika/na-dnipropetrovshchini-zminili-grafiki-vidklyuchen-svitla-828141/",
-  "published": "2026-11-28T09:00:00+00:00",
-  "seen": "2026-11-29T05:44:53+00:00"
  }
 ]
