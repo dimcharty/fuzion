@@ -1,5 +1,137 @@
 [
  {
+  "id": "20625531c06a",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Copper Rises After Posting Biggest Monthly Decline in 15 Years",
+  "teaser": "Copper rose as the dollar softened and momentum returned to the artificial intelligence trade, giving the metal a more positive start to December after its worst month since 2011.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-01/copper-rises-after-posting-biggest-monthly-decline-in-15-years",
+  "published": "2026-12-01T05:09:15+00:00",
+  "seen": "2026-12-01T05:44:50+00:00"
+ },
+ {
+  "id": "92d3ca4c153c",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Tsingshan to Sell Most of Indonesian Weda Bay Aluminum Stake",
+  "teaser": "Tsingshan Holding Group Co., the metals titan founded by billionaire Xiang Guangda, plans to sell most of its stake in a major Indonesian aluminum smelter to Xinfa Group Co., according to people familiar with the matter, reshaping ownership of a project that has attracted some…",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-01/tsingshan-to-sell-most-of-indonesian-weda-bay-aluminum-stake",
+  "published": "2026-12-01T05:02:41+00:00",
+  "seen": "2026-12-01T05:44:50+00:00"
+ },
+ {
+  "id": "7e9579d674eb",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Trump is making his tariff wall impossible to dismantle",
+  "teaser": "Restrictive trade policies are notoriously tricky to lift once vested interests come to rely on them",
+  "link": "https://www.ft.com/content/bb3d3992-33df-416d-bc63-4e610983a55f",
+  "published": "2026-12-01T05:00:28+00:00",
+  "seen": "2026-12-01T05:44:50+00:00"
+ },
+ {
+  "id": "617729305ca4",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Why Deutsche Bank’s CEO should not rest easy",
+  "teaser": "Despite progress under Christian Sewing, recent revelations point to a toxic legacy at the lender and the emergence of new risks",
+  "link": "https://www.ft.com/content/d589477c-7108-4827-a6c6-91307e700f79?syn-25a6b1a6=1",
+  "published": "2026-12-01T05:00:28+00:00",
+  "seen": "2026-12-01T05:44:50+00:00"
+ },
+ {
+  "id": "dd2021315687",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "World’s biggest miners suffer $500bn hit as AI boom fades",
+  "teaser": "MSCI metals and mining index has fallen by more than a quarter since peaking in August",
+  "link": "https://www.ft.com/content/88753f9b-75e1-4c0f-8950-257f9863c194?syn-25a6b1a6=1",
+  "published": "2026-12-01T05:00:28+00:00",
+  "seen": "2026-12-01T05:44:50+00:00"
+ },
+ {
+  "id": "f976ad366bda",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "OpenAI investor doubts grow over valuation and cash needs",
+  "teaser": "ChatGPT maker has struggled to complete funding round even after scaling back price tag and fundraising target",
+  "link": "https://www.ft.com/content/8426bab7-6a3a-474b-a900-e9cfc3a79b26?syn-25a6b1a6=1",
+  "published": "2026-12-01T05:00:22+00:00",
+  "seen": "2026-12-01T05:44:50+00:00"
+ },
+ {
+  "id": "199ce184199a",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "How AI became the biggest threat to global finance",
+  "teaser": "The technology could cause bank runs, market meltdowns and major security breaches. Do regulators need to do more?",
+  "link": "https://www.ft.com/content/2775844a-b8ee-408f-86a4-48e642521202?syn-25a6b1a6=1",
+  "published": "2026-12-01T05:00:22+00:00",
+  "seen": "2026-12-01T05:44:50+00:00"
+ },
+ {
+  "id": "2b9bfd378d09",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Nscale’s Chinese AI deals face scrutiny amid new US chip controls",
+  "teaser": "UK-based neocloud’s lease agreements with Chinese customers are more extensive than previously understood",
+  "link": "https://www.ft.com/content/29cbb76b-4482-4515-913b-3f0fb090f20f?syn-25a6b1a6=1",
+  "published": "2026-12-01T05:00:22+00:00",
+  "seen": "2026-12-01T05:44:50+00:00"
+ },
+ {
+  "id": "3c1899769fe5",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Cinven tried to blacklist Gibson Dunn during $2.2bn debt deal",
+  "teaser": "Attempt to block lenders from working with law firm is part of an industry-wide effort to impose exacting terms on creditors",
+  "link": "https://www.ft.com/content/f0b8467c-47e3-4588-8d39-3fbba65eb477?syn-25a6b1a6=1",
+  "published": "2026-12-01T05:00:22+00:00",
+  "seen": "2026-12-01T05:44:50+00:00"
+ },
+ {
+  "id": "a13e42e8cd66",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Rupee Starts December With Gains After Best Month in Eight Years",
+  "teaser": "The Indian rupee extended its Asia-beating rally, breaching the 92-per-dollar mark, powered by a faster-than-expected economic growth and foreign inflows.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-01/rupee-starts-december-with-gains-after-best-month-in-eight-years",
+  "published": "2026-12-01T04:54:23+00:00",
+  "seen": "2026-12-01T05:44:50+00:00"
+ },
+ {
+  "id": "efaebddb54d8",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Chinese LGFV Offers Higher Yield After Bond Sale Falls Through",
+  "teaser": "A Chinese municipal financing arm has taken the rare step of offering a higher yield to lure investors on a bond sale days after an initial attempt fell through at the last minute.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-01/chinese-lgfv-offers-higher-yield-after-bond-sale-falls-through",
+  "published": "2026-12-01T04:49:52+00:00",
+  "seen": "2026-12-01T05:44:50+00:00"
+ },
+ {
+  "id": "3d9cd05da6fb",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Chinese Property Stocks Soar as Traders Eye Fresh Stimulus",
+  "teaser": "Chinese property stocks surged in a sudden mid-morning rally, with some of the country’s most beaten-down developers posting double-digit gains in a rare burst of enthusiasm for a sector mired in a yearslong slump.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-01/chinese-property-stocks-soar-as-traders-eye-fresh-stimulus",
+  "published": "2026-12-01T04:25:53+00:00",
+  "seen": "2026-12-01T05:44:50+00:00"
+ },
+ {
   "id": "d5fa02cdc74f",
   "source": "Bloomberg",
   "lang": "en",
@@ -9,6 +141,17 @@
   "link": "https://www.bloomberg.com/news/videos/2026-12-01/kim-jong-un-heads-to-china-for-state-visit-video",
   "published": "2026-12-01T04:21:03+00:00",
   "seen": "2026-12-01T04:30:02+00:00"
+ },
+ {
+  "id": "6e5cc5032601",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Asia Extends AI Trade Rebound; Nvidia’s Huang to Face US Congress",
+  "teaser": "\"Bloomberg: The Asia Trade\" brings you everything you need to know to get ahead as the trading day begins in Asia. Bloomberg TV is live from Sydney and Hong Kong with Haidi Stroud-Watts and Annabelle Droulers, getting insight and analysis from newsmakers and industry leaders on…",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-01/the-asia-trade-12-1-2026-video",
+  "published": "2026-12-01T04:19:49+00:00",
+  "seen": "2026-12-01T05:44:50+00:00"
  },
  {
   "id": "e19c28555956",
@@ -3155,148 +3298,5 @@
   "link": "https://www.bloomberg.com/news/videos/2026-11-29/scheckter-urges-government-backing-for-south-africa-f1-video",
   "published": "2026-11-29T05:03:00+00:00",
   "seen": "2026-11-29T05:44:53+00:00"
- },
- {
-  "id": "58ebb5fe7807",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "AI disruption prompts US law firms to delay private equity deals",
-  "teaser": "Investors seek assurance that firms will adapt to the technology with new billing practices",
-  "link": "https://www.ft.com/content/efad50b4-5d99-4472-9ea8-896f7602e958?syn-25a6b1a6=1",
-  "published": "2026-11-29T05:01:08+00:00",
-  "seen": "2026-11-29T08:30:36+00:00"
- },
- {
-  "id": "7c7a880a721f",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Spain’s far right edges towards power as voters go to the polls",
-  "teaser": "Vox party likely to emerge as the junior partner in a People’s Party-led government",
-  "link": "https://www.ft.com/content/f795cbde-b564-4956-a537-cbef747bd0e8?syn-25a6b1a6=1",
-  "published": "2026-11-29T05:00:18+00:00",
-  "seen": "2026-11-29T08:30:36+00:00"
- },
- {
-  "id": "e891c82628a9",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Back when Big Tech was good",
-  "teaser": "Adriano Olivetti saw a ‘technological republic’ as a means of social emancipation — not a tool to mine and monetise data",
-  "link": "https://www.ft.com/content/3abe586a-1fc0-4f8d-8509-a29928c5b8da",
-  "published": "2026-11-29T05:00:11+00:00",
-  "seen": "2026-11-29T08:30:36+00:00"
- },
- {
-  "id": "f3fd19239f75",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Russian attacks on Ukraine’s steel plants prompt fears of ‘zombie cities’",
-  "teaser": "Bombings halt production in Ukraine for first time in the country’s post-Soviet history",
-  "link": "https://www.ft.com/content/f58be509-0b9a-48b2-abc3-afe88b876c6a",
-  "published": "2026-11-29T05:00:11+00:00",
-  "seen": "2026-11-29T08:30:36+00:00"
- },
- {
-  "id": "f411ba12a8bc",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Google DeepMind chief says recent leap in AI capabilities is from self-improvement",
-  "teaser": "Kavukcuoglu tells the FT the success of its latest models has put the group back on the map as a leader in frontier AI",
-  "link": "https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1?syn-25a6b1a6=1",
-  "published": "2026-11-29T05:00:11+00:00",
-  "seen": "2026-11-29T08:30:36+00:00"
- },
- {
-  "id": "5ab04141aeb7",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Eli Lilly spends obesity windfall on $34bn dealmaking spree",
-  "teaser": "US drugmaker acquires a diverse array of assets as it seeks to secure its future beyond weight-loss treatments",
-  "link": "https://www.ft.com/content/a03029d1-93ae-4dd7-b2e5-9078f130ef91?syn-25a6b1a6=1",
-  "published": "2026-11-29T05:00:11+00:00",
-  "seen": "2026-11-29T08:30:36+00:00"
- },
- {
-  "id": "bcd907c1e09f",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Australia’s Home Auction Clearance Rate Drops to Six-Year Low",
-  "teaser": "Australia’s home auction clearance rate fell to its lowest level in more than six years as the slump in the nation’s once-booming housing market continues.",
-  "link": "https://www.bloomberg.com/news/articles/2026-11-29/australia-s-home-auction-clearance-rate-drops-to-six-year-low",
-  "published": "2026-11-29T04:48:39+00:00",
-  "seen": "2026-11-29T05:44:53+00:00"
- },
- {
-  "id": "2360829e29d6",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Binance Widens Stock Trading in Push Into Traditional Finance",
-  "teaser": "Binance plans to offer trading in Hong Kong-listed equities and exchange-traded funds, deepening its push into traditional finance as the world’s largest cryptocurrency exchange seeks to expand beyond digital assets.",
-  "link": "https://www.bloomberg.com/news/articles/2026-11-29/binance-widens-stock-trading-in-push-into-traditional-finance",
-  "published": "2026-11-29T04:10:17+00:00",
-  "seen": "2026-11-29T05:44:53+00:00"
- },
- {
-  "id": "6682068c573f",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "China’s green energy trading revolution",
-  "teaser": "Beijing is building a national market to trade solar and wind power in real time and cut coal consumption",
-  "link": "https://www.ft.com/content/7b8a9115-6d0a-4678-ac78-7fda5b8b7217?syn-25a6b1a6=1",
-  "published": "2026-11-29T01:16:40+00:00",
-  "seen": "2026-11-29T02:06:49+00:00"
- },
- {
-  "id": "73d86fad5a12",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Options Show Skepticism in World’s Best Stock Market This Month",
-  "teaser": "India’s stock market is roaring back. But beneath the surface, traders are showing signs of caution.",
-  "link": "https://www.bloomberg.com/news/articles/2026-11-29/options-show-skepticism-in-world-s-best-stock-market-this-month",
-  "published": "2026-11-29T01:00:00+00:00",
-  "seen": "2026-11-29T02:06:49+00:00"
- },
- {
-  "id": "da86c464833d",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Korean Stocks’ 116% Run Gives Way to a Bust With Few Parallels",
-  "teaser": "Even in the ever-volatile world of stock markets, few benchmark indexes have soared and crashed within a single year to the extent the Kospi has in 2026.",
-  "link": "https://www.bloomberg.com/news/articles/2026-11-29/korean-stocks-116-run-gives-way-to-a-bust-with-few-parallels",
-  "published": "2026-11-29T00:00:00+00:00",
-  "seen": "2026-11-29T02:06:49+00:00"
- },
- {
-  "id": "82f6427a553c",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Brazil’s Police Arrest Banker With Ties to Banco Master Case",
-  "teaser": "Brazil’s Federal Police arrested a former partner at Banco Master SA as part of its Compliance Zero probe, according to a person familiar with the matter.",
-  "link": "https://www.bloomberg.com/news/articles/2026-11-28/brazil-s-police-arrests-banker-with-ties-to-banco-master-case",
-  "published": "2026-11-28T23:40:22+00:00",
-  "seen": "2026-11-29T02:06:49+00:00"
- },
- {
-  "id": "347d1fcca6a3",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Israeli-Arab Leader Indicates He Sees Hamas as a Terrorist Group",
-  "teaser": "Israel’s Mansour Abbas, head of the Arab Ra’am party, indicated in a television interview that he sees Hamas as a terrorist organization, amid Gadi Eisenkot’s attempts to form a government and unseat Prime Minister Benjamin Netanyahu.",
-  "link": "https://www.bloomberg.com/news/articles/2026-11-28/israeli-arab-leader-indicates-he-sees-hamas-as-a-terrorist-group",
-  "published": "2026-11-28T21:37:26+00:00",
-  "seen": "2026-11-29T02:06:49+00:00"
  }
 ]
