@@ -1,5 +1,55 @@
 [
  {
+  "id": "74aa6cd73135",
+  "source": "The Wall Street Journal",
+  "link": "https://www.wsj.com/business/deals/veolia-buys-majority-stake-in-chinas-n-tech-in-218-million-deal-9d1ee45b?mod=rss_markets_main",
+  "title_uk": "Veolia купує контрольний пакет китайської N-Tech за $218 млн",
+  "summary_uk": "Французька Veolia придбає більшість акцій китайської компанії N-Tech в угоді на $218 млн. Покупка дасть змогу розширити бізнес Veolia з водних технологій в Азії.",
+  "category": "companies",
+  "published": "2026-12-01T10:25:00+00:00",
+  "added": "2026-12-01T20:30:28+00:00"
+ },
+ {
+  "id": "7e7d819f0c47",
+  "source": "MarketWatch",
+  "link": "https://www.marketwatch.com/story/job-openings-hit-2-year-high-is-hiring-also-on-the-upswing-bd25232d?mod=mw_rss_topstories",
+  "title_uk": "Кількість вакансій у США досягла максимуму за два з половиною роки",
+  "summary_uk": "Американські компанії публікують більше вакансій і наймають нових працівників найшвидше за кілька років. Водночас ринок праці США загалом залишається далеким від сильного.",
+  "category": "economy",
+  "published": "2026-12-01T15:45:00+00:00",
+  "added": "2026-12-01T20:30:28+00:00"
+ },
+ {
+  "id": "914dfadc64a4",
+  "source": "Financial Times",
+  "link": "https://www.ft.com/content/2a4f40ea-c83c-4d00-88de-cb623a999c71?syn-25a6b1a6=1",
+  "title_uk": "Лагард очолить Всесвітній економічний форум",
+  "summary_uk": "Президентку Європейського центрального банку Крістін Лагард мають призначити головою Всесвітнього економічного форуму — організації, що проводить щорічні зустрічі в Давосі. Призначення завершить період невизначеності щодо керівництва форуму.",
+  "category": "world",
+  "published": "2026-12-01T10:35:30+00:00",
+  "added": "2026-12-01T20:30:28+00:00"
+ },
+ {
+  "id": "8775bd3ec878",
+  "source": "Bloomberg",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-01/dangote-refinery-to-pay-1-5-billion-in-special-dividends-on-ipo",
+  "title_uk": "НПЗ Данготе виплатить $1,5 млрд дивідендів на старті рекордного IPO",
+  "summary_uk": "Найбагатша людина Африки Аліко Данготе розпочав лістинг свого нафтопереробного заводу, оціненого в $48 млрд, оголосивши проміжні дивіденди близько $1,5 млрд. Це найбільше первинне розміщення акцій в історії континенту.",
+  "category": "companies",
+  "published": "2026-12-01T09:57:48+00:00",
+  "added": "2026-12-01T20:30:28+00:00"
+ },
+ {
+  "id": "b7dcb2c5a49b",
+  "source": "Bloomberg",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-01/us-factory-activity-holds-strong-on-pickup-in-new-orders-hiring",
+  "title_uk": "Промисловість США в листопаді зберегла темп завдяки зростанню нових замовлень",
+  "summary_uk": "Ділова активність у виробничому секторі США в листопаді залишалася сильною. Її підтримали пожвавлення нових замовлень і найм працівників. Стійкі дані з промисловості впливають на оцінки того, як діятиме ФРС.",
+  "category": "economy",
+  "published": "2026-12-01T15:00:00+00:00",
+  "added": "2026-12-01T20:30:28+00:00"
+ },
+ {
   "id": "a3564bd927ce",
   "source": "The Wall Street Journal",
   "link": "https://www.wsj.com/finance/stocks/stock-futures-hold-on-to-gains-as-nvidia-ceo-readies-for-congress-d8c80e62?mod=rss_markets_main",
@@ -1232,55 +1282,5 @@
   "category": "companies",
   "published": "2026-11-27T11:31:30+00:00",
   "added": "2026-11-27T12:30:34+00:00"
- },
- {
-  "id": "6808d14348a5",
-  "source": "Bloomberg",
-  "link": "https://www.bloomberg.com/news/articles/2026-11-27/polish-president-blocks-pre-election-tax-cut-in-new-blow-to-tusk",
-  "title_uk": "Президент Польщі заблокував зниження податку на доходи перед виборами",
-  "summary_uk": "Президент Польщі Кароль Навроцький наклав вето на закон про зниження податку на доходи фізичних осіб. Це новий удар по уряду Дональда Туска, який хотів дати частині виборців фінансове полегшення перед парламентськими виборами наступного року.",
-  "category": "policy",
-  "published": "2026-11-27T12:00:28+00:00",
-  "added": "2026-11-27T12:30:34+00:00"
- },
- {
-  "id": "dc90e6189530",
-  "source": "Financial Times",
-  "link": "https://www.ft.com/content/5325ace3-d69a-4686-acb6-2f06de6afd11?syn-25a6b1a6=1",
-  "title_uk": "Економіка Франції скоротилася на 0,2% у третьому кварталі",
-  "summary_uk": "ВВП Франції у третьому кварталі зменшився на 0,2%, повідомляє Financial Times. Уточнені дані виявилися гіршими за попередню оцінку. Франція — одна з найбільших економік ЄС, тож її спад важить для всього єврозонного ринку.",
-  "category": "economy",
-  "published": "2026-11-27T11:38:30+00:00",
-  "added": "2026-11-27T12:30:34+00:00"
- },
- {
-  "id": "667cca2a2652",
-  "source": "The Wall Street Journal",
-  "link": "https://www.wsj.com/finance/stocks/stock-futures-jump-as-ai-trade-set-for-rebound-98318fc0?mod=rss_markets_main",
-  "title_uk": "Ф'ючерси на американські індекси різко зростають на тлі відновлення інтересу до ШІ",
-  "summary_uk": "Ф'ючерси на Nasdaq піднялися на 2,7%, зростають також контракти на S&P 500 та Dow Jones перед скороченою торговою сесією в п'ятницю після Дня подяки. Інвестори повертаються до акцій, пов'язаних зі штучним інтелектом, після тижнів розпродажу.",
-  "category": "markets",
-  "published": "2026-11-27T09:34:00+00:00",
-  "added": "2026-11-27T12:30:34+00:00"
- },
- {
-  "id": "cbbfc2be54eb",
-  "source": "Bloomberg",
-  "link": "https://www.bloomberg.com/news/articles/2026-11-27/russia-extends-jet-fuel-export-ban-to-march-on-refinery-attacks",
-  "title_uk": "Росія продовжила заборону експорту авіапального до березня через удари по НПЗ",
-  "summary_uk": "Росія ще на чотири місяці, до кінця березня, продовжила заборону на експорт більшості авіаційного пального. За даними Bloomberg, так Москва намагається забезпечити внутрішній ринок, оскільки Україна продовжує атакувати російські нафтопереробні заводи.",
-  "category": "ukraine",
-  "published": "2026-11-27T09:54:59+00:00",
-  "added": "2026-11-27T12:30:34+00:00"
- },
- {
-  "id": "5384a4da409b",
-  "source": "Financial Times",
-  "link": "https://www.ft.com/content/8c5e0298-58f0-47e9-a843-513178d9fa2e?syn-25a6b1a6=1",
-  "title_uk": "Китайські домогосподарства скорочують споживчі борги на мільярди",
-  "summary_uk": "У Китаї третій рік поспіль зменшується іпотечна заборгованість населення, і тепер скорочення поширилося також на споживчі кредити. Загальний обсяг таких боргів домогосподарств знизився на мільярди.",
-  "category": "economy",
-  "published": "2026-11-27T05:00:04+00:00",
-  "added": "2026-11-27T08:30:15+00:00"
  }
 ]
