@@ -1,5 +1,55 @@
 [
  {
+  "id": "d5557fa4a31d",
+  "source": "MarketWatch",
+  "link": "https://www.marketwatch.com/story/corporate-insiders-are-buying-the-dip-again-and-thats-a-good-sign-for-the-stock-market-84557ecf?mod=mw_rss_topstories",
+  "title_uk": "Керівники компаній США купують власні акції найактивніше за три роки",
+  "summary_uk": "У листопаді, на тлі падіння ринку, інсайдери американських компаній купували акції своїх фірм найактивніше за останні три роки. Такі покупки часто розглядають як сигнал довіри менеджменту до власного бізнесу.",
+  "category": "markets",
+  "published": "2026-12-01T20:11:00+00:00",
+  "added": "2026-12-02T00:30:13+00:00"
+ },
+ {
+  "id": "a5887e82b62b",
+  "source": "Financial Times",
+  "link": "https://www.ft.com/content/20b1cb0f-9ddf-42fe-9157-350d51481574?syn-25a6b1a6=1",
+  "title_uk": "Каліфорнія звинуватила мережу заправок Berkshire у штучному завищенні цін на бензин",
+  "summary_uk": "Влада Каліфорнії подала позов проти Pilot Travel Centers, мережі придорожніх заправок, що належить Berkshire Hathaway Воррена Баффета. Штат стверджує, що у 2023 році компанія штучно підштовхувала ціни на бензин угору.",
+  "category": "companies",
+  "published": "2026-12-01T19:28:34+00:00",
+  "added": "2026-12-02T00:30:13+00:00"
+ },
+ {
+  "id": "b5c9a7addccd",
+  "source": "Financial Times",
+  "link": "https://www.ft.com/content/de7565ef-fda3-454b-9ca0-894ae2c43bda?syn-25a6b1a6=1",
+  "title_uk": "BlackRock знову позитивно оцінює акції США після розпродажу в техсекторі",
+  "summary_uk": "Найбільша у світі інвестиційна компанія BlackRock повернула позитивний погляд на американські акції, який погіршила в жовтні. У компанії вважають, що ширше впровадження штучного інтелекту зробило ринок привабливішим.",
+  "category": "markets",
+  "published": "2026-12-01T19:50:34+00:00",
+  "added": "2026-12-02T00:30:13+00:00"
+ },
+ {
+  "id": "46d4909a020c",
+  "source": "Bloomberg",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-01/bloom-surges-on-deal-to-supply-power-systems-for-spacex-project",
+  "title_uk": "Акції Bloom Energy зростають через план постачати енергосистеми для дата-центру SpaceX",
+  "summary_uk": "Папери Bloom Energy у вівторок продовжили підйом після появи заявки на дозвіл, згідно з якою компанія постачатиме енергетичні системи для проєкту дата-центру SpaceX у Техасі вартістю $24 млрд. Це найбільша угода в історії Bloom Energy.",
+  "category": "companies",
+  "published": "2026-12-01T15:21:11+00:00",
+  "added": "2026-12-02T00:30:13+00:00"
+ },
+ {
+  "id": "d535e817abb2",
+  "source": "Bloomberg",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-01/stubborn-funding-costs-boost-odds-fed-will-resume-bill-purchases",
+  "title_uk": "Високі ставки фінансування в США посилюють шанси на відновлення купівлі векселів ФРС",
+  "summary_uk": "Вартість короткострокового фінансування у США залишається високою навіть після того, як минув тиск кінця місяця. Через це зростає ймовірність, що Федеральна резервна система знову почне купувати казначейські векселі, можливо, уже в грудні.",
+  "category": "banks",
+  "published": "2026-12-01T18:49:10+00:00",
+  "added": "2026-12-02T00:30:13+00:00"
+ },
+ {
   "id": "74aa6cd73135",
   "source": "The Wall Street Journal",
   "link": "https://www.wsj.com/business/deals/veolia-buys-majority-stake-in-chinas-n-tech-in-218-million-deal-9d1ee45b?mod=rss_markets_main",
@@ -1232,55 +1282,5 @@
   "category": "companies",
   "published": "2026-11-27T10:49:00+00:00",
   "added": "2026-11-27T16:31:00+00:00"
- },
- {
-  "id": "2d62af57514a",
-  "source": "Bloomberg",
-  "link": "https://www.bloomberg.com/news/articles/2026-11-27/deutsche-boerse-s-5-3-billion-allfunds-deal-gets-eu-approval",
-  "title_uk": "ЄС без умов схвалив купівлю Allfunds біржовим оператором Deutsche Boerse",
-  "summary_uk": "Угода вартістю €5,3 млрд ($5,8 млрд) отримала дозвіл Євросоюзу без жодних додаткових вимог. Це відкриває шлях до найбільшого поглинання в історії німецького оператора бірж.",
-  "category": "companies",
-  "published": "2026-11-27T11:30:00+00:00",
-  "added": "2026-11-27T16:31:00+00:00"
- },
- {
-  "id": "5a638f87d0a7",
-  "source": "The Wall Street Journal",
-  "link": "https://www.wsj.com/finance/commodities-futures/precious-metals-rally-as-ai-trade-revives-risk-appetite-86477a98?mod=rss_markets_main",
-  "title_uk": "Дорогоцінні метали різко подорожчали на тлі повернення апетиту до ризику",
-  "summary_uk": "Ціни на дорогоцінні метали стрімко пішли вгору, коли інвестори знову повернулися до акцій, пов'язаних зі штучним інтелектом, а світові фондові ринки відновилися. Зменшився тиск на активи, які раніше продавали, щоб отримати ліквідність.",
-  "category": "markets",
-  "published": "2026-11-27T09:49:00+00:00",
-  "added": "2026-11-27T16:31:00+00:00"
- },
- {
-  "id": "5cb3c226a2dc",
-  "source": "The Wall Street Journal",
-  "link": "https://www.wsj.com/finance/stocks/stocks-poised-to-end-week-strong-as-investors-take-break-from-ai-jitters-ce6b2846?mod=rss_markets_main",
-  "title_uk": "Ф'ючерси на акції США зростають перед скороченою післясвятковою сесією",
-  "summary_uk": "Після Дня подяки торги на американських біржах у п'ятницю будуть коротшими, а ф'ючерси вказують на підйом. Усі три головні індекси можуть завершити тиждень зростанням, оскільки інвестори роблять паузу в тривогах щодо штучного інтелекту.",
-  "category": "markets",
-  "published": "2026-11-27T11:35:00+00:00",
-  "added": "2026-11-27T16:31:00+00:00"
- },
- {
-  "id": "5d3b440c0f59",
-  "source": "Bloomberg",
-  "link": "https://www.bloomberg.com/news/videos/2026-11-27/the-opening-trade-11-27-2026-video",
-  "title_uk": "Лідери ЄС достроково перервали переговори щодо довгострокового бюджету",
-  "summary_uk": "На саміті в Брюсселі лідери Євросоюзу згорнули обговорення багаторічного фінансового плану блоку, бо низка країн так і не погодилася поступитися. Тим часом в Іспанії в неділю відбудуться загальні парламентські вибори.",
-  "category": "policy",
-  "published": "2026-11-27T11:22:47+00:00",
-  "added": "2026-11-27T16:31:00+00:00"
- },
- {
-  "id": "65ec6749af62",
-  "source": "Financial Times",
-  "link": "https://www.ft.com/content/f627ff39-58e4-4def-8e79-794d3dc2996b?syn-25a6b1a6=1",
-  "title_uk": "Продажі японських автовиробників у Китаї обвалилися",
-  "summary_uk": "Японські автоконцерни стрімко втрачають продажі на китайському ринку, який сам різко просідає. За даними Financial Times, у жовтні продажі Nissan у Китаї впали на 67% — до найнижчого місячного рівня з часів пандемії COVID-19.",
-  "category": "companies",
-  "published": "2026-11-27T11:31:30+00:00",
-  "added": "2026-11-27T12:30:34+00:00"
  }
 ]
