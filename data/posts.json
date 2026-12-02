@@ -1,5 +1,55 @@
 [
  {
+  "id": "395b53919b50",
+  "source": "Financial Times",
+  "link": "https://www.ft.com/content/8b2ef544-e3b7-439f-b250-07caef6f90c6?syn-25a6b1a6=1",
+  "title_uk": "Податкове резидентство гендиректора Palantir у Ліхтенштейні привернуло увагу — FT",
+  "summary_uk": "Алекс Карп, очільник Palantir, користується в Ліхтенштейні паушальним податковим режимом, де сума податку визначається за витратами на життя. За даними FT, він також отримав виняток із суворих місцевих обмежень на володіння нерухомістю.",
+  "category": "companies",
+  "published": "2026-12-02T05:00:21+00:00",
+  "added": "2026-12-02T12:30:17+00:00"
+ },
+ {
+  "id": "3ed02ef827c6",
+  "source": "The Wall Street Journal",
+  "link": "https://www.wsj.com/finance/stocks/bearish-bets-could-fuel-hang-seng-kospi-rally-b5748b06?mod=rss_markets_main",
+  "title_uk": "Citi: ставки на падіння можуть розігнати ралі на ринках Гонконгу та Кореї",
+  "summary_uk": "У Citi вважають, що азійські акції ризикують зазнати сильного «шорт-сквізу»: короткі позиції на падіння стали дуже численними та прибутковими. Якщо настрої чи динаміка ринку рішуче зміняться на позитивні, закриття цих ставок може підштовхнути індекси Hang Seng і Kospi вгору.",
+  "category": "markets",
+  "published": "2026-12-02T00:53:00+00:00",
+  "added": "2026-12-02T12:30:17+00:00"
+ },
+ {
+  "id": "67b0f41e7207",
+  "source": "Bloomberg",
+  "link": "https://www.bloomberg.com/news/newsletters/2026-12-02/sterling-under-pressure-against-strong-us-dollar",
+  "title_uk": "Британський фунт слабшає проти долара і йде до найгіршого року з 2022-го",
+  "summary_uk": "Фунт стерлінгів перебуває під тиском через міцний долар США. За підсумками року британська валюта може показати найслабший результат щодо долара від 2022 року.",
+  "category": "markets",
+  "published": "2026-12-02T07:38:42+00:00",
+  "added": "2026-12-02T12:30:17+00:00"
+ },
+ {
+  "id": "c0a1ad56fb98",
+  "source": "Bloomberg",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-02/europe-s-gas-buffers-are-plunging-at-fastest-pace-in-a-decade",
+  "title_uk": "Європа витрачає запаси газу найшвидше за останнє десятиліття",
+  "summary_uk": "За даними Bloomberg, темп відбору газу зі сховищ у Європі зараз найвищий за десять років. Це робить регіон вразливим до можливих цінових стрибків у другій половині зими та додає навантаження на економіки й споживачів, які й так перебувають у складному становищі.",
+  "category": "energy",
+  "published": "2026-12-02T07:37:59+00:00",
+  "added": "2026-12-02T12:30:17+00:00"
+ },
+ {
+  "id": "c7698ff1e030",
+  "source": "Економічна правда",
+  "link": "https://epravda.com.ua/energetika/na-chastini-kijivshchini-zaprovadili-ekstreni-vidklyuchennya-svitla-828255/",
+  "title_uk": "У Києві та двох районах Київщини діють екстрені відключення електроенергії",
+  "summary_uk": "За командою «Укренерго» екстрені відключення світла запроваджено в столиці, а також у Вишгородському й Бучанському районах Київської області. Енергосистема залишається під тиском, тож графіки споживання можуть змінюватися протягом дня.",
+  "category": "ukraine",
+  "published": "2026-12-02T07:46:00+00:00",
+  "added": "2026-12-02T12:30:17+00:00"
+ },
+ {
   "id": "2129daff8070",
   "source": "The Wall Street Journal",
   "link": "https://www.wsj.com/finance/commodities-futures/gold-falls-as-market-conditions-challenge-its-recovery-b335ccf1?mod=rss_markets_main",
@@ -1253,55 +1303,5 @@
   ],
   "published": "2026-11-28T05:44:36+00:00",
   "added": "2026-11-28T05:44:36+00:00"
- },
- {
-  "id": "d2d6221758a5",
-  "source": "The Wall Street Journal",
-  "link": "https://www.wsj.com/finance/stocks/us-stock-market-wealth-0caf5bac?mod=rss_markets_main",
-  "title_uk": "Американці як ніколи залежать від фондового ринку",
-  "summary_uk": "Приплив коштів у фонди акцій США не припиняється навіть попри різке падіння ринку, пише WSJ. Через це добробут домогосподарств у США дедалі більше пов'язаний із коливаннями біржових котирувань.",
-  "category": "markets",
-  "published": "2026-11-28T02:00:00+00:00",
-  "added": "2026-11-28T04:30:19+00:00"
- },
- {
-  "id": "240a605baa26",
-  "source": "Bloomberg",
-  "link": "https://www.bloomberg.com/news/articles/2026-11-27/uk-steel-sector-says-uk-eu-agreement-gives-rivals-unfair-edge",
-  "title_uk": "Сталеварна галузь Британії вимагає переглянути частину угоди з ЄС",
-  "summary_uk": "Британські виробники сталі заявляють, що нещодавня домовленість Лондона з Євросоюзом дає експортерам сталі з ЄС нечесну перевагу над місцевими компаніями. Галузь закликає уряд скасувати відповідну частину угоди, повідомляє Bloomberg.",
-  "category": "policy",
-  "published": "2026-11-27T16:43:13+00:00",
-  "added": "2026-11-28T04:30:19+00:00"
- },
- {
-  "id": "43afa7acadff",
-  "source": "Bloomberg",
-  "link": "https://www.bloomberg.com/news/articles/2026-11-27/colombia-peso-stumbles-as-mounting-risks-test-carry-fueled-rally",
-  "title_uk": "Колумбійське песо йде до найгіршого місяця більш ніж за чотири роки",
-  "summary_uk": "Валюта Колумбії, яка цього року була однією з найстійкіших, втрачає позиції через поєднання внутрішніх і зовнішніх ризиків. Bloomberg зазначає, що це ставить під сумнів ралі песо, яке трималося на carry-торгівлі.",
-  "category": "markets",
-  "published": "2026-11-27T16:37:27+00:00",
-  "added": "2026-11-28T04:30:19+00:00"
- },
- {
-  "id": "6afb007d7740",
-  "source": "Financial Times",
-  "link": "https://www.ft.com/content/af599e07-d44c-4068-ab84-6ee3c85551d4?syn-25a6b1a6=1",
-  "title_uk": "OpenAI подала зустрічний позов проти Apple, звинувативши її в крадіжці комерційних таємниць",
-  "summary_uk": "Розробник ChatGPT також стверджує, що Apple чинила тиск і погрожувала постачальникам, які співпрацюють з обома компаніями. За даними FT, судовий конфлікт між двома технологічними гігантами загострюється.",
-  "category": "companies",
-  "published": "2026-11-27T18:20:05+00:00",
-  "added": "2026-11-28T04:30:19+00:00"
- },
- {
-  "id": "58048f40dfe7",
-  "source": "The Wall Street Journal",
-  "link": "https://www.wsj.com/finance/banking/citigroups-35-billion-bookkeeping-snafu-sparks-shake-up-in-upper-ranks-71d8afe9?mod=rss_markets_main",
-  "title_uk": "Облікова помилка Citigroup на $35 млрд призвела до кадрових змін у керівництві",
-  "summary_uk": "Через бухгалтерський збій обсягом $35 млрд у Citigroup зміни торкнулися вищих щаблів керівництва: кілька топменеджерів, які працюють у Лондоні, залишають банк. Виправлення наслідків очолив один із провідних ризик-менеджерів, який працює з лондонського торгового центру банку, пише WSJ.",
-  "category": "banks",
-  "published": "2026-11-28T00:00:00+00:00",
-  "added": "2026-11-28T04:30:19+00:00"
  }
 ]
