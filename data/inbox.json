@@ -1,5 +1,82 @@
 [
  {
+  "id": "a02e58187eb9",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Jensen Huang admits Nvidia chips were smuggled into China",
+  "teaser": "Foreign affairs committee chair said reinstated boss had demonstrated ‘wilful blindness’ in Congressional hearing",
+  "link": "https://www.ft.com/content/efe15b29-ac21-474b-aa6a-9f64c636a450?syn-25a6b1a6=1",
+  "published": "2026-12-02T05:14:33+00:00",
+  "seen": "2026-12-02T05:44:43+00:00"
+ },
+ {
+  "id": "8bdc0753e6e3",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Veolia CEO Sees Massive Asia Water Opportunity in AI",
+  "teaser": "Veolia CEO Estelle Brachlianoff sees significant growth opportunities across Asia as AI, semiconductor and other industries increase demand for water treatment and recycling. The company is expanding across markets including China, Australia, India, Singapore and Taiwan. She…",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-02/veolia-ceo-sees-massive-asia-water-opportunity-in-ai-video",
+  "published": "2026-12-02T05:09:13+00:00",
+  "seen": "2026-12-02T05:44:43+00:00"
+ },
+ {
+  "id": "1baa7bef2471",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Mitsui OSK CEO Sees Shift to Shorter Tanker Deals",
+  "teaser": "Jotaro Tamura, President and CEO at Mitsui OSK, expects more clients to opt for one- to three-year tanker contracts in future, as high freight rates make customers reluctant to lock themselves into longer-term deals. He speaks with Annabelle Droulers on Bloomberg: The Asia…",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-02/mitsui-osk-ceo-sees-shift-to-shorter-tanker-deals-video",
+  "published": "2026-12-02T05:01:07+00:00",
+  "seen": "2026-12-02T05:44:43+00:00"
+ },
+ {
+  "id": "4234b5992dfe",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Trump’s diesel deal with Putin ‘dead in the water’ as last tanker changes course",
+  "teaser": "US president’s plan for Russian imports to ameliorate surge in inflation falls flat",
+  "link": "https://www.ft.com/content/3ddff704-e2ab-4dd4-a8ee-712efb04c567?syn-25a6b1a6=1",
+  "published": "2026-12-02T05:01:01+00:00",
+  "seen": "2026-12-02T05:44:43+00:00"
+ },
+ {
+  "id": "395b53919b50",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Palantir chief’s tax residency in Liechtenstein draws scrutiny",
+  "teaser": "Alex Karp benefits from a ‘lump sum’ regime based on living expenses and has secured an exemption from restrictive property laws",
+  "link": "https://www.ft.com/content/8b2ef544-e3b7-439f-b250-07caef6f90c6?syn-25a6b1a6=1",
+  "published": "2026-12-02T05:00:21+00:00",
+  "seen": "2026-12-02T05:44:43+00:00"
+ },
+ {
+  "id": "ce3a9e8598d3",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "Warren Buffett’s Advice for Living a Financially Savvy Life",
+  "teaser": "The legendary financial guru spoke so prolifically for so many years that if you had a finance question, there is a good chance he has answered it.",
+  "link": "https://www.wsj.com/finance/investing/warren-buffetts-advice-for-living-a-financially-savvy-life-637ec488?mod=rss_markets_main",
+  "published": "2026-12-02T04:59:00+00:00",
+  "seen": "2026-12-02T05:44:43+00:00"
+ },
+ {
+  "id": "43219ef91587",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Warren Buffett's Words of Advice, From the Archives",
+  "teaser": "Warren Buffett, famously christened the Oracle of Omaha, has died at 96. Here's a selection of his quotes — on investing, management and finding a life vocation — from Bloomberg TV archives. (Source: Bloomberg)",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-02/warren-buffett-s-words-of-advice-from-the-archives-video",
+  "published": "2026-12-02T04:29:58+00:00",
+  "seen": "2026-12-02T05:44:43+00:00"
+ },
+ {
   "id": "2129daff8070",
   "source": "The Wall Street Journal",
   "lang": "en",
@@ -328,6 +405,17 @@
   "link": "https://www.wsj.com/finance/stocks/bearish-bets-could-fuel-hang-seng-kospi-rally-b5748b06?mod=rss_markets_main",
   "published": "2026-12-02T00:53:00+00:00",
   "seen": "2026-12-02T04:30:20+00:00"
+ },
+ {
+  "id": "a1f65a3b1d6d",
+  "source": "MarketWatch",
+  "lang": "en",
+  "weight": 6,
+  "title": "My wealthy brother and I split a $6,000 bill 50/50 for our parents’ Christmas flights and hotel. Is that fair?",
+  "teaser": "“My costs last year came to $3,000, and they went straight onto my credit card.”",
+  "link": "https://www.marketwatch.com/story/my-wealthy-brother-and-i-split-a-6-000-bill-to-host-our-parents-for-christmas-50-50-is-that-fair-6064feca?mod=mw_rss_topstories",
+  "published": "2026-12-02T00:30:00+00:00",
+  "seen": "2026-12-02T05:44:43+00:00"
  },
  {
   "id": "fed3f2191aed",
@@ -3210,93 +3298,5 @@
   "link": "https://www.ft.com/content/fadfdf44-69c4-40e7-8bc5-5b2c92166490?syn-25a6b1a6=1",
   "published": "2026-11-30T17:01:41+00:00",
   "seen": "2026-11-30T20:30:40+00:00"
- },
- {
-  "id": "5fc3adfb814e",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Connecticut Sets $1.2 Billion Debt Sale for Transit Upgrades",
-  "teaser": "Connecticut is looking to sell $1.2 billion of bonds this week to help fund transportation infrastructure upgrades.",
-  "link": "https://www.bloomberg.com/news/articles/2026-11-30/connecticut-plans-1-2-billion-debt-sale-for-transit-upgrades",
-  "published": "2026-11-30T17:01:22+00:00",
-  "seen": "2026-11-30T20:30:40+00:00"
- },
- {
-  "id": "29eab102d6ee",
-  "source": "Економічна правда",
-  "lang": "uk",
-  "weight": 7,
-  "title": "Ворог понад 30 разів атакував Дніпропетровщину: які наслідки",
-  "teaser": "На Дніпропетровщині росіяни за день понад 30 разів атакували шість районів безпілотниками, пошкодивши житло та інфраструктуру, є поранені.",
-  "link": "https://epravda.com.ua/biznes/vorog-ponad-30-raziv-atakuvav-dnipropetrovshchinu-yaki-naslidki-828196/",
-  "published": "2026-11-30T16:54:00+00:00",
-  "seen": "2026-12-01T04:30:02+00:00"
- },
- {
-  "id": "13785f5647e1",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Nutrien Targets 9% Boost in Potash Fertilizer Output by 2029",
-  "teaser": "Fertilizer producer Nutrien Ltd. is looking to increase sales volumes by two million metric tons by 2029, marking the latest major North American player to boost output as geopolitical conflicts threaten global trade flows.",
-  "link": "https://www.bloomberg.com/news/articles/2026-11-30/nutrien-targets-9-boost-in-potash-fertilizer-output-by-2029",
-  "published": "2026-11-30T16:30:29+00:00",
-  "seen": "2026-12-01T00:31:04+00:00"
- },
- {
-  "id": "9c9a6a2ccaab",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Ford vê potencial na Venezuela e mira híbridos flex no Brasil",
-  "teaser": "Leonardo Lara fala sobre os planos da Ford na Venezuela e no Brasil. Edição de Patricia Xavier. (Source: Bloomberg)",
-  "link": "https://www.bloomberg.com/news/videos/2026-11-30/ford-ve-potencial-na-venezuela-e-olha-brasil-video",
-  "published": "2026-11-30T16:24:11+00:00",
-  "seen": "2026-11-30T16:30:39+00:00"
- },
- {
-  "id": "98fe0e9ba471",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Why Copper Is Heading for Its Worst Month Since 2011",
-  "teaser": "Copper is headed for its biggest monthly decline since September 2011 due to several forces coming under pressure at once, including enthusiasm over AI spending and expectations for US rates. Frank Monkam has more on \"Bloomberg Open Interest.\" (Source: Bloomberg)",
-  "link": "https://www.bloomberg.com/news/videos/2026-11-30/why-copper-is-heading-for-its-worst-month-since-2011-video",
-  "published": "2026-11-30T16:23:42+00:00",
-  "seen": "2026-11-30T16:30:39+00:00"
- },
- {
-  "id": "e7442f7f433f",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Steady US Job Growth Keeps Fed’s Focus on Inflation",
-  "teaser": "The US job market in November likely extended a stretch of solid hiring in the wake of robust economic activity, allowing the Federal Reserve to focus squarely on efforts aimed at squeezing inflation. Jeremy Schwartz, Senior US Economist at Nomura, gives his outlook for the US…",
-  "link": "https://www.bloomberg.com/news/videos/2026-11-30/steady-us-job-growth-keeps-fed-s-focus-on-inflation-video",
-  "published": "2026-11-30T16:21:19+00:00",
-  "seen": "2026-11-30T16:30:39+00:00"
- },
- {
-  "id": "2882357d612c",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Black Friday’s Big Winners",
-  "teaser": "Black Friday sales were strong, and shoppers weren’t just buying more--prices were up, too. Goldman Sachs’ Kate McShane joins Bloomberg Open Interest to explain how longer promotions, rising costs, and a shift toward value are reshaping holiday retail, and why Walmart and Target…",
-  "link": "https://www.bloomberg.com/news/videos/2026-11-30/black-friday-s-big-winners",
-  "published": "2026-11-30T16:14:24+00:00",
-  "seen": "2026-11-30T16:30:39+00:00"
- },
- {
-  "id": "003d09884789",
-  "source": "Економічна правда",
-  "lang": "uk",
-  "weight": 7,
-  "title": "Зеленський розповів про вплив \"далекобійних санкцій\" на Росію",
-  "teaser": "З січня до листопада цього року Україна пошкодила 20 найбільших підприємств російської нафтопереробки.",
-  "link": "https://epravda.com.ua/biznes/zelenskiy-rozpoviv-pro-vpliv-dalekobiynih-sankciy-na-rosiyu-828195/",
-  "published": "2026-11-30T16:13:00+00:00",
-  "seen": "2026-12-01T04:30:02+00:00"
  }
 ]
