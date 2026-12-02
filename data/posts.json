@@ -1,5 +1,36 @@
 [
  {
+  "id": "digest-2026-12-02",
+  "kind": "digest",
+  "category": "digest",
+  "title_uk": "Ранковий дайджест: 2 грудня",
+  "summary_uk": "Три головні події фінансового світу за минулу добу.",
+  "source": "Fuzion Societe",
+  "link": "https://t.me/fuzionsoc",
+  "items": [
+   {
+    "title_uk": "Помер легендарний інвестор Воррен Баффет, йому було 96 років",
+    "summary_uk": "Смерть «Оракула з Омахи», найвідомішого інвестора світу, означає кінець цілої епохи для Berkshire Hathaway.",
+    "source": "Financial Times",
+    "link": "https://www.ft.com/content/5463b4f8-8a7b-4c5f-88b4-59954944b0a9?syn-25a6b1a6=1"
+   },
+   {
+    "title_uk": "Дохідність 10-річних облігацій США знову перевищила 5%",
+    "summary_uk": "Казначейські облігації подешевшали: після зростання акцій ринок дедалі більше розраховує на підвищення ставок ФРС.",
+    "source": "Bloomberg",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-01/us-10-year-yield-rises-past-5-as-risk-assets-recover-oil-gains"
+   },
+   {
+    "title_uk": "Єна впала за позначку 160 за долар, ринки остерігаються інтервенції",
+    "summary_uk": "Японська валюта опустилася до мінімуму за чотири місяці, наблизившись до рівня, який вважають межею терпіння Токіо.",
+    "source": "The Wall Street Journal",
+    "link": "https://www.wsj.com/finance/currencies/yens-weakness-past-160-fuels-intervention-rate-hike-bets-23aaa925?mod=rss_markets_main"
+   }
+  ],
+  "published": "2026-12-02T05:44:33+00:00",
+  "added": "2026-12-02T05:44:33+00:00"
+ },
+ {
   "id": "cbcaa1ffd117",
   "source": "Federal Reserve",
   "link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
@@ -1271,16 +1302,6 @@
   "summary_uk": "Падіння акцій у листопаді відправило S&P 500 у стан корекції. Водночас, як нагадує CNBC, історично корекція не завжди переростає у ведмежий ринок чи рецесію.",
   "category": "markets",
   "published": "2026-11-27T12:06:17+00:00",
-  "added": "2026-11-27T20:30:23+00:00"
- },
- {
-  "id": "352d8d1b0c96",
-  "source": "The Wall Street Journal",
-  "link": "https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-fall-as-front-month-shifts-to-january-3b1ef621?mod=rss_markets_main",
-  "title_uk": "Ф'ючерси на газ у США подешевшали після переходу на січневий контракт",
-  "summary_uk": "Американські ф'ючерси на природний газ знизилися, коли найближчим на Nymex став січневий контракт. Учасники ринку очікують відносно м'якої зими.",
-  "category": "energy",
-  "published": "2026-11-27T14:35:00+00:00",
   "added": "2026-11-27T20:30:23+00:00"
  }
 ]
