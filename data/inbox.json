@@ -1,5 +1,49 @@
 [
  {
+  "id": "3ac85f380bce",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Warren Buffett Chose To Live in Omaha. Did That Matter?",
+  "teaser": "Did Warren Buffett’s choice to live in Omaha affect his relationship with Wall Street? Did removing himself from the throes of New York make him a better investor? David Rubenstein shares his thoughts on Bloomberg Television (Source: Bloomberg)",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-02/warren-buffett-chose-to-live-in-omaha-did-that-matter-video",
+  "published": "2026-12-02T16:23:24+00:00",
+  "seen": "2026-12-02T16:30:31+00:00"
+ },
+ {
+  "id": "c06b9f1f19f1",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Is There Another Warren Buffett-Like Investor Out There?",
+  "teaser": "Is there another Warren Buffett out there? Bloomberg News Editor-in-Chief John Micklethwait considers whether another investor can fill the “oracle” of Omaha’s shoes (Source: Bloomberg)",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-02/is-there-another-warren-buffett-like-investor-out-there-video",
+  "published": "2026-12-02T16:18:32+00:00",
+  "seen": "2026-12-02T16:30:31+00:00"
+ },
+ {
+  "id": "d7d38d67d81b",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "New Opportunities in Private Equity",
+  "teaser": "Collin Roche, GTCR Co-CEO and Managing Director joins Bloomberg Open Interest to discuss how private equity is adapting to higher rates and a slower deal market. He explains how software’s AI-driven repricing may create new investment opportunities. (Source: Bloomberg)",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-02/new-opportunities-in-private-equity-video",
+  "published": "2026-12-02T16:14:17+00:00",
+  "seen": "2026-12-02T16:30:31+00:00"
+ },
+ {
+  "id": "83d56cd4155c",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "TPG Revamps Asia, Naming Partners as Country Heads to Spur Deals",
+  "teaser": "Private equity firm TPG has overhauled its leadership in Asia, tapping its partners as country heads across the region in a bid to improve collaboration, according to people with knowledge of the matter.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-02/tpg-revamps-asia-naming-partners-as-country-heads-to-spur-deals",
+  "published": "2026-12-02T16:06:14+00:00",
+  "seen": "2026-12-02T16:30:31+00:00"
+ },
+ {
   "id": "c5f2bfd917c8",
   "source": "The Wall Street Journal",
   "lang": "en",
@@ -317,6 +361,17 @@
   "link": "https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35?mod=mw_rss_topstories",
   "published": "2026-12-02T13:15:00+00:00",
   "seen": "2026-12-02T16:11:20+00:00"
+ },
+ {
+  "id": "ff1a5d92515c",
+  "source": "CNBC",
+  "lang": "en",
+  "weight": 6,
+  "title": "China restricts exports of humanoid robots — and underlying tech",
+  "teaser": "The export controls focus on the most powerful robots, and are China's latest measures aimed at restricting the country's tech from going overseas.",
+  "link": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html",
+  "published": "2026-12-02T13:11:42+00:00",
+  "seen": "2026-12-02T16:30:31+00:00"
  },
  {
   "id": "d1d28aecbde5",
@@ -1837,6 +1892,17 @@
   "seen": "2026-12-02T00:30:28+00:00"
  },
  {
+  "id": "e517abea737f",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "WSJ Dollar Index Rises 0.26% to 99.29",
+  "teaser": "The WSJ Dollar Index rose 0.3%, up for four consecutive trading days.",
+  "link": "https://www.wsj.com/finance/currencies/asian-currencies-broadly-weaker-ahead-of-u-s-data-c718fdc8?mod=rss_markets_main",
+  "published": "2026-12-01T22:21:00+00:00",
+  "seen": "2026-12-02T16:30:31+00:00"
+ },
+ {
   "id": "5ec6c675906f",
   "source": "Bloomberg",
   "lang": "en",
@@ -3231,72 +3297,6 @@
   "teaser": "Eurozone 10-year government bond yields edged lower with the focus on the flash estimate November eurozone inflation data to be released by Eurostat at 1000 GMT.",
   "link": "https://www.wsj.com/finance/modest-long-duration-in-u-s-treasurys-favored-5cd4c6c3?mod=rss_markets_main",
   "published": "2026-12-01T07:49:00+00:00",
-  "seen": "2026-12-01T08:30:09+00:00"
- },
- {
-  "id": "d43f86cb9035",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "UK House Prices Hit by High Energy Costs and Interest Rates",
-  "teaser": "Plus, the pound and the FTSE 250 had a tough November",
-  "link": "https://www.bloomberg.com/news/newsletters/2026-12-01/uk-house-prices-hit-by-high-energy-costs-and-interest-rates",
-  "published": "2026-12-01T07:42:30+00:00",
-  "seen": "2026-12-01T08:30:09+00:00"
- },
- {
-  "id": "8e051acb83cd",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Dangote Refinery’s Record IPO Offers Blueprint for African Listings",
-  "teaser": "Horizons Middle East & Africa is your daily spotlight on one of the world's fastest-growing regions. Live from Dubai, we bring you the latest global markets and analysis, plus news-making interviews, with a special focus on MEA. All that and more, as you head to the office in…",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-01/horizons-middle-east-africa-12-1-2026-video",
-  "published": "2026-12-01T07:35:14+00:00",
-  "seen": "2026-12-01T08:30:09+00:00"
- },
- {
-  "id": "bb3199ca4ca6",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Philippine Regulators Tighten Oversight of Non-Bank Lenders",
-  "teaser": "Philippine financial regulators are stepping up scrutiny of non-bank lenders as their growing ties with banks raise concerns that financial risks could spread across the economy.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-01/philippine-regulators-tighten-oversight-of-non-bank-lenders",
-  "published": "2026-12-01T07:32:48+00:00",
-  "seen": "2026-12-01T08:30:09+00:00"
- },
- {
-  "id": "c0c4dc1f5a8b",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Thames Water Lenders Submit New Plan With 40% Debt Writedown",
-  "teaser": "Thames Water’s senior creditors submitted a revised rescue proposal offering to write off 40% of their debt, inject more than £10 billion in new funding and give the UK government greater oversight of the struggling utility.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-01/thames-water-creditors-submit-new-plan-with-40-debt-writedown",
-  "published": "2026-12-01T07:25:31+00:00",
-  "seen": "2026-12-01T08:30:09+00:00"
- },
- {
-  "id": "ee52301c82ae",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "China May Struggle to Sustain Fuel-Export Surge Through Year-End",
-  "teaser": "China’s exports of diesel, gasoline and jet fuel jumped in November, but tighter domestic supply and narrowing profits for shipping the fuels offshore are muddying the outlook for this month.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-01/china-may-struggle-to-sustain-fuel-export-surge-through-year-end",
-  "published": "2026-12-01T07:22:16+00:00",
-  "seen": "2026-12-01T08:30:09+00:00"
- },
- {
-  "id": "f0d4312f742a",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "U.S. Treasury Yields Rise Amid Wall Street Optimism, Fed Rate Hike Expectations",
-  "teaser": "Treasury yields rose across the board on Tuesday, following Monday’s rebound in equities.",
-  "link": "https://www.wsj.com/finance/investing/u-s-treasury-yields-rise-amid-wall-street-optimism-fed-rate-hike-expectations-78a22b93?mod=rss_markets_main",
-  "published": "2026-12-01T07:17:00+00:00",
   "seen": "2026-12-01T08:30:09+00:00"
  }
 ]
