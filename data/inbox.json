@@ -1,5 +1,214 @@
 [
  {
+  "id": "997fbabd9f32",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Razorpay Seeks Up to $290 Million From New Shares as Part of IPO",
+  "teaser": "Razorpay Software Ltd. is seeking to raise as much as 27 billion rupees ($290 million) from the sale of new shares as part of its upcoming listing in Mumbai that will also include an offering by existing shareholders.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-03/razorpay-seeks-up-to-290-million-from-new-shares-as-part-of-ipo",
+  "published": "2026-12-03T05:31:56+00:00",
+  "seen": "2026-12-03T05:44:57+00:00"
+ },
+ {
+  "id": "b63dfa027a5c",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "BHP, Lundin Approve $8.7 Billion Copper Project in Argentina",
+  "teaser": "The companies say the project could become one of the world’s largest sources of the metal, which is used in electric vehicles and data centers.",
+  "link": "https://www.wsj.com/finance/commodities-futures/bhp-lundin-approve-8-7-billion-copper-project-in-argentina-6ab6c493?mod=rss_markets_main",
+  "published": "2026-12-03T05:24:00+00:00",
+  "seen": "2026-12-03T05:44:57+00:00"
+ },
+ {
+  "id": "c6cce6daa8dc",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Nomura Sees End to Indian Equity Funds’ Record Inflow Streak",
+  "teaser": "Indian equities’ biggest rally in more than six years is masking a domestic investor retreat, with Nomura Holdings Inc. estimating local fund outflows in November, just as global investors made record purchases.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-03/nomura-sees-end-to-indian-equity-funds-record-inflow-streak",
+  "published": "2026-12-03T05:21:14+00:00",
+  "seen": "2026-12-03T05:44:57+00:00"
+ },
+ {
+  "id": "21db4362766a",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Investment Firms on Global Capital Allocation",
+  "teaser": "Mohammed Alardhi, Executive Chairman, Investcorp and Saira Malik, Chief Investment Officer, Nuveen discuss global capital allocation, investment opportunities and growth with Bloomberg’s Yvonne Man at Bloomberg Invest Tokyo 2026. (Source: Bloomberg)",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-03/investment-firms-on-global-capital-allocation-video",
+  "published": "2026-12-03T05:16:03+00:00",
+  "seen": "2026-12-03T05:44:57+00:00"
+ },
+ {
+  "id": "7a794281ca3d",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Turkish Stocks Are World’s Cheapest and Almost No One’s Bullish",
+  "teaser": "Turkish equities are the cheapest in the emerging market world after a stock manipulation scandal, yet they’re still no bargain for most international investors.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-03/turkish-stocks-are-world-s-cheapest-and-almost-no-one-s-bullish",
+  "published": "2026-12-03T05:15:00+00:00",
+  "seen": "2026-12-03T05:44:57+00:00"
+ },
+ {
+  "id": "ea9ae71b8cc7",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "EU's Top Diplomat on Standing Up to Russia",
+  "teaser": "Kaja Kallas was born in Soviet-occupied Estonia and is now vice president of the EU Commission, charged with the union's security. She discusses the future of multilateralism with Francine Lacqua. (Source: Bloomberg)",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-03/eu-s-top-diplomat-on-standing-up-to-russia-video",
+  "published": "2026-12-03T05:02:03+00:00",
+  "seen": "2026-12-03T05:44:57+00:00"
+ },
+ {
+  "id": "3bbf2d028503",
+  "source": "MarketWatch",
+  "lang": "en",
+  "weight": 6,
+  "title": "Should I move up my wedding just to get on my fiancé’s health insurance, or will that make it less special?",
+  "teaser": "We were planning to get married next fall, but I just got laid off and lost my health coverage. What are my options?",
+  "link": "https://www.marketwatch.com/story/should-i-move-up-my-wedding-just-to-get-on-my-fiances-health-insurance-or-will-that-make-it-less-special-84b7412d?mod=mw_rss_topstories",
+  "published": "2026-12-03T05:01:00+00:00",
+  "seen": "2026-12-03T05:44:57+00:00"
+ },
+ {
+  "id": "ad3465327dd4",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Lineker and Drogba join footballers pushing for Fifa voting rights",
+  "teaser": "Dozens of current and ex-players are demanding two voting positions on Fifa’s crucial decision-making body",
+  "link": "https://www.ft.com/content/1639b3eb-07de-4e7a-af14-d9f3595e255c?syn-25a6b1a6=1",
+  "published": "2026-12-03T05:00:24+00:00",
+  "seen": "2026-12-03T05:44:57+00:00"
+ },
+ {
+  "id": "bbe21291d86c",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Most EVs sold in EU would not get ‘Made in Europe’ subsidies, study says",
+  "teaser": "Trade body for European carmakers says companies must be given more time to comply with bloc’s flagship rules",
+  "link": "https://www.ft.com/content/64dbda94-cce3-44a5-b1ce-21059e54b440?syn-25a6b1a6=1",
+  "published": "2026-12-03T05:00:24+00:00",
+  "seen": "2026-12-03T05:44:57+00:00"
+ },
+ {
+  "id": "108684e42505",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Don’t blame politicians for our economic woes",
+  "teaser": "The government is normally alongside the rest of us in the crowd as spectators",
+  "link": "https://www.ft.com/content/a5890d35-103c-4901-8910-4ed29c7af1c1?syn-25a6b1a6=1",
+  "published": "2026-12-03T05:00:15+00:00",
+  "seen": "2026-12-03T05:44:57+00:00"
+ },
+ {
+  "id": "3616d7f15121",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Arm CEO clinches pay deal worth hundreds of millions after Nvidia overtures",
+  "teaser": "Rene Haas’s package at chip group could place him among the highest-paid chief executives in the US",
+  "link": "https://www.ft.com/content/ea9ff2b5-fc60-4fde-b636-6eeeb11ea63e?syn-25a6b1a6=1",
+  "published": "2026-12-03T05:00:14+00:00",
+  "seen": "2026-12-03T05:44:57+00:00"
+ },
+ {
+  "id": "0eb7b0262636",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Buffett family foundations face $8bn annual giveaway",
+  "teaser": "Legendary investor left four charities shares in Berkshire Hathaway worth $163bn",
+  "link": "https://www.ft.com/content/321a1120-a3ec-43b1-8ab6-805f7711237b?syn-25a6b1a6=1",
+  "published": "2026-12-03T05:00:14+00:00",
+  "seen": "2026-12-03T05:44:57+00:00"
+ },
+ {
+  "id": "a9f6a7afde30",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "A Belgian start-up is now Europe’s most valuable private cyber firm",
+  "teaser": "Ghent-based Aikido Security is valued at $4bn as small and medium-sized companies seek out its AI-powered defences",
+  "link": "https://www.ft.com/content/c1f4a6d0-dbee-499f-9126-4532ee97cdf8?syn-25a6b1a6=1",
+  "published": "2026-12-03T05:00:14+00:00",
+  "seen": "2026-12-03T05:44:57+00:00"
+ },
+ {
+  "id": "b5ea10c4e042",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "‘Playing catch-up’: The 56 watchdogs writing Wall Street’s new rules",
+  "teaser": "Private capital has come for insurers. Insurance regulators are trying to keep up",
+  "link": "https://www.ft.com/content/4d20786d-bfb1-44fc-9b18-14f26e454ad6?syn-25a6b1a6=1",
+  "published": "2026-12-03T05:00:05+00:00",
+  "seen": "2026-12-03T05:44:57+00:00"
+ },
+ {
+  "id": "334f8539f446",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Russian Accountability Is Key to Peace in Europe, Says Kallas",
+  "teaser": "Russia must be held accountable for targeting civilians in its war against Ukraine, the European Union’s top diplomat Kaja Kallas said as she warned of the risk of enabling future aggressors.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-03/russian-accountability-is-key-to-peace-in-europe-says-kallas",
+  "published": "2026-12-03T05:00:00+00:00",
+  "seen": "2026-12-03T05:44:57+00:00"
+ },
+ {
+  "id": "97b71fdf07c6",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Copper Advances for Third Day as AI Trade Regains Momentum",
+  "teaser": "Copper extended its rebound from a recent 11-month low, with prices building on a recovery in optimism about artificial intelligence stocks.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-03/copper-advances-for-third-day-as-ai-trade-regains-momentum",
+  "published": "2026-12-03T04:58:12+00:00",
+  "seen": "2026-12-03T05:44:57+00:00"
+ },
+ {
+  "id": "24f1cefaaa4e",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "State Street Strategist Weighs Risk Into 2027",
+  "teaser": "Anna Paglia, Executive VP and Chief Business Officer at State Street Investment Management, discusses the company's outlook for risk in 2027, the AI trade and diversification in ETFs. She speaks with Yvonne Man on the sidelines of the Bloomberg Invest Tokyo 2026 summit. (Source:…",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-03/state-street-strategist-weighs-risk-into-2027-video",
+  "published": "2026-12-03T04:56:25+00:00",
+  "seen": "2026-12-03T05:44:57+00:00"
+ },
+ {
+  "id": "2ab6e1dc329b",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Berkshire-Backed Sumitomo's CEO on Working With Warren Buffett, Greg Abel",
+  "teaser": "Sumitomo President and CEO Shingo Ueno discusses the evolution of Japan’s trading houses and how he works with Berkshire Hathaway, which increased its stake in Sumitomo this year. He speaks at Bloomberg Invest Tokyo. (Source: Bloomberg)",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-03/berkshire-backed-sumitomo-on-working-with-buffett-abel-video",
+  "published": "2026-12-03T04:50:55+00:00",
+  "seen": "2026-12-03T05:44:57+00:00"
+ },
+ {
+  "id": "1b6184da6bf4",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "US Lawmakers Say Nvidia’s Top Lawyer Contradicted Jensen Huang",
+  "teaser": "\"Bloomberg: The Asia Trade\" brings you everything you need to know to get ahead as the trading day begins in Asia. Bloomberg TV is live from Sydney and Singapore with Haidi Stroud-Watts and Paul Allen, getting insight and analysis from newsmakers and industry leaders on the…",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-03/the-asia-trade-12-3-2026-video",
+  "published": "2026-12-03T04:38:13+00:00",
+  "seen": "2026-12-03T05:44:57+00:00"
+ },
+ {
   "id": "2a183fd60fe4",
   "source": "Bloomberg",
   "lang": "en",
@@ -31,6 +240,17 @@
   "link": "https://www.bloomberg.com/news/videos/2026-12-03/indonesian-business-chief-confident-of-avoiding-msci-cut-video",
   "published": "2026-12-03T04:01:40+00:00",
   "seen": "2026-12-03T04:30:37+00:00"
+ },
+ {
+  "id": "9c5cd861bd51",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Митниця дає добро. За три роки за ґрати не потрапив жоден контрабандист",
+  "teaser": "Три роки як контрабанда є карним злочином. ЕП проаналізувала всі доступні вироки і сотні митних справ. Виявилося, що за цей час до в'язниці суд відправив лише одну людину – громадянина Молдови.",
+  "link": "https://epravda.com.ua/weeklycharts/byudzhet-ukrajini-deficit-kontrabanda-ta-efektivnist-kriminalizaciji-828280/",
+  "published": "2026-12-03T04:00:00+00:00",
+  "seen": "2026-12-03T05:44:57+00:00"
  },
  {
   "id": "6cc820be556e",
@@ -759,6 +979,17 @@
   "seen": "2026-12-02T20:30:44+00:00"
  },
  {
+  "id": "8b35f83df3fa",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "АРМА не проти: Льовочкін таки придбає 460 гектарів землі в Карпатах по 2 тисячі гривень за сотку",
+  "teaser": "",
+  "link": "https://epravda.com.ua/power/prodazh-zemli-v-karpatah-na-aukcioni-rishennya-sudu-i-diji-arma-828293/",
+  "published": "2026-12-02T19:04:00+00:00",
+  "seen": "2026-12-03T05:44:57+00:00"
+ },
+ {
   "id": "62defb5a86e8",
   "source": "MarketWatch",
   "lang": "en",
@@ -770,6 +1001,17 @@
   "seen": "2026-12-02T20:30:44+00:00"
  },
  {
+  "id": "33be512cba36",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Новини 2 грудня: смерть Баффета, мінімум курсу євро та мільярди на проїзд",
+  "teaser": "",
+  "link": "https://epravda.com.ua/energetika/novini-2-grudnya-smert-baffeta-elektrotransport-kiyeva-ta-byudzhet-828292/",
+  "published": "2026-12-02T19:00:00+00:00",
+  "seen": "2026-12-03T05:44:57+00:00"
+ },
+ {
   "id": "971233f0157e",
   "source": "MarketWatch",
   "lang": "en",
@@ -779,6 +1021,17 @@
   "link": "https://www.marketwatch.com/story/how-im-saving-1-300-on-my-health-insurance-next-year-6d8016e8?mod=mw_rss_topstories",
   "published": "2026-12-02T18:50:00+00:00",
   "seen": "2026-12-02T20:30:44+00:00"
+ },
+ {
+  "id": "3741e2f10b16",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Укренерго розповіло, як вимикатимуть світло 3 грудня",
+  "teaser": "",
+  "link": "https://epravda.com.ua/energetika/vidklyuchennya-svitla-3-grudnya-grafiki-vid-0-5-do-3-5-cherg-828291/",
+  "published": "2026-12-02T18:45:00+00:00",
+  "seen": "2026-12-03T05:44:57+00:00"
  },
  {
   "id": "f7277d53ee76",
@@ -801,6 +1054,17 @@
   "link": "https://www.wsj.com/business/u-k-based-crypto-market-maker-wins-new-york-license-in-24-7-trading-push-8109305e?mod=rss_markets_main",
   "published": "2026-12-02T18:33:00+00:00",
   "seen": "2026-12-02T20:30:44+00:00"
+ },
+ {
+  "id": "8a141dedb617",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Євроколію до Львова хотіли завершити у 2027 році, а тепер планують лише почати",
+  "teaser": "",
+  "link": "https://epravda.com.ua/infrastruktura/yevrokoliyu-vid-polshchi-do-lvova-planuyut-pochati-buduvati-u-2027-roci-828290/",
+  "published": "2026-12-02T18:25:00+00:00",
+  "seen": "2026-12-03T05:44:57+00:00"
  },
  {
   "id": "1953109b5870",
@@ -834,6 +1098,17 @@
   "link": "https://www.bloomberg.com/news/articles/2026-12-02/california-sues-kalshi-over-sports-gambling-state-ag-bonta-says",
   "published": "2026-12-02T17:57:41+00:00",
   "seen": "2026-12-02T20:30:44+00:00"
+ },
+ {
+  "id": "80ac3672f25e",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Роботодавці розповіли, на скільки готові підвищити зарплати у 2027 році",
+  "teaser": "",
+  "link": "https://epravda.com.ua/finances/robotodavci-nazvali-plani-pidvishchennya-zarplat-na-2027-rik-828289/",
+  "published": "2026-12-02T17:55:00+00:00",
+  "seen": "2026-12-03T05:44:57+00:00"
  },
  {
   "id": "9d38a619b26e",
@@ -913,6 +1188,17 @@
   "seen": "2026-12-02T20:30:44+00:00"
  },
  {
+  "id": "51c6c0a1945b",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Мінфін порахував, скільки безоплатний проїзд від Зеленського може коштувати бюджету",
+  "teaser": "",
+  "link": "https://epravda.com.ua/finances/minfin-ociniv-bezoplatniy-projizd-u-6-8-mlrd-grn-na-chotiri-misyaci-828288/",
+  "published": "2026-12-02T17:25:00+00:00",
+  "seen": "2026-12-03T05:44:57+00:00"
+ },
+ {
   "id": "2c154bded1f3",
   "source": "Bloomberg",
   "lang": "en",
@@ -922,6 +1208,17 @@
   "link": "https://www.bloomberg.com/news/articles/2026-12-02/mark-walter-insurer-downgraded-by-s-p-as-doj-probes-his-empire",
   "published": "2026-12-02T17:13:27+00:00",
   "seen": "2026-12-02T20:30:44+00:00"
+ },
+ {
+  "id": "7343203ff9b2",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Росія залишила майже 5 тисяч родин без газу в Запоріжжі",
+  "teaser": "Після російської атаки, яка пошкодила підземний газопровід, у Запоріжжі без газопостачання тимчасово залишилися 4 803 побутові споживачі та 12 комунально-побутових об'єктів.",
+  "link": "https://epravda.com.ua/energetika/u-zaporizhzhi-cherez-ataku-rf-bez-gazu-zalishilisya-4803-spozhivachi-828286/",
+  "published": "2026-12-02T17:05:00+00:00",
+  "seen": "2026-12-03T05:44:57+00:00"
  },
  {
   "id": "7e5007582275",
@@ -946,6 +1243,17 @@
   "seen": "2026-12-02T20:30:44+00:00"
  },
  {
+  "id": "609f450f9efb",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Профільний комітет рекомендував Раді ухвалити новий Митний кодекс України",
+  "teaser": "Парламентський комітет з питань фінансів, податкової та митної політики рекомендував Верховній Раді ухвалити в цілому доопрацьований проєкт нового Митного кодексу України.",
+  "link": "https://epravda.com.ua/biznes/profilniy-komitet-rekomenduvav-radi-uhvaliti-noviy-mitniy-kodeks-ukrajini-828285/",
+  "published": "2026-12-02T16:47:00+00:00",
+  "seen": "2026-12-03T05:44:57+00:00"
+ },
+ {
   "id": "c4e90aaca7e8",
   "source": "The Wall Street Journal",
   "lang": "en",
@@ -966,6 +1274,17 @@
   "link": "https://www.bloomberg.com/news/articles/2026-12-02/iraq-s-khor-mor-gas-field-seen-restarting-in-days-after-attack",
   "published": "2026-12-02T16:45:41+00:00",
   "seen": "2026-12-03T00:30:37+00:00"
+ },
+ {
+  "id": "9607f941db8a",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Аналітики назвали три сценарії зі світлом на зиму",
+  "teaser": "",
+  "link": "https://epravda.com.ua/energetika/dixi-group-nazvala-tri-scenariji-zi-svitlom-na-zimu-2026-27-828283/",
+  "published": "2026-12-02T16:30:00+00:00",
+  "seen": "2026-12-03T05:44:57+00:00"
  },
  {
   "id": "cd7694cbad80",
@@ -999,6 +1318,17 @@
   "link": "https://www.bloomberg.com/news/videos/2026-12-02/is-there-another-warren-buffett-like-investor-out-there-video",
   "published": "2026-12-02T16:18:32+00:00",
   "seen": "2026-12-02T16:30:31+00:00"
+ },
+ {
+  "id": "120974d92e10",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "За рік третина українських компаній зіштовхнулася з простоями – опитування",
+  "teaser": "За рік у третини українських компаній працівники втрачали можливість працювати через пошкодження підприємств тощо, але більшість компаній намагаються зберігати кадри навіть у разі неповного навантаження.",
+  "link": "https://epravda.com.ua/biznes/za-rik-tretina-ukrajinskih-kompaniy-zishtovhnulasya-z-prostoyami-opituvannya-828284/",
+  "published": "2026-12-02T16:15:00+00:00",
+  "seen": "2026-12-03T05:44:57+00:00"
  },
  {
   "id": "d7d38d67d81b",
@@ -1056,6 +1386,17 @@
   "seen": "2026-12-02T16:11:20+00:00"
  },
  {
+  "id": "6773ac393a2e",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Велика Британія першою застосувала санкції проти російського аналога Starlink",
+  "teaser": "Велика Британія стала першою після України державою, яка запровадила санкції проти головного розробника й оператора системи \"Рассвєт\" – російського аналога Starlink.",
+  "link": "https://epravda.com.ua/svit/britaniya-pershoyu-pislya-ukrajini-vvela-sankciji-proti-rassvyetu-828282/",
+  "published": "2026-12-02T16:00:00+00:00",
+  "seen": "2026-12-03T05:44:57+00:00"
+ },
+ {
   "id": "58ff50f87945",
   "source": "MarketWatch",
   "lang": "en",
@@ -1067,6 +1408,17 @@
   "seen": "2026-12-02T16:11:20+00:00"
  },
  {
+  "id": "407bd0e076e7",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "ЗМІ: понтонна переправа пропускатиме менше транспорту, ніж пошкоджений у Черкасах міст",
+  "teaser": "Понтонна переправа замість ураженого у Черкасах мосту через Дніпро дозволить пропускати меншу кількість транспорту ніж та, на яку розрахований міст.",
+  "link": "https://epravda.com.ua/biznes/zmi-pontonna-pereprava-propuskatime-menshe-transportu-nizh-poshkodzheniy-u-cherkasah-mist-828281/",
+  "published": "2026-12-02T15:43:00+00:00",
+  "seen": "2026-12-03T05:44:57+00:00"
+ },
+ {
   "id": "e29ff18e646d",
   "source": "The Wall Street Journal",
   "lang": "en",
@@ -1076,6 +1428,17 @@
   "link": "https://www.wsj.com/opinion/warren-buffett-dies-age-96-berkshire-hathaway-1dff9cbf?mod=rss_markets_main",
   "published": "2026-12-02T15:42:00+00:00",
   "seen": "2026-12-02T16:11:20+00:00"
+ },
+ {
+  "id": "718ba18fc061",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Офіційний курс євро встановив черговий річний мінімум",
+  "teaser": "",
+  "link": "https://epravda.com.ua/finances/kurs-yevro-i-dolara-do-grivni-onovlennya-vid-nbu-na-3-grudnya-828279/",
+  "published": "2026-12-02T15:40:00+00:00",
+  "seen": "2026-12-03T05:44:57+00:00"
  },
  {
   "id": "8d3f60da20db",
@@ -2935,368 +3298,5 @@
   "link": "https://www.bloomberg.com/news/articles/2026-12-01/moody-s-revises-outlook-on-general-motors-ratings-to-positive",
   "published": "2026-12-01T22:17:47+00:00",
   "seen": "2026-12-02T00:30:28+00:00"
- },
- {
-  "id": "ddd73eb16f92",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Asian Equities Advance on AI Rally, Yen Weakens: Markets Wrap",
-  "teaser": "Asian stocks rose for a fifth consecutive day after a rally in US semiconductor shares bolstered confidence in the artificial intelligence trade, prompting investors to shift away from bonds.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-01/stock-market-today-dow-s-p-live-updates",
-  "published": "2026-12-01T22:05:15+00:00",
-  "seen": "2026-12-02T00:30:28+00:00"
- },
- {
-  "id": "6b72a86d1187",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "Jensen Huang tells lawmakers Nvidia didn’t believe its restricted chips would go to China",
-  "teaser": "In a closed-door House interview, Nvidia CEO Jensen Huang also says the government didn’t warn him about a suspected Chinese spy.",
-  "link": "https://www.marketwatch.com/story/jensen-huang-tells-lawmakers-nvidia-didnt-believe-it-was-selling-chips-that-would-go-to-china-and-he-says-the-government-didnt-warn-him-about-potential-spy-04d7e375?mod=mw_rss_topstories",
-  "published": "2026-12-01T22:03:00+00:00",
-  "seen": "2026-12-02T00:30:28+00:00"
- },
- {
-  "id": "ae353f610d64",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "Shares of neocloud companies are soaring amid promising news in the AI infrastructure space",
-  "teaser": "Reassuring comments from Nvidia CEO Jensen Huang and deal announcements in the sector helped push stocks like Coreweave and Nebius Group higher.",
-  "link": "https://www.marketwatch.com/story/shares-of-neocloud-companies-are-soaring-amid-promising-news-in-the-ai-infrastructure-space-8d875e21?mod=mw_rss_topstories",
-  "published": "2026-12-01T21:58:00+00:00",
-  "seen": "2026-12-02T00:30:28+00:00"
- },
- {
-  "id": "424398ca697f",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "U.S. Stocks Rise on Continued AI Strength",
-  "teaser": "U.S. stocks rose as traders continued a rotation back into artificial-intelligence bets, even as a resurgence in oil prices and Treasury yields kept a lid on gains.",
-  "link": "https://www.wsj.com/finance/stocks/u-s-stocks-rise-on-continued-ai-strength-3035cd33?mod=rss_markets_main",
-  "published": "2026-12-01T21:55:00+00:00",
-  "seen": "2026-12-02T00:30:28+00:00"
- },
- {
-  "id": "45b5374e8afc",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "Marvell’s stock falls as pending Lumentum deal clouds over upbeat earnings",
-  "teaser": "Marvell’s stock falls as pending Lumentum deal clouds over upbeat earnings.",
-  "link": "https://www.marketwatch.com/story/marvells-stock-falls-as-pending-lumentum-deal-clouds-over-upbeat-earnings-88fb1948?mod=mw_rss_topstories",
-  "published": "2026-12-01T21:47:00+00:00",
-  "seen": "2026-12-02T00:30:28+00:00"
- },
- {
-  "id": "0ab57365a91d",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Traders Place Big Options Bet on Fed Cuts as Soon as 2027",
-  "teaser": "A massive position is building in the options market that will pay off handsomely if the Federal Reserve pivots to cutting interest rates as soon as a year from now, even as traders lock in expectations for rate increases in the months ahead.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-01/traders-place-big-options-bet-on-fed-cuts-as-soon-as-late-2027",
-  "published": "2026-12-01T21:45:25+00:00",
-  "seen": "2026-12-02T12:30:31+00:00"
- },
- {
-  "id": "cb4fb22fdcd7",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "Jensen Speaks",
-  "teaser": "Plus, stocks rise and bond yields jump",
-  "link": "https://www.wsj.com/finance/stocks/jensen-speaks-083137f4?mod=rss_markets_main",
-  "published": "2026-12-01T21:38:00+00:00",
-  "seen": "2026-12-02T00:30:28+00:00"
- },
- {
-  "id": "57a164994c94",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Chile Central Bank Governor Will Quit Board in February",
-  "teaser": "Chile Central Bank Chief Rosanna Costa said she will leave the board in February, giving President José Antonio Kast the chance to appoint a new top policymaker as the economy struggles with a downturn and renewed inflation pressures.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-01/chile-central-bank-chief-says-she-ll-resign-in-february",
-  "published": "2026-12-01T21:10:35+00:00",
-  "seen": "2026-12-02T00:30:28+00:00"
- },
- {
-  "id": "c46f078d2033",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "Oil Futures Gain as Market Adds Back Middle East Risk Premium",
-  "teaser": "Oil posted solid gains as continuing attacks in the Middle East prompted the market to return some of the risk premium subtracted by expectations of a global supply surplus.",
-  "link": "https://www.wsj.com/finance/commodities-futures/oil-gains-amid-supply-disruption-concerns-b534b71e?mod=rss_markets_main",
-  "published": "2026-12-01T21:10:00+00:00",
-  "seen": "2026-12-02T16:11:20+00:00"
- },
- {
-  "id": "cbcaa1ffd117",
-  "source": "Federal Reserve",
-  "lang": "en",
-  "weight": 8,
-  "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
-  "teaser": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
-  "link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
-  "published": "2026-12-01T21:00:00+00:00",
-  "seen": "2026-12-02T00:30:28+00:00"
- },
- {
-  "id": "5fe0aa7bbc31",
-  "source": "The Economist",
-  "lang": "en",
-  "weight": 9,
-  "title": "China’s communists have too much faith in the stock market",
-  "teaser": "They see share prices as a test of their “performance legitimacy”",
-  "link": "https://www.economist.com/finance-and-economics/2026/12/01/chinas-communists-have-too-much-faith-in-the-stock-market",
-  "published": "2026-12-01T20:29:23+00:00",
-  "seen": "2026-12-02T00:30:28+00:00"
- },
- {
-  "id": "d5557fa4a31d",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "Corporate insiders are buying the dip again — and that’s a good sign for the stock market",
-  "teaser": "Executives bought stocks in their own companies in November at the highest rate in three years",
-  "link": "https://www.marketwatch.com/story/corporate-insiders-are-buying-the-dip-again-and-thats-a-good-sign-for-the-stock-market-84557ecf?mod=mw_rss_topstories",
-  "published": "2026-12-01T20:11:00+00:00",
-  "seen": "2026-12-01T20:30:41+00:00"
- },
- {
-  "id": "2ebe373afde7",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "NYC Approves Bonds to Raze and Rebuild Chelsea Public Housing",
-  "teaser": "A New York City agency approved the first in a series of bond sales to rebuild an aging 2,000-unit public-housing complex in Manhattan’s Chelsea neighborhood.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-01/nyc-approves-bonds-to-raze-and-rebuild-chelsea-public-housing",
-  "published": "2026-12-01T20:09:57+00:00",
-  "seen": "2026-12-01T20:30:41+00:00"
- },
- {
-  "id": "6d5d07c6e393",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "CD&R’s Cornerstone Eyes Chapter 11 to Execute Restructuring Plan",
-  "teaser": "Cornerstone Building Brands Inc. is weighing filing for bankruptcy as part of a deal with lenders that would slash the embattled company’s debt load and raise fresh cash, according to people with knowledge of the matter.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-01/cd-r-s-cornerstone-eyes-chapter-11-to-execute-restructuring-plan",
-  "published": "2026-12-01T20:07:04+00:00",
-  "seen": "2026-12-01T20:30:41+00:00"
- },
- {
-  "id": "c40192b3dbfb",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "South Africa Central Bank Moves to Unlock Billions for Short-Term Funding",
-  "teaser": "South Africa’s central bank plans to speed up efforts to free up hundreds of billions of rand in assets, making it easier for financial institutions to borrow and lend in short-term funding markets.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-01/south-africa-central-bank-to-free-up-billions-to-boost-short-term-funding",
-  "published": "2026-12-01T20:02:27+00:00",
-  "seen": "2026-12-01T20:30:41+00:00"
- },
- {
-  "id": "4dc03bdb44a6",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "It’s Prime Time for Charity Scams. Here’s How to Spot Them.",
-  "teaser": "Technology has made it easy for swindlers to prey on Americans’ largess, but there are still signs to look out for.",
-  "link": "https://www.wsj.com/personal-finance/charity-scams-holidays-1fb1905f?mod=rss_markets_main",
-  "published": "2026-12-01T20:00:00+00:00",
-  "seen": "2026-12-01T20:30:41+00:00"
- },
- {
-  "id": "b5c9a7addccd",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "BlackRock revives positive outlook on US stocks following tech sell-off",
-  "teaser": "World’s biggest investment group downgraded its view in October but now thinks broader adoption of AI has boosted appeal",
-  "link": "https://www.ft.com/content/de7565ef-fda3-454b-9ca0-894ae2c43bda?syn-25a6b1a6=1",
-  "published": "2026-12-01T19:50:34+00:00",
-  "seen": "2026-12-01T20:30:41+00:00"
- },
- {
-  "id": "be9274c77119",
-  "source": "The Economist",
-  "lang": "en",
-  "weight": 9,
-  "title": "Youngsters are AI-proofing their future careers",
-  "teaser": "Even before the technology disrupts the jobs market, they are changing what they learn",
-  "link": "https://www.economist.com/finance-and-economics/2026/12/01/youngsters-are-ai-proofing-their-future-careers",
-  "published": "2026-12-01T19:47:54+00:00",
-  "seen": "2026-12-01T20:30:41+00:00"
- },
- {
-  "id": "10df05408f33",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Massive LA Storm Charged by El Niño Threatens Deadly Floods",
-  "teaser": "A powerful Pacific storm is bringing torrential rain to Los Angeles, forcing evacuations and putting fire-scarred neighborhoods at risk of dangerous mudslides. (Source: Bloomberg)",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-01/massive-la-storm-fueled-by-el-nino-risks-deadly-floods-video",
-  "published": "2026-12-01T19:47:20+00:00",
-  "seen": "2026-12-01T20:30:41+00:00"
- },
- {
-  "id": "a5887e82b62b",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "California accuses Berkshire truck stop unit of inflating petrol prices",
-  "teaser": "State sues Pilot Travel Centers for what it claims were its actions in artificially driving up petrol prices in 2023",
-  "link": "https://www.ft.com/content/20b1cb0f-9ddf-42fe-9157-350d51481574?syn-25a6b1a6=1",
-  "published": "2026-12-01T19:28:34+00:00",
-  "seen": "2026-12-01T20:30:41+00:00"
- },
- {
-  "id": "7b1ce1aeab8d",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "Launch of ‘GTA 6’ was so big it kept people from going to the gym",
-  "teaser": "Shares of Take-Two Interactive, the parent company of ‘Grand Theft Auto VI’ maker Rockstar Games, just put up their best month since 2011.",
-  "link": "https://www.marketwatch.com/story/launch-of-gta-6-was-so-big-it-kept-people-from-going-to-the-gym-eac8cb7e?mod=mw_rss_topstories",
-  "published": "2026-12-01T19:13:00+00:00",
-  "seen": "2026-12-01T19:27:22+00:00"
- },
- {
-  "id": "68d9f64c41cf",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Two Trump-Linked Crypto Firms Soar After AI Restructuring Deal",
-  "teaser": "Two crypto firms with links to the Trump family outlined a complex arrangement that separates their intertwined businesses, with one paying the other to vacate power sites for an artificial intelligence build-out.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-01/two-trump-linked-crypto-firms-soar-after-ai-restructuring-deal",
-  "published": "2026-12-01T19:11:41+00:00",
-  "seen": "2026-12-01T19:27:22+00:00"
- },
- {
-  "id": "e4dce4c696bd",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Schumer promises ‘economic populism’ agenda as next US Senate leader",
-  "teaser": "New York senator wins re-election after seeing off challenge from party’s progressive wing",
-  "link": "https://www.ft.com/content/d39bc5b5-da8e-4fad-9876-1d940b36f434?syn-25a6b1a6=1",
-  "published": "2026-12-01T19:11:32+00:00",
-  "seen": "2026-12-01T19:27:22+00:00"
- },
- {
-  "id": "bc46de86745c",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Mexico’s Weaker Peso Leads to $6 Billion Haul in Remittances",
-  "teaser": "Cash transfers from Mexicans living abroad to recipients back home jumped to a two-year high of more than $6 billion in October, fueled by the weakening peso.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-01/mexico-s-weaker-peso-leads-to-6-billion-haul-in-remittances",
-  "published": "2026-12-01T19:08:59+00:00",
-  "seen": "2026-12-01T19:27:22+00:00"
- },
- {
-  "id": "1ed9106eb331",
-  "source": "Економічна правда",
-  "lang": "uk",
-  "weight": 7,
-  "title": "Новини 1 грудня: Росія намагається зруйнувати інфраструктуру",
-  "teaser": "Про що всі говорили сьогодні?",
-  "link": "https://epravda.com.ua/infrastruktura/novini-1-grudnya-rosiya-namagayetsya-zruynuvati-infrastrukturu-828251/",
-  "published": "2026-12-01T19:00:00+00:00",
-  "seen": "2026-12-02T08:31:04+00:00"
- },
- {
-  "id": "f37ee283aa2f",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Vanguard’s Davis Says Buy Government Bonds as Hedge Against AI",
-  "teaser": "Investors should look to high-quality government bonds as a hedge against artificial intelligence transition risks, according to Vanguard Group’s chief economist and head of investment strategy Joseph Davis.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-01/vanguard-s-davis-says-buy-government-bonds-as-hedge-against-ai",
-  "published": "2026-12-01T18:58:45+00:00",
-  "seen": "2026-12-01T19:27:22+00:00"
- },
- {
-  "id": "1fa729df2f26",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Apollo’s Grewal Cautions Credit Investors on AI Concentration",
-  "teaser": "Balancing AI exposure across portfolios and strategies is going to be paramount for credit investors as artificial intelligence-related spending continues to climb, according to Apollo Global Management Inc.’s Akila Grewal.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-01/apollo-s-grewal-cautions-credit-investors-on-ai-concentration",
-  "published": "2026-12-01T18:58:08+00:00",
-  "seen": "2026-12-01T19:27:22+00:00"
- },
- {
-  "id": "26b586472d59",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "NJ Says $1 Billion Pact to Refit ICE Warehouse Defied US Judge",
-  "teaser": "The state of New Jersey claims the Trump administration violated a federal court order by awarding a contract that could ultimately be worth $1 billion to convert a warehouse into an immigrant detention facility before fully weighing the environmental impact.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-01/nj-says-1-billion-pact-to-refit-ice-warehouse-defied-us-judge",
-  "published": "2026-12-01T18:52:19+00:00",
-  "seen": "2026-12-01T19:27:22+00:00"
- },
- {
-  "id": "d535e817abb2",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Stubborn Funding Costs Boost Odds Fed Will Resume Bill Purchases",
-  "teaser": "US funding costs have been stubbornly high even after pressures related to month-end activity eased, strengthening the case for the Federal Reserve to resume purchases of Treasury bills as early as this month.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-01/stubborn-funding-costs-boost-odds-fed-will-resume-bill-purchases",
-  "published": "2026-12-01T18:49:10+00:00",
-  "seen": "2026-12-01T19:27:22+00:00"
- },
- {
-  "id": "868100f86ab2",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "US borrowing costs rise to highest level in two weeks",
-  "teaser": "Data release sends price of two-year Treasury note lower as its yield jumps 0.11 percentage points",
-  "link": "https://www.ft.com/content/f8b93c1d-c545-442e-83ee-8a20b19e60fc?syn-25a6b1a6=1",
-  "published": "2026-12-01T18:41:37+00:00",
-  "seen": "2026-12-01T20:30:41+00:00"
- },
- {
-  "id": "90bcde2050d7",
-  "source": "Економічна правда",
-  "lang": "uk",
-  "weight": 7,
-  "title": "Хуанг заявив, що не розповідав секрети своїй коханці",
-  "teaser": "Дженсен Хуанг заявив у вівторок американським законодавцям, що не вважає, нібито він передавав конфіденційну інформацію жінці, яку підозрюють у шпигунстві на користь Китаю.",
-  "link": "https://epravda.com.ua/svit/huang-vvazhaye-shcho-ne-peredavav-sekreti-kohanci-828250/",
-  "published": "2026-12-01T18:39:00+00:00",
-  "seen": "2026-12-02T08:31:04+00:00"
- },
- {
-  "id": "128f661976c0",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "What it’s like to study abroad — 40 years after graduating from college",
-  "teaser": "University programs in places like Italy and Japan give adults a chance to be students again.",
-  "link": "https://www.marketwatch.com/story/what-its-like-to-study-abroad-40-years-after-graduating-from-college-9542351c?mod=mw_rss_topstories",
-  "published": "2026-12-01T18:22:00+00:00",
-  "seen": "2026-12-01T19:27:22+00:00"
- },
- {
-  "id": "e8e86e3e8bf0",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Franklin Templeton's Dudley Sees Strong Year for Stocks in 2027",
-  "teaser": "Katrina Dudley, senior investment strategist at Franklin Templeton, expects a strong year for stocks in 2027. She also speaks about Nvidia's CEO Jensen Huang appearing before lawmakers on Capitol Hill. (Source: Bloomberg)",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-01/franklin-templeton-s-dudley-sees-strong-year-for-stocks-video",
-  "published": "2026-12-01T18:16:04+00:00",
-  "seen": "2026-12-01T19:27:22+00:00"
  }
 ]
