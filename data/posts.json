@@ -1,5 +1,36 @@
 [
  {
+  "id": "digest-2026-12-03",
+  "kind": "digest",
+  "category": "digest",
+  "title_uk": "Ранковий дайджест: 3 грудня",
+  "summary_uk": "Три головні події фінансового світу за минулу добу.",
+  "source": "Fuzion Societe",
+  "link": "https://t.me/fuzionsoc",
+  "items": [
+   {
+    "title_uk": "Помер Воррен Баффет — легендарний інвестор і очільник Berkshire Hathaway",
+    "summary_uk": "Про смерть 96-річного «оракула з Омахи» повідомила Berkshire Hathaway; він розбагатів, вкладаючи в недооцінені ринком компанії.",
+    "source": "Bloomberg",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-02/warren-buffett-oracle-of-omaha-dies-at-96-video"
+   },
+   {
+    "title_uk": "Ф'ючерси на Nasdaq просіли після свідчень Дженсена Гуанга в Конгресі",
+    "summary_uk": "Після виступу очільника Nvidia перед законодавцями США ф'ючерси на Nasdaq знизилися на 1%, а відновлення акцій техсектору загальмувало.",
+    "source": "The Wall Street Journal",
+    "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-02-2026?mod=rss_markets_main"
+   },
+   {
+    "title_uk": "Рубіо попередив про ризик поширення війни проти України на інші країни",
+    "summary_uk": "Держсекретар США застеріг союзників щодо загрози розширення війни, а міністри НАТО в Брюсселі обговорюють відповідь на атаки Москви на території Європи.",
+    "source": "Financial Times",
+    "link": "https://www.ft.com/content/4c3ddf51-abd8-440d-b9c8-ca0c83740cd3?syn-25a6b1a6=1"
+   }
+  ],
+  "published": "2026-12-03T05:44:34+00:00",
+  "added": "2026-12-03T05:44:34+00:00"
+ },
+ {
   "id": "c4e90aaca7e8",
   "source": "The Wall Street Journal",
   "link": "https://www.wsj.com/finance/banking/senate-committee-heaps-pressure-on-ubs-over-nazi-accounts-e3815616?mod=rss_markets_main",
@@ -1251,15 +1282,5 @@
   "category": "ukraine",
   "published": "2026-11-29T05:00:11+00:00",
   "added": "2026-11-29T12:29:53+00:00"
- },
- {
-  "id": "73d86fad5a12",
-  "source": "Bloomberg",
-  "link": "https://www.bloomberg.com/news/articles/2026-11-29/options-show-skepticism-in-world-s-best-stock-market-this-month",
-  "title_uk": "Опціонні трейдери обережні щодо фондового ринку Індії попри його відновлення",
-  "summary_uk": "Індійський фондовий ринок цього місяця демонструє одні з найкращих результатів у світі. Водночас дані опціонного ринку вказують на стриманість трейдерів щодо подальшого зростання. Подробиці — в оригінальній публікації Bloomberg.",
-  "category": "markets",
-  "published": "2026-11-29T01:00:00+00:00",
-  "added": "2026-11-29T08:30:17+00:00"
  }
 ]
