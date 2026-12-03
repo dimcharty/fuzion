@@ -1,5 +1,55 @@
 [
  {
+  "id": "c4e90aaca7e8",
+  "source": "The Wall Street Journal",
+  "link": "https://www.wsj.com/finance/banking/senate-committee-heaps-pressure-on-ubs-over-nazi-accounts-e3815616?mod=rss_markets_main",
+  "title_uk": "Комітет Сенату США посилює тиск на UBS через рахунки часів нацизму",
+  "summary_uk": "Сенатський комітет закликає до суворішого нагляду Мінфіну США за UBS у справі про рахунки, пов'язані з нацистами, пише WSJ. Тиск зростає саме тоді, коли швейцарський банк дедалі більше розраховує на американський ринок для свого зростання.",
+  "category": "banks",
+  "published": "2026-12-02T16:46:00+00:00",
+  "added": "2026-12-03T04:30:24+00:00"
+ },
+ {
+  "id": "954ee5d02051",
+  "source": "Financial Times",
+  "link": "https://www.ft.com/content/b3160ce2-0bed-44ce-b866-301d86f12a87?syn-25a6b1a6=1",
+  "title_uk": "Адміністрація Трампа поклала провину за масштабний збій авіадиспетчерської системи на L3Harris",
+  "summary_uk": "Уряд США звинуватив підрядника L3Harris у великому збої системи управління повітряним рухом, повідомляє FT. Водночас законодавці різко розкритикували міністра транспорту за те, що він не впорався з контролем робіт із модернізації, але просить додаткового фінансування.",
+  "category": "companies",
+  "published": "2026-12-02T22:19:50+00:00",
+  "added": "2026-12-03T04:30:24+00:00"
+ },
+ {
+  "id": "1f1541869e14",
+  "source": "MarketWatch",
+  "link": "https://www.marketwatch.com/story/salesforces-stock-sinks-as-earnings-stoke-wall-streets-fears-about-ai-growth-a0e1d438?mod=mw_rss_topstories",
+  "title_uk": "Акції Salesforce впали через прогноз уповільнення зростання",
+  "summary_uk": "Salesforce перевершила очікування аналітиків за прибутком і виручкою, однак спрогнозувала сповільнення у четвертому кварталі, оскільки ефект від поглинань слабшає. Реакція ринку підсилила побоювання інвесторів щодо темпів зростання бізнесу, пов'язаного зі штучним інтелектом.",
+  "category": "companies",
+  "published": "2026-12-02T21:49:00+00:00",
+  "added": "2026-12-03T04:30:24+00:00"
+ },
+ {
+  "id": "8e05abc8e1a8",
+  "source": "Bloomberg",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-03/china-bond-redemption-drives-fund-losses-record-etf-outflows",
+  "title_uk": "Розпродаж корпоративних облігацій Китаю спричинив рекордний відтік коштів з ETF",
+  "summary_uk": "Падіння цін на корпоративні облігації в Китаї призвело до масового виведення грошей з деяких фондів і рекордного відпливу з біржових фондів (ETF), пише Bloomberg. Ситуація тривожить індустрію управління капіталом у країні.",
+  "category": "markets",
+  "published": "2026-12-03T00:00:00+00:00",
+  "added": "2026-12-03T04:30:24+00:00"
+ },
+ {
+  "id": "f73f5098204a",
+  "source": "Bloomberg",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-02/latest-oil-market-news-and-analysis-for-dec-3",
+  "title_uk": "Нафта дорожчає третій день поспіль через загострення між США та Іраном біля Ормузької протоки",
+  "summary_uk": "Ціни на нафту зростають уже третю сесію поспіль, повідомляє Bloomberg. Ринок реагує на ознаки ескалації сутичок між США та Іраном навколо Ормузької протоки — одного з ключових маршрутів постачання нафти. Для України подорожчання нафти означає ризик зростання цін на пальне.",
+  "category": "energy",
+  "published": "2026-12-02T23:03:31+00:00",
+  "added": "2026-12-03T04:30:24+00:00"
+ },
+ {
   "id": "67dca8c2005e",
   "source": "The Wall Street Journal",
   "link": "https://www.wsj.com/finance/investing/kraft-heinz-ceo-says-investment-not-split-up-will-spur-growth-6a809e7d?mod=rss_markets_main",
@@ -1211,76 +1261,5 @@
   "category": "markets",
   "published": "2026-11-29T01:00:00+00:00",
   "added": "2026-11-29T08:30:17+00:00"
- },
- {
-  "id": "bcd907c1e09f",
-  "source": "Bloomberg",
-  "link": "https://www.bloomberg.com/news/articles/2026-11-29/australia-s-home-auction-clearance-rate-drops-to-six-year-low",
-  "title_uk": "Частка успішних аукціонів житла в Австралії впала до мінімуму за шість років",
-  "summary_uk": "Рівень продажів житла на аукціонах в Австралії опустився до найнижчого значення більш ніж за шість років. Показник відображає триваючий спад на ринку нерухомості країни, який донедавна стрімко зростав.",
-  "category": "economy",
-  "published": "2026-11-29T04:48:39+00:00",
-  "added": "2026-11-29T08:30:17+00:00"
- },
- {
-  "id": "2360829e29d6",
-  "source": "Bloomberg",
-  "link": "https://www.bloomberg.com/news/articles/2026-11-29/binance-widens-stock-trading-in-push-into-traditional-finance",
-  "title_uk": "Binance запустить торгівлю акціями та ETF з біржі Гонконгу",
-  "summary_uk": "Найбільша у світі криптобіржа Binance планує відкрити клієнтам торгівлю акціями та біржовими фондами, що котируються в Гонконгу. Це ще один крок компанії до виходу за межі цифрових активів у сферу традиційних фінансів.",
-  "category": "crypto",
-  "published": "2026-11-29T04:10:17+00:00",
-  "added": "2026-11-29T08:30:17+00:00"
- },
- {
-  "id": "digest-2026-11-29",
-  "kind": "digest",
-  "category": "digest",
-  "title_uk": "Ранковий дайджест: 29 листопада",
-  "summary_uk": "Три головні події фінансового світу за минулу добу.",
-  "source": "Fuzion Societe",
-  "link": "https://t.me/fuzionsoc",
-  "items": [
-   {
-    "title_uk": "Корейський Kospi: після злету на 116% настав різкий обвал",
-    "summary_uk": "Південнокорейський біржовий індекс Kospi за 2026 рік устиг і стрімко злетіти, і так само стрімко впасти — рідкісний випадок навіть для ринків акцій.",
-    "source": "Bloomberg",
-    "link": "https://www.bloomberg.com/news/articles/2026-11-29/korean-stocks-116-run-gives-way-to-a-bust-with-few-parallels"
-   },
-   {
-    "title_uk": "Світові ціни на пальне стрімко знижуються",
-    "summary_uk": "За кілька тижнів світовий ринок пального вийшов зі стану кризи, що полегшує становище водіїв і центробанків — принаймні наразі.",
-    "source": "Bloomberg",
-    "link": "https://www.bloomberg.com/news/articles/2026-11-28/plunging-fuel-prices-bring-relief-for-drivers-and-central-banks"
-   },
-   {
-    "title_uk": "FT: російський мільярдер таємно володіє часткою в Tether",
-    "summary_uk": "Маловідомий венчурний інвестор Віталій Безродних, за даними FT, був одним із ранніх інвесторів приватного криптогіганта Tether.",
-    "source": "Financial Times",
-    "link": "https://www.ft.com/content/260cdf2f-f878-4b00-9ea3-5253d7697d13?syn-25a6b1a6=1"
-   }
-  ],
-  "published": "2026-11-29T05:44:31+00:00",
-  "added": "2026-11-29T05:44:31+00:00"
- },
- {
-  "id": "82f6427a553c",
-  "source": "Bloomberg",
-  "link": "https://www.bloomberg.com/news/articles/2026-11-28/brazil-s-police-arrests-banker-with-ties-to-banco-master-case",
-  "title_uk": "У Бразилії затримали колишнього партнера Banco Master у межах розслідування",
-  "summary_uk": "Федеральна поліція Бразилії заарештувала колишнього партнера банку Banco Master SA. Затримання відбулося в межах розслідування Compliance Zero, повідомляє Bloomberg із посиланням на обізнане джерело.",
-  "category": "banks",
-  "published": "2026-11-28T23:40:22+00:00",
-  "added": "2026-11-29T04:30:14+00:00"
- },
- {
-  "id": "f6fa5fc5ef41",
-  "source": "Financial Times",
-  "link": "https://www.ft.com/content/260cdf2f-f878-4b00-9ea3-5253d7697d13?syn-25a6b1a6=1",
-  "title_uk": "FT: російський мільярдер таємно володіє часткою у Tether",
-  "summary_uk": "Маловідомий російський венчурний інвестор Віталій Безродних був одним із перших інвесторів у Tether — приватну компанію, що випускає найбільший стейблкоїн. Про його приховану частку повідомляє Financial Times.",
-  "category": "crypto",
-  "published": "2026-11-28T17:00:05+00:00",
-  "added": "2026-11-29T04:30:14+00:00"
  }
 ]
