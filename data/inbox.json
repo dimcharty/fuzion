@@ -1,5 +1,181 @@
 [
  {
+  "id": "5e06be305fe4",
+  "source": "MarketWatch",
+  "lang": "en",
+  "weight": 6,
+  "title": "AI isn’t coming for your job. It’s creating new ones instead.",
+  "teaser": "Maybe artificial intelligence has a human side after all: The new technology appears to creating more jobs for people than it’s destroying.",
+  "link": "https://www.marketwatch.com/story/ai-isnt-coming-for-your-job-its-creating-new-ones-instead-3727a2b3?mod=mw_rss_topstories",
+  "published": "2026-12-04T20:22:00+00:00",
+  "seen": "2026-12-04T20:30:48+00:00"
+ },
+ {
+  "id": "9631b6d39aeb",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Breaking Down Myth of a Sober Generation",
+  "teaser": "Bloomberg’s Redd Brown joins Scarlet Fu and Tom Keene on “Bloomberg Money.” 71% of legal-drinking-age Gen Zers in the US say they drink, up from 68% two years ago and slightly above the national participation rate, according to a survey by IWSR, an industry data provider.…",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-04/breaking-down-myth-of-a-sober-generation-video",
+  "published": "2026-12-04T20:18:16+00:00",
+  "seen": "2026-12-04T20:30:48+00:00"
+ },
+ {
+  "id": "0e690a2c1375",
+  "source": "MarketWatch",
+  "lang": "en",
+  "weight": 6,
+  "title": "Oracle shares sink toward their worst year since 2001 as debt fears mount",
+  "teaser": "Fresh questions about OpenAI’s growth trajectory are hanging over Oracle’s stock and credit markets.",
+  "link": "https://www.marketwatch.com/story/oracle-shares-sink-toward-their-worst-year-since-2001-as-debt-fears-mount-caa58e20?mod=mw_rss_topstories",
+  "published": "2026-12-04T20:16:00+00:00",
+  "seen": "2026-12-04T20:30:48+00:00"
+ },
+ {
+  "id": "ff91f31ff716",
+  "source": "MarketWatch",
+  "lang": "en",
+  "weight": 6,
+  "title": "Housing costs aren’t just a Gen Z problem — their parents also pay a price when young adults buy homes",
+  "teaser": "Unexpected home expenses, and their impact on both homebuyers and their parents, is one area policymakers should look at closer",
+  "link": "https://www.marketwatch.com/story/housing-costs-arent-just-a-gen-z-problem-their-parents-also-pay-a-price-when-young-adults-buy-homes-41dcd092?mod=mw_rss_topstories",
+  "published": "2026-12-04T20:15:00+00:00",
+  "seen": "2026-12-04T20:30:48+00:00"
+ },
+ {
+  "id": "0fa3ac32be42",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "There’s A Myth That Things Are Broken: Michelle Meyer",
+  "teaser": "Michelle Meyer, chief economist at the Mastercard Economics Institute, joins Scarlet Fu and Tom Keene on “Bloomberg Money.” They discuss the state of the consumer as the holiday shopping season is in full swing. (Source: Bloomberg)",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-04/there-s-a-myth-that-things-are-broken-michelle-meyer-video",
+  "published": "2026-12-04T20:09:51+00:00",
+  "seen": "2026-12-04T20:30:48+00:00"
+ },
+ {
+  "id": "8fb62318b7f7",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Anthropic and OpenAI systems vulnerable to Chinese state hackers",
+  "teaser": "Reviews found labs lack sufficient protection against sophisticated cyber attacks aiming to steal model weights and other sensitive research",
+  "link": "https://www.ft.com/content/a44619d4-8c3f-4443-8c36-592be4814df3?syn-25a6b1a6=1",
+  "published": "2026-12-04T20:00:08+00:00",
+  "seen": "2026-12-04T20:30:48+00:00"
+ },
+ {
+  "id": "4d90a4a4adda",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Only Stocks in My Retirement Account: PensionBee CEO",
+  "teaser": "Romi Savova, CEO of Pensionbee, joins Scarlet Fu and Tom Keene on “Bloomberg Money.” They discuss how Romi Savova handles her retirement accounts. (Source: Bloomberg)",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-04/only-stocks-in-my-retirement-account-pensionbee-ceo-video",
+  "published": "2026-12-04T19:59:31+00:00",
+  "seen": "2026-12-04T20:30:48+00:00"
+ },
+ {
+  "id": "746a700c1349",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "OpenAI Tells Staff to Target Revenue as ‘North Star’ Before IPO",
+  "teaser": "Bloomberg's Rachel Metz reports that a new memo from OpenAI reveals the AI company is telling staff to target increasing revenue as it looks to IPO in 2027. Metz said that OpenAI is looking at what it means to operate as a publicly traded company and what kind of expectations…",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-04/openai-tells-staff-to-target-revenue-before-ipo-video",
+  "published": "2026-12-04T19:58:43+00:00",
+  "seen": "2026-12-04T20:30:48+00:00"
+ },
+ {
+  "id": "76ce4add3222",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "‘Boring Works’ For Retirement Savings: PensionBee CEO",
+  "teaser": "Romi Savova, CEO of Pensionbee, joins Scarlet Fu and Tom Keene on “Bloomberg Money.” They discuss the future of social security, how people need to start preparing earlier for retirement, and how she only owns equities in personal retirement savings. (Source: Bloomberg)",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-04/-boring-works-for-retirement-savings-pensionbee-ceo-video",
+  "published": "2026-12-04T19:49:13+00:00",
+  "seen": "2026-12-04T20:30:48+00:00"
+ },
+ {
+  "id": "956d11132ac4",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Nvidia's Delayed 10-Q Adds to Anxiety",
+  "teaser": "Nvidia shares slid the most in two weeks after concerns about the chipmaker’s slow-to-arrive quarterly financial filing and disappointing growth at OpenAI added to the anxiety surrounding the embattled chipmaker. Semafor, citing people familiar with the matter, reported that the…",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-04/nvidia-slides-as-slow-10-q-adds-to-anxiety-video",
+  "published": "2026-12-04T19:42:03+00:00",
+  "seen": "2026-12-04T20:30:48+00:00"
+ },
+ {
+  "id": "9886fc74cad9",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Slow Wage Growth Driving Affordability Crisis, Economic Anxiety, Says Heather Boushey",
+  "teaser": "Heather Boushey, Professor of Practice at the Kleinman Center for Energy Policy at the University of Pennsylvania and former member of the White House Council of Economic Advisers during the Biden Administration, said that her greatest concern from the November jobs data is the…",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-04/slow-wage-growth-driving-affordability-crisis-boushey-video",
+  "published": "2026-12-04T19:38:43+00:00",
+  "seen": "2026-12-04T20:30:48+00:00"
+ },
+ {
+  "id": "f31c01717e23",
+  "source": "MarketWatch",
+  "lang": "en",
+  "weight": 6,
+  "title": "These 3 stocks look like strong bets in the thriving healthcare sector, a fund manager says",
+  "teaser": "Healthcare and small-cap stocks have been outperforming as the broader market has weakened, and these three stocks that are part of both groups stand out, a fund manager says.",
+  "link": "https://www.marketwatch.com/story/3-stocks-of-small-cap-healthcare-innovators-selected-by-a-five-star-money-manager-4e6987d8?mod=mw_rss_topstories",
+  "published": "2026-12-04T19:35:00+00:00",
+  "seen": "2026-12-04T20:30:48+00:00"
+ },
+ {
+  "id": "48f0b075fa36",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "The Liquidity Crunch Comes for the AI Trade",
+  "teaser": "A bad sign in the credit market.",
+  "link": "https://www.bloomberg.com/news/newsletters/2026-12-04/the-liquidity-crunch-comes-for-the-ai-trade",
+  "published": "2026-12-04T19:30:01+00:00",
+  "seen": "2026-12-04T20:30:48+00:00"
+ },
+ {
+  "id": "c1696559c496",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "Ponzi Schemer Paul Regan Sentenced to 15 Years in Federal Prison",
+  "teaser": "Wall Street Journal articles had cast doubt on the fraudster’s background and promise of “guaranteed” returns.",
+  "link": "https://www.wsj.com/finance/investing/ponzi-schemer-paul-regan-sentenced-to-15-years-in-federal-prison-59179181?mod=rss_markets_main",
+  "published": "2026-12-04T19:24:00+00:00",
+  "seen": "2026-12-04T20:30:48+00:00"
+ },
+ {
+  "id": "975ec438d502",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Bunge Plans to Exit Sugar Trading After Prolonged Market Slump",
+  "teaser": "Bunge Global SA is winding down its sugar-trading business, as the US agribusiness giant moves away from a commodity that has weighed on earnings amid weak prices and sluggish demand.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-04/bunge-plans-to-exit-sugar-trading-after-prolonged-market-slump",
+  "published": "2026-12-04T19:14:02+00:00",
+  "seen": "2026-12-04T20:30:48+00:00"
+ },
+ {
+  "id": "13f07c4cead9",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Новини 4 грудня: обвал біткоїна, мільярди від ЄС та угода щодо Лукойлу",
+  "teaser": "",
+  "link": "https://epravda.com.ua/finances/novini-4-grudnya-obval-bitkojina-dopomoga-yes-ta-aktivi-lukoylu-828377/",
+  "published": "2026-12-04T19:00:00+00:00",
+  "seen": "2026-12-04T20:30:48+00:00"
+ },
+ {
   "id": "f3f9d5218a0d",
   "source": "CNBC",
   "lang": "en",
@@ -22,6 +198,17 @@
   "seen": "2026-12-04T19:07:51+00:00"
  },
  {
+  "id": "48bd3bc96051",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Босфор став дорогою пасткою для танкерів із російською нафтою",
+  "teaser": "",
+  "link": "https://epravda.com.ua/svit/prostoji-tankeriv-u-bosfori-rekordno-zdorozhchali-dlya-eksporteriv-nafti-rf-828375/",
+  "published": "2026-12-04T18:50:00+00:00",
+  "seen": "2026-12-04T20:30:48+00:00"
+ },
+ {
   "id": "7b5fece07920",
   "source": "Financial Times",
   "lang": "en",
@@ -42,6 +229,17 @@
   "link": "https://www.marketwatch.com/story/why-has-the-stock-markets-most-famous-predictor-failed-3c45cd0e?mod=mw_rss_topstories",
   "published": "2026-12-04T18:35:00+00:00",
   "seen": "2026-12-04T19:07:51+00:00"
+ },
+ {
+  "id": "f7dd3a6ecd8c",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Більшість областей зустріне першу суботу зими з відключеннями світла",
+  "teaser": "",
+  "link": "https://epravda.com.ua/energetika/vidklyuchennya-svitla-5-grudnya-diyatimut-u-bilshosti-oblastey-ukrajini-828376/",
+  "published": "2026-12-04T18:25:00+00:00",
+  "seen": "2026-12-04T20:30:48+00:00"
  },
  {
   "id": "e80a93423e47",
@@ -75,6 +273,17 @@
   "link": "https://www.bloomberg.com/news/articles/2026-12-04/bitcoin-slides-below-50-000-on-ai-driven-encryption-fears",
   "published": "2026-12-04T18:03:45+00:00",
   "seen": "2026-12-04T19:07:51+00:00"
+ },
+ {
+  "id": "81f07e53de87",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Удари й відключення вшестеро збільшили втрати видобутку Укрнафти",
+  "teaser": "",
+  "link": "https://epravda.com.ua/biznes/vtrati-vidobutku-ukrnafti-cherez-ataki-ta-vidklyuchennya-zrosli-v-shist-raziv-828374/",
+  "published": "2026-12-04T17:55:00+00:00",
+  "seen": "2026-12-04T20:30:48+00:00"
  },
  {
   "id": "9fea30f14f13",
@@ -143,6 +352,17 @@
   "seen": "2026-12-04T19:07:51+00:00"
  },
  {
+  "id": "ffb221b8be29",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "РФ подвоїла знижки на нафту, щоб не віддати індійський ринок саудитам",
+  "teaser": "",
+  "link": "https://epravda.com.ua/svit/rf-zbilshila-znizhki-na-urals-ale-indiya-kupuye-saudivsku-naftu-828373/",
+  "published": "2026-12-04T17:25:00+00:00",
+  "seen": "2026-12-04T20:30:48+00:00"
+ },
+ {
   "id": "1ff9d9e4139c",
   "source": "The Wall Street Journal",
   "lang": "en",
@@ -209,6 +429,17 @@
   "seen": "2026-12-04T19:07:51+00:00"
  },
  {
+  "id": "9dabc1fde474",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "ДТЕК намагається дати Дніпропетровщині бодай кілька годин світла",
+  "teaser": "",
+  "link": "https://epravda.com.ua/energetika/dtek-namagayetsya-dati-dnipropetrovshchini-svitlo-hocha-b-na-kilka-godin-828372/",
+  "published": "2026-12-04T16:55:00+00:00",
+  "seen": "2026-12-04T20:30:48+00:00"
+ },
+ {
   "id": "9bdcb5c4e569",
   "source": "Bloomberg",
   "lang": "en",
@@ -251,6 +482,17 @@
   "link": "https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35?mod=mw_rss_topstories",
   "published": "2026-12-04T16:30:00+00:00",
   "seen": "2026-12-04T19:07:51+00:00"
+ },
+ {
+  "id": "71c9836539d4",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "У Tabletki.ua прокоментували свій злам",
+  "teaser": "",
+  "link": "https://epravda.com.ua/biznes/tabletki-ua-zaperechiv-vitik-danih-i-utochniv-poperedzhennya-koristuvacham-828370/",
+  "published": "2026-12-04T16:25:00+00:00",
+  "seen": "2026-12-04T20:30:48+00:00"
  },
  {
   "id": "d57845481fb2",
@@ -319,6 +561,17 @@
   "seen": "2026-12-04T16:30:14+00:00"
  },
  {
+  "id": "7df277b99844",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Економіка США несподівано втратила тисячі робочих місць",
+  "teaser": "",
+  "link": "https://epravda.com.ua/svit/ssha-vtratili-6-tisyach-robochih-misc-u-listopadi-828369/",
+  "published": "2026-12-04T15:55:00+00:00",
+  "seen": "2026-12-04T20:30:48+00:00"
+ },
+ {
   "id": "f256cdc579d4",
   "source": "Bloomberg",
   "lang": "en",
@@ -339,6 +592,28 @@
   "link": "https://www.bloomberg.com/news/videos/2026-12-04/how-the-nyse-is-preparing-to-let-stocks-trade-all-night-video",
   "published": "2026-12-04T15:32:16+00:00",
   "seen": "2026-12-04T16:30:14+00:00"
+ },
+ {
+  "id": "3dc76c5b716b",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Курс євро опуститься до рівня листопада 2025 року",
+  "teaser": "",
+  "link": "https://epravda.com.ua/finances/kursi-valyut-yevro-i-dolar-do-grivni-znizilis-dani-nbu-na-7-grudnya-828366/",
+  "published": "2026-12-04T15:30:00+00:00",
+  "seen": "2026-12-04T20:30:48+00:00"
+ },
+ {
+  "id": "32656503a142",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Американський регулятор звинуватив Freedom Holding у шахрайстві",
+  "teaser": "Комісія з цінних паперів і бірж США (SEC) оголосила про звинувачення в шахрайстві проти Freedom Holding Corp. та її гендиректора Тімура Турлова.",
+  "link": "https://epravda.com.ua/biznes/amerikanskiy-regulyator-zvinuvativ-freedom-holding-u-shahraystvi-828367/",
+  "published": "2026-12-04T15:30:00+00:00",
+  "seen": "2026-12-04T20:30:48+00:00"
  },
  {
   "id": "12ebe653e093",
@@ -363,6 +638,17 @@
   "seen": "2026-12-04T16:30:14+00:00"
  },
  {
+  "id": "c0de30b36ab7",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "За рік Україна втратила понад третину експорту зерна",
+  "teaser": "Україна з початку 2026/27 маркетингового року (МР, з липня по червень) станом на 4 грудня експортувала 8,46 млн тонн зерна, зернобобових культур та борошна, що на 34,29% менше, ніж за аналогічний період 2025/26 МР.",
+  "link": "https://epravda.com.ua/biznes/eksport-zerna-z-ukrajini-skorotivsya-na-34-3-vidsotka-za-rik-828365/",
+  "published": "2026-12-04T15:15:00+00:00",
+  "seen": "2026-12-04T20:30:48+00:00"
+ },
+ {
   "id": "c6ad3636abb0",
   "source": "MarketWatch",
   "lang": "en",
@@ -383,6 +669,17 @@
   "link": "https://www.marketwatch.com/story/we-have-4-million-in-a-traditional-401-k-after-50-years-of-marriage-do-we-face-astronomical-taxes-013b38b6?mod=mw_rss_topstories",
   "published": "2026-12-04T15:00:00+00:00",
   "seen": "2026-12-04T16:30:14+00:00"
+ },
+ {
+  "id": "fa818d6c7f4d",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Незадекларовані 55 мільйонів: судитимуть депутата облради",
+  "teaser": "Прокуратура скерувала до суду обвинувальний акт стосовно депутата Дніпропетровської обласної ради, який не задекларував нерухомість та інші активи на 55 мільйонів гривень.",
+  "link": "https://epravda.com.ua/biznes/nezadeklarovani-55-milyoniv-suditimut-deputata-oblradi-828364/",
+  "published": "2026-12-04T15:00:00+00:00",
+  "seen": "2026-12-04T20:30:48+00:00"
  },
  {
   "id": "aa46c13313ab",
@@ -460,6 +757,28 @@
   "link": "https://www.bloomberg.com/news/articles/2026-12-04/goldman-sachs-bull-ubs-says-buy-the-stock-now-after-ai-rout",
   "published": "2026-12-04T14:30:07+00:00",
   "seen": "2026-12-04T16:30:14+00:00"
+ },
+ {
+  "id": "b8b9797a6836",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Уряд США забере собі майже 20% частки у закордонних активах \"Лукойлу\"",
+  "teaser": "Угода про придбання міжнародних активів російської нафтокомпанії \"Лукойл\" консорціумом, підтриманим урядом США, може принести йому частку 17,5% у цих активах.",
+  "link": "https://epravda.com.ua/svit/uryad-ssha-otrimaye-17-5-vidsotka-u-zakordonnih-aktivah-lukoylu-828363/",
+  "published": "2026-12-04T14:30:00+00:00",
+  "seen": "2026-12-04T20:30:48+00:00"
+ },
+ {
+  "id": "11b48820ad57",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Занижена оцінка вартості квартири генерала СБУ: розслідування щодо експертів завершено",
+  "teaser": "НАБУ та САП завершили досудове розслідування у справі щодо судових експертів, які склали завідомо неправдиві висновки щодо вартості елітної нерухомості дружини високопосадовця СБУ.",
+  "link": "https://epravda.com.ua/biznes/nabu-ta-sap-zavershili-rozsliduvannya-u-spravi-generala-sbu-vityuka-828362/",
+  "published": "2026-12-04T14:15:00+00:00",
+  "seen": "2026-12-04T20:30:48+00:00"
  },
  {
   "id": "8ad06b79a26d",
@@ -2979,324 +3298,5 @@
   "link": "https://www.wsj.com/finance/investing/a-budget-crisis-looms-babies-to-the-rescue-dd99c4ef?mod=rss_markets_main",
   "published": "2026-12-03T11:38:00+00:00",
   "seen": "2026-12-03T12:31:03+00:00"
- },
- {
-  "id": "bdf851158abc",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Oil Falls as Traders Assess US-Iran Fighting Over Hormuz",
-  "teaser": "Oil reversed a two-day gain on concerns about an escalation in clashes between the US and Iran over the Strait of Hormuz. Fighting over the crucial waterway is at its highest intensity since the summer with American forces having suffered more damage than the Pentagon has made…",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-03/oil-falls-as-traders-assess-us-iran-fighting-over-hormuz-video",
-  "published": "2026-12-03T11:37:38+00:00",
-  "seen": "2026-12-03T12:31:03+00:00"
- },
- {
-  "id": "bff07e573972",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "The Importance of Buffett’s Philosophy",
-  "teaser": "Some of the best analysis and insight on investing, the wealth-management business and more.",
-  "link": "https://www.wsj.com/finance/investing/the-importance-of-buffetts-philosophy-a41dd44d?mod=rss_markets_main",
-  "published": "2026-12-03T11:30:00+00:00",
-  "seen": "2026-12-03T12:31:03+00:00"
- },
- {
-  "id": "941b903f28ea",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Anthropic, Apple Join Call For Encryption Overhaul; Jensen Huang in Washington",
-  "teaser": "Anthropic, Apple and other major technology companies backed a call by the US government to overhaul how encryption works due to rapidly evolving threats from artificial intelligence. Nvidia General Counsel Tim Teter’s testimony to House committee leaders on Wednesday…",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-03/the-opening-trade-12-03-2026-video",
-  "published": "2026-12-03T11:28:13+00:00",
-  "seen": "2026-12-03T12:31:03+00:00"
- },
- {
-  "id": "bab23951e28b",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Charts Point to a Tough Road for US Stocks Rebound",
-  "teaser": "Breadth, volume show that there’s not much conviction in the rally",
-  "link": "https://www.bloomberg.com/news/newsletters/2026-12-03/charts-point-to-a-tough-road-for-us-stocks-rebound",
-  "published": "2026-12-03T11:27:20+00:00",
-  "seen": "2026-12-03T12:31:03+00:00"
- },
- {
-  "id": "199cc5291ff1",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Global Bonds Rally as Bitcoin Plunge Spurs Demand for Havens",
-  "teaser": "Global government bonds gained after concerns about AI security triggered a steep selloff in Bitcoin and stocks, raising demand for safer assets.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-03/global-bonds-rally-as-bitcoin-plunge-spurs-demand-for-havens",
-  "published": "2026-12-03T11:18:39+00:00",
-  "seen": "2026-12-03T12:31:03+00:00"
- },
- {
-  "id": "8fb685681e3c",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Jensen Huang Contradicted by Top Nvidia Lawyer, US Lawmakers Say",
-  "teaser": "\"The Pulse With Francine Lacqua\" is all about conversations with high profile guests in the beating heart of global business, economics, finance and politics. Based in London, we go wherever the story is, bringing you exclusive interviews and market-moving scoops. Today's…",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-03/the-pulse-12-3-2026-video",
-  "published": "2026-12-03T11:15:03+00:00",
-  "seen": "2026-12-03T12:31:03+00:00"
- },
- {
-  "id": "1f36c255cfc8",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Danish Stocks Hit Record as Investors Look Beyond Novo’s Woes",
-  "teaser": "Danish stocks climbed to a record for the first time in more than two years on Thursday, as gains across a broad range of companies helped the local market shake off a prolonged slump in the shares of its biggest company, Novo Nordisk A/S.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-03/danish-stocks-hit-record-as-investors-look-beyond-novo-s-woes",
-  "published": "2026-12-03T11:14:09+00:00",
-  "seen": "2026-12-03T12:31:03+00:00"
- },
- {
-  "id": "8f58df2429ba",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "Greenspan and Buffett Embodied Peak Human",
-  "teaser": "Plus, AI’s revenue effects, productivity and interest rates, and an economics retraction.",
-  "link": "https://www.wsj.com/finance/investing/greenspan-and-buffett-embodied-peak-human-3e6204c6?mod=rss_markets_main",
-  "published": "2026-12-03T11:13:00+00:00",
-  "seen": "2026-12-03T12:31:03+00:00"
- },
- {
-  "id": "78d7b38a5356",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Making up for Elon Musk’s vandalism of foreign aid",
-  "teaser": "More grants and loans from institutions like the World Bank are probably the best way of increasing development finance",
-  "link": "https://www.ft.com/content/9d3218e6-88f4-4cc6-81fa-09f21315d26e?syn-25a6b1a6=1",
-  "published": "2026-12-03T11:00:06+00:00",
-  "seen": "2026-12-03T12:31:03+00:00"
- },
- {
-  "id": "b44cd097666f",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "Cybersecurity stocks jump, bitcoin slumps, after Big Tech warns of encryption dangers",
-  "teaser": "Anthropic, Microsoft and OpenAI are among those saying organizations must beef up security now.",
-  "link": "https://www.marketwatch.com/story/cybersecurity-stocks-jump-bitcoin-slumps-after-big-tech-warns-on-encryption-danger-3538f69d?mod=mw_rss_topstories",
-  "published": "2026-12-03T10:48:00+00:00",
-  "seen": "2026-12-03T12:31:03+00:00"
- },
- {
-  "id": "d6cced0d164b",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "Trump Administration Calls for Probe of Contractor Behind Air-Traffic Outage",
-  "teaser": "Plus, JD Vance embraces economic populism as a solution to the GOP’s political woes, and meet the “super boomers” who are chasing extreme pursuits in retirement.",
-  "link": "https://www.wsj.com/world/trump-administration-calls-for-probe-of-contractor-behind-air-traffic-outage-f0704c25?mod=rss_markets_main",
-  "published": "2026-12-03T10:47:00+00:00",
-  "seen": "2026-12-03T12:31:03+00:00"
- },
- {
-  "id": "96551b876b48",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Bitcoin tumbles as NSA warning sparks crypto security fears",
-  "teaser": "Circle and other US digital asset firms down in pre-market trading",
-  "link": "https://www.ft.com/content/7a7b7097-f413-4f35-9a29-b0aaf9d6e015?syn-25a6b1a6=1",
-  "published": "2026-12-03T10:39:51+00:00",
-  "seen": "2026-12-03T12:31:03+00:00"
- },
- {
-  "id": "bb23a3641af3",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "Why Salesforce’s stock is falling hard in the wake of earnings",
-  "teaser": "Investors are concerned about slowing growth as sales projections for the current quarter come in light.",
-  "link": "https://www.marketwatch.com/story/why-salesforces-stock-is-falling-hard-in-the-wake-of-earnings-f539efc6?mod=mw_rss_topstories",
-  "published": "2026-12-03T10:38:00+00:00",
-  "seen": "2026-12-03T12:31:03+00:00"
- },
- {
-  "id": "f99d16212aba",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "Medicare for All Is a Ways Off. Health Insurers Have a More Immediate Problem.",
-  "teaser": "The bigger risk for investors is a steady, bipartisan push to squeeze insurers.",
-  "link": "https://www.wsj.com/finance/medicare-for-all-is-a-ways-off-health-insurers-have-a-more-immediate-problem-7135b0aa?mod=rss_markets_main",
-  "published": "2026-12-03T10:30:00+00:00",
-  "seen": "2026-12-03T12:31:03+00:00"
- },
- {
-  "id": "f00b5c5682dc",
-  "source": "The Economist",
-  "lang": "en",
-  "weight": 9,
-  "title": "Is OPEC about to implode?",
-  "teaser": "Months after the Emirati exit, Iraq is questioning the value of the cartel",
-  "link": "https://www.economist.com/finance-and-economics/2026/12/03/is-opec-about-to-implode",
-  "published": "2026-12-03T10:23:19+00:00",
-  "seen": "2026-12-03T12:31:03+00:00"
- },
- {
-  "id": "f773e9c6d539",
-  "source": "The Economist",
-  "lang": "en",
-  "weight": 9,
-  "title": "Diversifying supply chains is hard—just ask Europe",
-  "teaser": "The EU is trying to reduce its economic dependencies on China",
-  "link": "https://www.economist.com/finance-and-economics/2026/12/03/diversifying-supply-chains-is-hard-just-ask-europe",
-  "published": "2026-12-03T10:19:15+00:00",
-  "seen": "2026-12-03T12:31:03+00:00"
- },
- {
-  "id": "4935fb7cd2a1",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "Stock Market Today: Bitcoin Tumbles on Fears AI Could Crack Crypto",
-  "teaser": "Tech rebound pauses as investors await Nvidia CEO's testimony and jobs report",
-  "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-03-2026?mod=rss_markets_main",
-  "published": "2026-12-03T10:03:25+00:00",
-  "seen": "2026-12-03T12:31:03+00:00"
- },
- {
-  "id": "f7fbb4613ad6",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "‘The Hunting Wives’ star Malin Akerman on the private disco in her new Connecticut home",
-  "teaser": "Malin Akerman has a private disco in her new Connecticut home, complete with a mixing deck and a smoke machine.",
-  "link": "https://www.marketwatch.com/story/the-hunting-wives-star-malin-akerman-on-the-private-disco-in-her-new-connecticut-home-1745fe0f?mod=mw_rss_topstories",
-  "published": "2026-12-03T10:01:00+00:00",
-  "seen": "2026-12-03T12:31:03+00:00"
- },
- {
-  "id": "c53ba846f7c4",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "Stock Futures Mixed as Investors Await Huang Testimony",
-  "teaser": "Tech traders largely sat on their hands ahead of Huang’s hotly anticipated public testimony, as Nasdaq futures traded flat and other major indexes weakened.",
-  "link": "https://www.wsj.com/finance/stocks/stock-futures-mixed-as-investors-await-huang-testimony-86de63a3?mod=rss_markets_main",
-  "published": "2026-12-03T09:59:00+00:00",
-  "seen": "2026-12-03T12:31:03+00:00"
- },
- {
-  "id": "8998006ec937",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "Treasury, Eurozone Bond Yields Fall; Rally in French Bonds Fades",
-  "teaser": "Treasury yields turned lower, pulling down eurozone government bond yields as investors awaited Friday’s key November jobs report ahead of next week’s Federal Reserve interest-rate decision.",
-  "link": "https://www.wsj.com/finance/commodities-futures/treasury-eurozone-bond-yields-fall-rally-in-french-bonds-fades-429adfc0?mod=rss_markets_main",
-  "published": "2026-12-03T09:53:00+00:00",
-  "seen": "2026-12-03T12:31:03+00:00"
- },
- {
-  "id": "67abbcffdaf4",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Hungary’s Euro Push Shrinks Bond Gap With Higher-Rated Czech",
-  "teaser": "Hungary is on the cusp of a milestone few investors could have imagined a year ago — its domestic borrowing costs look set to fall below those of the Czech Republic, long seen as Eastern Europe’s most stable investment destination.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-03/hungary-s-bonds-close-in-on-czech-as-investors-bet-on-euro-path",
-  "published": "2026-12-03T08:55:03+00:00",
-  "seen": "2026-12-03T12:31:03+00:00"
- },
- {
-  "id": "0b44dc10d0ff",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Amova Asset Management CEO on Japan’s Market Shift",
-  "teaser": "Amova Asset Management CEO Stefanie Drews says corporate governance reforms, automation, and shifting investment habits could drive a multi-decade structural change in Japanese markets. She spoke with David Ingles at Bloomberg Invest Tokyo. (Source: Bloomberg)",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-03/amova-asset-management-ceo-on-japan-s-market-shift-video",
-  "published": "2026-12-03T08:25:56+00:00",
-  "seen": "2026-12-03T08:31:06+00:00"
- },
- {
-  "id": "01f064f3cee7",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Trend Micro CEO Eva Chen on AI’s Biggest Security Threat",
-  "teaser": "Trend Micro CEO and Co-Founder Eva Chen says AI is critical to scaling tailored cyber defenses, while privacy rules and an uneven playing field against hackers continue to complicate the battle. She spoke with David Ingles at Bloomberg Invest Tokyo. (Source: Bloomberg)",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-03/trend-micro-ceo-eva-chen-on-ai-s-biggest-security-threat-video",
-  "published": "2026-12-03T08:24:11+00:00",
-  "seen": "2026-12-03T08:31:06+00:00"
- },
- {
-  "id": "abf9385f580b",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "UK Consumers Hunt for Bargains and Put More Cash Aside",
-  "teaser": "Meanwhile, the FTSE 100 closed at a fresh record high",
-  "link": "https://www.bloomberg.com/news/newsletters/2026-12-03/uk-consumers-hunt-for-bargains-and-put-more-cash-aside",
-  "published": "2026-12-03T08:00:42+00:00",
-  "seen": "2026-12-03T08:31:06+00:00"
- },
- {
-  "id": "ba0e1fe67c8b",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "MUFG on Global Banking Growth Strategy",
-  "teaser": "Junichi Hanzawa, President & Group CEO, Mitsubishi UFJ Financial Group discusses domestic and international growth strategy, client needs and cross-border opportunities with Bloomberg’s Hideki Suzuki at Bloomberg Invest Tokyo 2026. (Source: Bloomberg)",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-03/mufg-on-global-banking-growth-strategy-video",
-  "published": "2026-12-03T07:59:00+00:00",
-  "seen": "2026-12-03T08:31:06+00:00"
- },
- {
-  "id": "d8ce3353e5b8",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Investors on Women in Corporate Japan",
-  "teaser": "Yumiko Murakami, General Partner, MPower Partners Fund L.P. and Yuko Seimei, CEO, Monex Group discuss women’s representation, corporate governance and investor pressure in Japan with Bloomberg’s Rina Shinohara at Bloomberg Invest Tokyo 2026. (Source: Bloomberg)",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-03/investors-on-women-in-corporate-japan-video",
-  "published": "2026-12-03T07:33:05+00:00",
-  "seen": "2026-12-03T08:31:06+00:00"
- },
- {
-  "id": "1cfe299f1c2f",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Thames Water Debt Climbs by £1.3 Billion as Rescue Talks Drag On",
-  "teaser": "Thames Water’s debt burden swelled by £1.3 billion ($1.7 billion) the six months through September as the embattled UK utility relied on emergency loans while struggling to secure a permanent financial rescue.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-03/thames-water-debt-climbs-by-1-3-billion-as-rescue-talks-drag-on",
-  "published": "2026-12-03T07:27:48+00:00",
-  "seen": "2026-12-03T08:31:06+00:00"
- },
- {
-  "id": "f9f06865094f",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "US Targets Top Pakistani Bank’s UAE Branches Over Iran Violation",
-  "teaser": "The US Treasury Department proposed cutting off the United Arab Emirates branches of Pakistan’s largest bank, United Bank Ltd., from correspondent banking services for allegedly helping the Iranian regime access American dollars. The bank’s shares plunged.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-03/us-targets-top-pakistani-bank-s-uae-branches-over-iran-violation",
-  "published": "2026-12-03T07:27:46+00:00",
-  "seen": "2026-12-03T08:31:06+00:00"
- },
- {
-  "id": "6a32c2a681a9",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "MSEDCL Seeks Up to $1.1 Billion in Rare All-New-Shares India IPO",
-  "teaser": "Maharashtra State Electricity Distribution Co., the power distributor in India’s wealthiest state, is seeking to raise as much as $1.1 billion in an unusual listing among the country’s mega deals, an offering that consists entirely of new shares.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-03/msedcl-seeks-up-to-1-1-billion-in-rare-all-new-shares-india-ipo",
-  "published": "2026-12-03T07:25:30+00:00",
-  "seen": "2026-12-03T08:31:06+00:00"
  }
 ]
