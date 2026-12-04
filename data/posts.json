@@ -1,5 +1,36 @@
 [
  {
+  "id": "digest-2026-12-04",
+  "kind": "digest",
+  "category": "digest",
+  "title_uk": "Ранковий дайджест: 4 грудня",
+  "summary_uk": "Три головні події фінансового світу за минулу добу.",
+  "source": "Fuzion Societe",
+  "link": "https://t.me/fuzionsoc",
+  "items": [
+   {
+    "title_uk": "Біткоїн упав до дворічного мінімуму через побоювання щодо шифрування",
+    "summary_uk": "Під час торгів біткоїн втрачав до 14% після того, як уряд США попередив про вразливості сучасних систем шифрування, що посилило страхи за криптовалюти.",
+    "source": "The Wall Street Journal",
+    "link": "https://www.wsj.com/finance/investing/bitcoin-sinks-below-56-000-as-cryptography-fears-grow-678bbc1c?mod=rss_markets_main"
+   },
+   {
+    "title_uk": "Фондовий ринок США закрився різноспрямовано після свідчень глави Nvidia",
+    "summary_uk": "Трейдери виходили з акцій Nvidia та перекладали кошти в інших виробників чипів, вважаючи проблеми лідера ринку ШІ шансом для його конкурентів.",
+    "source": "The Wall Street Journal",
+    "link": "https://www.wsj.com/finance/stocks/u-s-stocks-mixed-after-nvidia-ceos-senate-testimony-e08c4470?mod=rss_markets_main"
+   },
+   {
+    "title_uk": "Нафта подешевшала на тлі боїв між США та Іраном за Ормузьку протоку",
+    "summary_uk": "Ціни на нафту перервали дводенне зростання, поки ринок оцінює ескалацію зіткнень США та Ірану за Ормузьку протоку — найінтенсивніших із літа.",
+    "source": "Bloomberg",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-03/oil-falls-as-traders-assess-us-iran-fighting-over-hormuz-video"
+   }
+  ],
+  "published": "2026-12-04T05:44:21+00:00",
+  "added": "2026-12-04T05:44:21+00:00"
+ },
+ {
   "id": "18f2656f764d",
   "source": "Financial Times",
   "link": "https://www.ft.com/content/0ea9bfb3-5b57-4492-b95c-4c2abddfeb0d?syn-25a6b1a6=1",
@@ -1250,16 +1281,6 @@
   "summary_uk": "Генеральний директор Nvidia Дженсен Хуанг вирушає до Вашингтона, де законодавці мають розпитати його, зокрема, про те, як Китай отримав передові ШІ-чипи компанії. Слухання відбуваються на тлі суперечок щодо експорту американських чипів до Китаю, пише Financial Times.",
   "category": "companies",
   "published": "2026-11-30T11:00:04+00:00",
-  "added": "2026-11-30T16:30:27+00:00"
- },
- {
-  "id": "f18de3e6980b",
-  "source": "Bloomberg",
-  "link": "https://www.bloomberg.com/news/articles/2026-11-30/bond-investors-stick-with-spain-after-conservative-election-win",
-  "title_uk": "Великі інвестори не виходять з іспанських облігацій після перемоги консерваторів",
-  "summary_uk": "Після виборів в Іспанії, на яких перемогли консерватори, великі інвестори в облігації зберігають позиції в іспанському держборгу. Вони розраховують, що ці папери й надалі показуватимуть кращий результат, ніж борг інших країн регіону, попри зміну уряду.",
-  "category": "world",
-  "published": "2026-11-30T12:02:34+00:00",
   "added": "2026-11-30T16:30:27+00:00"
  }
 ]
