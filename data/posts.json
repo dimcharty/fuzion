@@ -1,5 +1,45 @@
 [
  {
+  "id": "c7c8ad6e4c84",
+  "source": "Financial Times",
+  "link": "https://www.ft.com/content/70191d93-55a9-415c-98a0-b0791749739d",
+  "title_uk": "Anthropic у грудні увійде до індексу Nasdaq 100",
+  "summary_uk": "Розробник штучного інтелекту Anthropic стане частиною індексу технологічних компаній Nasdaq 100 уже цього місяця. Це стало можливим після того, як оператор біржі пом'якшив вимоги для включення до індексу.",
+  "category": "companies",
+  "published": "2026-12-04T08:03:12+00:00",
+  "added": "2026-12-04T12:30:09+00:00"
+ },
+ {
+  "id": "0dd02fd19fb4",
+  "source": "Bloomberg",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-04/oil-glut-seen-by-macquarie-as-banks-line-up-to-flag-2027-surplus",
+  "title_uk": "Macquarie очікує надлишку нафти на ринку у 2027 році",
+  "summary_uk": "Австралійська Macquarie Group прогнозує «відчутний профіцит» пропозиції нафти у 2027 році, що, на думку банку, тиснутиме на ціни. Це ще один голос серед аналітиків, які попереджають про перенасичення ринку після непростого для прогнозистів року.",
+  "category": "energy",
+  "published": "2026-12-04T06:18:31+00:00",
+  "added": "2026-12-04T12:30:09+00:00"
+ },
+ {
+  "id": "a45f52f945fc",
+  "source": "Bloomberg",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-04/pboc-boosts-year-end-liquidity-support-to-spur-growth-ease-risk",
+  "title_uk": "Народний банк Китаю посилює підтримку ліквідності наприкінці року",
+  "summary_uk": "Центробанк Китаю збільшує вливання ліквідності перед завершенням року. Регулятор таким чином показує намір утримувати вартість запозичень низькою, поки економіка сповільнюється, кредитні ризики знову зростають, а фондовий ринок слабшає.",
+  "category": "banks",
+  "published": "2026-12-04T03:23:47+00:00",
+  "added": "2026-12-04T12:30:09+00:00"
+ },
+ {
+  "id": "0276865558af",
+  "source": "The Wall Street Journal",
+  "link": "https://www.wsj.com/finance/stocks/stock-futures-lower-as-tech-jitters-return-on-openai-revenue-concerns-fe673505?mod=rss_markets_main",
+  "title_uk": "Ф'ючерси на акції США знизилися через сумніви щодо виручки OpenAI",
+  "summary_uk": "Ф'ючерси на американські фондові індекси торгуються в мінусі: на ринок повернулися побоювання, чи зможе технологічний сектор і далі тягнути відновлення. Приводом стали повідомлення, що OpenAI відстає від власних цілей за виручкою.",
+  "category": "markets",
+  "published": "2026-12-04T09:32:00+00:00",
+  "added": "2026-12-04T12:30:09+00:00"
+ },
+ {
   "id": "3f0765d8b45b",
   "source": "Financial Times",
   "link": "https://www.ft.com/content/3e510b20-6ac5-4051-878b-f6c85515e5ac?syn-25a6b1a6=1",
@@ -1242,45 +1282,5 @@
   "category": "companies",
   "published": "2026-11-30T19:47:00+00:00",
   "added": "2026-12-01T00:30:46+00:00"
- },
- {
-  "id": "7f0c8f71b2f4",
-  "source": "MarketWatch",
-  "link": "https://www.marketwatch.com/story/bond-traders-are-betting-on-more-fed-rate-hikes-beyond-december-06a06c4e?mod=mw_rss_topstories",
-  "title_uk": "Ринок облігацій закладає нові підвищення ставки ФРС і після грудня",
-  "summary_uk": "Трейдери на ринку облігацій США ставлять на те, що Федрезерв підвищуватиме ставку й після грудневого засідання. Підґрунтям для таких очікувань можуть стати листопадовий звіт про ринок праці, що вийде в п'ятницю, та стабільніша ситуація на фондовому ринку.",
-  "category": "markets",
-  "published": "2026-11-30T20:03:00+00:00",
-  "added": "2026-12-01T00:30:46+00:00"
- },
- {
-  "id": "8573d869acc0",
-  "source": "MarketWatch",
-  "link": "https://www.marketwatch.com/story/this-biotechs-stock-rocketed-68-after-lung-cancer-drug-outperforms-mercks-keytruda-3e0823c6?mod=mw_rss_topstories",
-  "title_uk": "Акції Summit Therapeutics злетіли на 69% після успіху препарату проти раку легень",
-  "summary_uk": "Біотехнологічна компанія Summit Therapeutics повідомила, що її експериментальний препарат перевершив Keytruda від Merck у подовженні часу життя пацієнтів без прогресування раку легень. На цій новині акції компанії подорожчали на 69%.",
-  "category": "companies",
-  "published": "2026-11-30T14:51:00+00:00",
-  "added": "2026-11-30T20:30:25+00:00"
- },
- {
-  "id": "213f2e21830b",
-  "source": "The Wall Street Journal",
-  "link": "https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-extend-losses-on-weather-outlook-1788d1f7?mod=rss_markets_main",
-  "title_uk": "Ф'ючерси на природний газ у США продовжують дешевшати через теплий прогноз",
-  "summary_uk": "Котирування ф'ючерсів на американський газ знову знизилися. Прогноз м'якої погоди в грудні зменшує очікування щодо попиту на опалення. Ціни в США впливають на вартість скрапленого газу, який імпортує Європа.",
-  "category": "energy",
-  "published": "2026-11-30T14:18:00+00:00",
-  "added": "2026-11-30T20:30:25+00:00"
- },
- {
-  "id": "3a7ae375f9d4",
-  "source": "The Wall Street Journal",
-  "link": "https://www.wsj.com/finance/stocks/u-s-stocks-set-to-extend-rally-with-nvidia-conference-in-focus-967eeb68?mod=rss_markets_main",
-  "title_uk": "Американські фондові індекси готуються продовжити ралі, у фокусі конференція Nvidia",
-  "summary_uk": "Основні фондові індекси США перед відкриттям торгів указували на зростання. Відновлення попиту на акції компаній, пов'язаних зі штучним інтелектом, яке почалося в п'ятницю, перейшло і на новий тиждень.",
-  "category": "markets",
-  "published": "2026-11-30T10:00:00+00:00",
-  "added": "2026-11-30T20:30:25+00:00"
  }
 ]
