@@ -1,5 +1,104 @@
 [
  {
+  "id": "61bbb74bec31",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Indian Markets Weigh Surprise RBI Rate Hike, Firm Growth",
+  "teaser": "Indian markets traded resiliently following the RBI’s jumbo rate hike, as it races to catch up with persistently high inflation. Bloomberg’s Anthony Stephens explains. (Source: Bloomberg)",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-04/indian-markets-weigh-surprise-rbi-rate-hike-firm-growth-video",
+  "published": "2026-12-04T05:32:13+00:00",
+  "seen": "2026-12-04T05:44:38+00:00"
+ },
+ {
+  "id": "da9b4c41d391",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Indian Bonds Drop as RBI Surprises With 50-Basis-Point Rate Hike",
+  "teaser": "Indian government bonds slid after the central bank raised its key policy rate by a higher-than-expected 50 basis points, while keeping the door open for more tightening.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-04/indian-bonds-drop-as-rbi-surprises-with-50-basis-point-rate-hike",
+  "published": "2026-12-04T05:06:16+00:00",
+  "seen": "2026-12-04T05:44:38+00:00"
+ },
+ {
+  "id": "3ff7cac5a0e5",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "Yen Again Facing Intervention Risk Ahead of Fed, BOJ Meetings",
+  "teaser": "The yen’s renewed slide against the dollar has revived intervention warnings, but there are doubts about how effective another round of market smoothing could be as Bank of Japan and Federal Reserve rate decisions loom.",
+  "link": "https://www.wsj.com/finance/currencies/yen-again-facing-intervention-risk-ahead-of-fed-boj-meetings-586336a4?mod=rss_markets_main",
+  "published": "2026-12-04T05:05:00+00:00",
+  "seen": "2026-12-04T05:44:38+00:00"
+ },
+ {
+  "id": "3f0765d8b45b",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Crypto executives see ‘existential’ risk for bitcoin amid encryption threat",
+  "teaser": "World’s largest token is viewed as uniquely vulnerable because no single person or group holds decision-making power",
+  "link": "https://www.ft.com/content/3e510b20-6ac5-4051-878b-f6c85515e5ac?syn-25a6b1a6=1",
+  "published": "2026-12-04T05:00:23+00:00",
+  "seen": "2026-12-04T05:44:38+00:00"
+ },
+ {
+  "id": "9e7ec3132327",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Gold has taken a turn for the weird",
+  "teaser": "The usual logical correlations with equity prices and interest rates have broken down in a baffling way",
+  "link": "https://www.ft.com/content/35452605-d1f0-4e60-893a-374b4399c4b7?syn-25a6b1a6=1",
+  "published": "2026-12-04T05:00:13+00:00",
+  "seen": "2026-12-04T05:44:38+00:00"
+ },
+ {
+  "id": "0d7388c730df",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "China’s DeepSeek and Moonshot push into ‘physical AI’ for robots",
+  "teaser": "Leading Chinese labs join Google DeepMind in race to build ‘brain’ that will power humanoids",
+  "link": "https://www.ft.com/content/8591fdf6-be02-4d6c-838c-083c67a6c0de?syn-25a6b1a6=1",
+  "published": "2026-12-04T05:00:13+00:00",
+  "seen": "2026-12-04T05:44:38+00:00"
+ },
+ {
+  "id": "9038bb02634d",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "The incredible inefficiency of global trade",
+  "teaser": "Digital documents could replace customs paperwork, saving billions. But people don’t like change",
+  "link": "https://www.ft.com/content/5de60238-22b6-47e1-8cd7-95ff05079f39?syn-25a6b1a6=1",
+  "published": "2026-12-04T05:00:04+00:00",
+  "seen": "2026-12-04T05:44:38+00:00"
+ },
+ {
+  "id": "e81a3b259b8e",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Peter Thiel’s Europe defence footprint highlights sovereignty paradox",
+  "teaser": "Entrepreneur has become an important backer of the continent’s ambitions through his direct or indirect investment stakes",
+  "link": "https://www.ft.com/content/ded3df21-03d4-413e-a001-82401ae2240b?syn-25a6b1a6=1",
+  "published": "2026-12-04T05:00:04+00:00",
+  "seen": "2026-12-04T05:44:38+00:00"
+ },
+ {
+  "id": "f80a28ec7453",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Wall Street set to open lower after new AI fears spook investors",
+  "teaser": "Asian markets go into reverse with OpenAI investor SoftBank one of the biggest fallers",
+  "link": "https://www.ft.com/content/d4683754-27ca-4f4a-af3c-665924c0580f?syn-25a6b1a6=1",
+  "published": "2026-12-04T04:53:58+00:00",
+  "seen": "2026-12-04T05:44:38+00:00"
+ },
+ {
   "id": "4542c1ef662a",
   "source": "Bloomberg",
   "lang": "en",
@@ -1252,6 +1351,17 @@
   "link": "https://www.bloomberg.com/news/articles/2026-12-03/whey-prices-plunge-as-companies-turn-to-protein-alternatives",
   "published": "2026-12-03T14:18:15+00:00",
   "seen": "2026-12-03T16:31:06+00:00"
+ },
+ {
+  "id": "c4e90aaca7e8",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "Senate Committee Heaps Pressure on UBS Over Nazi Accounts",
+  "teaser": "The calls for greater Treasury oversight come as the Swiss banking giant increasingly looks to the U.S. for growth.",
+  "link": "https://www.wsj.com/finance/banking/senate-committee-heaps-pressure-on-ubs-over-nazi-accounts-e3815616?mod=rss_markets_main",
+  "published": "2026-12-03T14:18:00+00:00",
+  "seen": "2026-12-04T05:44:38+00:00"
  },
  {
   "id": "c1d3fe73ab87",
@@ -2739,6 +2849,17 @@
   "seen": "2026-12-03T00:30:37+00:00"
  },
  {
+  "id": "e29ff18e646d",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "Opinion | Warren Buffett Spread the Wealth",
+  "teaser": "One of America’s great investors helped make many others rich.",
+  "link": "https://www.wsj.com/opinion/warren-buffett-dies-age-96-berkshire-hathaway-1dff9cbf?mod=rss_markets_main",
+  "published": "2026-12-02T22:08:00+00:00",
+  "seen": "2026-12-04T05:44:38+00:00"
+ },
+ {
   "id": "680027007132",
   "source": "Bloomberg",
   "lang": "en",
@@ -3177,126 +3298,5 @@
   "link": "https://epravda.com.ua/finances/robotodavci-nazvali-plani-pidvishchennya-zarplat-na-2027-rik-828289/",
   "published": "2026-12-02T17:55:00+00:00",
   "seen": "2026-12-03T05:44:57+00:00"
- },
- {
-  "id": "9d38a619b26e",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Senegal Creditor Group Convenes With China, France as Co-Chairs",
-  "teaser": "Government lenders to Senegal formed an official creditor committee, according to people familiar with the matter, bringing the country closer to meeting conditions needed for approval of a $2.2 billion International Monetary Fund loan.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-02/senegal-creditor-group-convenes-with-china-france-as-co-chairs",
-  "published": "2026-12-02T17:45:15+00:00",
-  "seen": "2026-12-02T20:30:44+00:00"
- },
- {
-  "id": "f855b1a5e5ad",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "‘Warren Will Call You’: How Our WSJ Reporters Got to Know Buffett Over Decades",
-  "teaser": "Watch as reporters recall meeting the legendary investor in his pajamas, and discussing movies, journalism and commas.",
-  "link": "https://www.wsj.com/finance/investing/warren-will-call-you-how-wsj-got-to-know-buffett-over-decades-3bb7fde2?mod=rss_markets_main",
-  "published": "2026-12-02T17:38:00+00:00",
-  "seen": "2026-12-02T20:30:44+00:00"
- },
- {
-  "id": "26242aca0939",
-  "source": "European Central Bank",
-  "lang": "en",
-  "weight": 8,
-  "title": "Boris Vujčić: Effective macroprudential policy in an uncertain world",
-  "teaser": "",
-  "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_2~0eb24b6429.en.html",
-  "published": "2026-12-02T17:30:00+00:00",
-  "seen": "2026-12-02T20:30:44+00:00"
- },
- {
-  "id": "c51aff37da28",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Buffett's Lessons Are Too Powerful to Fade Away Says Levin",
-  "teaser": "Warren Buffett has died at 96, leaving behind a personal fortune of $158 billion and a legacy of virtues including patience, diligence and humility. Buffett's investment philosophy emphasized playing the long game, investing in companies he could understand, and avoiding…",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-02/buffett-s-lessons-are-too-powerful-to-fade-away-levin-video",
-  "published": "2026-12-02T17:29:50+00:00",
-  "seen": "2026-12-02T20:30:44+00:00"
- },
- {
-  "id": "078759d6789c",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Titans of Business Mourn Warren Buffett",
-  "teaser": "Warren Buffett influenced titans of industry, heads of state and thousands of adoring fans during his long career as one of the world’s most successful investors. Tributes to the stock-picking legend, who died on Tuesday at the age of 96, poured in from all corners of the…",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-02/titans-of-business-mourn-warren-buffett-video",
-  "published": "2026-12-02T17:29:45+00:00",
-  "seen": "2026-12-02T20:30:44+00:00"
- },
- {
-  "id": "8f84faba4725",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "Tech, Media & Telecom Roundup: Market Talk",
-  "teaser": "Find insight on Okta, Nvidia, Broadcom and more in the latest Market Talks covering technology, media and telecom.",
-  "link": "https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-9e5f90d3?mod=rss_markets_main",
-  "published": "2026-12-02T17:27:00+00:00",
-  "seen": "2026-12-02T20:30:44+00:00"
- },
- {
-  "id": "7cbd4f0a69c9",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "Financial Services Roundup: Market Talk",
-  "teaser": "Find insight on Bitcoin, Chainlink, Bank of Montreal and more in the latest Market Talks covering financial services.",
-  "link": "https://www.wsj.com/business/financial-services-roundup-market-talk-b21f0709?mod=rss_markets_main",
-  "published": "2026-12-02T17:26:00+00:00",
-  "seen": "2026-12-02T20:30:44+00:00"
- },
- {
-  "id": "51c6c0a1945b",
-  "source": "Економічна правда",
-  "lang": "uk",
-  "weight": 7,
-  "title": "Мінфін порахував, скільки безоплатний проїзд від Зеленського може коштувати бюджету",
-  "teaser": "",
-  "link": "https://epravda.com.ua/finances/minfin-ociniv-bezoplatniy-projizd-u-6-8-mlrd-grn-na-chotiri-misyaci-828288/",
-  "published": "2026-12-02T17:25:00+00:00",
-  "seen": "2026-12-03T05:44:57+00:00"
- },
- {
-  "id": "2c154bded1f3",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Mark Walter Insurer Downgraded by S&P Amid DOJ Probe",
-  "teaser": "S&P Global Ratings cut the credit and financial-strength rating on Mark Walter’s biggest insurer that has been mired in a Justice Department probe.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-02/mark-walter-insurer-downgraded-by-s-p-as-doj-probes-his-empire",
-  "published": "2026-12-02T17:13:27+00:00",
-  "seen": "2026-12-02T20:30:44+00:00"
- },
- {
-  "id": "7343203ff9b2",
-  "source": "Економічна правда",
-  "lang": "uk",
-  "weight": 7,
-  "title": "Росія залишила майже 5 тисяч родин без газу в Запоріжжі",
-  "teaser": "Після російської атаки, яка пошкодила підземний газопровід, у Запоріжжі без газопостачання тимчасово залишилися 4 803 побутові споживачі та 12 комунально-побутових об'єктів.",
-  "link": "https://epravda.com.ua/energetika/u-zaporizhzhi-cherez-ataku-rf-bez-gazu-zalishilisya-4803-spozhivachi-828286/",
-  "published": "2026-12-02T17:05:00+00:00",
-  "seen": "2026-12-03T05:44:57+00:00"
- },
- {
-  "id": "7e5007582275",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Grains and Soy Gain as New Month Draws Investors to Commodities",
-  "teaser": "Corn, soybeans and wheat ticked higher in Chicago on signals that crop supplies are set to tighten, and as the fresh month brought investors into many commodities.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-02/corn-and-wheat-gain-as-new-month-draws-investors-to-commodities",
-  "published": "2026-12-02T16:51:44+00:00",
-  "seen": "2026-12-02T20:30:44+00:00"
  }
 ]
