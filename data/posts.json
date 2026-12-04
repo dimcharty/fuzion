@@ -1,5 +1,45 @@
 [
  {
+  "id": "18f2656f764d",
+  "source": "Financial Times",
+  "link": "https://www.ft.com/content/0ea9bfb3-5b57-4492-b95c-4c2abddfeb0d?syn-25a6b1a6=1",
+  "title_uk": "Голова ради Tesla бачить «прогрес» у переговорах про злиття зі SpaceX",
+  "summary_uk": "Голова ради директорів Tesla Робін Денголм заявила, що в питанні об'єднання компанії зі SpaceX є просування. Водночас вона застерегла, що успіх угоди ніхто не гарантує.",
+  "category": "companies",
+  "published": "2026-12-04T00:04:38+00:00",
+  "added": "2026-12-04T04:30:04+00:00"
+ },
+ {
+  "id": "d8c6154007cf",
+  "source": "The Wall Street Journal",
+  "link": "https://www.wsj.com/finance/stocks/u-s-stocks-mixed-after-nvidia-ceos-senate-testimony-e08c4470?mod=rss_markets_main",
+  "title_uk": "Ринок акцій США закрився різноспрямовано після свідчень глави Nvidia в Сенаті",
+  "summary_uk": "Американські фондові індекси завершили нестабільні торги без єдиної динаміки. Інвестори сприйняли труднощі Nvidia як можливість для її конкурентів і перекладали кошти з лідера ринку штучного інтелекту в акції інших виробників чипів. Того ж дня керівник Nvidia Дженсен Хуанг відповідав на запитання сенаторів.",
+  "category": "markets",
+  "published": "2026-12-03T21:54:00+00:00",
+  "added": "2026-12-04T04:30:04+00:00"
+ },
+ {
+  "id": "471f9b319ba4",
+  "source": "Bloomberg",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-03/latest-oil-market-news-and-analysis-for-dec-4",
+  "title_uk": "Нафта стабілізувалася після падіння на тлі сутичок між США та Іраном",
+  "summary_uk": "Ціни на нафту стабілізувалися після зниження в четвер. Ринок зважує два протилежні чинники: загострення збройних сутичок між США та Іраном і очікування, що світова пропозиція сировини залишиться достатньою. Ціна нафти безпосередньо впливає на експортні доходи Росії.",
+  "category": "energy",
+  "published": "2026-12-03T23:02:34+00:00",
+  "added": "2026-12-04T04:30:04+00:00"
+ },
+ {
+  "id": "1d9a563bb14c",
+  "source": "Bloomberg",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-03/why-ukraine-is-bracing-for-its-toughest-winter-video",
+  "title_uk": "Bloomberg: Україна може зіткнутися з найважчою зимою",
+  "summary_uk": "Bloomberg пояснює, чому ця зима може стати для України особливо складною. За оцінкою видання, Путін намагається зламати країну саме тоді, коли США за Дональда Трампа відходять від колись потужної оборонної допомоги. Детальніший розбір — в оригінальному матеріалі.",
+  "category": "ukraine",
+  "published": "2026-12-03T21:51:00+00:00",
+  "added": "2026-12-04T04:30:04+00:00"
+ },
+ {
   "id": "9ba80fca0b9d",
   "source": "CNBC",
   "link": "https://www.cnbc.com/2026/12/03/cftc-prediction-markets-incentives-marketing.html",
@@ -1221,45 +1261,5 @@
   "category": "world",
   "published": "2026-11-30T12:02:34+00:00",
   "added": "2026-11-30T16:30:27+00:00"
- },
- {
-  "id": "0462dd2e44de",
-  "source": "Bloomberg",
-  "link": "https://www.bloomberg.com/news/articles/2026-11-30/russian-oil-in-india-trades-at-widest-discount-since-july",
-  "title_uk": "Знижка на російську нафту в Індії стала найбільшою з липня",
-  "summary_uk": "Російська нафта, яку постачають до Індії, торгується з найглибшою за понад чотири місяці знижкою до світових цін, повідомляє Bloomberg. Причина — конкуренція зі зростаючими поставками з Близького Сходу. Для України це сигнал про тиск на нафтові доходи Росії на одному з її ключових ринків.",
-  "category": "energy",
-  "published": "2026-11-30T11:37:04+00:00",
-  "added": "2026-11-30T16:30:27+00:00"
- },
- {
-  "id": "cbdb3d49884c",
-  "source": "Financial Times",
-  "link": "https://www.ft.com/content/7629f8ea-daa6-4e9d-a91a-4f48b1e1235f?syn-25a6b1a6=1",
-  "title_uk": "Енергетиці знадобиться $675 млрд на систему захисту від перебоїв постачання",
-  "summary_uk": "За даними FT, енергетичний сектор стикається з потребою інвестувати близько $675 млрд у резервну інфраструктуру «про всяк випадок»: трубопроводи, аварійні запаси та танкерний флот. Мета таких вкладень — зменшити вразливість до перебоїв у постачанні.",
-  "category": "energy",
-  "published": "2026-11-30T05:00:08+00:00",
-  "added": "2026-11-30T12:30:22+00:00"
- },
- {
-  "id": "431bde676352",
-  "source": "The Wall Street Journal",
-  "link": "https://www.wsj.com/business/deals/clariant-agrees-to-4-7-billion-acquisition-of-new-york-listed-ashland-b0897809?mod=rss_markets_main",
-  "title_uk": "Швейцарська Clariant купує американську Ashland за $4,7 млрд",
-  "summary_uk": "Хімічний концерн Clariant погодився придбати Ashland, акції якої торгуються в Нью-Йорку, за $4,7 млрд. Окремо компанія домовилася продати свій бізнес адсорбентів компанії Minerals Technologies за $957 млн.",
-  "category": "companies",
-  "published": "2026-11-30T07:50:00+00:00",
-  "added": "2026-11-30T12:30:22+00:00"
- },
- {
-  "id": "6e56ecc81a88",
-  "source": "Bloomberg",
-  "link": "https://www.bloomberg.com/news/articles/2026-11-30/targa-agrees-to-buy-blackstone-backed-pipeline-operator-kinetik",
-  "title_uk": "Targa Resources домовилася купити трубопровідного оператора Kinetik за $13,3 млрд",
-  "summary_uk": "Американська Targa Resources оголосила про угоду щодо придбання Kinetik Holdings, публічної трубопровідної компанії, частка в якій належить Blackstone. Сума угоди — $13,3 млрд, мета — розширити присутність у Пермському басейні, одному з головних нафтогазових регіонів США.",
-  "category": "companies",
-  "published": "2026-11-30T11:10:23+00:00",
-  "added": "2026-11-30T12:30:22+00:00"
  }
 ]
