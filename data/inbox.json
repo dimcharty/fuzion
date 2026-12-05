@@ -1,5 +1,38 @@
 [
  {
+  "id": "6a420ff0101d",
+  "source": "MarketWatch",
+  "lang": "en",
+  "weight": 6,
+  "title": "Jensen Huang said ‘I do not recall’ more than 100 times in House testimony — and other new takeaways",
+  "teaser": "Transcript of closed-door hearing released moments after Nvidia acknowledged delay of a key filing.",
+  "link": "https://www.marketwatch.com/story/jensen-huang-said-i-do-not-recall-more-than-100-times-in-house-testimony-and-other-new-takeaways-3fbb2560?mod=mw_rss_topstories",
+  "published": "2026-12-05T01:27:00+00:00",
+  "seen": "2026-12-05T01:50:25+00:00"
+ },
+ {
+  "id": "c4dfd86fe6d6",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "US pilot rescued after F-16 fighter jet downed near Iran",
+  "teaser": "Donald Trump confirmed an incident near the Strait of Hormuz but did not say if the plane had been shot down",
+  "link": "https://www.ft.com/content/c03044cf-133c-4e95-a887-a314462cd148?syn-25a6b1a6=1",
+  "published": "2026-12-05T00:50:39+00:00",
+  "seen": "2026-12-05T01:50:25+00:00"
+ },
+ {
+  "id": "da717ffa3060",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Wall Street Week | Jensen's Second Term, Denver Housing Paradox, Buffett's Lasting Lessons",
+  "teaser": "This week, former IBM CEO Sam Palmisano and IPO adviser Lise Buyer discuss what the Jensen Huang scandal means for Nvidia, for the next wave of tech companies preparing to go public, and for corporate governance broadly. And a $1 trillion sovereign wealth fund that owns stakes…",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-05/wall-street-week-jensen-s-second-term-housing-paradox-video",
+  "published": "2026-12-05T00:13:10+00:00",
+  "seen": "2026-12-05T01:50:25+00:00"
+ },
+ {
   "id": "b21fbc6576d1",
   "source": "Bloomberg",
   "lang": "en",
@@ -306,6 +339,17 @@
   "link": "https://www.bloomberg.com/news/articles/2026-12-04/samsung-is-said-to-near-15-billion-deal-for-modexus-solutions",
   "published": "2026-12-04T21:07:06+00:00",
   "seen": "2026-12-05T00:30:40+00:00"
+ },
+ {
+  "id": "2252ea4c8a62",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "US Supreme Court allows firing squad execution of former soldier",
+  "teaser": "Nidal Malik Hasan is set to be executed on Saturday for killing 13 people in Fort Hood, Texas, in 2009",
+  "link": "https://www.ft.com/content/7756351f-c5f3-4e63-a96e-7c7d098ed30e?syn-25a6b1a6=1",
+  "published": "2026-12-04T20:47:13+00:00",
+  "seen": "2026-12-05T01:50:25+00:00"
  },
  {
   "id": "5e06be305fe4",
@@ -2530,6 +2574,17 @@
   "seen": "2026-12-04T00:30:55+00:00"
  },
  {
+  "id": "11bb470bca91",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "Financial Services Roundup: Market Talk",
+  "teaser": "Find insight on MA Financial, Coinbase, Saudi and Qatari stocks and more in the latest Market Talks covering Financial Services.",
+  "link": "https://www.wsj.com/business/financial-services-roundup-market-talk-a2cce236?mod=rss_markets_main",
+  "published": "2026-12-03T21:53:00+00:00",
+  "seen": "2026-12-05T01:50:25+00:00"
+ },
+ {
   "id": "1d9a563bb14c",
   "source": "Bloomberg",
   "lang": "en",
@@ -2836,6 +2891,17 @@
   "link": "https://www.bloomberg.com/news/articles/2026-12-03/port-authority-s-1-1-billion-muni-deal-attracts-solid-demand",
   "published": "2026-12-03T18:12:15+00:00",
   "seen": "2026-12-03T20:30:12+00:00"
+ },
+ {
+  "id": "7fcbd5117572",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "TD Bank Dividend Lifted as Quarterly Earnings Climb",
+  "teaser": "Toronto-Dominion Bank is lifting its dividend payout for a second time this year as the Canadian lender chases greater efficiencies and cost savings and leans into artificial intelligence.",
+  "link": "https://www.wsj.com/finance/banking/td-bank-dividend-lifted-as-quarterly-earnings-climb-c392663b?mod=rss_markets_main",
+  "published": "2026-12-03T18:10:00+00:00",
+  "seen": "2026-12-05T01:50:25+00:00"
  },
  {
   "id": "37fdea246f4c",
@@ -3232,71 +3298,5 @@
   "link": "https://www.bloomberg.com/news/articles/2026-12-03/newest-india-carmaker-eyes-100-000-unit-goal-in-first-full-year",
   "published": "2026-12-03T14:50:13+00:00",
   "seen": "2026-12-03T16:31:06+00:00"
- },
- {
-  "id": "0766e5af51bf",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "US Initial Jobless Claims Fall, But They May Be 'Junk'",
-  "teaser": "181,000 initial jobless claims were filed in the week ending November 28, that was down 10,000 from the previous week. It's the lowest number of claims since 1969, but since it was a short week due to Thanksgiving - some say these numbers don't mean much. Bloomberg's Michael…",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-03/us-initial-jobless-claims-fall-but-they-may-be-junk-video",
-  "published": "2026-12-03T14:45:53+00:00",
-  "seen": "2026-12-03T16:31:06+00:00"
- },
- {
-  "id": "f95d6ea44b0c",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "Capital Power Agrees to $9.8 Billion Takeover by Apollo, CPP Investments",
-  "teaser": "The Alberta electricity producer said access to reliable capital is expected to offer it greater financial flexibility to support investments across Canada and the U.S.",
-  "link": "https://www.wsj.com/business/deals/capital-power-agrees-to-9-8-billion-takeover-by-apollo-cpp-investments-f8e59a02?mod=rss_markets_main",
-  "published": "2026-12-03T14:44:00+00:00",
-  "seen": "2026-12-03T16:31:06+00:00"
- },
- {
-  "id": "69707577699c",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Debt-Shy Guatemala Urged to Spend Its Way to Investment Grade",
-  "teaser": "Debt-phobic Guatemala is being urged to spend more to win a credit-rating upgrade, bucking a global trend of governments under pressure to curb soaring debt.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-03/debt-shy-guatemala-urged-to-spend-its-way-to-investment-grade",
-  "published": "2026-12-03T14:42:19+00:00",
-  "seen": "2026-12-03T16:31:06+00:00"
- },
- {
-  "id": "4dabbbc26094",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "ETFs to Watch: Magnificent 7 Minus Tesla and Betting on Venezuela",
-  "teaser": "In this episode of Trillions , we look at an ETF tied to Venezuela and one that takes on the Magnificent 7 — minus Musk.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-03/etfs-to-watch-magnificent-7-minus-tesla-and-betting-on-venezuela",
-  "published": "2026-12-03T14:31:56+00:00",
-  "seen": "2026-12-03T16:31:06+00:00"
- },
- {
-  "id": "9e031133a263",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Whey Prices Plunge as Companies Turn to Protein Alternatives",
-  "teaser": "Whey prices are collapsing worldwide, even as the global appetite for protein shows no signs of slowing.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-03/whey-prices-plunge-as-companies-turn-to-protein-alternatives",
-  "published": "2026-12-03T14:18:15+00:00",
-  "seen": "2026-12-03T16:31:06+00:00"
- },
- {
-  "id": "c4e90aaca7e8",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "Senate Committee Heaps Pressure on UBS Over Nazi Accounts",
-  "teaser": "The calls for greater Treasury oversight come as the Swiss banking giant increasingly looks to the U.S. for growth.",
-  "link": "https://www.wsj.com/finance/banking/senate-committee-heaps-pressure-on-ubs-over-nazi-accounts-e3815616?mod=rss_markets_main",
-  "published": "2026-12-03T14:18:00+00:00",
-  "seen": "2026-12-04T05:44:38+00:00"
  }
 ]
