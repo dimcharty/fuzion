@@ -1,5 +1,38 @@
 [
  {
+  "id": "3a3e4f051ee5",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "US military executes Fort Hood murderer by firing squad",
+  "teaser": "Death sentence of former Army Major Nidal Malik Hasan was carried out on the same base where he killed 13 people and injured 32 in 2009",
+  "link": "https://www.ft.com/content/fe164c14-9148-4130-9ea6-9719554296f6?syn-25a6b1a6=1",
+  "published": "2026-12-05T20:04:42+00:00",
+  "seen": "2026-12-05T20:30:24+00:00"
+ },
+ {
+  "id": "f220c9a17992",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Big Tech’s Borrowing Slowdown Offers Relief to US Bond Investors",
+  "teaser": "After a headlong rush to fuel the artificial intelligence race, Big Tech may finally ease off of the biggest corporate bond market.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-05/in-ai-tug-of-war-us-bond-investors-gain-ground-credit-weekly",
+  "published": "2026-12-05T20:00:00+00:00",
+  "seen": "2026-12-05T20:30:24+00:00"
+ },
+ {
+  "id": "861799de6b14",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "OpenAI and Anthropic accelerate plans to overhaul encryption systems",
+  "teaser": "Switch to post-quantum cryptography by ‘first half of 2027’ comes after creators of ChatGPT and Claude warned of weaknesses in existing systems",
+  "link": "https://www.ft.com/content/f98a5a08-f757-44ad-935b-27ea0b0a43ac?syn-25a6b1a6=1",
+  "published": "2026-12-05T19:33:59+00:00",
+  "seen": "2026-12-05T20:30:24+00:00"
+ },
+ {
   "id": "f131b82556d8",
   "source": "MarketWatch",
   "lang": "en",
@@ -31,6 +64,17 @@
   "link": "https://www.bloomberg.com/news/videos/2026-12-05/by-the-way-headlines-you-may-have-missed-video",
   "published": "2026-12-05T16:23:17+00:00",
   "seen": "2026-12-05T16:29:54+00:00"
+ },
+ {
+  "id": "a18871ccb6ea",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "На ЗАЕС оголосили перемирʼя для відновлення зовнішнього електропостачання",
+  "teaser": "5 грудня набуло чинності дев'яте локальне перемир'я, досягнуте за посередництва Міжнародного агентства з атомної енергії (МАГАТЕ), і наразі тривають ремонтні роботи з відновлення зовнішнього електропостачання Запорізької атомної електростанції (ЗАЕС).",
+  "link": "https://epravda.com.ua/energetika/na-zaes-ogolosili-chergove-peremir-ya-dlya-vidnovlennya-elektropostachannya-828389/",
+  "published": "2026-12-05T16:10:00+00:00",
+  "seen": "2026-12-05T20:30:24+00:00"
  },
  {
   "id": "5f0511a53069",
@@ -121,6 +165,17 @@
   "seen": "2026-12-05T16:29:54+00:00"
  },
  {
+  "id": "5c8d2efa3b76",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "На Хмельниччині Ворог атакував енергетику: є знеструмлення",
+  "teaser": "Внаслідок чергової російської атаки на Хмельниччині пошкоджено енергетичне обладнання. Є знеструмлення споживачів електроенергії.",
+  "link": "https://epravda.com.ua/energetika/na-hmelnichchini-znestrumlenni-pislya-ataki-voroga-828388/",
+  "published": "2026-12-05T14:55:00+00:00",
+  "seen": "2026-12-05T20:30:24+00:00"
+ },
+ {
   "id": "e43cc4fe064c",
   "source": "Bloomberg",
   "lang": "en",
@@ -141,6 +196,17 @@
   "link": "https://www.bloomberg.com/news/articles/2026-12-05/arini-hedge-fund-losses-deepen-to-35-after-november-declines",
   "published": "2026-12-05T14:14:24+00:00",
   "seen": "2026-12-05T16:29:54+00:00"
+ },
+ {
+  "id": "9dcafe480822",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Bitcoin впав нижче 42 тисяч доларів вперше з 2024 року",
+  "teaser": "Біткойн, найбільша у світі криптовалюта за ринковою вартістю, у суботу подешевшав приблизно на 13,8 % і коштував 41 399,77 доларів.",
+  "link": "https://epravda.com.ua/finances/bitkoyn-vpav-do-naynizhchih-pokaznikiv-z-2024-roku-828387/",
+  "published": "2026-12-05T14:12:00+00:00",
+  "seen": "2026-12-05T20:30:24+00:00"
  },
  {
   "id": "4ddbfadb7070",
@@ -231,6 +297,17 @@
   "seen": "2026-12-05T16:29:54+00:00"
  },
  {
+  "id": "e4fd9b57eed7",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Exxon провела інспекцію ключового нафтового проєкту у Венесуелі",
+  "teaser": "Керівники компанії ExxonMobil цього тижня оглянули нафтовий проєкт у Венесуелі, в якому має частку Китайська національна нафтова корпорація, оскільки інтерес американського нафтового гіганта до великих родовищ важкої сирої нафти в поясі Оріноко зріс.",
+  "link": "https://epravda.com.ua/energetika/exxon-inspektuvali-velikiy-naftoviy-proyekt-u-venesueli-828386/",
+  "published": "2026-12-05T12:58:00+00:00",
+  "seen": "2026-12-05T20:30:24+00:00"
+ },
+ {
   "id": "88ad2177f3b1",
   "source": "Financial Times",
   "lang": "en",
@@ -253,6 +330,39 @@
   "seen": "2026-12-05T12:30:12+00:00"
  },
  {
+  "id": "969ac81d8179",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Росіяни атакували об'єкти Нафтогазу одразу в трьох областях",
+  "teaser": "Вночі та сьогодні вранці росія масовано атакувала об'єкти Групи Нафтогаз у трьох областях України.",
+  "link": "https://epravda.com.ua/biznes/rosiyani-atakuvali-ob-yekti-naftogazu-odrazu-v-troh-oblastyah-828385/",
+  "published": "2026-12-05T11:45:00+00:00",
+  "seen": "2026-12-05T20:30:24+00:00"
+ },
+ {
+  "id": "5445e12100ef",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Ворог атакував енергетиків у прифронтовому регіоні",
+  "teaser": "Росіяни атакували автівку енергетиків ДТЕК у прифронтовому регіоні, пошкодивши її.",
+  "link": "https://epravda.com.ua/biznes/vorog-atakuvav-energetikiv-u-prifrontovomu-regioni-828384/",
+  "published": "2026-12-05T11:35:00+00:00",
+  "seen": "2026-12-05T20:30:24+00:00"
+ },
+ {
+  "id": "4b228338240d",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Як обрати пожежну сигналізацію для підприємства",
+  "teaser": "",
+  "link": "https://epravda.com.ua/tehnologiji/yak-obrati-pozhezhnu-signalizaciyu-dlya-pidpriyemstva-828236/",
+  "published": "2026-12-05T11:00:00+00:00",
+  "seen": "2026-12-05T20:30:24+00:00"
+ },
+ {
   "id": "b98f7914399d",
   "source": "Bloomberg",
   "lang": "en",
@@ -264,6 +374,17 @@
   "seen": "2026-12-05T12:30:12+00:00"
  },
  {
+  "id": "f4649cbeba4c",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Корецький: наслідки атак РФ – у 13 регіонах України",
+  "teaser": "Вночі та зранку Росія атакувала Україну ракетами і дронами, наслідки є в 13 регіонах.",
+  "link": "https://epravda.com.ua/biznes/koreckiy-naslidki-atak-rf-u-13-regionah-ukrajini-828383/",
+  "published": "2026-12-05T10:55:00+00:00",
+  "seen": "2026-12-05T20:30:24+00:00"
+ },
+ {
   "id": "55d741a9b903",
   "source": "Bloomberg",
   "lang": "en",
@@ -273,6 +394,17 @@
   "link": "https://www.bloomberg.com/news/articles/2026-12-05/indian-flagged-tanker-attacked-off-uae-port-crew-safe",
   "published": "2026-12-05T10:35:45+00:00",
   "seen": "2026-12-05T12:30:12+00:00"
+ },
+ {
+  "id": "770d94b160d2",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Хуанг 260 разів сказав у конгресі \"Не пам'ятаю\" і \"Не знаю\" – ЗМІ",
+  "teaser": "За підрахунками журналістів BBC, під час закритих слухань гендиректор Nvidia Дженсен Хуанг 138 разів сказав \"Я не пам'ятаю\" і 122 рази \"Я не знаю\".",
+  "link": "https://epravda.com.ua/biznes/huang-260-raziv-skazav-u-kongresi-ne-pam-yatayu-i-ne-znayu-zmi-828382/",
+  "published": "2026-12-05T10:10:00+00:00",
+  "seen": "2026-12-05T20:30:24+00:00"
  },
  {
   "id": "5aa6a1e3d331",
@@ -297,6 +429,28 @@
   "seen": "2026-12-05T10:46:09+00:00"
  },
  {
+  "id": "a647913d5590",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Через атаки РФ в Україні – нові знеструмлення",
+  "teaser": "Через російські обстріли в Україні на ранок 5 грудня знеструмлена частина споживачів у декількох областях, у більшості регіонів діють графіки погодинних відключень електроенергії.",
+  "link": "https://epravda.com.ua/biznes/cherez-ataki-rf-v-ukrajini-novi-znestrumlennya-828381/",
+  "published": "2026-12-05T09:42:00+00:00",
+  "seen": "2026-12-05T20:30:24+00:00"
+ },
+ {
+  "id": "99ca7af45422",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "У Польщі призупинили роботу два аеропорти на тлі російської атаки по Україні",
+  "teaser": "У суботу, 5 грудня, Польща підняла бойову авіацію та призупинила діяльність у двох своїх аеропортах у зв'язку з російською атакою по регіонах України із застосуванням далекобійної російської авіації.",
+  "link": "https://epravda.com.ua/biznes/u-polshchi-prizupinili-robotu-dva-aeroporti-na-tli-rosiyskoji-ataki-po-ukrajini-828380/",
+  "published": "2026-12-05T09:15:00+00:00",
+  "seen": "2026-12-05T20:30:24+00:00"
+ },
+ {
   "id": "1af2997c4bdd",
   "source": "Bloomberg",
   "lang": "en",
@@ -317,6 +471,17 @@
   "link": "https://www.bloomberg.com/news/articles/2026-12-05/saudi-arabia-cuts-all-oil-prices-to-asia-for-january-2027",
   "published": "2026-12-05T08:22:43+00:00",
   "seen": "2026-12-05T10:46:09+00:00"
+ },
+ {
+  "id": "af105c38abd9",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Атака на Київ: пошкоджено інфраструктуру і житло, є поранені",
+  "teaser": "У Києві російські війська поцілили у обʼєкт інфраструктури, пошкодили приватні житлові будинки, постраждало вже шестеро людей.",
+  "link": "https://epravda.com.ua/biznes/ataka-na-kijiv-poshkodzheno-infrastrukturu-i-zhitlo-ye-poraneni-828379/",
+  "published": "2026-12-05T08:22:00+00:00",
+  "seen": "2026-12-05T20:30:24+00:00"
  },
  {
   "id": "3113f6bf7a31",
@@ -3133,170 +3298,5 @@
   "link": "https://www.bloomberg.com/news/articles/2026-12-03/argentina-s-pampa-energia-nears-deal-for-2-7-billion-fertilizer-plant",
   "published": "2026-12-03T21:19:44+00:00",
   "seen": "2026-12-04T00:30:55+00:00"
- },
- {
-  "id": "f13b6deab9dc",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "Wealthfront Aims to Make a Popular Tax-Saving Trade More Mainstream",
-  "teaser": "The tax-aware long-short strategy has grown into a nearly $200 billion industry as investors try to harvest stock-market gains without all the taxes",
-  "link": "https://www.wsj.com/finance/investing/wealthfront-aims-to-make-a-popular-tax-saving-trade-more-mainstream-58b0b4e9?mod=rss_markets_main",
-  "published": "2026-12-03T21:00:00+00:00",
-  "seen": "2026-12-04T00:30:55+00:00"
- },
- {
-  "id": "31385007bfc0",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Japanese Households Snap Up Government Bonds as Yields Rise",
-  "teaser": "For years, Japanese savers had little reason to buy government bonds. Now, with yields near their highest in a generation, households are piling in.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-03/japanese-households-snap-up-government-bonds-as-yields-rise",
-  "published": "2026-12-03T21:00:00+00:00",
-  "seen": "2026-12-04T04:30:19+00:00"
- },
- {
-  "id": "9aa046723415",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Lula’s Team Readies Additional Fiscal Package Worth $12 Billion",
-  "teaser": "President Luiz Inácio Lula da Silva’s economic team is finalizing a second package of measures to shore up Brazil’s public finances, including as much as 50 billion reais ($8.8 billion) in spending cuts and another 20 billion reais in revenue-raising proposals, according to an…",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-03/lula-s-team-readies-additional-fiscal-package-worth-12-billion",
-  "published": "2026-12-03T20:10:01+00:00",
-  "seen": "2026-12-03T20:30:12+00:00"
- },
- {
-  "id": "f56f8cd8c7fd",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "OpenAI and Anthropic disclosures triggered US encryption warning",
-  "teaser": "Discoveries signalled that the technology would come under threat from AI sooner than anticipated",
-  "link": "https://www.ft.com/content/319cf763-44ce-4597-bfd6-518d73038f39?syn-25a6b1a6=1",
-  "published": "2026-12-03T20:07:32+00:00",
-  "seen": "2026-12-03T20:30:12+00:00"
- },
- {
-  "id": "a614f5746f2e",
-  "source": "CNBC",
-  "lang": "en",
-  "weight": 6,
-  "title": "Gold jumps almost 3% as bitcoin slides on latest encryption panic",
-  "teaser": "Gold rallied Thursday as bitcoin slid with investors weighing fresh warnings regarding security risks surrounding encryption systems.",
-  "link": "https://www.cnbc.com/2026/12/03/gold-jumps-2percent-as-bitcoin-slides-on-latest-encryption-panic-.html",
-  "published": "2026-12-03T20:04:53+00:00",
-  "seen": "2026-12-05T12:30:12+00:00"
- },
- {
-  "id": "b9363b3d8cbe",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "Nvidia’s Jensen Huang is battling to defend his stewardship over the AI ecosystem. And here’s how exposed the S&P 500 really is.",
-  "teaser": "Roughly $4 out of every $10 in the S&P 500 is riding directly on the AI buildout, according to one estimate",
-  "link": "https://www.marketwatch.com/story/nvidias-jensen-huang-is-battling-to-defend-his-stewardship-over-the-ai-ecosystem-and-heres-how-exposed-the-s-p-500-really-is-d5330984?mod=mw_rss_topstories",
-  "published": "2026-12-03T19:57:00+00:00",
-  "seen": "2026-12-03T20:30:12+00:00"
- },
- {
-  "id": "ec2718faea95",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "NZ Is ‘on Sale’ as Weak Kiwi Widens Rural-Urban Economic Split",
-  "teaser": "New Zealand’s battered dollar is deepening an economic divide, with farmers and tourism operators thriving while urban businesses and consumers struggle with rising costs. It’s a reversal of a pattern in recent decades, when big cities largely prospered while regional economies…",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-03/nz-is-on-sale-as-weak-kiwi-widens-rural-urban-economic-split",
-  "published": "2026-12-03T19:54:25+00:00",
-  "seen": "2026-12-03T20:30:12+00:00"
- },
- {
-  "id": "64211d018b1e",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Huang hammered by Senators over AI chip smuggling and national security",
-  "teaser": "Nvidia CEO grilled in fiery hearing over relationship with a woman suspected to be a Chinese spy",
-  "link": "https://www.ft.com/content/e0407c02-32b8-4974-9b20-6172fe6587a3?syn-25a6b1a6=1",
-  "published": "2026-12-03T19:51:59+00:00",
-  "seen": "2026-12-03T20:30:12+00:00"
- },
- {
-  "id": "d552db72091b",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Here’s What BlackRock Wants Its First ETIFs to Look Like",
-  "teaser": "The proposed vehicles underscore the firm’s ambitions for a model that, if approved, could open a new front in Wall Street’s push to bring private assets to retail investors",
-  "link": "https://www.bloomberg.com/news/newsletters/2026-12-03/here-s-what-blackrock-wants-its-first-etifs-to-look-like",
-  "published": "2026-12-03T19:49:11+00:00",
-  "seen": "2026-12-03T20:30:12+00:00"
- },
- {
-  "id": "24851d6918d6",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Kalshi Delays CPI Futures Launch as It Seeks More Institutions",
-  "teaser": "Kalshi Inc. is delaying the start of a new market for futures tied to US inflation as it seeks to onboard more institutional investors before the launch.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-03/kalshi-delays-cpi-futures-launch-as-it-seeks-more-institutions",
-  "published": "2026-12-03T19:33:40+00:00",
-  "seen": "2026-12-03T20:30:12+00:00"
- },
- {
-  "id": "928782bd9e76",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "It’s Time to Send Us Your Questions",
-  "teaser": "Ask Joe and Tracy anything!",
-  "link": "https://www.bloomberg.com/news/newsletters/2026-12-03/it-s-time-to-send-us-your-questions",
-  "published": "2026-12-03T19:29:58+00:00",
-  "seen": "2026-12-03T20:30:12+00:00"
- },
- {
-  "id": "ba435ed71a19",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "My husband covers his dad’s housing costs while his sister lives there rent-free. Can we evict her when their father dies?",
-  "teaser": "“His sister, 50, still lives at home and has never paid for rent, utilities or groceries.”",
-  "link": "https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053?mod=mw_rss_topstories",
-  "published": "2026-12-03T19:15:00+00:00",
-  "seen": "2026-12-03T20:30:12+00:00"
- },
- {
-  "id": "3e8f218239f1",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Goldman’s Flood Says Stock Investors Are Ready to Reload on Risk",
-  "teaser": "US stock investors are ready to start putting money back to work after spending much of the second half of 2026 bracing for the next market shock as returns dwindled, according to Goldman Sachs Group Inc.’s John Flood.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-03/goldman-s-flood-says-stock-investors-are-ready-to-reload-on-risk",
-  "published": "2026-12-03T19:11:56+00:00",
-  "seen": "2026-12-03T20:30:12+00:00"
- },
- {
-  "id": "9ba80fca0b9d",
-  "source": "CNBC",
-  "lang": "en",
-  "weight": 6,
-  "title": "Regulator wants to rein in prediction markets' incentive programs, marketing practices",
-  "teaser": "It’s the latest move by the Commodity Futures Trading Commission to rein in prediction markets, even as it supports the industry’s growth.",
-  "link": "https://www.cnbc.com/2026/12/03/cftc-prediction-markets-incentives-marketing.html",
-  "published": "2026-12-03T19:08:31+00:00",
-  "seen": "2026-12-03T20:30:12+00:00"
- },
- {
-  "id": "168a29af4f53",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Cable One Lays Groundwork for Possible Bankruptcy as Deal Stalls",
-  "teaser": "Cable One Inc. is making early preparations for a possible Chapter 11 bankruptcy filing, according to people familiar with the matter, as its planned acquisition of an equity stake in Mega Broadband Investments remains held up in court.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-03/cable-one-lays-groundwork-for-possible-bankruptcy-as-deal-stalls",
-  "published": "2026-12-03T19:04:48+00:00",
-  "seen": "2026-12-03T20:30:12+00:00"
  }
 ]
