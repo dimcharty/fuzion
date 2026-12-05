@@ -1,5 +1,27 @@
 [
  {
+  "id": "3113f6bf7a31",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Oil Firm With Indian Roots Is Quietly Building a Nigerian Empire",
+  "teaser": "A Nigerian oil company, founded by two brothers once at the center of one of India’s biggest corporate scandals, is rapidly expanding its reach across Africa’s top crude producer.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-05/oil-firm-with-indian-roots-is-quietly-building-a-nigerian-empire",
+  "published": "2026-12-05T06:00:00+00:00",
+  "seen": "2026-12-05T08:30:24+00:00"
+ },
+ {
+  "id": "d19d83c2b755",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Cash-Strapped SpiceJet to Suspend Flights for Six Days",
+  "teaser": "SpiceJet Ltd. is suspending scheduled flights for six days starting Saturday as the cash-strapped Indian carrier seeks to stabilize its operations and shore up finances.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-05/cash-strapped-spicejet-to-suspend-flights-for-six-days",
+  "published": "2026-12-05T05:05:02+00:00",
+  "seen": "2026-12-05T08:30:24+00:00"
+ },
+ {
   "id": "8bceeb35b54f",
   "source": "Financial Times",
   "lang": "en",
@@ -196,6 +218,17 @@
   "link": "https://www.marketwatch.com/story/heres-what-lies-ahead-for-berkshire-hathaway-after-the-passing-of-warren-buffett-legendary-investor-and-marketwatch-fan-302e0a6f?mod=mw_rss_topstories",
   "published": "2026-12-04T23:07:00+00:00",
   "seen": "2026-12-05T00:30:40+00:00"
+ },
+ {
+  "id": "3512ecbb1056",
+  "source": "MarketWatch",
+  "lang": "en",
+  "weight": 6,
+  "title": "‘I’m appalled’: Why were people so mean to this 66-year-old nurse with just $500 to her name?",
+  "teaser": "“The paucity of her personal details makes it impossible to stand in judgment.”",
+  "link": "https://www.marketwatch.com/story/im-appalled-why-were-people-so-mean-to-this-66-year-old-nurse-with-just-500-to-her-name-e6feaf1b?mod=mw_rss_topstories",
+  "published": "2026-12-04T23:00:00+00:00",
+  "seen": "2026-12-05T08:30:24+00:00"
  },
  {
   "id": "b8f4fc284406",
@@ -3264,39 +3297,6 @@
   "teaser": "“She had unmonitored access to their entire estate but denied taking anything.”",
   "link": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
   "published": "2026-12-03T16:15:00+00:00",
-  "seen": "2026-12-03T16:31:06+00:00"
- },
- {
-  "id": "23a16f175a52",
-  "source": "CNBC",
-  "lang": "en",
-  "weight": 6,
-  "title": "Major crypto political donors lend Trump Media $450 million to help repay debt",
-  "teaser": "Coinbase and Blockchain.com collectively lent Trump Media $450 million through affiliates to help repay debt tied to its bitcoin bet.",
-  "link": "https://www.cnbc.com/2026/12/03/trump-media-coinbase-blockchain-crypto-loans.html",
-  "published": "2026-12-03T16:13:18+00:00",
-  "seen": "2026-12-03T16:31:06+00:00"
- },
- {
-  "id": "8976112dc040",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Cliffwater Caps Fund for Fourth Straight Quarter as 15% Want Out",
-  "teaser": "Cliffwater’s flagship private credit fund has capped redemptions for the fourth consecutive quarter, after investors sought to pull about 15% of shares.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-03/cliffwater-caps-fund-for-fourth-straight-quarter-as-15-want-out",
-  "published": "2026-12-03T16:12:21+00:00",
-  "seen": "2026-12-03T16:31:06+00:00"
- },
- {
-  "id": "5a96f38e1f76",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "BP Rejects German Proposal for Handing Back Costly Wind Leases",
-  "teaser": "BP Plc is unwilling to hand back costly offshore wind power leases under conditions currently offered by the German government, risking a standoff that could delay billions of dollars in investment.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-03/bp-rejects-german-proposal-for-handing-back-costly-wind-leases",
-  "published": "2026-12-03T16:05:26+00:00",
   "seen": "2026-12-03T16:31:06+00:00"
  }
 ]
