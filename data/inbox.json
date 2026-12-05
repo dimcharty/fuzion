@@ -1,5 +1,49 @@
 [
  {
+  "id": "5aa6a1e3d331",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "UK spy chief warns over Russian use of AI for ‘cognitive warfare’",
+  "teaser": "Britain and allies should prepare for intensification of Moscow’s efforts to sow division, MI6 head says",
+  "link": "https://www.ft.com/content/36fc68fb-4170-4901-a3bd-0bdb3a97143a?syn-25a6b1a6=1",
+  "published": "2026-12-05T09:50:43+00:00",
+  "seen": "2026-12-05T10:46:09+00:00"
+ },
+ {
+  "id": "0bb5c88730b5",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Philippines Central Bank Says May Raise Benchmark Rate Further",
+  "teaser": "Philippines Central Bank Governor Eli Remolona said monetary authorities may raise the key interest rate further during a meeting later this month, but the extent will depend on how they view recent data.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-05/philippines-central-bank-says-may-raise-benchmark-rate-further",
+  "published": "2026-12-05T09:45:02+00:00",
+  "seen": "2026-12-05T10:46:09+00:00"
+ },
+ {
+  "id": "1af2997c4bdd",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Investors Ditched Bullish European Stocks Call and Got Burned",
+  "teaser": "Coming into 2026, global money managers were primed for a big rally in European stocks. Then the Iran war hit, oil prices soared and, nearly overnight, sentiment soured. Fearful that the energy spike would throttle the continent’s already fragile economies, they yanked billions…",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-05/investors-ditched-bullish-european-stocks-call-and-got-burned",
+  "published": "2026-12-05T09:00:00+00:00",
+  "seen": "2026-12-05T10:46:09+00:00"
+ },
+ {
+  "id": "2d72aead634c",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Saudi Arabia Cuts All Oil Prices to Asia for January 2027",
+  "teaser": "Saudi Arabia will cut all crude prices for buyers in its biggest market in Asia for a third straight month, as profit from making fuels slumps and the Persian Gulf’s biggest producers seek to retain market share by keeping their barrels competitive.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-05/saudi-arabia-cuts-all-oil-prices-to-asia-for-january-2027",
+  "published": "2026-12-05T08:22:43+00:00",
+  "seen": "2026-12-05T10:46:09+00:00"
+ },
+ {
   "id": "3113f6bf7a31",
   "source": "Bloomberg",
   "lang": "en",
@@ -3254,49 +3298,5 @@
   "link": "https://www.bloomberg.com/news/videos/2026-12-03/bloomberg-surveillance-12-3-2026-video",
   "published": "2026-12-03T16:35:05+00:00",
   "seen": "2026-12-03T18:14:12+00:00"
- },
- {
-  "id": "c29ea4058186",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Warren Buffett Biographer Recounts Billionaire’s Humble Moments",
-  "teaser": "At Warren Buffett’s go-to steakhouse, Gorat’s, he once introduced his biographer to a woman whose husband, an early Berkshire Hathaway Inc. investor, had died of cancer.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-03/warren-buffett-biographer-recounts-billionaire-s-humble-moments",
-  "published": "2026-12-03T16:27:23+00:00",
-  "seen": "2026-12-03T18:14:12+00:00"
- },
- {
-  "id": "e08b48121d91",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Calpers Votes Against Musk’s Pay Package Ahead of Annual Meeting",
-  "teaser": "The California Public Employees’ Retirement System voted against Elon Musk’s 2025 compensation package ahead of Tesla Inc.’s annual meeting Thursday.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-03/calpers-votes-against-musk-s-pay-package-ahead-of-annual-meeting",
-  "published": "2026-12-03T16:22:55+00:00",
-  "seen": "2026-12-03T18:14:12+00:00"
- },
- {
-  "id": "a614f5746f2e",
-  "source": "CNBC",
-  "lang": "en",
-  "weight": 6,
-  "title": "Gold jumps almost 3% as bitcoin slides on latest encryption panic",
-  "teaser": "Gold rallied Thursday as bitcoin slid once investors weighed fresh warnings regarding security risks surrounding encryption systems.",
-  "link": "https://www.cnbc.com/2026/12/03/gold-jumps-2percent-as-bitcoin-slides-on-latest-encryption-panic-.html",
-  "published": "2026-12-03T16:18:43+00:00",
-  "seen": "2026-12-03T16:31:06+00:00"
- },
- {
-  "id": "58b4fca39bfe",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
-  "teaser": "“She had unmonitored access to their entire estate but denied taking anything.”",
-  "link": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
-  "published": "2026-12-03T16:15:00+00:00",
-  "seen": "2026-12-03T16:31:06+00:00"
  }
 ]
