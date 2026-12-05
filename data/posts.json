@@ -1,5 +1,35 @@
 [
  {
+  "id": "1af2997c4bdd",
+  "source": "Bloomberg",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-05/investors-ditched-bullish-european-stocks-call-and-got-burned",
+  "title_uk": "Інвестори відмовилися від ставки на зростання акцій Європи — і прогадали",
+  "summary_uk": "На початку 2026 року світові керуючі активами чекали сильного зростання європейських акцій. Але війна з Іраном спричинила стрибок цін на нафту, і через побоювання, що дорога енергія загальмує економіку, оптимізм швидко зник. За даними Bloomberg, відмова від цього прогнозу обернулася для інвесторів втратами.",
+  "category": "markets",
+  "published": "2026-12-05T09:00:00+00:00",
+  "added": "2026-12-05T12:30:01+00:00"
+ },
+ {
+  "id": "2d72aead634c",
+  "source": "Bloomberg",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-05/saudi-arabia-cuts-all-oil-prices-to-asia-for-january-2027",
+  "title_uk": "Саудівська Аравія знижує ціни на всю нафту для Азії на січень 2027 року",
+  "summary_uk": "Саудівська Аравія третій місяць поспіль здешевлює всі сорти нафти для покупців в Азії — свого найбільшого ринку. Причини — падіння прибутковості виробництва пального та прагнення найбільших виробників Перської затоки втримати свою частку ринку.",
+  "category": "energy",
+  "published": "2026-12-05T08:22:43+00:00",
+  "added": "2026-12-05T12:30:01+00:00"
+ },
+ {
+  "id": "4053e32988f3",
+  "source": "Financial Times",
+  "link": "https://www.ft.com/content/a29e107f-268c-42ce-a8bb-24c6dea1d0cf?syn-25a6b1a6=1",
+  "title_uk": "Затримка звітності Nvidia породжує нові питання до чипмейкера",
+  "summary_uk": "Nvidia із запізненням подає квартальний звіт до американського регулятора. На думку Financial Times, це ставить під сумнів якість фінансової звітності компанії та культуру, яку задає її керівництво.",
+  "category": "companies",
+  "published": "2026-12-05T02:50:21+00:00",
+  "added": "2026-12-05T12:30:01+00:00"
+ },
+ {
   "id": "8ed245600aa0",
   "source": "MarketWatch",
   "link": "https://www.marketwatch.com/story/the-s-p-500-is-shaking-up-its-ranks-adding-these-stocks-from-the-energy-and-healthcare-sectors-70dc83f4?mod=mw_rss_topstories",
@@ -1252,35 +1282,5 @@
   "category": "world",
   "published": "2026-12-01T10:35:30+00:00",
   "added": "2026-12-01T20:30:28+00:00"
- },
- {
-  "id": "8775bd3ec878",
-  "source": "Bloomberg",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-01/dangote-refinery-to-pay-1-5-billion-in-special-dividends-on-ipo",
-  "title_uk": "НПЗ Данготе виплатить $1,5 млрд дивідендів на старті рекордного IPO",
-  "summary_uk": "Найбагатша людина Африки Аліко Данготе розпочав лістинг свого нафтопереробного заводу, оціненого в $48 млрд, оголосивши проміжні дивіденди близько $1,5 млрд. Це найбільше первинне розміщення акцій в історії континенту.",
-  "category": "companies",
-  "published": "2026-12-01T09:57:48+00:00",
-  "added": "2026-12-01T20:30:28+00:00"
- },
- {
-  "id": "b7dcb2c5a49b",
-  "source": "Bloomberg",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-01/us-factory-activity-holds-strong-on-pickup-in-new-orders-hiring",
-  "title_uk": "Промисловість США в листопаді зберегла темп завдяки зростанню нових замовлень",
-  "summary_uk": "Ділова активність у виробничому секторі США в листопаді залишалася сильною. Її підтримали пожвавлення нових замовлень і найм працівників. Стійкі дані з промисловості впливають на оцінки того, як діятиме ФРС.",
-  "category": "economy",
-  "published": "2026-12-01T15:00:00+00:00",
-  "added": "2026-12-01T20:30:28+00:00"
- },
- {
-  "id": "a3564bd927ce",
-  "source": "The Wall Street Journal",
-  "link": "https://www.wsj.com/finance/stocks/stock-futures-hold-on-to-gains-as-nvidia-ceo-readies-for-congress-d8c80e62?mod=rss_markets_main",
-  "title_uk": "Ф'ючерси на акції США зростають напередодні виступу глави Nvidia в Конгресі",
-  "summary_uk": "Американські фондові ф'ючерси утримують зростання на початку грудня після сильних торгів у понеділок. Інвестори стежать за першою появою генерального директора Nvidia Дженсена Хуанга перед законодавцями на Капітолійському пагорбі.",
-  "category": "markets",
-  "published": "2026-12-01T10:06:00+00:00",
-  "added": "2026-12-01T16:30:34+00:00"
  }
 ]
