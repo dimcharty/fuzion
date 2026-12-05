@@ -1,5 +1,49 @@
 [
  {
+  "id": "88ad2177f3b1",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "‘Warren Buffett’s town’: Omaha grieves for its local hero",
+  "teaser": "The identity of the Midwestern city has for years been tightly bound with its most famous resident",
+  "link": "https://www.ft.com/content/8ae88901-a5a5-4fea-a5d0-3e927eafb698?syn-25a6b1a6=1",
+  "published": "2026-12-05T12:00:09+00:00",
+  "seen": "2026-12-05T12:30:12+00:00"
+ },
+ {
+  "id": "00b6b653b816",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "Bank of America Investors Privately Question CEO’s Future",
+  "teaser": "Plus, an F-16 jet fighter went down near the Strait of Hormuz and what our columnist learned from years of conversations with Warren Buffett.",
+  "link": "https://www.wsj.com/finance/investing/bank-of-america-investors-privately-question-ceos-future-3749ccc0?mod=rss_markets_main",
+  "published": "2026-12-05T11:56:00+00:00",
+  "seen": "2026-12-05T12:30:12+00:00"
+ },
+ {
+  "id": "b98f7914399d",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Keeping the UK’s Lights On Is Getting Harder and Costlier",
+  "teaser": "Late last month, after the UK’s power grid operator declared electricity supplies were secure for the winter, the country’s energy minister privately pressed for evidence.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-05/keeping-the-uk-s-lights-on-is-getting-harder-and-costlier",
+  "published": "2026-12-05T10:59:54+00:00",
+  "seen": "2026-12-05T12:30:12+00:00"
+ },
+ {
+  "id": "55d741a9b903",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Indian-Flagged Tanker Attacked Off UAE Port, Crew Safe",
+  "teaser": "An Indian-flagged tanker carrying crude oil was targeted by an unidentified projectile near the United Arab Emirates’ Fujairah port, raising fresh concerns over the safety of commercial shipping in the region.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-05/indian-flagged-tanker-attacked-off-uae-port-crew-safe",
+  "published": "2026-12-05T10:35:45+00:00",
+  "seen": "2026-12-05T12:30:12+00:00"
+ },
+ {
   "id": "5aa6a1e3d331",
   "source": "Financial Times",
   "lang": "en",
@@ -240,6 +284,17 @@
   "link": "https://www.marketwatch.com/story/the-s-p-500-is-shaking-up-its-ranks-adding-these-stocks-from-the-energy-and-healthcare-sectors-70dc83f4?mod=mw_rss_topstories",
   "published": "2026-12-04T23:38:00+00:00",
   "seen": "2026-12-05T00:30:40+00:00"
+ },
+ {
+  "id": "58b4fca39bfe",
+  "source": "MarketWatch",
+  "lang": "en",
+  "weight": 6,
+  "title": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
+  "teaser": "“She had unmonitored access to their entire estate but denied taking anything.”",
+  "link": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
+  "published": "2026-12-04T23:30:00+00:00",
+  "seen": "2026-12-05T12:30:12+00:00"
  },
  {
   "id": "9de0db8dc9d4",
@@ -2882,6 +2937,17 @@
   "seen": "2026-12-03T20:30:12+00:00"
  },
  {
+  "id": "a614f5746f2e",
+  "source": "CNBC",
+  "lang": "en",
+  "weight": 6,
+  "title": "Gold jumps almost 3% as bitcoin slides on latest encryption panic",
+  "teaser": "Gold rallied Thursday as bitcoin slid with investors weighing fresh warnings regarding security risks surrounding encryption systems.",
+  "link": "https://www.cnbc.com/2026/12/03/gold-jumps-2percent-as-bitcoin-slides-on-latest-encryption-panic-.html",
+  "published": "2026-12-03T20:04:53+00:00",
+  "seen": "2026-12-05T12:30:12+00:00"
+ },
+ {
   "id": "b9363b3d8cbe",
   "source": "MarketWatch",
   "lang": "en",
@@ -3231,72 +3297,6 @@
   "teaser": "The largest part of the U.S. economy grew in November at the fastest pace in nine months due to a flush of new orders, but the high cost of supplies and scattered shortages acted as a brake on growth and hiring.",
   "link": "https://www.marketwatch.com/story/the-economy-is-growing-rapidly-as-the-year-comes-to-an-end-but-high-inflation-is-an-achilles-heel-61a173bc?mod=mw_rss_topstories",
   "published": "2026-12-03T16:54:00+00:00",
-  "seen": "2026-12-03T18:14:12+00:00"
- },
- {
-  "id": "b4d4df4e0883",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Bank of Canada’s Prima Model Risks Overstating Inflation, Economists Warn",
-  "teaser": "The Bank of Canada’s new inflation forecasting model is drawing scrutiny from economists who worry it could lead policymakers to overreact to price shocks as the central bank resumes raising interest rates.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-03/bank-of-canada-s-prima-model-risks-overstating-inflation-economists-warn",
-  "published": "2026-12-03T16:48:16+00:00",
-  "seen": "2026-12-03T18:14:12+00:00"
- },
- {
-  "id": "c7fa90a079d8",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Scottish Government Confirms Plans for Debut Bond Sale by April",
-  "teaser": "The Scottish government reiterated plans to kick off its first sale of bonds before April.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-03/scottish-government-confirms-plans-for-debut-bond-sale-by-april",
-  "published": "2026-12-03T16:41:54+00:00",
-  "seen": "2026-12-03T18:14:12+00:00"
- },
- {
-  "id": "c8054be1ca36",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "JPMorgan Signals Qualtrics Loan to Stay ‘Hung’ After Low Bids",
-  "teaser": "JPMorgan Chase & Co. has paused a bond deal for software firm Qualtrics International Inc., after discussions with investors broke down over the sale price, according to people familiar with the matter.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-03/jpmorgan-signals-qualtrics-loan-to-stay-hung-after-low-bids",
-  "published": "2026-12-03T16:41:46+00:00",
-  "seen": "2026-12-03T18:14:12+00:00"
- },
- {
-  "id": "54647cfe5e18",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "Why Big Tech’s encryption warning sent bitcoin down over 10%",
-  "teaser": "The world’s largest cryptocurrency was getting hammered on Thursday after titans of the artificial-intelligence world warned that AI’s rapid advancement could leave bitcoin vulnerable to digital pickpockets.",
-  "link": "https://www.marketwatch.com/story/why-big-techs-encryption-warning-sent-bitcoin-down-over-10-77ba7697?mod=mw_rss_topstories",
-  "published": "2026-12-03T16:40:00+00:00",
-  "seen": "2026-12-03T18:14:12+00:00"
- },
- {
-  "id": "125e43df6c58",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Authorized Biographer Schroeder on Warren Buffett’s Legacy",
-  "teaser": "Alice Schroeder, Warren Buffett’s authorized biographer and author of the definitive book on Buffett - \"The Snowball: Warren Buffett and the Business of Life,\" talks about her relationship with Buffett, how he wanted to be remembered and how she wrote the book. She speaks on…",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-03/alice-schroeder-on-warren-buffett-s-legacy",
-  "published": "2026-12-03T16:35:35+00:00",
-  "seen": "2026-12-03T18:14:12+00:00"
- },
- {
-  "id": "844fc4b212fc",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Stocks Fall Ahead of Jensen Huang's Second Day of Testimony on Capitol Hill",
-  "teaser": "Jonathan Ferro, Lisa Abramowicz and Annmarie Hordern speak daily with leaders and decision makers from Wall Street to Washington and beyond. No other program better positions investors and executives for the trading day than \"Bloomberg Surveillance.\" (Source: Bloomberg)",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-03/bloomberg-surveillance-12-3-2026-video",
-  "published": "2026-12-03T16:35:05+00:00",
   "seen": "2026-12-03T18:14:12+00:00"
  }
 ]
