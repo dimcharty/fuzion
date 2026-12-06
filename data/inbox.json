@@ -66,6 +66,17 @@
   "seen": "2026-12-06T05:44:15+00:00"
  },
  {
+  "id": "56da33856e28",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "BCG ties promotions to Saudi relocation for Dubai staff",
+  "teaser": "Firm urges UAE-based employees to move to Riyadh as pressure mounts on consultancies to shift operations",
+  "link": "https://www.ft.com/content/390aed63-e604-49b2-99e6-0aae0a1bac4f?syn-25a6b1a6=1",
+  "published": "2026-12-06T05:00:07+00:00",
+  "seen": "2026-12-06T10:26:30+00:00"
+ },
+ {
   "id": "81786aa1e7ae",
   "source": "Financial Times",
   "lang": "en",
@@ -3287,16 +3298,5 @@
   "link": "https://www.wsj.com/finance/currencies/intervention-trigger-not-yet-in-sight-for-yen-99825d03?mod=rss_markets_main",
   "published": "2026-12-03T23:07:00+00:00",
   "seen": "2026-12-04T19:07:51+00:00"
- },
- {
-  "id": "471f9b319ba4",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Latest Oil Market News and Analysis for Dec. 4",
-  "teaser": "Oil steadied after dropping on Thursday, as escalating clashes between the US and Iran competed with expectations of ample global supplies.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-03/latest-oil-market-news-and-analysis-for-dec-4",
-  "published": "2026-12-03T23:02:34+00:00",
-  "seen": "2026-12-04T00:30:55+00:00"
  }
 ]
