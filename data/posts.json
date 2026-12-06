@@ -1,5 +1,38 @@
 [
  {
+  "id": "f0ce081b7118",
+  "source": "The Wall Street Journal",
+  "link": "https://www.wsj.com/opinion/silicon-valley-bank-report-michelle-bowman-bdeed3fb?mod=rss_markets_main",
+  "title_uk": "Opinion | How the Fed’s Regulators Failed at Silicon Valley Bank",
+  "summary_uk": "An independent probe shows the folly of Barr-Warren supervision.",
+  "category": "world",
+  "published": "2026-12-06T16:13:00+00:00",
+  "added": "2026-12-06T19:17:33+00:00",
+  "fallback": true
+ },
+ {
+  "id": "9b4827910e8f",
+  "source": "Bloomberg",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-06/bloomberg-this-weekend-12-6-2026-video",
+  "title_uk": "Bracing for Round-the-Clock Trading, CIA Director on Nvidia Scandal",
+  "summary_uk": "The news doesn’t stop when markets close. Hosts David Gura, Christina Ruffini and Lisa Mateo bring clarity, context and a bit of humor to the weekend’s biggest headlines, LIVE from New York. Joined by Acting US Navy Secretary Hung Cao, Northrop Grumman CEO Kathy Warden, Hadrian…",
+  "category": "world",
+  "published": "2026-12-06T16:43:45+00:00",
+  "added": "2026-12-06T19:17:33+00:00",
+  "fallback": true
+ },
+ {
+  "id": "3326536b7389",
+  "source": "Financial Times",
+  "link": "https://www.ft.com/content/a1a48746-3b9a-464f-bf2f-28797d861b00?syn-25a6b1a6=1",
+  "title_uk": "Man City leaders rebuked in full misconduct ruling",
+  "summary_uk": "Independent commission says club’s chair ‘sanctioned and approved’ scheme to disguise owner funding as sponsorship revenue",
+  "category": "world",
+  "published": "2026-12-06T17:28:28+00:00",
+  "added": "2026-12-06T19:17:33+00:00",
+  "fallback": true
+ },
+ {
   "id": "3772763aa69e",
   "source": "Bloomberg",
   "link": "https://www.bloomberg.com/news/articles/2026-12-06/china-s-top-fund-managers-pivot-beyond-ai-after-painful-reversal",
@@ -1252,35 +1285,5 @@
   "category": "energy",
   "published": "2026-12-02T07:37:59+00:00",
   "added": "2026-12-02T12:30:17+00:00"
- },
- {
-  "id": "c7698ff1e030",
-  "source": "Економічна правда",
-  "link": "https://epravda.com.ua/energetika/na-chastini-kijivshchini-zaprovadili-ekstreni-vidklyuchennya-svitla-828255/",
-  "title_uk": "У Києві та двох районах Київщини діють екстрені відключення електроенергії",
-  "summary_uk": "За командою «Укренерго» екстрені відключення світла запроваджено в столиці, а також у Вишгородському й Бучанському районах Київської області. Енергосистема залишається під тиском, тож графіки споживання можуть змінюватися протягом дня.",
-  "category": "ukraine",
-  "published": "2026-12-02T07:46:00+00:00",
-  "added": "2026-12-02T12:30:17+00:00"
- },
- {
-  "id": "2129daff8070",
-  "source": "The Wall Street Journal",
-  "link": "https://www.wsj.com/finance/commodities-futures/gold-falls-as-market-conditions-challenge-its-recovery-b335ccf1?mod=rss_markets_main",
-  "title_uk": "UBS очікує середню ціну золота $4600 у 2027 році",
-  "summary_uk": "Швейцарський банк UBS оприлюднив оцінку, за якою середня ціна золота у 2027 році становитиме $4600. Водночас аналітики банку вважають, що недавня динаміка металу вимагає стриманішого погляду на найближчу перспективу.",
-  "category": "markets",
-  "published": "2026-12-02T04:23:00+00:00",
-  "added": "2026-12-02T08:30:43+00:00"
- },
- {
-  "id": "8d89139295fc",
-  "source": "Financial Times",
-  "link": "https://www.ft.com/content/07011a99-7278-44a2-b62c-3daa4a31d410",
-  "title_uk": "Азійські акції зростають на тлі відновлення попиту на ШІ",
-  "summary_uk": "Фондові ринки Азії йдуть угору завдяки поверненню інтересу до штучного інтелекту. Південнокорейський індекс Kospi зростає п'ятий день поспіль, а головними рушіями стали акції Samsung і SK Hynix.",
-  "category": "markets",
-  "published": "2026-12-02T01:18:39+00:00",
-  "added": "2026-12-02T08:30:43+00:00"
  }
 ]
