@@ -1,5 +1,16 @@
 [
  {
+  "id": "ad581cc593d1",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Australia House Auctions Struggle as Property Downturn Deepens",
+  "teaser": "Australia’s housing market continued to struggle, with fewer than half of homes put up for auction finding buyers for a fourth straight week, underscoring the deepening property downturn.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-06/australia-house-auctions-struggle-as-property-downturn-deepens",
+  "published": "2026-12-06T05:07:05+00:00",
+  "seen": "2026-12-06T08:30:14+00:00"
+ },
+ {
   "id": "f7ba2edefaa0",
   "source": "Financial Times",
   "lang": "en",
@@ -3286,17 +3297,6 @@
   "teaser": "Oil steadied after dropping on Thursday, as escalating clashes between the US and Iran competed with expectations of ample global supplies.",
   "link": "https://www.bloomberg.com/news/articles/2026-12-03/latest-oil-market-news-and-analysis-for-dec-4",
   "published": "2026-12-03T23:02:34+00:00",
-  "seen": "2026-12-04T00:30:55+00:00"
- },
- {
-  "id": "f2ff974e3069",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "GameStop is auctioning off ‘the most important videogame collection in history’ — and critics are angry",
-  "teaser": "GameStop has put a vast collection of consoles, games and other gear up for auction on eBay. As bids reach $100 million, some fans say the collection belongs in a museum instead.",
-  "link": "https://www.marketwatch.com/story/gamestop-is-auctioning-off-the-most-important-videogame-collection-in-history-and-critics-are-angry-e4ffabf0?mod=mw_rss_topstories",
-  "published": "2026-12-03T22:45:00+00:00",
   "seen": "2026-12-04T00:30:55+00:00"
  }
 ]
