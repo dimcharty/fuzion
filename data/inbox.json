@@ -1,5 +1,82 @@
 [
  {
+  "id": "f7ba2edefaa0",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Could Buffett have thrived in a post-American world?",
+  "teaser": "The death of the Sage of Omaha echoes the death of a kind of US-centric capitalism",
+  "link": "https://www.ft.com/content/b14e945f-e862-4751-a485-6bd7e7355a81?syn-25a6b1a6=1",
+  "published": "2026-12-06T05:01:47+00:00",
+  "seen": "2026-12-06T05:44:15+00:00"
+ },
+ {
+  "id": "bada58b61f92",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "‘Buying a fire extinguisher from the arsonists’: Bankers fume about Big Tech’s AI risk",
+  "teaser": "Frustration mounts over the cost of protecting the world’s financial systems from cyber attacks",
+  "link": "https://www.ft.com/content/523d684d-0aca-409b-9ba6-5f8623f189f1?syn-25a6b1a6=1",
+  "published": "2026-12-06T05:00:15+00:00",
+  "seen": "2026-12-06T05:44:15+00:00"
+ },
+ {
+  "id": "1231bac298d9",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Wall Street prepares to pull an all-nighter on stock trading",
+  "teaser": "NYSE and Nasdaq extend their opening hours to cater to global investors",
+  "link": "https://www.ft.com/content/bc842478-fa8b-45c4-b277-7ae26898cf2f?syn-25a6b1a6=1",
+  "published": "2026-12-06T05:00:15+00:00",
+  "seen": "2026-12-06T05:44:15+00:00"
+ },
+ {
+  "id": "8a0c98032ab2",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Le Pen to meet Meloni in surprise rapprochement",
+  "teaser": "Far-right French presidential frontrunner and Italian prime minister seek common ground amid a rising conservative tide in Europe",
+  "link": "https://www.ft.com/content/382ba688-d94d-43c1-8c42-871618a28b8f?syn-25a6b1a6=1",
+  "published": "2026-12-06T05:00:15+00:00",
+  "seen": "2026-12-06T05:44:15+00:00"
+ },
+ {
+  "id": "edcea562ffc1",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "How the US dollar’s ‘yield supremacy’ shook off the bears",
+  "teaser": "The greenback has reached its strongest level since March 2025 against a basket of peers after a near-10% surge",
+  "link": "https://www.ft.com/content/207ea02a-e716-417e-b04a-4e5a3d66e094?syn-25a6b1a6=1",
+  "published": "2026-12-06T05:00:07+00:00",
+  "seen": "2026-12-06T05:44:15+00:00"
+ },
+ {
+  "id": "81786aa1e7ae",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Mathematicians must emerge from the stages of AI grief",
+  "teaser": "As we move to a world where the tech is first with the proofs, we must remember that moments of disruption are when you should enter a field",
+  "link": "https://www.ft.com/content/a6936c1c-62c8-40f3-86ee-2fdb1f279a3d",
+  "published": "2026-12-06T05:00:06+00:00",
+  "seen": "2026-12-06T05:44:15+00:00"
+ },
+ {
+  "id": "120d40664a1a",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Chipmakers seek to reduce dependence on Nvidia",
+  "teaser": "SK Hynix and TSMC rely on Jensen Huang’s company for nearly a fifth of their revenues",
+  "link": "https://www.ft.com/content/557f53e8-f2d7-4595-9525-d7c12f1b2d63?syn-25a6b1a6=1",
+  "published": "2026-12-06T05:00:06+00:00",
+  "seen": "2026-12-06T05:44:15+00:00"
+ },
+ {
   "id": "27c867a76626",
   "source": "Financial Times",
   "lang": "en",
@@ -3220,83 +3297,6 @@
   "teaser": "GameStop has put a vast collection of consoles, games and other gear up for auction on eBay. As bids reach $100 million, some fans say the collection belongs in a museum instead.",
   "link": "https://www.marketwatch.com/story/gamestop-is-auctioning-off-the-most-important-videogame-collection-in-history-and-critics-are-angry-e4ffabf0?mod=mw_rss_topstories",
   "published": "2026-12-03T22:45:00+00:00",
-  "seen": "2026-12-04T00:30:55+00:00"
- },
- {
-  "id": "c4a9163f27d3",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Smith & Wesson Ups Target on Higher Demand As Gun Debate Unfolds",
-  "teaser": "Gun manufacturer Smith & Wesson Brands Inc. boosted its sales guidance on surging demand for revolvers, rifles and silencers as a US Supreme Court case revives a long-standing debate on firearm control.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-03/smith-wesson-ups-target-on-higher-demand-as-gun-debate-unfolds",
-  "published": "2026-12-03T22:40:56+00:00",
-  "seen": "2026-12-04T00:30:55+00:00"
- },
- {
-  "id": "87f6bd2b91f4",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "LNG Producers Bet on Floating Export Plants in Rush to Market",
-  "teaser": "Liquefied natural gas developers are increasingly building export plants at sea, as they rush to bring fuel to a global market that’s seen prices soar following supply shocks.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-03/lng-producers-bet-on-floating-export-plants-in-rush-to-market",
-  "published": "2026-12-03T22:36:13+00:00",
-  "seen": "2026-12-04T00:30:55+00:00"
- },
- {
-  "id": "640bf1b36d02",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Bank Groups to Drop Lawsuit Against Fed Over Stress Tests",
-  "teaser": "Bank groups said they are moving to dismiss their lawsuit against the Federal Reserve over its stress tests, resolving a years-long dispute after the agency overhauled the annual exam in a win for Wall Street lending giants.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-03/bank-groups-to-drop-suit-against-fed-after-stress-test-changes",
-  "published": "2026-12-03T22:32:00+00:00",
-  "seen": "2026-12-04T00:30:55+00:00"
- },
- {
-  "id": "dbd63a1a4d4a",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "Hackers could steal your data and unlock it years later — unless a Y2K-style tech overhaul happens",
-  "teaser": "AI is coming for encryption, and the fix will be costly.",
-  "link": "https://www.marketwatch.com/story/hackers-could-steal-your-data-and-unlock-it-years-later-unless-a-y2k-style-tech-overhaul-takes-place-d82e094e?mod=mw_rss_topstories",
-  "published": "2026-12-03T22:26:00+00:00",
-  "seen": "2026-12-04T00:30:55+00:00"
- },
- {
-  "id": "717a6dfca9c6",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Asian Stocks Rise as Chips Gain, Bitcoin Sinks: Markets Wrap",
-  "teaser": "Asian stocks rose as gains in US chipmakers bolstered sentiment and helped sustain the recovery in the artificial intelligence trade following November’s turmoil. Bitcoin slumped to a two-year low.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-03/stock-market-today-dow-s-p-live-updates",
-  "published": "2026-12-03T22:25:57+00:00",
-  "seen": "2026-12-04T00:30:55+00:00"
- },
- {
-  "id": "7e0a72d4d006",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "White House Energy Dominance Director on Permitting Bill",
-  "teaser": "President Trump signed the Bipartisan American Affordability and Jobs Act, which is designed to accelerate approvals for major infrastructure projects, including pipelines, power plants, transmission lines, roads, highways and airports. Jarrod Agen, Executive Director of the…",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-03/white-house-energy-dominance-director-on-permitting-bill-video",
-  "published": "2026-12-03T22:25:30+00:00",
-  "seen": "2026-12-04T00:30:55+00:00"
- },
- {
-  "id": "c3f0d6b78ab8",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Trump nominee to oversee Radio Free Europe omitted from Senate list",
-  "teaser": "Sarah Rogers’ meeting with nationalist politicians has caused unease in the region",
-  "link": "https://www.ft.com/content/c43f9b9c-c27f-459c-87db-a5f30fafec4a?syn-25a6b1a6=1",
-  "published": "2026-12-03T22:21:22+00:00",
   "seen": "2026-12-04T00:30:55+00:00"
  }
 ]
