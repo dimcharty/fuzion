@@ -1,5 +1,27 @@
 [
  {
+  "id": "27c867a76626",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Singapore on the hunt for energy security deals",
+  "teaser": "City-state that relies on imported fuel seeks to secure supply chains amid Middle East war",
+  "link": "https://www.ft.com/content/f871b662-ec4c-470f-9729-6d45dee76bd4?syn-25a6b1a6=1",
+  "published": "2026-12-06T03:55:19+00:00",
+  "seen": "2026-12-06T04:30:05+00:00"
+ },
+ {
+  "id": "308014b54110",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Reunite with North Korea? The ministry with an impossible job",
+  "teaser": "As ties with its historic foe remain frozen, Seoul is being forced to confront the idea of a permanently divided peninsula",
+  "link": "https://www.ft.com/content/1a74595f-4979-4376-b155-1807d113f43a",
+  "published": "2026-12-06T03:53:24+00:00",
+  "seen": "2026-12-06T04:30:05+00:00"
+ },
+ {
   "id": "028e252560ae",
   "source": "The Wall Street Journal",
   "lang": "en",
@@ -3275,28 +3297,6 @@
   "teaser": "Sarah Rogers’ meeting with nationalist politicians has caused unease in the region",
   "link": "https://www.ft.com/content/c43f9b9c-c27f-459c-87db-a5f30fafec4a?syn-25a6b1a6=1",
   "published": "2026-12-03T22:21:22+00:00",
-  "seen": "2026-12-04T00:30:55+00:00"
- },
- {
-  "id": "c6cd4b08fba8",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Danone Deputy CEO on Made Deal, Growing Protein Demand",
-  "teaser": "Danone Group Deputy CEO Juergen Esser said GLP-1 drugs are contributing to changing consumer nutrition needs, alongside broader interest in healthier, longer lives. He noted that users may lose muscle mass and experience gut-health problems, creating an opportunity for Danone to…",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-03/danone-deputy-ceo-on-made-deal-growing-protein-demand-video",
-  "published": "2026-12-03T22:18:46+00:00",
-  "seen": "2026-12-04T00:30:55+00:00"
- },
- {
-  "id": "fd5ca1b53161",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "US Stock Exchanges Prepare for 23-Hour Trading as Wall Street Warns of Risks",
-  "teaser": "Growing ranks of Asian, American day traders and always-open crypto markets inspire US exchanges to open for 23 hours a day. Critics warn of volatility amid thin liquidity.",
-  "link": "https://www.bloomberg.com/news/features/2026-12-03/us-stock-exchanges-prepare-for-23-hour-trading-as-wall-street-warns-of-risks",
-  "published": "2026-12-03T22:00:21+00:00",
   "seen": "2026-12-04T00:30:55+00:00"
  }
 ]
