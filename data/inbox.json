@@ -1,5 +1,38 @@
 [
  {
+  "id": "028e252560ae",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "The Hardest Financial Decision in Retirement Isn’t Your Portfolio. It’s Your House.",
+  "teaser": "Two retirees weigh the high cost of maintaining their beloved home against the emotional toll of letting go.",
+  "link": "https://www.wsj.com/finance/investing/retirement-selling-home-80f303bc?mod=rss_markets_main",
+  "published": "2026-12-06T01:00:00+00:00",
+  "seen": "2026-12-06T01:42:57+00:00"
+ },
+ {
+  "id": "cf773dc274e3",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "US Stocks to Trade Nearly 24 Hours: What Asian Investors Need to Know",
+  "teaser": "For decades, Asian investors seeking exposure to US stocks have had to work around Wall Street’s schedule, rely on alternative trading venues, or make proxy bets through related Asian shares. That’s changing as major US exchanges extend trading to nearly 24 hours a day.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-06/us-stocks-to-trade-nearly-24-hours-what-asian-investors-need-to-know",
+  "published": "2026-12-06T01:00:00+00:00",
+  "seen": "2026-12-06T01:42:57+00:00"
+ },
+ {
+  "id": "81bc83cc618e",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Iran to Lose All Oil Revenue by End of Year, CIA Chief Says",
+  "teaser": "Iran will have no more income from oil by the end of the year for the first time in 47 years, CIA Director John Ratcliffe said Saturday, noting that economic pressure will increase on the country’s leadership to accede to US demands.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-06/iran-to-lose-all-oil-revenue-by-end-of-year-cia-chief-says",
+  "published": "2026-12-06T00:13:07+00:00",
+  "seen": "2026-12-06T01:42:57+00:00"
+ },
+ {
   "id": "5ee112f56bf8",
   "source": "The Wall Street Journal",
   "lang": "en",
@@ -9,6 +42,17 @@
   "link": "https://www.wsj.com/finance/investing/warren-buffett-berkshire-hathaway-quotes-quiz-06468644?mod=rss_markets_main",
   "published": "2026-12-06T00:00:00+00:00",
   "seen": "2026-12-06T00:30:13+00:00"
+ },
+ {
+  "id": "3772763aa69e",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "China’s Top Fund Managers Pivot Beyond AI After Painful Reversal",
+  "teaser": "After a humbling year of AI booms and busts, China’s top-performing fund managers are spreading their bets while keeping faith that the technology will mint new winners.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-06/china-s-top-fund-managers-pivot-beyond-ai-after-painful-reversal",
+  "published": "2026-12-06T00:00:00+00:00",
+  "seen": "2026-12-06T01:42:57+00:00"
  },
  {
   "id": "2093284fd351",
@@ -3253,50 +3297,6 @@
   "teaser": "Growing ranks of Asian, American day traders and always-open crypto markets inspire US exchanges to open for 23 hours a day. Critics warn of volatility amid thin liquidity.",
   "link": "https://www.bloomberg.com/news/features/2026-12-03/us-stock-exchanges-prepare-for-23-hour-trading-as-wall-street-warns-of-risks",
   "published": "2026-12-03T22:00:21+00:00",
-  "seen": "2026-12-04T00:30:55+00:00"
- },
- {
-  "id": "13482c01c0cf",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "AI Is Threatening to Swallow the Crypto Trade",
-  "teaser": "A new warning about cryptography threats marks latest blow for bitcoin, which had already lost luster among traders.",
-  "link": "https://www.wsj.com/finance/currencies/ai-is-threatening-to-swallow-the-crypto-trade-b7b83c8e?mod=rss_markets_main",
-  "published": "2026-12-03T21:55:00+00:00",
-  "seen": "2026-12-04T00:30:55+00:00"
- },
- {
-  "id": "d8c6154007cf",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "U.S. Stocks Mixed After Nvidia CEO’s Senate Testimony",
-  "teaser": "U.S. stocks finished mixed in choppy trading as traders viewed Nvidia’s difficulty as its rivals’ opportunity, rotating out of the artificial-intelligence leader and into other chip makers.",
-  "link": "https://www.wsj.com/finance/stocks/u-s-stocks-mixed-after-nvidia-ceos-senate-testimony-e08c4470?mod=rss_markets_main",
-  "published": "2026-12-03T21:54:00+00:00",
-  "seen": "2026-12-04T00:30:55+00:00"
- },
- {
-  "id": "11bb470bca91",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "Financial Services Roundup: Market Talk",
-  "teaser": "Find insight on MA Financial, Coinbase, Saudi and Qatari stocks and more in the latest Market Talks covering Financial Services.",
-  "link": "https://www.wsj.com/business/financial-services-roundup-market-talk-a2cce236?mod=rss_markets_main",
-  "published": "2026-12-03T21:53:00+00:00",
-  "seen": "2026-12-05T01:50:25+00:00"
- },
- {
-  "id": "1d9a563bb14c",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Why Ukraine Is Bracing For Its Toughest Winter",
-  "teaser": "Russia’s Vladimir Putin is trying to break Ukraine just as the US under Donald Trump retreats from its once-robust defensive assistance. This has left the battered European nation facing what could be its toughest winter yet. (Source: Bloomberg)",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-03/why-ukraine-is-bracing-for-its-toughest-winter-video",
-  "published": "2026-12-03T21:51:00+00:00",
   "seen": "2026-12-04T00:30:55+00:00"
  }
 ]
