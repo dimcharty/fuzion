@@ -1,5 +1,35 @@
 [
  {
+  "id": "67a02f4dd165",
+  "source": "Financial Times",
+  "link": "https://www.ft.com/content/39e3b81f-9a41-4e77-b1cf-cc75ca863a0a?syn-25a6b1a6=1",
+  "title_uk": "Apollo заплатить $58 млн, щоб урегулювати позов акціонерів щодо податкової угоди засновників",
+  "summary_uk": "Інвестиційна компанія Apollo погодилася виплатити $58 млн і завершити позов акціонерів. Позивачі стверджували, що засновники фірми неправомірно отримали вигоду на $570 млн завдяки пільговій податковій угоді.",
+  "category": "companies",
+  "published": "2026-12-05T21:31:08+00:00",
+  "added": "2026-12-06T04:29:53+00:00"
+ },
+ {
+  "id": "cf773dc274e3",
+  "source": "Bloomberg",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-06/us-stocks-to-trade-nearly-24-hours-what-asian-investors-need-to-know",
+  "title_uk": "Акції у США торгуватимуться майже цілодобово: що це означає для азійських інвесторів",
+  "summary_uk": "Великі американські біржі розширюють торги майже до 24 годин на добу. Досі інвестори з Азії мусили підлаштовуватися під графік Волл-стріт, користуватися альтернативними майданчиками або робити непрямі ставки через пов'язані азійські акції.",
+  "category": "markets",
+  "published": "2026-12-06T01:00:00+00:00",
+  "added": "2026-12-06T04:29:53+00:00"
+ },
+ {
+  "id": "81bc83cc618e",
+  "source": "Bloomberg",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-06/iran-to-lose-all-oil-revenue-by-end-of-year-cia-chief-says",
+  "title_uk": "Директор ЦРУ: Іран до кінця року повністю втратить доходи від нафти",
+  "summary_uk": "За словами директора ЦРУ Джона Реткліффа, Іран до кінця року вперше за 47 років залишиться без надходжень від продажу нафти. Він вважає, що це посилить економічний тиск на іранське керівництво, щоб воно погодилося на вимоги США.",
+  "category": "energy",
+  "published": "2026-12-06T00:13:07+00:00",
+  "added": "2026-12-06T04:29:53+00:00"
+ },
+ {
   "id": "1f798bff7c7c",
   "source": "Bloomberg",
   "link": "https://www.bloomberg.com/news/articles/2026-12-05/arini-hedge-fund-losses-deepen-to-35-after-november-declines",
@@ -1231,56 +1261,5 @@
   "category": "ukraine",
   "published": "2026-12-02T05:01:01+00:00",
   "added": "2026-12-02T08:30:43+00:00"
- },
- {
-  "id": "digest-2026-12-02",
-  "kind": "digest",
-  "category": "digest",
-  "title_uk": "Ранковий дайджест: 2 грудня",
-  "summary_uk": "Три головні події фінансового світу за минулу добу.",
-  "source": "Fuzion Societe",
-  "link": "https://t.me/fuzionsoc",
-  "items": [
-   {
-    "title_uk": "Помер легендарний інвестор Воррен Баффет, йому було 96 років",
-    "summary_uk": "Смерть «Оракула з Омахи», найвідомішого інвестора світу, означає кінець цілої епохи для Berkshire Hathaway.",
-    "source": "Financial Times",
-    "link": "https://www.ft.com/content/5463b4f8-8a7b-4c5f-88b4-59954944b0a9?syn-25a6b1a6=1"
-   },
-   {
-    "title_uk": "Дохідність 10-річних облігацій США знову перевищила 5%",
-    "summary_uk": "Казначейські облігації подешевшали: після зростання акцій ринок дедалі більше розраховує на підвищення ставок ФРС.",
-    "source": "Bloomberg",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-01/us-10-year-yield-rises-past-5-as-risk-assets-recover-oil-gains"
-   },
-   {
-    "title_uk": "Єна впала за позначку 160 за долар, ринки остерігаються інтервенції",
-    "summary_uk": "Японська валюта опустилася до мінімуму за чотири місяці, наблизившись до рівня, який вважають межею терпіння Токіо.",
-    "source": "The Wall Street Journal",
-    "link": "https://www.wsj.com/finance/currencies/yens-weakness-past-160-fuels-intervention-rate-hike-bets-23aaa925?mod=rss_markets_main"
-   }
-  ],
-  "published": "2026-12-02T05:44:33+00:00",
-  "added": "2026-12-02T05:44:33+00:00"
- },
- {
-  "id": "cbcaa1ffd117",
-  "source": "Federal Reserve",
-  "link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
-  "title_uk": "ФРС дозволила банкам США проводити миттєві платежі FedNow через посередників",
-  "summary_uk": "Рада Федеральної резервної системи остаточно затвердила правило, за яким американські банки та кредитні спілки зможуть переказувати кошти через систему миттєвих платежів FedNow за допомогою посередників.",
-  "category": "banks",
-  "published": "2026-12-01T21:00:00+00:00",
-  "added": "2026-12-02T04:30:03+00:00"
- },
- {
-  "id": "6b72a86d1187",
-  "source": "MarketWatch",
-  "link": "https://www.marketwatch.com/story/jensen-huang-tells-lawmakers-nvidia-didnt-believe-it-was-selling-chips-that-would-go-to-china-and-he-says-the-government-didnt-warn-him-about-potential-spy-04d7e375?mod=mw_rss_topstories",
-  "title_uk": "Дженсен Хуанг заявив конгресменам, що Nvidia не очікувала потрапляння своїх обмежених чипів до Китаю",
-  "summary_uk": "На закритій співбесіді в Палаті представників США глава Nvidia сказав, що компанія не вважала, що її чипи, експорт яких обмежено, опиняться в Китаї. Також він заявив, що уряд не попереджав його про підозрюваного китайського шпигуна.",
-  "category": "companies",
-  "published": "2026-12-01T22:03:00+00:00",
-  "added": "2026-12-02T04:30:03+00:00"
  }
 ]
