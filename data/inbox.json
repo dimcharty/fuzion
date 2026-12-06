@@ -1,5 +1,38 @@
 [
  {
+  "id": "a74e6073a57e",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Australia Set to Pause World’s Most Aggressive Rate-Hiking Cycle",
+  "teaser": "Australia’s central bank is poised to take a breather from the developed world’s most aggressive policy tightening campaign, keeping up its struggle against inflation while staying alert to a worsening economic backdrop.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-06/australia-set-to-pause-world-s-most-aggressive-rate-hiking-cycle",
+  "published": "2026-12-06T20:00:00+00:00",
+  "seen": "2026-12-06T20:30:13+00:00"
+ },
+ {
+  "id": "4800e2a9319b",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "Opinion | The Oracle Knew How to Pivot",
+  "teaser": "Warren Buffett had three investing phases. Know which one fits today’s market.",
+  "link": "https://www.wsj.com/opinion/the-oracle-knew-how-to-pivot-9d7a1b72?mod=rss_markets_main",
+  "published": "2026-12-06T19:59:00+00:00",
+  "seen": "2026-12-06T20:30:13+00:00"
+ },
+ {
+  "id": "f4472f2527c0",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Slovenians Vote Against Plan to Ease Tax Burden on Richest",
+  "teaser": "Slovenians rejected a plan that sought to allow more affluent citizens to pay less in tax and social contributions, dealing a blow to Prime Minister Janez Jansa’s key agenda.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-06/slovenians-reject-plan-to-ease-tax-burden-on-richest-citizens",
+  "published": "2026-12-06T19:26:14+00:00",
+  "seen": "2026-12-06T20:30:13+00:00"
+ },
+ {
   "id": "a1f65a3b1d6d",
   "source": "MarketWatch",
   "lang": "en",
@@ -1595,6 +1628,17 @@
   "seen": "2026-12-05T00:30:40+00:00"
  },
  {
+  "id": "cdc20cbec7a0",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "Oil Futures Extend Losses on Supply Outlook",
+  "teaser": "Oil futures fell for a second straight session on an abundant supply outlook, ending the week close to where they started.",
+  "link": "https://www.wsj.com/finance/commodities-futures/oil-muted-as-positive-supply-signs-vie-with-war-risks-b239bb97?mod=rss_markets_main",
+  "published": "2026-12-04T20:51:00+00:00",
+  "seen": "2026-12-06T20:30:13+00:00"
+ },
+ {
   "id": "2252ea4c8a62",
   "source": "Financial Times",
   "lang": "en",
@@ -1780,6 +1824,17 @@
   "link": "https://www.bloomberg.com/news/articles/2026-12-04/bunge-plans-to-exit-sugar-trading-after-prolonged-market-slump",
   "published": "2026-12-04T19:14:02+00:00",
   "seen": "2026-12-04T20:30:48+00:00"
+ },
+ {
+  "id": "94d2cf3b2d21",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "Gold Futures Pick Up on Weaker-Than-Expected U.S. Payrolls",
+  "teaser": "Gold futures shook off early weakness and settled higher after the November employment report showed an unexpected drop in payrolls.",
+  "link": "https://www.wsj.com/finance/commodities-futures/gold-drops-amid-interest-rate-headwinds-8e78e468?mod=rss_markets_main",
+  "published": "2026-12-04T19:12:00+00:00",
+  "seen": "2026-12-06T20:30:13+00:00"
  },
  {
   "id": "13f07c4cead9",
@@ -2407,6 +2462,17 @@
   "link": "https://epravda.com.ua/biznes/nabu-ta-sap-zavershili-rozsliduvannya-u-spravi-generala-sbu-vityuka-828362/",
   "published": "2026-12-04T14:15:00+00:00",
   "seen": "2026-12-04T20:30:48+00:00"
+ },
+ {
+  "id": "adb2113c6dbb",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "Dollar Falls as Dismal Payrolls Weigh on Fed Outlook",
+  "teaser": "The dollar weakened alongside Treasury yields, as disappointing payrolls data reduced the prospect of prolonged monetary tightening.",
+  "link": "https://www.wsj.com/finance/currencies/yens-danger-zone-seen-at-162-163-per-dollar-cfa0a60b?mod=rss_markets_main",
+  "published": "2026-12-04T14:14:00+00:00",
+  "seen": "2026-12-06T20:30:13+00:00"
  },
  {
   "id": "8ad06b79a26d",
@@ -3168,6 +3234,17 @@
   "seen": "2026-12-04T08:30:15+00:00"
  },
  {
+  "id": "0d3ec5407124",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "Asian Markets Turn Lower as Crypto Crash Revives AI Fears",
+  "teaser": "Investors weighed Nvidia Chief Executive Jensen Huang’s Senate testimony, while major cryptocurrencies continued to slide on security concerns.",
+  "link": "https://www.wsj.com/finance/stocks/asian-stocks-fall-as-investors-weigh-nvidia-testimony-f96e9dd9?mod=rss_markets_main",
+  "published": "2026-12-04T06:30:00+00:00",
+  "seen": "2026-12-06T20:30:13+00:00"
+ },
+ {
   "id": "0dd02fd19fb4",
   "source": "Bloomberg",
   "lang": "en",
@@ -3220,83 +3297,6 @@
   "teaser": "Indian government bonds slid after the central bank raised its key policy rate by a higher-than-expected 50 basis points, while keeping the door open for more tightening.",
   "link": "https://www.bloomberg.com/news/articles/2026-12-04/indian-bonds-drop-as-rbi-surprises-with-50-basis-point-rate-hike",
   "published": "2026-12-04T05:06:16+00:00",
-  "seen": "2026-12-04T05:44:38+00:00"
- },
- {
-  "id": "3ff7cac5a0e5",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "Yen Again Facing Intervention Risk Ahead of Fed, BOJ Meetings",
-  "teaser": "The yen’s renewed slide against the dollar has revived intervention warnings, but there are doubts about how effective another round of market smoothing could be as Bank of Japan and Federal Reserve rate decisions loom.",
-  "link": "https://www.wsj.com/finance/currencies/yen-again-facing-intervention-risk-ahead-of-fed-boj-meetings-586336a4?mod=rss_markets_main",
-  "published": "2026-12-04T05:05:00+00:00",
-  "seen": "2026-12-04T05:44:38+00:00"
- },
- {
-  "id": "3f0765d8b45b",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Crypto executives see ‘existential’ risk for bitcoin amid encryption threat",
-  "teaser": "World’s largest token is viewed as uniquely vulnerable because no single person or group holds decision-making power",
-  "link": "https://www.ft.com/content/3e510b20-6ac5-4051-878b-f6c85515e5ac?syn-25a6b1a6=1",
-  "published": "2026-12-04T05:00:23+00:00",
-  "seen": "2026-12-04T05:44:38+00:00"
- },
- {
-  "id": "9e7ec3132327",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Gold has taken a turn for the weird",
-  "teaser": "The usual logical correlations with equity prices and interest rates have broken down in a baffling way",
-  "link": "https://www.ft.com/content/35452605-d1f0-4e60-893a-374b4399c4b7?syn-25a6b1a6=1",
-  "published": "2026-12-04T05:00:13+00:00",
-  "seen": "2026-12-04T05:44:38+00:00"
- },
- {
-  "id": "0d7388c730df",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "China’s DeepSeek and Moonshot push into ‘physical AI’ for robots",
-  "teaser": "Leading Chinese labs join Google DeepMind in race to build ‘brain’ that will power humanoids",
-  "link": "https://www.ft.com/content/8591fdf6-be02-4d6c-838c-083c67a6c0de?syn-25a6b1a6=1",
-  "published": "2026-12-04T05:00:13+00:00",
-  "seen": "2026-12-04T05:44:38+00:00"
- },
- {
-  "id": "e9620ae6cb88",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Turkey’s double standard on justice",
-  "teaser": "Erdoğan’s government acts quickly to target its political opponents and slowly when faced with a genuine financial scandal",
-  "link": "https://www.ft.com/content/fb83091f-46f0-49b0-b842-47429b89e0d7",
-  "published": "2026-12-04T05:00:13+00:00",
-  "seen": "2026-12-04T12:30:21+00:00"
- },
- {
-  "id": "3a1c9d876efa",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "The German machinery exporter caught in a Kremlin money laundering scheme",
-  "teaser": "A small business near Frankfurt was among hundreds of western groups whose customers used the now-sanctioned Russian payment provider A7",
-  "link": "https://www.ft.com/content/4ade6eb1-c986-4fce-8008-e7d716693dda?syn-25a6b1a6=1",
-  "published": "2026-12-04T05:00:05+00:00",
-  "seen": "2026-12-04T12:30:21+00:00"
- },
- {
-  "id": "9038bb02634d",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "The incredible inefficiency of global trade",
-  "teaser": "Digital documents could replace customs paperwork, saving billions. But people don’t like change",
-  "link": "https://www.ft.com/content/5de60238-22b6-47e1-8cd7-95ff05079f39?syn-25a6b1a6=1",
-  "published": "2026-12-04T05:00:04+00:00",
   "seen": "2026-12-04T05:44:38+00:00"
  }
 ]
