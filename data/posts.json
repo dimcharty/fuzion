@@ -1,5 +1,36 @@
 [
  {
+  "id": "digest-2026-12-07",
+  "kind": "digest",
+  "category": "digest",
+  "title_uk": "Ранковий дайджест: 7 грудня",
+  "summary_uk": "Три головні події фінансового світу за минулу добу.",
+  "source": "Fuzion Societe",
+  "link": "https://t.me/fuzionsoc",
+  "items": [
+   {
+    "title_uk": "Біржі Волл-стріт переходять на торги 23 години на добу",
+    "summary_uk": "Американські біржі розпочали майже цілодобову торгівлю, тож нова сесія стартує вже вранці за азійським часом.",
+    "source": "Financial Times",
+    "link": "https://www.ft.com/content/091cb611-555f-4ff0-b295-cfec7b645651?syn-25a6b1a6=1"
+   },
+   {
+    "title_uk": "Фондовий ринок Тайваню впав на 5% через перевірку поставок Nvidia",
+    "summary_uk": "Індекс Taiex обвалився після заяви Nvidia про перегляд частини поставок на Тайвані на відповідність законам США.",
+    "source": "Bloomberg",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-07/taiwan-stocks-tumble-5-as-nvidia-reviews-chip-shipments"
+   },
+   {
+    "title_uk": "Золото дешевшає напередодні рішення ФРС щодо ставки",
+    "summary_uk": "Ціни на золото знизилися на азійських торгах: інвестори оцінюють курс ФРС перед її рішенням і даними про інфляцію.",
+    "source": "The Wall Street Journal",
+    "link": "https://www.wsj.com/finance/commodities-futures/gold-falls-as-investors-assess-outlook-for-u-s-monetary-policy-63f5b66b?mod=rss_markets_main"
+   }
+  ],
+  "published": "2026-12-07T05:44:03+00:00",
+  "added": "2026-12-07T05:44:03+00:00"
+ },
+ {
   "id": "c52121750b60",
   "source": "The Wall Street Journal",
   "link": "https://www.wsj.com/finance/commodities-futures/oil-flat-risk-off-tone-likely-weighing-on-sentiment-12ba90fe?mod=rss_markets_main",
@@ -1275,15 +1306,5 @@
   "category": "economy",
   "published": "2026-12-02T17:45:15+00:00",
   "added": "2026-12-03T00:30:22+00:00"
- },
- {
-  "id": "c4b83845f5f4",
-  "source": "European Central Bank",
-  "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261202~8d3afd2a05.en.html",
-  "title_uk": "ЄЦБ оприлюднив новий звіт про підготовку цифрового євро",
-  "summary_uk": "Європейський центральний банк опублікував черговий звіт про хід роботи над цифровим євро. Подробиці наведено в оригінальній публікації ЄЦБ.",
-  "category": "policy",
-  "published": "2026-12-02T09:00:00+00:00",
-  "added": "2026-12-02T20:30:29+00:00"
  }
 ]
