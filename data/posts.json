@@ -1,5 +1,55 @@
 [
  {
+  "id": "5a7ec89fd1a8",
+  "source": "The Economist",
+  "link": "https://www.economist.com/finance-and-economics/2026/12/06/the-stock-market-has-become-impossible-to-value",
+  "title_uk": "The Economist: фондовий ринок стало майже неможливо оцінити",
+  "summary_uk": "За оцінкою The Economist, стрімке зростання прибутків компаній збиває звичні індикатори оцінки акцій. Через це традиційні мірила дорожнечі чи дешевизни ринку дають менш надійні сигнали.",
+  "category": "markets",
+  "published": "2026-12-06T18:19:02+00:00",
+  "added": "2026-12-07T00:29:54+00:00"
+ },
+ {
+  "id": "cac8b53c05a3",
+  "source": "Bloomberg",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-06/ai-chatbots-steer-retail-investors-to-vanguard-s-vti-other-index-funds",
+  "title_uk": "Чат-боти зі ШІ радять роздрібним інвесторам індексні фонди, зокрема VTI від Vanguard",
+  "summary_uk": "Bloomberg звертає увагу, що чат-боти зі штучним інтелектом спрямовують приватних інвесторів до дешевих індексних фондів. Тобто вони повторюють пораду, яку десятиліттями давали викладачі фінансів і сама Vanguard. Деталі — в оригінальній статті.",
+  "category": "markets",
+  "published": "2026-12-06T14:30:00+00:00",
+  "added": "2026-12-07T00:29:54+00:00"
+ },
+ {
+  "id": "188c98cfcf5f",
+  "source": "Bloomberg",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-06/hedge-funds-build-longer-term-option-bets-on-wider-ai-turmoil",
+  "title_uk": "Хедж-фонди роблять довгострокові ставки через опціони на нові потрясіння навколо ШІ",
+  "summary_uk": "Попри те, що волатильність на фондовому ринку після листопадових потрясінь зменшилася, частина інвесторів готується до більш нестабільного періоду у 2027 році й пізніше. Для цього хедж-фонди нарощують позиції в довгострокових опціонах.",
+  "category": "markets",
+  "published": "2026-12-06T15:00:00+00:00",
+  "added": "2026-12-07T00:29:54+00:00"
+ },
+ {
+  "id": "f4472f2527c0",
+  "source": "Bloomberg",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-06/slovenians-reject-plan-to-ease-tax-burden-on-richest-citizens",
+  "title_uk": "Словенці на голосуванні відкинули план зменшити податки для найзаможніших",
+  "summary_uk": "Виборці Словенії не підтримали ініціативу, яка дозволила б заможнішим громадянам сплачувати менше податків і соціальних внесків. Результат є ударом по ключовій програмі прем'єр-міністра Янеза Янші.",
+  "category": "policy",
+  "published": "2026-12-06T19:26:14+00:00",
+  "added": "2026-12-07T00:29:54+00:00"
+ },
+ {
+  "id": "a74e6073a57e",
+  "source": "Bloomberg",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-06/australia-set-to-pause-world-s-most-aggressive-rate-hiking-cycle",
+  "title_uk": "Резервний банк Австралії, ймовірно, призупинить найрізкіший цикл підвищення ставок",
+  "summary_uk": "За даними Bloomberg, центробанк Австралії готується взяти паузу після найагресивнішого серед розвинених економік циклу посилення монетарної політики. Регулятор і далі протидіятиме інфляції, але уважно стежитиме за погіршенням стану економіки.",
+  "category": "economy",
+  "published": "2026-12-06T20:00:00+00:00",
+  "added": "2026-12-07T00:29:54+00:00"
+ },
+ {
   "id": "2e53f3542283",
   "source": "The Wall Street Journal",
   "link": "https://www.wsj.com/finance/stock-funds-are-up-7-as-the-year-nears-end-b5558871?mod=rss_markets_main",
@@ -1235,55 +1285,5 @@
   "category": "banks",
   "published": "2026-12-02T15:30:09+00:00",
   "added": "2026-12-02T20:30:29+00:00"
- },
- {
-  "id": "9753c174a70b",
-  "source": "MarketWatch",
-  "link": "https://www.marketwatch.com/story/adp-says-businesses-created-mild-76-000-new-jobs-in-october-77cd5210?mod=mw_rss_topstories",
-  "title_uk": "ADP: приватний сектор США створив у листопаді 76 тис. робочих місць",
-  "summary_uk": "За даними ADP, американські компанії додали в листопаді 76 тисяч робочих місць. Звіт свідчить про стабільний, але млявий ринок праці, де роботодавці небагато наймають і так само небагато звільняють.",
-  "category": "economy",
-  "published": "2026-12-02T13:27:00+00:00",
-  "added": "2026-12-02T16:30:20+00:00"
- },
- {
-  "id": "5c851331cf9d",
-  "source": "The Wall Street Journal",
-  "link": "https://www.wsj.com/business/deals/italian-regulator-approves-intesas-takeover-of-monte-dei-paschi-with-conditions-63d4edb4?mod=rss_markets_main",
-  "title_uk": "Італійський регулятор дозволив Intesa поглинути Monte dei Paschi за певних умов",
-  "summary_uk": "Антимонопольне відомство Італії схвалило купівлю банку Monte dei Paschi групою Intesa Sanpaolo, але висунуло умови. Регулятор дійшов висновку, що угода могла б суттєво обмежити конкуренцію на окремих місцевих ринках.",
-  "category": "banks",
-  "published": "2026-12-02T09:45:00+00:00",
-  "added": "2026-12-02T16:30:20+00:00"
- },
- {
-  "id": "c5f2bfd917c8",
-  "source": "The Wall Street Journal",
-  "link": "https://www.wsj.com/business/energy-oil/u-s-crude-oil-stockpiles-extend-build-to-four-weeks-ade512cb?mod=rss_markets_main",
-  "title_uk": "Комерційні запаси нафти в США зростають четвертий тиждень поспіль",
-  "summary_uk": "За тиждень до 27 листопада комерційні запаси сирої нафти в США без урахування стратегічного резерву збільшилися на 3,3 млн барелів. Загальний обсяг досяг 422,2 млн барелів.",
-  "category": "energy",
-  "published": "2026-12-02T16:06:00+00:00",
-  "added": "2026-12-02T16:30:20+00:00"
- },
- {
-  "id": "82421d57781d",
-  "source": "Bloomberg",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-02/big-take-how-all-night-us-stock-trading-will-change-global-markets",
-  "title_uk": "Біржі США переходять на торги акціями 23 години на добу",
-  "summary_uk": "З найближчої неділі Nasdaq, NYSE Arca та інші американські майданчики запускають майже цілодобову торгівлю акціями. В Азії нововведення зустріли з ентузіазмом, тоді як американські інвестори ставляться до нього обережно.",
-  "category": "markets",
-  "published": "2026-12-02T15:31:00+00:00",
-  "added": "2026-12-02T16:30:20+00:00"
- },
- {
-  "id": "cfbed6e8fb10",
-  "source": "Bloomberg",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-02/eu-to-end-gas-storage-targets-in-shift-to-market-led-system",
-  "title_uk": "ЄС скасує обов'язкові цілі заповнення газових сховищ після 2027 року",
-  "summary_uk": "Євросоюз не продовжуватиме вимогу заповнювати підземні сховища газу на 90% перед зимою, і після наступного року вона втратить чинність. Безпеку постачання знову має забезпечувати ринок, як це було до запровадження обов'язкових нормативів.",
-  "category": "energy",
-  "published": "2026-12-02T11:11:51+00:00",
-  "added": "2026-12-02T16:30:20+00:00"
  }
 ]
