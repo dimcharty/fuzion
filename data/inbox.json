@@ -1,5 +1,170 @@
 [
  {
+  "id": "7883c53eeb39",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "Bitcoin’s Backers Race to Shore Up Defenses Amid Fears of AI-Powered Attack",
+  "teaser": "AI breakthroughs have set off an urgent effort to reinforce bitcoin—and the many other digital currencies that rely on similar technology—before it’s too late.",
+  "link": "https://www.wsj.com/finance/currencies/bitcoins-backers-race-to-shore-up-defenses-amid-fears-of-ai-powered-attack-43086f9f?mod=rss_markets_main",
+  "published": "2026-12-07T00:00:00+00:00",
+  "seen": "2026-12-07T00:30:05+00:00"
+ },
+ {
+  "id": "702ae6de43d4",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Monex Group CEO on Opportunities in Crypto, AI",
+  "teaser": "Monex Group CEO Yuko Seimei says the company is leveraging AI-powered trading tools and integrating AI into its brokerage services, while pursuing growth opportunities in digital assets. Seimei spoke with Bloomberg News' Ryo Horiuchi on the sidelines of Bloomberg Invest Tokyo.…",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-06/monex-group-ceo-on-opportunities-in-crypto-ai-video",
+  "published": "2026-12-06T23:41:11+00:00",
+  "seen": "2026-12-07T00:30:05+00:00"
+ },
+ {
+  "id": "d4c96559eea0",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Gold Climbs as Traders Assess Fed’s Appetite for Rate Hikes",
+  "teaser": "Gold rose for a fourth day as investors tracked the Federal Reserve’s appetite for interest-rate hikes ahead of the central bank’s final meeting of the year.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-06/gold-steadies-as-traders-assess-fed-s-appetite-for-rate-hikes",
+  "published": "2026-12-06T23:32:20+00:00",
+  "seen": "2026-12-07T00:30:05+00:00"
+ },
+ {
+  "id": "796a4d3d4366",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "EV Tax Hike in Thailand Spurs Rush to Buy Before Prices Rise",
+  "teaser": "Electric vehicle sales in Thailand are getting a boost as consumers look to upgrade or trade in their combustion engine models ahead of tax changes coming into effect early next year.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-06/ev-tax-hike-in-thailand-spurs-rush-to-buy-before-prices-rise",
+  "published": "2026-12-06T23:07:48+00:00",
+  "seen": "2026-12-07T00:30:05+00:00"
+ },
+ {
+  "id": "e9ab1d33c7db",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Latest Oil Market News and Analysis for Dec. 7",
+  "teaser": "Oil steadied after a two-day decline as continued hostilities in the Middle East raised concerns about an escalation that could disrupt supplies.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-06/latest-oil-market-news-and-analysis-for-dec-7",
+  "published": "2026-12-06T23:03:02+00:00",
+  "seen": "2026-12-07T00:30:05+00:00"
+ },
+ {
+  "id": "69cb35693650",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Hedge Funds Turn Bearish on Aussie for First Time Since 2025",
+  "teaser": "Hedge funds have turned bearish on the Australian dollar for the first time in a year as concerns over the artificial-intelligence trade and expectations for interest-rate cuts threaten to deepen the currency’s decline.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-06/hedge-funds-turn-bearish-on-aussie-for-first-time-since-2025",
+  "published": "2026-12-06T23:02:29+00:00",
+  "seen": "2026-12-07T00:30:05+00:00"
+ },
+ {
+  "id": "9062f2cb8417",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Wall Street’s New Trading Day Begins Monday Morning in Asia",
+  "teaser": "Major US stock exchanges are switching to 23-hour trading, five days a week, opening for business on Monday morning in Asia when markets across the region are in full swing.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-06/wall-street-s-new-trading-day-begins-monday-morning-in-asia",
+  "published": "2026-12-06T23:00:00+00:00",
+  "seen": "2026-12-07T00:30:05+00:00"
+ },
+ {
+  "id": "19a7614c50cb",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Ringgit Seen Extending Slide as Chip Curbs, Fed Worries Mount",
+  "teaser": "The Malaysian ringgit risks extending its slide past a one-year low as US tariff threats, tighter chip curbs and Federal Reserve rate-hike bets weigh on sentiment, strategists say.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-06/ringgit-seen-extending-slide-as-chip-curbs-fed-worries-mount",
+  "published": "2026-12-06T23:00:00+00:00",
+  "seen": "2026-12-07T00:30:05+00:00"
+ },
+ {
+  "id": "ab4f0e90f5cf",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Offshore Yuan Traders Boost Hedges as Rally Faces Reversal Risk",
+  "teaser": "Overseas traders are increasingly acting to protect themselves from a further drop in the yuan against the dollar, reflecting growing expectations of US interest-rate hikes and China’s efforts to slow its currency’s gains.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-06/offshore-yuan-traders-boost-hedges-as-rally-faces-reversal-risk",
+  "published": "2026-12-06T23:00:00+00:00",
+  "seen": "2026-12-07T00:30:05+00:00"
+ },
+ {
+  "id": "0158d170ea62",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Ingenia Shares Sink as Warburg Pincus Drops Takeover Plan",
+  "teaser": "Ingenia Communities Group shares sank as much 13% after Warburg Pincus’s decision not to proceed with its earlier takeover bid sowed uncertainty around the firm’s future.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-06/warburg-pincus-drops-out-of-ingenia-takeover-as-avid-bid-remains",
+  "published": "2026-12-06T22:46:08+00:00",
+  "seen": "2026-12-07T00:30:05+00:00"
+ },
+ {
+  "id": "4ae12d88742b",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Asian Shares Rise With US Futures, Bitcoin Steady: Markets Wrap",
+  "teaser": "Asian shares and US equity-index futures edged higher as stocks sought to stabilize following Friday’s selloff fueled by renewed concerns about the artificial intelligence trade.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-06/asia-stocks-may-track-us-peers-lower-on-ai-worries-markets-wrap",
+  "published": "2026-12-06T22:12:43+00:00",
+  "seen": "2026-12-07T00:30:05+00:00"
+ },
+ {
+  "id": "605f7074d12f",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Eisenkot says he has succeeded in forming an Israeli government to topple Netanyahu",
+  "teaser": "Former military chief’s plan to be put to a Knesset vote in move that could herald end of current prime minister’s long tenure as leader",
+  "link": "https://www.ft.com/content/eac8f57d-7651-45ce-8bb8-2742109e5ed6",
+  "published": "2026-12-06T21:30:14+00:00",
+  "seen": "2026-12-07T00:30:05+00:00"
+ },
+ {
+  "id": "dbb69c789b15",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Crashed US F-16 was mistakenly shot down by American aircraft",
+  "teaser": "Military says pilot is in good condition after friendly fire incident over Strait of Hormuz",
+  "link": "https://www.ft.com/content/f5070568-0569-49c6-b226-f4d19dd751e6?syn-25a6b1a6=1",
+  "published": "2026-12-06T21:28:58+00:00",
+  "seen": "2026-12-07T00:30:05+00:00"
+ },
+ {
+  "id": "33b8bcffb13e",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "Opinion | The Trump Crypto Crash",
+  "teaser": "The $WLFI coin has done well for the family, but not for investors.",
+  "link": "https://www.wsj.com/opinion/donald-trump-crypto-world-liberty-financial-2c6b8d84?mod=rss_markets_main",
+  "published": "2026-12-06T21:16:00+00:00",
+  "seen": "2026-12-07T00:30:05+00:00"
+ },
+ {
+  "id": "dfe21f94094f",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Six things we learnt from the Man City ruling",
+  "teaser": "The dossier says that a wide circle of executives knew about the ‘disguised funding’ scheme even as the club kept auditors in the dark",
+  "link": "https://www.ft.com/content/2dff77a2-82ba-4aa1-8c14-b13475bd8223?syn-25a6b1a6=1",
+  "published": "2026-12-06T20:41:00+00:00",
+  "seen": "2026-12-07T00:30:05+00:00"
+ },
+ {
   "id": "a74e6073a57e",
   "source": "Bloomberg",
   "lang": "en",
@@ -20,6 +185,17 @@
   "link": "https://www.wsj.com/opinion/the-oracle-knew-how-to-pivot-9d7a1b72?mod=rss_markets_main",
   "published": "2026-12-06T19:59:00+00:00",
   "seen": "2026-12-06T20:30:13+00:00"
+ },
+ {
+  "id": "d2fb4ffcbeaa",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Bond Traders Guessing Fed’s Path in 2027 Are Casting a Wide Net",
+  "teaser": "Bond investors are the most divided over the direction of US interest rates going into a new year since 2023, reflecting escalating doubts about whether the Federal Reserve can pull down inflation without derailing the economy.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-06/bond-traders-guessing-fed-s-path-in-2027-are-casting-a-wide-net",
+  "published": "2026-12-06T19:53:07+00:00",
+  "seen": "2026-12-07T00:30:05+00:00"
  },
  {
   "id": "f4472f2527c0",
@@ -3122,181 +3298,5 @@
   "link": "https://www.bloomberg.com/news/articles/2026-12-04/uk-eyes-wind-power-trading-curbs-to-tame-soaring-grid-costs",
   "published": "2026-12-04T07:38:12+00:00",
   "seen": "2026-12-04T08:30:15+00:00"
- },
- {
-  "id": "4969acd996d4",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Japan’s $2 Trillion GPIF Debates Plan to Open Foreign Offices",
-  "teaser": "Japan’s Government Pension Investment Fund is considering establishing offices overseas in a move that has sparked debate within the $2 trillion fund.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-04/japan-s-2-trillion-gpif-debates-plan-to-open-foreign-offices",
-  "published": "2026-12-04T07:18:57+00:00",
-  "seen": "2026-12-04T08:30:15+00:00"
- },
- {
-  "id": "0d97905a2af1",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "US Job Market Is in Rude Health, LBBW's Kraemer Says",
-  "teaser": "Moritz Kraemer, chief economist at Landesbank Baden-Wuerttemberg, discusses the outlook for today's US payrolls data and its possible impact on Federal Reserve policy. \"There's nothing in the report, I would presume, that we see today that would keep the Fed from hiking interest…",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-04/us-job-market-is-in-rude-health-lbbw-s-kraemer-says-video",
-  "published": "2026-12-04T07:17:45+00:00",
-  "seen": "2026-12-04T08:30:15+00:00"
- },
- {
-  "id": "498867aa2268",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Europe’s Autos Stocks Near Turning Point After €220 Billion Rout",
-  "teaser": "Recovery is on the horizon for European automakers after an unprecedented market rout, but it will be slow to arrive and may pass by some of the biggest names.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-04/investors-see-bottom-for-european-autos-after-rout-taking-stock",
-  "published": "2026-12-04T07:16:16+00:00",
-  "seen": "2026-12-04T08:30:15+00:00"
- },
- {
-  "id": "9c2dc5f88793",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Gulftainer Plans $500 Million Investment in Indonesia",
-  "teaser": "Gulftainer Group CEO Farid Belbouab says the company plans to invest about $500 million in the first phase of the container terminal in North Jakarta,in partnership with MSC Group. He spoke to Haslinda Amin on Insight. (Source: Bloomberg)",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-04/gulftainer-plans-500-million-investment-in-indonesia-video",
-  "published": "2026-12-04T07:13:09+00:00",
-  "seen": "2026-12-04T08:30:15+00:00"
- },
- {
-  "id": "776ce75dea91",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "U.S. Treasury Yields Decline as Stock Markets Remain Jittery; Employment Data Awaited",
-  "teaser": "Treasury yields fell in Asian trade as equity market jitters continued, while investors awaited November employment data.",
-  "link": "https://www.wsj.com/finance/investing/u-s-treasury-yields-decline-as-stock-markets-remain-jittery-employment-data-awaited-67afecc1?mod=rss_markets_main",
-  "published": "2026-12-04T07:10:00+00:00",
-  "seen": "2026-12-04T08:30:15+00:00"
- },
- {
-  "id": "005f1df42b84",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Korea Finfluencer Jang Discusses Investor Appetite for ETFs",
-  "teaser": "Eunjung Jang, Producer and Director of YouTube financial channel MoneyComics, discusses the latest investment trends among her audience and their appetite for leveraged ETFs. She speaks on Bloomberg's ETF IQ Asia. (Source: Bloomberg)",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-04/korea-finfluencer-discusses-investor-appetite-for-etfs-video",
-  "published": "2026-12-04T07:07:35+00:00",
-  "seen": "2026-12-04T08:30:15+00:00"
- },
- {
-  "id": "2007cc07f81c",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "India to Let Banks Sell New Bonds to Ease Funding Strain",
-  "teaser": "The Reserve Bank of India on Friday proposed allowing lenders to boost funding by selling bonds for their general business needs rather than for a specific requirement as deposit growth slows.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-04/india-plans-to-let-banks-sell-new-bonds-to-ease-funding-strain",
-  "published": "2026-12-04T07:06:59+00:00",
-  "seen": "2026-12-04T08:30:15+00:00"
- },
- {
-  "id": "b6282749dc07",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "FTSE 100 Live: UK Stocks Rise to Burnish Anti-AI Trade Credentials",
-  "teaser": "",
-  "link": "https://www.bloomberg.com/news/live-blog/2026-12-04/ftse-100-live-pound-gilts-openai-nvidia-pmi-data-ab-foods-boe-what-s-moving-uk-markets-right-now-markets-today",
-  "published": "2026-12-04T06:52:44+00:00",
-  "seen": "2026-12-04T08:30:15+00:00"
- },
- {
-  "id": "2c0e914348a0",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Swiss Re Announces Weaker Profit Target on Margin Pressure",
-  "teaser": "Swiss Re AG Chief Executive Officer Andreas Berger announced a disappointing profit target for next year, blaming margin pressures.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-04/swiss-re-plans-1-billion-additional-share-buyback",
-  "published": "2026-12-04T06:50:33+00:00",
-  "seen": "2026-12-04T08:30:15+00:00"
- },
- {
-  "id": "62246a67797a",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Oil Falls on Expectations of Supply Glut Rest",
-  "teaser": "Oil extended Thursday’s decline, as expectations of large supplies outweighed concerns over escalating clashes between the US and Iran. Thin trading conditions are amplifying price swings. Bloomberg's Paul Wallace reports. (Source: Bloomberg)",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-04/oil-falls-on-expectations-of-supply-glut-rest-video",
-  "published": "2026-12-04T06:46:24+00:00",
-  "seen": "2026-12-04T08:30:15+00:00"
- },
- {
-  "id": "0d3ec5407124",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "Asian Markets Turn Lower as Crypto Crash Revives AI Fears",
-  "teaser": "Investors weighed Nvidia Chief Executive Jensen Huang’s Senate testimony, while major cryptocurrencies continued to slide on security concerns.",
-  "link": "https://www.wsj.com/finance/stocks/asian-stocks-fall-as-investors-weigh-nvidia-testimony-f96e9dd9?mod=rss_markets_main",
-  "published": "2026-12-04T06:30:00+00:00",
-  "seen": "2026-12-06T20:30:13+00:00"
- },
- {
-  "id": "0dd02fd19fb4",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Oil Glut Seen by Macquarie After Year of ‘Head-Spinning’ Twists",
-  "teaser": "The oil market is in line for a “healthy surplus” in 2027 that’ll pull prices lower, according to Macquarie Group Ltd., adding its voice to a chorus of forecasters flagging a glut after a tough year for predictions.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-04/oil-glut-seen-by-macquarie-as-banks-line-up-to-flag-2027-surplus",
-  "published": "2026-12-04T06:18:31+00:00",
-  "seen": "2026-12-04T08:30:15+00:00"
- },
- {
-  "id": "61bbb74bec31",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Indian Markets Weigh Surprise RBI Rate Hike, Firm Growth",
-  "teaser": "Indian markets traded resiliently following the RBI’s jumbo rate hike, as it races to catch up with persistently high inflation. Bloomberg’s Anthony Stephens explains. (Source: Bloomberg)",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-04/indian-markets-weigh-surprise-rbi-rate-hike-firm-growth-video",
-  "published": "2026-12-04T05:32:13+00:00",
-  "seen": "2026-12-04T05:44:38+00:00"
- },
- {
-  "id": "f03392962304",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Prabowo Seeks to Contain Papua Unrest as Deaths Climb to 62",
-  "teaser": "Indonesian President Prabowo Subianto ordered security forces to contain one of the most serious outbreaks of ethnically charged unrest in years, which has left at least 62 dead and thousands displaced across the eastern-most island of Papua.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-04/indonesia-s-prabowo-seeks-to-contain-deadly-unrest-in-papua",
-  "published": "2026-12-04T05:29:16+00:00",
-  "seen": "2026-12-04T08:30:15+00:00"
- },
- {
-  "id": "76d66f53d630",
-  "source": "CNBC",
-  "lang": "en",
-  "weight": 6,
-  "title": "Top Chinese golf courses shut abruptly in 'biggest scale' crackdown",
-  "teaser": "Golf has long had a tenuous relationship with Beijing, which has sought to build international champions while restricting golf course development.",
-  "link": "https://www.cnbc.com/2026/12/04/china-golf-course-shutdown.html",
-  "published": "2026-12-04T05:17:33+00:00",
-  "seen": "2026-12-04T08:30:15+00:00"
- },
- {
-  "id": "da9b4c41d391",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Indian Bonds Drop as RBI Surprises With 50-Basis-Point Rate Hike",
-  "teaser": "Indian government bonds slid after the central bank raised its key policy rate by a higher-than-expected 50 basis points, while keeping the door open for more tightening.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-04/indian-bonds-drop-as-rbi-surprises-with-50-basis-point-rate-hike",
-  "published": "2026-12-04T05:06:16+00:00",
-  "seen": "2026-12-04T05:44:38+00:00"
  }
 ]
