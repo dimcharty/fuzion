@@ -1,5 +1,65 @@
 [
  {
+  "id": "e8377b65fd76",
+  "source": "Financial Times",
+  "link": "https://www.ft.com/content/1b17b51d-8220-468f-9e90-b614c01c5102?syn-25a6b1a6=1",
+  "title_uk": "Столиці ЄС ведуть складні переговори щодо правил для автомобілів і викидів CO₂",
+  "summary_uk": "Париж, Берлін і Рим обмінюються поступками щодо двигунів внутрішнього згоряння, біопалива та вартості викидів вуглецю. Цей тиждень вважають вирішальним для промислової політики Європейського Союзу.",
+  "category": "policy",
+  "published": "2026-12-07T05:00:25+00:00",
+  "added": "2026-12-07T12:30:06+00:00"
+ },
+ {
+  "id": "aa1c0a3d80dd",
+  "source": "Bloomberg",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-07/vestas-shares-plunge-after-another-wind-turbine-blade-breaks",
+  "title_uk": "Акції Vestas обвалилися після чергової поломки лопаті вітрової турбіни",
+  "summary_uk": "Папери данського виробника вітрових турбін Vestas зазнали найбільшого падіння з березня. Причина — злам лопаті турбіни на нещодавно збудованій офшорній вітроелектростанції в Нідерландах; це щонайменше другий такий випадок з обладнанням компанії.",
+  "category": "companies",
+  "published": "2026-12-07T08:30:27+00:00",
+  "added": "2026-12-07T12:30:06+00:00"
+ },
+ {
+  "id": "c85320996cdd",
+  "source": "Bloomberg",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-07/uk-government-lays-out-road-map-for-tokenizing-financial-markets",
+  "title_uk": "Британія представила дорожню карту токенізації фінансових ринків",
+  "summary_uk": "Уряд Великої Британії оприлюднив план ширшого використання цифрових активів на оптових фінансових ринках. Так Лондон намагається зберегти конкурентоспроможність як фінансовий центр в умовах, коли нові технології змінюють світові фінанси.",
+  "category": "policy",
+  "published": "2026-12-07T10:41:48+00:00",
+  "added": "2026-12-07T12:30:06+00:00"
+ },
+ {
+  "id": "0eeba9623b1f",
+  "source": "The Wall Street Journal",
+  "link": "https://www.wsj.com/finance/commodities-futures/european-gas-prices-fall-on-higher-u-s-supplies-c3f2aeab?mod=rss_markets_main",
+  "title_uk": "Ціни на газ у Європі знизилися завдяки зростанню постачання зі США",
+  "summary_uk": "Європейський природний газ подешевшав і залишається нижче 80 євро за мегават-годину. Більші обсяги постачання зі США зменшили тривогу щодо дефіциту взимку — це важливо і для України, яка під час опалювального сезону імпортує газ з Європи.",
+  "category": "energy",
+  "published": "2026-12-07T08:45:00+00:00",
+  "added": "2026-12-07T12:30:06+00:00"
+ },
+ {
+  "id": "f745dddf0e89",
+  "source": "The Wall Street Journal",
+  "link": "https://www.wsj.com/finance/investing/bitcoin-rallies-as-ai-companies-seek-to-ease-encryption-fears-e383ba55?mod=rss_markets_main",
+  "title_uk": "Біткоїн відновлюється після заяв OpenAI та Anthropic щодо вразливостей шифрування",
+  "summary_uk": "Ціна біткоїна підросла після того, як OpenAI та Anthropic спробували розвіяти побоювання щодо нещодавно виявлених слабких місць у криптографії. Ці побоювання перед тим сколихнули ринки цифрових активів; за даними WSJ, біткоїн досі тримається нижче 50 000 доларів.",
+  "category": "crypto",
+  "published": "2026-12-07T08:09:00+00:00",
+  "added": "2026-12-07T12:30:06+00:00"
+ },
+ {
+  "id": "256a016885e2",
+  "source": "Financial Times",
+  "link": "https://www.ft.com/content/54af2c26-88e7-4e4a-8371-a02648bab32a?syn-25a6b1a6=1",
+  "title_uk": "Акції Nvidia знизилися на 4% до відкриття торгів через перенесення квартального звіту",
+  "summary_uk": "Папери Nvidia подешевшали приблизно на 4% у передринкових торгах після того, як компанія відклала публікацію квартальної звітності. Падіння тисне на весь технологічний сектор у першу розширену передринкову сесію американських бірж.",
+  "category": "companies",
+  "published": "2026-12-07T11:01:03+00:00",
+  "added": "2026-12-07T12:30:06+00:00"
+ },
+ {
   "id": "29989afe2d6e",
   "source": "The Wall Street Journal",
   "link": "https://www.wsj.com/finance/stocks/asian-stocks-mixed-as-wall-street-launches-23-hour-trading-07bf433c?mod=rss_markets_main",
@@ -1225,86 +1285,5 @@
   "category": "ukraine",
   "published": "2026-12-03T05:00:00+00:00",
   "added": "2026-12-03T08:30:53+00:00"
- },
- {
-  "id": "digest-2026-12-03",
-  "kind": "digest",
-  "category": "digest",
-  "title_uk": "Ранковий дайджест: 3 грудня",
-  "summary_uk": "Три головні події фінансового світу за минулу добу.",
-  "source": "Fuzion Societe",
-  "link": "https://t.me/fuzionsoc",
-  "items": [
-   {
-    "title_uk": "Помер Воррен Баффет — легендарний інвестор і очільник Berkshire Hathaway",
-    "summary_uk": "Про смерть 96-річного «оракула з Омахи» повідомила Berkshire Hathaway; він розбагатів, вкладаючи в недооцінені ринком компанії.",
-    "source": "Bloomberg",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-02/warren-buffett-oracle-of-omaha-dies-at-96-video"
-   },
-   {
-    "title_uk": "Ф'ючерси на Nasdaq просіли після свідчень Дженсена Гуанга в Конгресі",
-    "summary_uk": "Після виступу очільника Nvidia перед законодавцями США ф'ючерси на Nasdaq знизилися на 1%, а відновлення акцій техсектору загальмувало.",
-    "source": "The Wall Street Journal",
-    "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-02-2026?mod=rss_markets_main"
-   },
-   {
-    "title_uk": "Рубіо попередив про ризик поширення війни проти України на інші країни",
-    "summary_uk": "Держсекретар США застеріг союзників щодо загрози розширення війни, а міністри НАТО в Брюсселі обговорюють відповідь на атаки Москви на території Європи.",
-    "source": "Financial Times",
-    "link": "https://www.ft.com/content/4c3ddf51-abd8-440d-b9c8-ca0c83740cd3?syn-25a6b1a6=1"
-   }
-  ],
-  "published": "2026-12-03T05:44:34+00:00",
-  "added": "2026-12-03T05:44:34+00:00"
- },
- {
-  "id": "c4e90aaca7e8",
-  "source": "The Wall Street Journal",
-  "link": "https://www.wsj.com/finance/banking/senate-committee-heaps-pressure-on-ubs-over-nazi-accounts-e3815616?mod=rss_markets_main",
-  "title_uk": "Комітет Сенату США посилює тиск на UBS через рахунки часів нацизму",
-  "summary_uk": "Сенатський комітет закликає до суворішого нагляду Мінфіну США за UBS у справі про рахунки, пов'язані з нацистами, пише WSJ. Тиск зростає саме тоді, коли швейцарський банк дедалі більше розраховує на американський ринок для свого зростання.",
-  "category": "banks",
-  "published": "2026-12-02T16:46:00+00:00",
-  "added": "2026-12-03T04:30:24+00:00"
- },
- {
-  "id": "954ee5d02051",
-  "source": "Financial Times",
-  "link": "https://www.ft.com/content/b3160ce2-0bed-44ce-b866-301d86f12a87?syn-25a6b1a6=1",
-  "title_uk": "Адміністрація Трампа поклала провину за масштабний збій авіадиспетчерської системи на L3Harris",
-  "summary_uk": "Уряд США звинуватив підрядника L3Harris у великому збої системи управління повітряним рухом, повідомляє FT. Водночас законодавці різко розкритикували міністра транспорту за те, що він не впорався з контролем робіт із модернізації, але просить додаткового фінансування.",
-  "category": "companies",
-  "published": "2026-12-02T22:19:50+00:00",
-  "added": "2026-12-03T04:30:24+00:00"
- },
- {
-  "id": "1f1541869e14",
-  "source": "MarketWatch",
-  "link": "https://www.marketwatch.com/story/salesforces-stock-sinks-as-earnings-stoke-wall-streets-fears-about-ai-growth-a0e1d438?mod=mw_rss_topstories",
-  "title_uk": "Акції Salesforce впали через прогноз уповільнення зростання",
-  "summary_uk": "Salesforce перевершила очікування аналітиків за прибутком і виручкою, однак спрогнозувала сповільнення у четвертому кварталі, оскільки ефект від поглинань слабшає. Реакція ринку підсилила побоювання інвесторів щодо темпів зростання бізнесу, пов'язаного зі штучним інтелектом.",
-  "category": "companies",
-  "published": "2026-12-02T21:49:00+00:00",
-  "added": "2026-12-03T04:30:24+00:00"
- },
- {
-  "id": "8e05abc8e1a8",
-  "source": "Bloomberg",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-03/china-bond-redemption-drives-fund-losses-record-etf-outflows",
-  "title_uk": "Розпродаж корпоративних облігацій Китаю спричинив рекордний відтік коштів з ETF",
-  "summary_uk": "Падіння цін на корпоративні облігації в Китаї призвело до масового виведення грошей з деяких фондів і рекордного відпливу з біржових фондів (ETF), пише Bloomberg. Ситуація тривожить індустрію управління капіталом у країні.",
-  "category": "markets",
-  "published": "2026-12-03T00:00:00+00:00",
-  "added": "2026-12-03T04:30:24+00:00"
- },
- {
-  "id": "f73f5098204a",
-  "source": "Bloomberg",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-02/latest-oil-market-news-and-analysis-for-dec-3",
-  "title_uk": "Нафта дорожчає третій день поспіль через загострення між США та Іраном біля Ормузької протоки",
-  "summary_uk": "Ціни на нафту зростають уже третю сесію поспіль, повідомляє Bloomberg. Ринок реагує на ознаки ескалації сутичок між США та Іраном навколо Ормузької протоки — одного з ключових маршрутів постачання нафти. Для України подорожчання нафти означає ризик зростання цін на пальне.",
-  "category": "energy",
-  "published": "2026-12-02T23:03:31+00:00",
-  "added": "2026-12-03T04:30:24+00:00"
  }
 ]
