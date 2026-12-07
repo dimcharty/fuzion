@@ -1,5 +1,45 @@
 [
  {
+  "id": "c52121750b60",
+  "source": "The Wall Street Journal",
+  "link": "https://www.wsj.com/finance/commodities-futures/oil-flat-risk-off-tone-likely-weighing-on-sentiment-12ba90fe?mod=rss_markets_main",
+  "title_uk": "Нафта торгується без змін на тлі обережних настроїв на ринках",
+  "summary_uk": "Ціни на нафту на азійських торгах залишалися стабільними. За оцінкою аналітиків ANZ, на настрої може тиснути загальне уникнення ризику: трейдери не поспішають відкривати великі позиції в Brent.",
+  "category": "energy",
+  "published": "2026-12-07T00:55:00+00:00",
+  "added": "2026-12-07T04:29:55+00:00"
+ },
+ {
+  "id": "fc9e9da38f7f",
+  "source": "The Wall Street Journal",
+  "link": "https://www.wsj.com/finance/commodities-futures/gold-falls-as-investors-assess-outlook-for-u-s-monetary-policy-63f5b66b?mod=rss_markets_main",
+  "title_uk": "Золото дешевшає напередодні рішення ФРС і даних про інфляцію",
+  "summary_uk": "На ранніх торгах в Азії ціни на золото знизилися. Інвестори зважують перспективи монетарної політики США перед засіданням Федеральної резервної системи та публікацією даних про інфляцію.",
+  "category": "markets",
+  "published": "2026-12-07T01:39:00+00:00",
+  "added": "2026-12-07T04:29:55+00:00"
+ },
+ {
+  "id": "d2fb4ffcbeaa",
+  "source": "Bloomberg",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-06/bond-traders-guessing-fed-s-path-in-2027-are-casting-a-wide-net",
+  "title_uk": "Інвестори в облігації найбільше з 2023 року розходяться в оцінках курсу ФРС на 2027 рік",
+  "summary_uk": "Думки власників облігацій щодо руху ставок у США наступного року розділилися найсильніше з 2023 року. Це відображає зростання сумнівів, чи зможе Федеральна резервна система знизити інфляцію, не загальмувавши економіку. Від курсу ФРС залежить вартість долара та запозичень у всьому світі.",
+  "category": "economy",
+  "published": "2026-12-06T19:53:07+00:00",
+  "added": "2026-12-07T04:29:55+00:00"
+ },
+ {
+  "id": "4b68faed1b61",
+  "source": "Bloomberg",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-07/taiwan-stocks-tumble-5-as-nvidia-reviews-chip-shipments",
+  "title_uk": "Фондовий індекс Тайваню впав на 5% після перегляду поставок чипів Nvidia",
+  "summary_uk": "Тайванський індекс Taiex у понеділок обвалився на 5%. Падіння сталося після того, як Nvidia повідомила, що переглядає частину поставок продукції на Тайвані, аби перевірити їхню відповідність законодавству США.",
+  "category": "markets",
+  "published": "2026-12-07T01:31:08+00:00",
+  "added": "2026-12-07T04:29:55+00:00"
+ },
+ {
   "id": "5a7ec89fd1a8",
   "source": "The Economist",
   "link": "https://www.economist.com/finance-and-economics/2026/12/06/the-stock-market-has-become-impossible-to-value",
@@ -1244,46 +1284,6 @@
   "summary_uk": "Європейський центральний банк опублікував черговий звіт про хід роботи над цифровим євро. Подробиці наведено в оригінальній публікації ЄЦБ.",
   "category": "policy",
   "published": "2026-12-02T09:00:00+00:00",
-  "added": "2026-12-02T20:30:29+00:00"
- },
- {
-  "id": "eb95b69bf2f5",
-  "source": "The Wall Street Journal",
-  "link": "https://www.wsj.com/finance/banking/bank-of-montreal-boosts-dividend-after-rise-in-quarterly-profit-8c881bee?mod=rss_markets_main",
-  "title_uk": "Bank of Montreal підвищив дивіденди після зростання квартального прибутку",
-  "summary_uk": "Канадський банк BMO вдруге за рік збільшив дивіденди. Його прибуток знову зріс за квартал, резерви під кредитні збитки зменшилися, а баланс залишається міцним.",
-  "category": "banks",
-  "published": "2026-12-02T12:14:00+00:00",
-  "added": "2026-12-02T20:30:29+00:00"
- },
- {
-  "id": "bbd9c783cfae",
-  "source": "The Wall Street Journal",
-  "link": "https://www.wsj.com/finance/commodities-futures/european-gas-falls-on-stronger-lng-supplies-5cff8ffc?mod=rss_markets_main",
-  "title_uk": "Ціни на газ у Європі знизилися завдяки більшим поставкам СПГ",
-  "summary_uk": "Європейський природний газ подешевшав: збільшення постачання скрапленого газу послабило побоювання щодо можливого дефіциту. Для України, яка закуповує газ на європейському ринку, ці ціни мають пряме значення.",
-  "category": "energy",
-  "published": "2026-12-02T09:24:00+00:00",
-  "added": "2026-12-02T20:30:29+00:00"
- },
- {
-  "id": "92d1d7bc351d",
-  "source": "Bloomberg",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-02/us-money-market-assets-rise-to-record-8-52-trillion-crane-says",
-  "title_uk": "Активи фондів грошового ринку США досягли рекордних $8,52 трлн",
-  "summary_uk": "За підрахунками компанії Crane, американські фонди грошового ринку тепер управляють понад $8,5 трлн. Це новий рубіж для галузі, хоча її швидке зростання в останні місяці почало сповільнюватися.",
-  "category": "markets",
-  "published": "2026-12-02T15:30:34+00:00",
-  "added": "2026-12-02T20:30:29+00:00"
- },
- {
-  "id": "d9b0d14d7086",
-  "source": "Bloomberg",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-02/ubs-faces-fresh-scrutiny-over-us-bank-charter-after-fincen-fine",
-  "title_uk": "UBS опинився під новою перевіркою через банківську ліцензію в США",
-  "summary_uk": "Впливовий американський сенатор закликав міністра фінансів США з'ясувати, як швейцарська група UBS отримала банківську ліцензію в країні. Ліцензію видали за кілька місяців до того, як брокерський підрозділ UBS оштрафували на $125 млн за порушення правил протидії відмиванню коштів.",
-  "category": "banks",
-  "published": "2026-12-02T15:30:09+00:00",
   "added": "2026-12-02T20:30:29+00:00"
  }
 ]
