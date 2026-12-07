@@ -1,5 +1,93 @@
 [
  {
+  "id": "fc9e9da38f7f",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "Gold Falls as Investors Assess Outlook for U.S. Monetary Policy",
+  "teaser": "Gold prices were lower in early Asian trade. Investors are assessing the outlook for U.S. monetary policy ahead of the Fed’s decision and inflation data, said Guangfa Futures.",
+  "link": "https://www.wsj.com/finance/commodities-futures/gold-falls-as-investors-assess-outlook-for-u-s-monetary-policy-63f5b66b?mod=rss_markets_main",
+  "published": "2026-12-07T01:39:00+00:00",
+  "seen": "2026-12-07T01:52:59+00:00"
+ },
+ {
+  "id": "4b68faed1b61",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Taiwan Stocks Tumble 5% as Nvidia Reviews Chip Shipments",
+  "teaser": "The Taiex Index tumbled Monday after Nvidia Corp. said it is reevaluating some product shipments in Taiwan for compliance with the US law.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-07/taiwan-stocks-tumble-5-as-nvidia-reviews-chip-shipments",
+  "published": "2026-12-07T01:31:08+00:00",
+  "seen": "2026-12-07T01:52:59+00:00"
+ },
+ {
+  "id": "ef308e55b563",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "Euro Seen as Better Way to Bet on Yen’s Recovery",
+  "teaser": "While intervention risk increasingly constrains the dollar’s gains against the yen, a lower euro against the yen may be the cleaner way to bet on a gradual yen recovery in 2027, OCBC said.",
+  "link": "https://www.wsj.com/finance/currencies/dollars-further-gains-face-a-higher-bar-7c412904?mod=rss_markets_main",
+  "published": "2026-12-07T01:22:00+00:00",
+  "seen": "2026-12-07T01:52:59+00:00"
+ },
+ {
+  "id": "086809d1b8a1",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "India Closing Auction Reset Faces Market Test After Rocky Start",
+  "teaser": "India’s revamped rules aimed at curbing abrupt price swings in the final minutes of stock trading take effect Monday, testing traders’ confidence in the modified closing auction system after the initial rollout in August triggered a backlash.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-07/india-closing-auction-reset-faces-market-test-after-rocky-start",
+  "published": "2026-12-07T01:00:00+00:00",
+  "seen": "2026-12-07T01:52:59+00:00"
+ },
+ {
+  "id": "7b8aa3258d5a",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "Nikkei Rises 1.0%; Chip Stocks Lead Gains",
+  "teaser": "Japanese stocks were higher, recovering from Friday’s sharp losses despite U.S. economic uncertainty following weak U.S. jobs data.",
+  "link": "https://www.wsj.com/finance/stocks/nikkei-rises-1-0-chip-stocks-lead-gains-e2c2048a?mod=rss_markets_main",
+  "published": "2026-12-07T00:59:00+00:00",
+  "seen": "2026-12-07T01:52:59+00:00"
+ },
+ {
+  "id": "c52121750b60",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "Oil Flat; Risk-Off Tone Likely Weighing on Sentiment",
+  "teaser": "Oil was flat in Asian trade. A risk-off tone could be weighing on sentiment, as traders appear reluctant to build aggressive positions in Brent, said ANZ.",
+  "link": "https://www.wsj.com/finance/commodities-futures/oil-flat-risk-off-tone-likely-weighing-on-sentiment-12ba90fe?mod=rss_markets_main",
+  "published": "2026-12-07T00:55:00+00:00",
+  "seen": "2026-12-07T01:52:59+00:00"
+ },
+ {
+  "id": "1e6468f138e9",
+  "source": "CNBC",
+  "lang": "en",
+  "weight": 6,
+  "title": "China’s $3 trillion succession-planning test for Beijing’s ‘common prosperity’",
+  "teaser": "Modern China's first generation of entrepreneurs face a business transition test.",
+  "link": "https://www.cnbc.com/2026/12/07/china-wealth-succession-common-prosperity.html",
+  "published": "2026-12-07T00:52:54+00:00",
+  "seen": "2026-12-07T01:52:59+00:00"
+ },
+ {
+  "id": "44bf33c99922",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Oxford Economics’ Loo Sees Quarter-Point Fed Rate Hike",
+  "teaser": "Oxford Economics Head of Asia Economics Louise Loo expects the Federal Reserve to raise interest rates by 25 basis points this week, arguing that gradual disinflation makes a larger half-point move unlikely. She speaks after US employers unexpectedly shed jobs in November and…",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-07/oxford-economics-loo-sees-quarter-point-fed-rate-hike-video",
+  "published": "2026-12-07T00:40:00+00:00",
+  "seen": "2026-12-07T01:52:59+00:00"
+ },
+ {
   "id": "7883c53eeb39",
   "source": "The Wall Street Journal",
   "lang": "en",
@@ -3209,94 +3297,6 @@
   "teaser": "",
   "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html",
   "published": "2026-12-04T08:15:00+00:00",
-  "seen": "2026-12-04T08:30:15+00:00"
- },
- {
-  "id": "9133f34c1b23",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "European Stocks Fall as OpenAI Slowdown Hits Tech Sentiment",
-  "teaser": "European stocks traded lower after a report that OpenAI is trailing a revenue goal renewed concerns about the durability of the artificial intelligence trade.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-04/european-stocks-fall-as-openai-slowdown-hits-tech-sentiment",
-  "published": "2026-12-04T08:11:02+00:00",
-  "seen": "2026-12-04T08:30:15+00:00"
- },
- {
-  "id": "31482c4ed485",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "Nvidia’s stock is ‘attractive,’ and SK Hynix isn’t headed for the collapse markets are pricing in, says early AI investor",
-  "teaser": "Stephen Yiu is still betting on AI infrastructure stocks in his Blue Whale Growth Fund, even as the market and investors have wobbled.",
-  "link": "https://www.marketwatch.com/story/nvidias-stock-is-attractive-and-sk-hynix-isnt-headed-for-the-collapse-markets-are-pricing-in-says-early-ai-investor-ad22a31e?mod=mw_rss_topstories",
-  "published": "2026-12-04T08:11:00+00:00",
-  "seen": "2026-12-04T08:30:15+00:00"
- },
- {
-  "id": "c7c8ad6e4c84",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Anthropic to join Nasdaq 100 in December",
-  "teaser": "AI group to join index of tech stocks after exchange operator loosened entry requirements",
-  "link": "https://www.ft.com/content/70191d93-55a9-415c-98a0-b0791749739d",
-  "published": "2026-12-04T08:03:12+00:00",
-  "seen": "2026-12-04T08:30:15+00:00"
- },
- {
-  "id": "9decc382f468",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "Bitcoin Falls on Mounting Encryption Security Concerns",
-  "teaser": "Bitcoin continued to tumble on growing concerns over the security of the cryptography underpinning digital assets.",
-  "link": "https://www.wsj.com/finance/currencies/bitcoin-falls-on-mounting-encryption-security-concerns-cdb50de3?mod=rss_markets_main",
-  "published": "2026-12-04T07:58:00+00:00",
-  "seen": "2026-12-04T08:30:15+00:00"
- },
- {
-  "id": "ec5fd3817b04",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "UK Pound Below $1.30 Points to Unusually Weak December",
-  "teaser": "Plus, Scotland confirms plans to sell bonds",
-  "link": "https://www.bloomberg.com/news/newsletters/2026-12-04/uk-pound-below-1-30-points-to-unusually-weak-december",
-  "published": "2026-12-04T07:56:30+00:00",
-  "seen": "2026-12-04T08:30:15+00:00"
- },
- {
-  "id": "8ec27e70855e",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Singaravelu: Nvidia’s Governance Overshadow Fundamentals",
-  "teaser": "US stock index futures are sliding after the Wall Street Journal reported OpenAI was running behind its internal goal for fourth-quarter revenue. This comes amid renewed doubts about the durability of the AI trade. Divya Singaravelu, Meridian 1305 Capital’s Head of Research also…",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-04/singaravelu-nvidia-s-governance-overshadow-fundamentals-video",
-  "published": "2026-12-04T07:49:33+00:00",
-  "seen": "2026-12-04T08:30:15+00:00"
- },
- {
-  "id": "62b081699dc9",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Huang’s Knowledge of Chip Diversion Concerning",
-  "teaser": "Jensen Huang’s three-hour public testimony laid bare the bipartisan frustration over Nvidia’s security practices. The CEO was frequently cut off and put on the defensive during sharp questioning from lawmakers who called him “naive” and “arrogant” for not preventing his…",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-04/huang-s-knowledge-of-chip-diversion-concerning-video",
-  "published": "2026-12-04T07:47:56+00:00",
-  "seen": "2026-12-04T08:30:15+00:00"
- },
- {
-  "id": "e34aeca3a6d5",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "UK Eyes Wind Power Trading Curbs to Tame Soaring Grid Costs",
-  "teaser": "Britain’s energy regulator is considering new rules to prevent Scottish wind farms from selling power into the wholesale market when the grid is expected to be too congested to carry the electricity, in a bid to cut billions of pounds in balancing costs.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-04/uk-eyes-wind-power-trading-curbs-to-tame-soaring-grid-costs",
-  "published": "2026-12-04T07:38:12+00:00",
   "seen": "2026-12-04T08:30:15+00:00"
  }
 ]
