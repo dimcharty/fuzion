@@ -1,5 +1,126 @@
 [
  {
+  "id": "c3d86f23dc30",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "The case for collective defined contribution pension schemes",
+  "teaser": "Defined benefit schemes died because they required employers to bear all risks — but individuals should not shoulder them alone either",
+  "link": "https://www.ft.com/content/f013fe97-75a8-4c54-a602-dff90ba95ab4?syn-25a6b1a6=1",
+  "published": "2026-12-07T05:00:25+00:00",
+  "seen": "2026-12-07T05:44:18+00:00"
+ },
+ {
+  "id": "d445184e1c8d",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Economists expect back-to-back rate hikes from Fed, FT poll shows",
+  "teaser": "Rate-setters are likely to look beyond stock market volatility to persistently high inflation when they meet this week",
+  "link": "https://www.ft.com/content/26ce9b75-1a84-4039-9ec7-9eea51f7d7b6?syn-25a6b1a6=1",
+  "published": "2026-12-07T05:00:25+00:00",
+  "seen": "2026-12-07T05:44:18+00:00"
+ },
+ {
+  "id": "e8377b65fd76",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "EU capitals in ‘messy’ talks to clinch deal on cars and carbon",
+  "teaser": "Paris, Berlin and Rome trade concessions over combustion engines, biofuels and CO₂ costs in a crunch week for European industrial policy",
+  "link": "https://www.ft.com/content/1b17b51d-8220-468f-9e90-b614c01c5102?syn-25a6b1a6=1",
+  "published": "2026-12-07T05:00:25+00:00",
+  "seen": "2026-12-07T05:44:18+00:00"
+ },
+ {
+  "id": "2425a95bd8b2",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Republicans should lift the debt ceiling while they still can",
+  "teaser": "If they want to avoid default without spending increases, they must act while they still hold a majority",
+  "link": "https://www.ft.com/content/e8062af8-e092-423e-8df7-d340ba21d77d",
+  "published": "2026-12-07T05:00:24+00:00",
+  "seen": "2026-12-07T05:44:18+00:00"
+ },
+ {
+  "id": "61faebf4cb54",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "UK will finally scrap paper shares next year in digital transformation",
+  "teaser": "Regulators will lay out a timeline for introducing rules over the next two to three years to support the digitisation of markets",
+  "link": "https://www.ft.com/content/3af02ff4-2e0f-4468-8686-d31a0c927d39?syn-25a6b1a6=1",
+  "published": "2026-12-07T05:00:24+00:00",
+  "seen": "2026-12-07T05:44:18+00:00"
+ },
+ {
+  "id": "20fd445cf401",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "The bond yield that rules the world",
+  "teaser": "For a generation, the cost of money went steadily down. Now it’s on the rise.",
+  "link": "https://www.ft.com/content/1d222396-7af9-45f5-a2b7-92e50b906f67?syn-25a6b1a6=1",
+  "published": "2026-12-07T05:00:06+00:00",
+  "seen": "2026-12-07T05:44:18+00:00"
+ },
+ {
+  "id": "b1d1deb2129e",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Russia’s A7 payments group met senior Ghanaians over gold-for-oil deal",
+  "teaser": "High-level talks held as Moscow seeks to use its money laundering network to challenge western financial dominance",
+  "link": "https://www.ft.com/content/c6cc10a7-b5c6-40ed-ab3d-a83438241730?syn-25a6b1a6=1",
+  "published": "2026-12-07T05:00:06+00:00",
+  "seen": "2026-12-07T05:44:18+00:00"
+ },
+ {
+  "id": "76ff3a6df9bc",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "India’s Stock Margin Loans Hit Record as Retail Confidence Soars",
+  "teaser": "Leveraged bets on Indian stocks surged to a record in December, signaling growing confidence among retail traders that the nation’s Asia-beating rally has further to run.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-07/india-s-stock-margin-loans-hit-record-as-retail-confidence-soars",
+  "published": "2026-12-07T04:58:48+00:00",
+  "seen": "2026-12-07T05:44:18+00:00"
+ },
+ {
+  "id": "f1141fc67f37",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Attacks on Tankers Near Fujairah a Threat to Oil Shuttling Trade",
+  "teaser": "A spate of attacks on tankers in the Middle East is threatening Persian Gulf oil exports as they’ve occurred in a vital trans-shipment hub and also rattled a part of the supply chain dominated by risk-averse shippers.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-07/attacks-on-tankers-near-fujairah-a-threat-to-oil-shuttling-trade",
+  "published": "2026-12-07T04:57:55+00:00",
+  "seen": "2026-12-07T05:44:18+00:00"
+ },
+ {
+  "id": "e96adbbf3ec9",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Vietnam Says $919 Million Trump Tower Project Planned in Hanoi",
+  "teaser": "Vietnam has unveiled plans for a 23.9 trillion dong ($919 million) Trump Tower-branded project in Hanoi as US President Donald Trump’s family business looks to expand its footprint in the Southeast Asian nation.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-07/vietnam-says-919-million-trump-tower-project-planned-in-hanoi",
+  "published": "2026-12-07T04:54:11+00:00",
+  "seen": "2026-12-07T05:44:18+00:00"
+ },
+ {
+  "id": "64d73c0892bd",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "China’s Copper Spread Flares Again in Warning of Tight Market",
+  "teaser": "Copper on the Shanghai Futures Exchange is flashing signs of unusual short-term tightness, less than a month after a historic short squeeze prompted a rare intervention by the bourse.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-07/china-s-copper-spread-flares-again-in-warning-of-tight-market",
+  "published": "2026-12-07T04:44:31+00:00",
+  "seen": "2026-12-07T05:44:18+00:00"
+ },
+ {
   "id": "86ca18580f6a",
   "source": "Financial Times",
   "lang": "en",
@@ -3176,127 +3297,6 @@
   "teaser": "Stocks fell as the artificial intelligence trade suffered a fresh blow from a report that OpenAI is falling short of revenue goals, while a selloff in cryptocurrencies extended into another day. The declines highlight the fragility of the AI trade after a volatile November, as…",
   "link": "https://www.bloomberg.com/news/videos/2026-12-04/the-opening-trade-12-04-2026-video",
   "published": "2026-12-04T11:29:44+00:00",
-  "seen": "2026-12-04T12:30:21+00:00"
- },
- {
-  "id": "fdf22b1e0111",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "Cybersecurity stocks rallied on encryption warnings — but these analysts warn the revenue boost won’t follow",
-  "teaser": "For some analysts, cybersecurity companies have largely already experienced the extent of the revenue boost from vulnerabilities.",
-  "link": "https://www.marketwatch.com/story/cybersecurity-stock-rallied-on-encryption-warnings-but-these-analysts-warn-the-revenue-boost-wont-follow-fba39550?mod=mw_rss_topstories",
-  "published": "2026-12-04T11:26:00+00:00",
-  "seen": "2026-12-04T12:30:21+00:00"
- },
- {
-  "id": "db6715a49024",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "The Booming Economy Doesn’t Benefit All Americans",
-  "teaser": "Some of the best analysis and insight on investing, the wealth-management business and more.",
-  "link": "https://www.wsj.com/finance/investing/the-booming-economy-doesnt-benefit-all-americans-fb8fa7b5?mod=rss_markets_main",
-  "published": "2026-12-04T11:25:00+00:00",
-  "seen": "2026-12-04T12:30:21+00:00"
- },
- {
-  "id": "45aeeb6317ac",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "OpenAI Revenue Shortfall Report Sparks Fresh AI Stock Selloff",
-  "teaser": "\"The Pulse With Francine Lacqua\" is all about conversations with high profile guests in the beating heart of global business, economics, finance and politics. Based in London, we go wherever the story is, bringing you exclusive interviews and market-moving scoops. Today's…",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-04/the-pulse-12-4-2026-video",
-  "published": "2026-12-04T11:23:03+00:00",
-  "seen": "2026-12-04T12:30:21+00:00"
- },
- {
-  "id": "32e8c7f0e98b",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Crypto Is Melting Down in the Face of an Existential Threat",
-  "teaser": "Bulls see an overreaction to a risk that’s off in the future.",
-  "link": "https://www.bloomberg.com/news/newsletters/2026-12-04/crypto-is-melting-down-in-the-face-of-an-existential-threat",
-  "published": "2026-12-04T11:16:09+00:00",
-  "seen": "2026-12-04T12:30:21+00:00"
- },
- {
-  "id": "dc47a43152e4",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Germans Face Biggest Increase in Energy Bills Since 2022",
-  "teaser": "German households face the steepest increases in energy tariffs since the 2022 energy crisis, adding to the pressure on consumers as the impact of the Middle East war feeds through to utility bills.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-04/germans-face-biggest-increase-in-energy-bills-since-2022",
-  "published": "2026-12-04T11:06:09+00:00",
-  "seen": "2026-12-04T12:30:21+00:00"
- },
- {
-  "id": "56d5d7a5ad68",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "BofA’s Hartnett Says Equity Markets Underprice Risks to Economy",
-  "teaser": "Stock-market investors aren’t worried enough about the possibility of a sharp economic downturn, according to Bank of America Corp.’s Michael Hartnett.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-04/bofa-s-hartnett-says-equity-markets-underprice-risks-to-economy",
-  "published": "2026-12-04T11:00:51+00:00",
-  "seen": "2026-12-04T12:30:21+00:00"
- },
- {
-  "id": "8062b29f937d",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "The humbling of Jensen Huang",
-  "teaser": "A gruelling three days in Washington leave Nvidia’s chief struggling to retain credibility with lawmakers and industry colleagues",
-  "link": "https://www.ft.com/content/85e78bb6-9e5e-4acf-a0c2-1290c81d1c46?syn-25a6b1a6=1",
-  "published": "2026-12-04T11:00:31+00:00",
-  "seen": "2026-12-04T12:30:21+00:00"
- },
- {
-  "id": "72f9f304294b",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Heavy Rains Hurt Arabica Prospects in Brazil’s Coffee Heartland",
-  "teaser": "Excessive Brazilian rains that initially appeared beneficial for arabica coffee flowering have instead damaged prospects for the next crop, with key growing regions in the world’s top supplier facing steep losses.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-04/heavy-rains-hurt-arabica-prospects-in-brazil-s-coffee-heartland",
-  "published": "2026-12-04T11:00:00+00:00",
-  "seen": "2026-12-04T12:30:21+00:00"
- },
- {
-  "id": "3e0dc26564c2",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "‘GTA VI’ sparks outrage in China over Taiwanese flag",
-  "teaser": "Blockbuster video game is latest in list of foreign properties to offend Chinese censors",
-  "link": "https://www.ft.com/content/5feeaaa9-e3d0-4d3b-b861-6af23a4bb13a?syn-25a6b1a6=1",
-  "published": "2026-12-04T10:55:47+00:00",
-  "seen": "2026-12-04T12:30:21+00:00"
- },
- {
-  "id": "1685281e4e69",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "Blockbuster IPOs Threaten to Flood the Market With Stock",
-  "teaser": "Surges in share supply have historically dragged on the market.",
-  "link": "https://www.wsj.com/finance/stocks/blockbuster-ipos-threaten-to-flood-the-market-with-stock-62d78330?mod=rss_markets_main",
-  "published": "2026-12-04T10:30:00+00:00",
-  "seen": "2026-12-04T12:30:21+00:00"
- },
- {
-  "id": "83e8b9171f36",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "India Provides Tax Certainty to Calm Tiger Global Fallout",
-  "teaser": "India provided clarity on how foreigners can claim benefits under international treaties for investments made before April 1, 2017, seeking to quell uncertainty among private equity and venture capital funds following the tax demand on Tiger Global Management LLC.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-04/india-eases-tax-rule-in-relief-to-tiger-global-pe-investments",
-  "published": "2026-12-04T10:28:42+00:00",
   "seen": "2026-12-04T12:30:21+00:00"
  }
 ]
