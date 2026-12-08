@@ -1,5 +1,55 @@
 [
  {
+  "id": "c23b0fdd88cd",
+  "source": "Financial Times",
+  "link": "https://www.ft.com/content/680e627d-7e14-4960-bbdc-e72efbb04d8b?syn-25a6b1a6=1",
+  "title_uk": "США ведуть переговори з Glencore і First Quantum про будівництво мідеплавильного заводу",
+  "summary_uk": "Вашингтон обговорює з гірничими компаніями Glencore та First Quantum спорудження заводу з виплавки міді, повідомляє Financial Times. Мета — наростити власні потужності з переробки металів і зменшити залежність від Китаю, який домінує в цій галузі.",
+  "category": "world",
+  "published": "2026-12-08T05:00:29+00:00",
+  "added": "2026-12-08T12:29:46+00:00"
+ },
+ {
+  "id": "006ca6f1afc0",
+  "source": "Bloomberg",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-08/oil-supertankers-bound-for-fujairah-u-turn-after-recent-attacks",
+  "title_uk": "Супертанкери розвертаються від порту Фуджейра після серії атак",
+  "summary_uk": "Щонайменше два нафтові супертанкери під контролем японських компаній, що прямували до Фуджейри в ОАЕ, зупинилися в Аравійському морі, пише Bloomberg. Це може свідчити, що судновласники стають обережнішими із завантаженням нафти в цьому перевалочному вузлі після кількох нападів.",
+  "category": "energy",
+  "published": "2026-12-08T07:04:37+00:00",
+  "added": "2026-12-08T12:29:46+00:00"
+ },
+ {
+  "id": "be58e02e4a44",
+  "source": "The Wall Street Journal",
+  "link": "https://www.wsj.com/finance/stocks/asian-stocks-mixed-after-tesla-spacex-merger-talks-collapse-d99d421d?mod=rss_markets_main",
+  "title_uk": "Переговори про злиття Tesla і SpaceX зірвалися, техсектор знову під тиском",
+  "summary_uk": "Перемовини про об'єднання Tesla та SpaceX завершилися без угоди, повідомляє The Wall Street Journal. Це посилило тиск на акції американських технологічних компаній, а азійські біржі у вівторок торгувалися різноспрямовано.",
+  "category": "companies",
+  "published": "2026-12-08T03:15:00+00:00",
+  "added": "2026-12-08T12:29:46+00:00"
+ },
+ {
+  "id": "66085e25ae7a",
+  "source": "Bloomberg",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-08/french-debt-lost-more-than-any-other-major-bond-market-this-year",
+  "title_uk": "Французькі облігації стали найзбитковішими серед великих боргових ринків у 2026 році",
+  "summary_uk": "Державні облігації Франції цього року втратили більше, ніж будь-який інший великий борговий ринок, пише Bloomberg. Інвестори готуються до різких коливань цін на ці папери у 2027 році.",
+  "category": "markets",
+  "published": "2026-12-08T08:08:29+00:00",
+  "added": "2026-12-08T12:29:46+00:00"
+ },
+ {
+  "id": "a15ff74a45eb",
+  "source": "Financial Times",
+  "link": "https://www.ft.com/content/b0d9f9c6-db6e-4fe2-9c12-2397f9d3859a?syn-25a6b1a6=1",
+  "title_uk": "Трамп пригрозив урізати військову допомогу Україні",
+  "summary_uk": "Президент США Дональд Трамп погрожує скоротити військову підтримку України, повідомляє Financial Times. Заява звучить тоді, коли Конгрес, де більшість мають республіканці, до кінця тижня має ухвалити законопроєкти про фінансування уряду. Для України від цього залежить обсяг американської допомоги.",
+  "category": "ukraine",
+  "published": "2026-12-08T02:06:05+00:00",
+  "added": "2026-12-08T12:29:46+00:00"
+ },
+ {
   "id": "1f039c7e2cd9",
   "source": "The Wall Street Journal",
   "link": "https://www.wsj.com/finance/commodities-futures/gold-falls-as-investors-await-fed-policy-signals-9c6d9877?mod=rss_markets_main",
@@ -1259,55 +1309,5 @@
   "category": "policy",
   "published": "2026-12-03T16:04:42+00:00",
   "added": "2026-12-03T20:29:53+00:00"
- },
- {
-  "id": "06f615dab36a",
-  "source": "MarketWatch",
-  "link": "https://www.marketwatch.com/story/the-economy-is-growing-rapidly-as-the-year-comes-to-an-end-but-high-inflation-is-an-achilles-heel-61a173bc?mod=mw_rss_topstories",
-  "title_uk": "Сектор послуг США в листопаді зростав найшвидше за дев'ять місяців",
-  "summary_uk": "Найбільша частина американської економіки у листопаді розширювалася найвищими темпами за дев'ять місяців завдяки припливу нових замовлень. Водночас дорожнеча постачання та подекуди дефіцит стримували зростання, а висока інфляція лишається слабким місцем економіки.",
-  "category": "economy",
-  "published": "2026-12-03T16:54:00+00:00",
-  "added": "2026-12-03T20:29:53+00:00"
- },
- {
-  "id": "0766e5af51bf",
-  "source": "Bloomberg",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-03/us-initial-jobless-claims-fall-but-they-may-be-junk-video",
-  "title_uk": "Первинні заявки на допомогу з безробіття у США впали до мінімуму з 1969 року",
-  "summary_uk": "За тиждень до 28 листопада у США подали 181 тис. первинних заявок на допомогу з безробіття — на 10 тис. менше, ніж тижнем раніше, і найменше з 1969 року. Утім, тиждень був скороченим через свято, тож аналітики сумніваються в показовості цих даних.",
-  "category": "economy",
-  "published": "2026-12-03T14:45:53+00:00",
-  "added": "2026-12-03T20:29:53+00:00"
- },
- {
-  "id": "a614f5746f2e",
-  "source": "CNBC",
-  "link": "https://www.cnbc.com/2026/12/03/gold-jumps-2percent-as-bitcoin-slides-on-latest-encryption-panic-.html",
-  "title_uk": "Золото подорожчало майже на 3% на тлі падіння біткоїна",
-  "summary_uk": "У четвер ціна золота зросла майже на 3%, тоді як біткоїн дешевшав. Інвестори оцінювали нові попередження про вразливість систем шифрування, які вдарили по криптовалютах і підштовхнули попит на традиційні захисні активи.",
-  "category": "markets",
-  "published": "2026-12-03T16:18:43+00:00",
-  "added": "2026-12-03T20:29:53+00:00"
- },
- {
-  "id": "bb23a3641af3",
-  "source": "MarketWatch",
-  "link": "https://www.marketwatch.com/story/why-salesforces-stock-is-falling-hard-in-the-wake-of-earnings-f539efc6?mod=mw_rss_topstories",
-  "title_uk": "Акції Salesforce падають після слабкого прогнозу продажів",
-  "summary_uk": "Акції Salesforce суттєво знизилися після публікації квартальних результатів, повідомляє MarketWatch. Інвесторів занепокоїло сповільнення зростання: прогноз продажів компанії на поточний квартал виявився нижчим за очікування.",
-  "category": "companies",
-  "published": "2026-12-03T10:38:00+00:00",
-  "added": "2026-12-03T16:30:50+00:00"
- },
- {
-  "id": "67abbcffdaf4",
-  "source": "Bloomberg",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-03/hungary-s-bonds-close-in-on-czech-as-investors-bet-on-euro-path",
-  "title_uk": "Курс Угорщини на євро наближає вартість її запозичень до рівня Чехії",
-  "summary_uk": "Вартість запозичень Угорщини на внутрішньому ринку, схоже, невдовзі опуститься нижче, ніж у Чехії, яка має вищий кредитний рейтинг і давно вважається найстабільнішим ринком Східної Європи, повідомляє Bloomberg. Зближення агентство пов'язує з рухом Будапешта до запровадження євро.",
-  "category": "economy",
-  "published": "2026-12-03T08:55:03+00:00",
-  "added": "2026-12-03T16:30:50+00:00"
  }
 ]
