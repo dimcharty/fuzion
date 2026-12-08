@@ -1,5 +1,38 @@
 [
  {
+  "id": "e55a4c1f2ee4",
+  "source": "Financial Times",
+  "link": "https://www.ft.com/content/28094d29-b65b-4a39-8c40-30ad0b4390ce?syn-25a6b1a6=1",
+  "title_uk": "AI encryption warnings prompt ‘panic and confusion’ in corporate America",
+  "summary_uk": "Companies are racing to assess just how vulnerable they are to advances in hacking capabilities",
+  "category": "world",
+  "published": "2026-12-07T23:53:27+00:00",
+  "added": "2026-12-08T02:05:01+00:00",
+  "fallback": true
+ },
+ {
+  "id": "810407b563a2",
+  "source": "Bloomberg",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-08/china-repeats-vow-to-support-stocks-real-estate-video",
+  "title_uk": "China Repeats Vow to Support Stocks, Real Estate",
+  "summary_uk": "China’s ruling Communist Party Politburo has pledged fresh support for the stock market, the struggling real estate sector and employment ahead of 2027. Bloomberg's Stephen Engle has more. (Source: Bloomberg)",
+  "category": "world",
+  "published": "2026-12-08T00:42:27+00:00",
+  "added": "2026-12-08T02:05:01+00:00",
+  "fallback": true
+ },
+ {
+  "id": "a4231212148c",
+  "source": "The Wall Street Journal",
+  "link": "https://www.wsj.com/finance/currencies/aussie-dollar-down-but-not-out-as-rba-looms-f47bd335?mod=rss_markets_main",
+  "title_uk": "Asian Currencies Mixed; Softer Dollar Likely Supportive",
+  "summary_uk": "Asian currencies were mixed against the dollar, but could receive support from a softer greenback.",
+  "category": "world",
+  "published": "2026-12-08T01:56:00+00:00",
+  "added": "2026-12-08T02:05:01+00:00",
+  "fallback": true
+ },
+ {
   "id": "e8377b65fd76",
   "source": "Financial Times",
   "link": "https://www.ft.com/content/1b17b51d-8220-468f-9e90-b614c01c5102?syn-25a6b1a6=1",
@@ -1254,36 +1287,6 @@
   "summary_uk": "На початку азійських торгів золото знизилося в ціні. Нові ознаки сили економіки США підживлюють очікування підвищення ставки ФРС, а це зменшує привабливість металу, який не приносить процентного доходу, пише WSJ.",
   "category": "markets",
   "published": "2026-12-03T01:31:00+00:00",
-  "added": "2026-12-03T08:30:53+00:00"
- },
- {
-  "id": "11d79f08d06b",
-  "source": "Bloomberg",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-03/india-s-rbi-set-for-a-second-consecutive-interest-rate-hike",
-  "title_uk": "Резервний банк Індії, ймовірно, вдруге поспіль підвищить ставку",
-  "summary_uk": "Центробанк Індії, за очікуваннями, у п'ятницю вдруге поспіль підвищить облікову ставку, щоб стримати інфляційний тиск, який дедалі ширшає. Інвестори стежать, чи може більший крок означати завершення циклу посилення політики, пише Bloomberg.",
-  "category": "banks",
-  "published": "2026-12-03T01:00:00+00:00",
-  "added": "2026-12-03T08:30:53+00:00"
- },
- {
-  "id": "b63dfa027a5c",
-  "source": "The Wall Street Journal",
-  "link": "https://www.wsj.com/finance/commodities-futures/bhp-lundin-approve-8-7-billion-copper-project-in-argentina-6ab6c493?mod=rss_markets_main",
-  "title_uk": "BHP і Lundin схвалили мідний проєкт в Аргентині вартістю $8,7 млрд",
-  "summary_uk": "Гірничі компанії BHP та Lundin ухвалили рішення щодо проєкту видобутку міді в Аргентині вартістю $8,7 млрд. За словами компаній, він може стати одним із найбільших у світі джерел цього металу, який потрібен для електромобілів і дата-центрів.",
-  "category": "companies",
-  "published": "2026-12-03T05:24:00+00:00",
-  "added": "2026-12-03T08:30:53+00:00"
- },
- {
-  "id": "334f8539f446",
-  "source": "Bloomberg",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-03/russian-accountability-is-key-to-peace-in-europe-says-kallas",
-  "title_uk": "Каллас: відповідальність Росії — ключ до миру в Європі",
-  "summary_uk": "Верховна представниця ЄС із закордонних справ Кая Каллас заявила, що Росія має відповісти за удари по цивільних під час війни проти України. За її словами, інакше існує ризик заохотити майбутніх агресорів, пише Bloomberg.",
-  "category": "ukraine",
-  "published": "2026-12-03T05:00:00+00:00",
   "added": "2026-12-03T08:30:53+00:00"
  }
 ]
