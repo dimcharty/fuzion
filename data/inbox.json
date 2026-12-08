@@ -1,5 +1,126 @@
 [
  {
+  "id": "e4bd94b2dd9e",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Japan 30-Year Bond Sale Draws Firm Demand as Markets Stabilize",
+  "teaser": "Japan’s 30-year government bond auction drew solid demand on Tuesday as investors shrugged off concerns about potential increases in government debt.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-08/japan-30-year-bond-sale-sees-firmer-demand-than-12-month-average-mxe5josa",
+  "published": "2026-12-08T03:41:09+00:00",
+  "seen": "2026-12-08T04:30:22+00:00"
+ },
+ {
+  "id": "641d621d2def",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "China Copper Imports Jumped in November as Arbitrage Window Open",
+  "teaser": "Chinese copper imports rose to the highest in almost two years last month as a domestic supply squeeze led to a surge in local prices, opening a window for traders to bring in metal for profits.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-08/china-copper-imports-jumped-in-november-as-arbitrage-window-open",
+  "published": "2026-12-08T03:38:15+00:00",
+  "seen": "2026-12-08T04:30:22+00:00"
+ },
+ {
+  "id": "be58e02e4a44",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "Asian Stocks Mixed After Tesla-SpaceX Merger Talks Collapse",
+  "teaser": "Asian stocks were mixed Tuesday after the collapse of merger talks between Tesla and SpaceX renewed pressure on U.S. technology stocks.",
+  "link": "https://www.wsj.com/finance/stocks/asian-stocks-mixed-after-tesla-spacex-merger-talks-collapse-d99d421d?mod=rss_markets_main",
+  "published": "2026-12-08T03:15:00+00:00",
+  "seen": "2026-12-08T04:30:22+00:00"
+ },
+ {
+  "id": "a80a40d7318c",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "China’s exports jump by a third despite pushback from EU and US",
+  "teaser": "Latest data comes as report shows Donald Trump’s new tariffs will hit Beijing harder than other trading partners",
+  "link": "https://www.ft.com/content/dbbc1e78-b791-4429-8cbd-2392ef296cce?syn-25a6b1a6=1",
+  "published": "2026-12-08T03:14:05+00:00",
+  "seen": "2026-12-08T04:30:22+00:00"
+ },
+ {
+  "id": "4739c0df489f",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "China Rebuilds Oil Stocks as Imports Top Pre-War Levels",
+  "teaser": "Chinese crude oil imports topped 50 million tons in November, climbing above pre-war levels as refiners resumed stockpiling and more cargoes arrived from outside the Middle East.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-08/china-rebuilds-oil-stocks-as-imports-jump-above-pre-war-levels",
+  "published": "2026-12-08T02:52:08+00:00",
+  "seen": "2026-12-08T04:30:22+00:00"
+ },
+ {
+  "id": "9f1e2b05ab01",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "India Stock Rally Fuels Record Leveraged Bets by Retail Traders",
+  "teaser": "Outstanding margin trading loans hit a record 1.59 trillion rupees ($17.1 billion) last week.",
+  "link": "https://www.bloomberg.com/news/newsletters/2026-12-08/india-stock-rally-fuels-record-leveraged-bets-by-retail-traders",
+  "published": "2026-12-08T02:31:00+00:00",
+  "seen": "2026-12-08T04:30:22+00:00"
+ },
+ {
+  "id": "1f039c7e2cd9",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "Gold Falls as Investors Await Fed Policy Signals",
+  "teaser": "Gold has found support from weaker-than-expected U.S. nonfarm payrolls data, which has eased expectations for interest-rate hikes next year and weighed on the dollar, said Everbright Futures.",
+  "link": "https://www.wsj.com/finance/commodities-futures/gold-falls-as-investors-await-fed-policy-signals-9c6d9877?mod=rss_markets_main",
+  "published": "2026-12-08T02:25:00+00:00",
+  "seen": "2026-12-08T04:30:22+00:00"
+ },
+ {
+  "id": "44b0e9069230",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "Oil Falls; Crude Market Likely Remains Vulnerable",
+  "teaser": "Oil declined in early Asian trade. The market appears to be shrugging off the latest incidents in the Middle East, including a spate of attacks on tankers in the Middle East threatening Persian Gulf exports, said ANZ.",
+  "link": "https://www.wsj.com/finance/commodities-futures/oil-falls-crude-market-likely-remains-vulnerable-eb8d10cc?mod=rss_markets_main",
+  "published": "2026-12-08T02:17:00+00:00",
+  "seen": "2026-12-08T04:30:22+00:00"
+ },
+ {
+  "id": "1c48bf39f9ad",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Japan Investors Buy Most German Sovereign Bonds in 20 Months",
+  "teaser": "Japanese investors bought the largest amount of German sovereign bonds in 20 months in October as concerns over France’s fiscal health spurred an outflow from the nation’s debt.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-08/japan-investors-buy-most-german-sovereign-bonds-in-20-months",
+  "published": "2026-12-08T02:16:27+00:00",
+  "seen": "2026-12-08T04:30:22+00:00"
+ },
+ {
+  "id": "b2454a8160cb",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Copper Climbs After Two-Day Drop Ahead of Fed Decision on Rates",
+  "teaser": "Copper advanced after a two-day decline ahead of the Federal Reserve’s interest-rate decision on Wednesday, as metals continued to be whipsawed by broader market volatility.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-08/copper-climbs-after-two-day-drop-ahead-of-fed-decision-on-rates",
+  "published": "2026-12-08T02:08:51+00:00",
+  "seen": "2026-12-08T04:30:22+00:00"
+ },
+ {
+  "id": "a15ff74a45eb",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Trump threatens to cut military aid to Ukraine",
+  "teaser": "The Republican-led Congress must pass bills funding the government by the end of the week",
+  "link": "https://www.ft.com/content/b0d9f9c6-db6e-4fe2-9c12-2397f9d3859a?syn-25a6b1a6=1",
+  "published": "2026-12-08T02:06:05+00:00",
+  "seen": "2026-12-08T04:30:22+00:00"
+ },
+ {
   "id": "a4231212148c",
   "source": "The Wall Street Journal",
   "lang": "en",
@@ -9,6 +130,17 @@
   "link": "https://www.wsj.com/finance/currencies/aussie-dollar-down-but-not-out-as-rba-looms-f47bd335?mod=rss_markets_main",
   "published": "2026-12-08T01:56:00+00:00",
   "seen": "2026-12-08T02:04:59+00:00"
+ },
+ {
+  "id": "f6f66471e074",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Nvidia legal chief distances himself from customer vetting over chip smuggling links",
+  "teaser": "Tim Teter rejects the idea he had ‘ultimate responsibility’ for compliance with US export controls and points to sales team",
+  "link": "https://www.ft.com/content/6be18d8a-aa05-40f9-9189-b0620d50e2af?syn-25a6b1a6=1",
+  "published": "2026-12-08T01:50:45+00:00",
+  "seen": "2026-12-08T04:30:22+00:00"
  },
  {
   "id": "810407b563a2",
@@ -3166,137 +3298,5 @@
   "link": "https://www.wsj.com/tech/ai/nvidia-should-not-be-too-big-to-fail-d8e8faea?mod=rss_markets_main",
   "published": "2026-12-05T02:00:00+00:00",
   "seen": "2026-12-05T04:30:25+00:00"
- },
- {
-  "id": "6a420ff0101d",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "Jensen Huang said ‘I do not recall’ more than 100 times in House testimony — and other new takeaways",
-  "teaser": "Transcript of closed-door hearing released moments after Nvidia acknowledged delay of a key filing.",
-  "link": "https://www.marketwatch.com/story/jensen-huang-said-i-do-not-recall-more-than-100-times-in-house-testimony-and-other-new-takeaways-3fbb2560?mod=mw_rss_topstories",
-  "published": "2026-12-05T01:27:00+00:00",
-  "seen": "2026-12-05T01:50:25+00:00"
- },
- {
-  "id": "c4dfd86fe6d6",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "US pilot rescued after F-16 fighter jet downed near Iran",
-  "teaser": "Donald Trump confirmed an incident near the Strait of Hormuz but did not say if the plane had been shot down",
-  "link": "https://www.ft.com/content/c03044cf-133c-4e95-a887-a314462cd148?syn-25a6b1a6=1",
-  "published": "2026-12-05T00:50:39+00:00",
-  "seen": "2026-12-05T01:50:25+00:00"
- },
- {
-  "id": "da717ffa3060",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Wall Street Week | Jensen's Second Term, Denver Housing Paradox, Buffett's Lasting Lessons",
-  "teaser": "This week, former IBM CEO Sam Palmisano and IPO adviser Lise Buyer discuss what the Jensen Huang scandal means for Nvidia, for the next wave of tech companies preparing to go public, and for corporate governance broadly. And a $1 trillion sovereign wealth fund that owns stakes…",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-05/wall-street-week-jensen-s-second-term-housing-paradox-video",
-  "published": "2026-12-05T00:13:10+00:00",
-  "seen": "2026-12-05T01:50:25+00:00"
- },
- {
-  "id": "b21fbc6576d1",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Buffett: The Investor who Poured Billions into Big Banks, Furniture Stores and Everything in Between",
-  "teaser": "When Warren Buffett called Brian Moynihan in 2011, the Bank of America CEO had never met him. By the next morning, Buffett had invested $5 billion, and the company's trajectory changed overnight. Moynihan reflects on what that vote of confidence meant, what Buffett was like as a…",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-05/bofa-ceo-moynihan-on-dealmaking-with-warren-buffett-video",
-  "published": "2026-12-05T00:03:34+00:00",
-  "seen": "2026-12-05T00:30:40+00:00"
- },
- {
-  "id": "33fd70d2824f",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "Could Meeting With a Death Doula Make Shutting Down a Company Less Painful?",
-  "teaser": "Meet the executive coaches helping startups go bust with dignity.",
-  "link": "https://www.wsj.com/lifestyle/careers/the-business-coaches-who-help-startups-go-bust-with-dignity-e039f335?mod=rss_markets_main",
-  "published": "2026-12-05T00:00:00+00:00",
-  "seen": "2026-12-05T16:29:54+00:00"
- },
- {
-  "id": "06df6c7669d9",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "You will soon be able to trade stocks almost all day long. What to know about the new 23/5 trading.",
-  "teaser": "Nasdaq, NYSE Arca will add an overnight session that expands trading to 23 hours.",
-  "link": "https://www.marketwatch.com/story/you-will-soon-be-able-to-trade-stocks-almost-all-day-long-what-to-know-about-the-new-23-5-trading-ed3cc239?mod=mw_rss_topstories",
-  "published": "2026-12-04T23:55:00+00:00",
-  "seen": "2026-12-05T00:30:40+00:00"
- },
- {
-  "id": "8ed245600aa0",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "The S&P 500 is shaking up its ranks, adding these stocks from the energy and healthcare sectors",
-  "teaser": "Cheniere Energy and Roivant Sciences will join the S&P 500 on Dec. 21.",
-  "link": "https://www.marketwatch.com/story/the-s-p-500-is-shaking-up-its-ranks-adding-these-stocks-from-the-energy-and-healthcare-sectors-70dc83f4?mod=mw_rss_topstories",
-  "published": "2026-12-04T23:38:00+00:00",
-  "seen": "2026-12-05T00:30:40+00:00"
- },
- {
-  "id": "58b4fca39bfe",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
-  "teaser": "“She had unmonitored access to their entire estate but denied taking anything.”",
-  "link": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
-  "published": "2026-12-04T23:30:00+00:00",
-  "seen": "2026-12-05T12:30:12+00:00"
- },
- {
-  "id": "9de0db8dc9d4",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Nvidia finds ‘material weaknesses’ in controls over financial reporting",
-  "teaser": "Chip giant says it is ‘unable to file’ quarterly report as board’s probe into chief executive Jensen Huang widens",
-  "link": "https://www.ft.com/content/5b6c122b-1b13-4d06-8f4e-b43705b68803?syn-25a6b1a6=1",
-  "published": "2026-12-04T23:08:10+00:00",
-  "seen": "2026-12-05T00:30:40+00:00"
- },
- {
-  "id": "31b2c934cd4b",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "Here’s what lies ahead for Berkshire Hathaway after the passing of Warren Buffett, legendary investor and MarketWatch fan",
-  "teaser": "Also in Weekend Reads: What’s ahead for the Nvidia saga, cybersecurity ups and downs, and advice from the Moneyist.",
-  "link": "https://www.marketwatch.com/story/heres-what-lies-ahead-for-berkshire-hathaway-after-the-passing-of-warren-buffett-legendary-investor-and-marketwatch-fan-302e0a6f?mod=mw_rss_topstories",
-  "published": "2026-12-04T23:07:00+00:00",
-  "seen": "2026-12-05T00:30:40+00:00"
- },
- {
-  "id": "3512ecbb1056",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "‘I’m appalled’: Why were people so mean to this 66-year-old nurse with just $500 to her name?",
-  "teaser": "“The paucity of her personal details makes it impossible to stand in judgment.”",
-  "link": "https://www.marketwatch.com/story/im-appalled-why-were-people-so-mean-to-this-66-year-old-nurse-with-just-500-to-her-name-e6feaf1b?mod=mw_rss_topstories",
-  "published": "2026-12-04T23:00:00+00:00",
-  "seen": "2026-12-05T08:30:24+00:00"
- },
- {
-  "id": "b8f4fc284406",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
-  "teaser": "The AI chip maker had promised investors on Nov. 17 that the filing to the SEC would be sent in the coming weeks.",
-  "link": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645?mod=rss_markets_main",
-  "published": "2026-12-04T22:52:00+00:00",
-  "seen": "2026-12-05T00:30:40+00:00"
  }
 ]
