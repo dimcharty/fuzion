@@ -1,5 +1,126 @@
 [
  {
+  "id": "f34a48cebaa9",
+  "source": "MarketWatch",
+  "lang": "en",
+  "weight": 6,
+  "title": "‘McMansion’ maker’s surprise earnings miss signals even million-dollar home buyers are pulling back",
+  "teaser": "Toll Brothers’ stock declined on Tuesday after the luxury homebuilder’s fourth-quarter financial results came in shy of Wall Street consensus, signalling that the U.S. housing market is even weighing on affluent buyers.",
+  "link": "https://www.marketwatch.com/story/mcmansion-makers-surprise-earnings-miss-signals-even-million-dollar-home-buyers-are-pulling-back-89609908?mod=mw_rss_topstories",
+  "published": "2026-12-08T13:06:00+00:00",
+  "seen": "2026-12-08T13:17:09+00:00"
+ },
+ {
+  "id": "2d9a7ef4bc16",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "IRS Pays More Than $310 Million in Largest-Ever Whistleblower Award",
+  "teaser": "Information about an offshore tax-dodging scheme used by a wealthy individual aided an investigation that yielded more than $1 billion in federal revenue.",
+  "link": "https://www.wsj.com/politics/policy/irs-pays-more-than-310-million-in-largest-ever-whistleblower-award-5754aad4?mod=rss_markets_main",
+  "published": "2026-12-08T13:00:00+00:00",
+  "seen": "2026-12-08T13:17:09+00:00"
+ },
+ {
+  "id": "8a7e9ccbbf3a",
+  "source": "MarketWatch",
+  "lang": "en",
+  "weight": 6,
+  "title": "My adviser wants me to sell my mutual funds before year-end and start tax-loss harvesting. Is that wise?",
+  "teaser": "“I have a $700,000 investment account.”",
+  "link": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
+  "published": "2026-12-08T13:00:00+00:00",
+  "seen": "2026-12-08T13:17:09+00:00"
+ },
+ {
+  "id": "5bc2111f7093",
+  "source": "MarketWatch",
+  "lang": "en",
+  "weight": 6,
+  "title": "Nvidia’s Jensen Huang will be back in the hot seat on Thursday — this time, in a classified setting",
+  "teaser": "The chip company’s CEO is slated for a round of questioning on Thursday from the House Intelligence Committee.",
+  "link": "https://www.marketwatch.com/story/nvidias-jensen-huang-will-be-back-in-the-hot-seat-on-thursday-this-time-in-a-classified-setting-edc853bd?mod=mw_rss_topstories",
+  "published": "2026-12-08T13:00:00+00:00",
+  "seen": "2026-12-08T13:17:09+00:00"
+ },
+ {
+  "id": "5850c125dc09",
+  "source": "MarketWatch",
+  "lang": "en",
+  "weight": 6,
+  "title": "The U.S. just took a historic step toward greater energy security — but it’s not enough to beat Russia and China",
+  "teaser": "America’s energy and manufacturing strength depends on producing more at home.",
+  "link": "https://www.marketwatch.com/story/the-u-s-just-took-a-historic-step-toward-greater-energy-security-but-its-not-enough-to-beat-russia-and-china-84b99673?mod=mw_rss_topstories",
+  "published": "2026-12-08T13:00:00+00:00",
+  "seen": "2026-12-08T13:17:09+00:00"
+ },
+ {
+  "id": "7398c948aa1e",
+  "source": "MarketWatch",
+  "lang": "en",
+  "weight": 6,
+  "title": "Elon Musk’s Tesla-SpaceX merger is dead. A resurrection isn’t off the table.",
+  "teaser": "‘The door remains open, especially if market conditions shift:’ Musk’s thesis is alive even if the latest deal negotiation is not, Wall Street analysts say.",
+  "link": "https://www.marketwatch.com/story/elon-musks-tesla-spacex-merger-is-dead-a-resurrection-isnt-off-the-table-2a4a6726?mod=mw_rss_topstories",
+  "published": "2026-12-08T13:00:00+00:00",
+  "seen": "2026-12-08T13:17:09+00:00"
+ },
+ {
+  "id": "cdd0c26d9aae",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "US Stock Futures Rise as Nvidia Gains After Four-Day Rout",
+  "teaser": "US stock futures gained on Tuesday as Nvidia Corp. shares moved higher after four days of losses, with all eyes on the Federal Reserve meeting on Wednesday.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-08/us-stock-futures-rise-as-nvidia-gains-after-four-day-rout",
+  "published": "2026-12-08T12:57:29+00:00",
+  "seen": "2026-12-08T13:17:09+00:00"
+ },
+ {
+  "id": "5a896bf19f19",
+  "source": "MarketWatch",
+  "lang": "en",
+  "weight": 6,
+  "title": "Tech stocks are a ‘screaming buy’ right now, says a top Morgan Stanley fund manager. Here’s why.",
+  "teaser": "Andrew Slimmon, the head of the Applied Equity Advisors team at Morgan Stanley, expects 2027 to be “an easy year to make money on stocks.”",
+  "link": "https://www.marketwatch.com/story/tech-stocks-are-a-screaming-buy-right-now-says-a-top-morgan-stanley-fund-manager-heres-why-f8677d26?mod=mw_rss_topstories",
+  "published": "2026-12-08T12:52:00+00:00",
+  "seen": "2026-12-08T13:17:09+00:00"
+ },
+ {
+  "id": "3cfe8077f1ac",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "JPM’s Herr Watching for Dissents in FOMC Rate Decision",
+  "teaser": "Key Herr, US GFICC CIO at JPMorgan Asset Management, expects a 25 basis-point interest-rate hike from the Federal Reserve this week, but says some “grandstanding” remains on how big of a hike the central bank will deliver. She speaks on “Bloomberg Surveillance.” (Source:…",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-08/jpm-s-herr-watching-for-dissents-in-fomc-rate-decision-video",
+  "published": "2026-12-08T12:51:30+00:00",
+  "seen": "2026-12-08T13:17:09+00:00"
+ },
+ {
+  "id": "d3c3c8a5abe2",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Rubio and Vance’s futile battle to succeed Trump",
+  "teaser": "The US president’s endorsement is a kiss of death that neither can live without",
+  "link": "https://www.ft.com/content/6b35d157-2a75-4bb1-86e8-e770089f04b0?syn-25a6b1a6=1",
+  "published": "2026-12-08T12:42:10+00:00",
+  "seen": "2026-12-08T13:17:09+00:00"
+ },
+ {
+  "id": "60731fd3ac2e",
+  "source": "MarketWatch",
+  "lang": "en",
+  "weight": 6,
+  "title": "Amazon’s stock could surge more than 40% as heavy AI spending pays off, analyst says",
+  "teaser": "TD Cowen expects Amazon’s cloud growth to accelerate sharply in 2027 as the company’s AI products take off.",
+  "link": "https://www.marketwatch.com/story/amazons-stock-could-surge-more-than-40-as-heavy-ai-spending-pays-off-analyst-says-024383ff?mod=mw_rss_topstories",
+  "published": "2026-12-08T12:42:00+00:00",
+  "seen": "2026-12-08T13:17:09+00:00"
+ },
+ {
   "id": "8f7a4aae1813",
   "source": "Bloomberg",
   "lang": "en",
@@ -9,6 +130,17 @@
   "link": "https://www.bloomberg.com/news/newsletters/2026-12-08/abu-dhabi-s-global-gas-ambitions-undimmed-as-xrg-looks-again-at-santos",
   "published": "2026-12-08T12:28:49+00:00",
   "seen": "2026-12-08T12:29:59+00:00"
+ },
+ {
+  "id": "d3b501162c3f",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Stocks Rise as Nvidia Rebounds; Trump Threatens Ukraine Aid",
+  "teaser": "US equity futures rise as Nvidia extends its rebound from a four-day selloff. President Trump threatens to cut off aid to Ukraine and relocate US troops from overseas if lawmakers fail to reach a spending deal and avert a government shutdown. Ella Gude of BNY Advisors joins…",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-08/bloomberg-brief-12-08-2026-video",
+  "published": "2026-12-08T12:26:49+00:00",
+  "seen": "2026-12-08T13:17:09+00:00"
  },
  {
   "id": "5a78499fcb57",
@@ -42,6 +174,39 @@
   "link": "https://www.ft.com/content/7a571789-7101-40f5-a5d0-06ca76b1e29f?syn-25a6b1a6=1",
   "published": "2026-12-08T12:20:14+00:00",
   "seen": "2026-12-08T12:29:59+00:00"
+ },
+ {
+  "id": "9fd0685d1473",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "A Free-Market Libertarian Crashes Into French Presidential Race",
+  "teaser": "David Lisnard, a self-styled outsider with libertarian economic views, has upended the French presidential race, calming mainstream fears that the decisive round will be a face-off between two extremists.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-08/a-free-market-libertarian-crashes-into-french-presidential-race",
+  "published": "2026-12-08T12:18:27+00:00",
+  "seen": "2026-12-08T13:17:09+00:00"
+ },
+ {
+  "id": "f131b82556d8",
+  "source": "MarketWatch",
+  "lang": "en",
+  "weight": 6,
+  "title": "Jensen Huang’s Senate performance was revealing — but not because of his answers",
+  "teaser": "The man once regarded as an AI kingpin seemed gray, ordinary and humbled.",
+  "link": "https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories",
+  "published": "2026-12-08T12:15:00+00:00",
+  "seen": "2026-12-08T13:17:09+00:00"
+ },
+ {
+  "id": "fafd3762ad13",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Cogent Biosciences Falls After FDA Asks for More Safety Controls",
+  "teaser": "Cogent Biosciences Inc.’s shares plunged after the US Food and Drug Administration required additional safety controls on its experimental rare blood disorder drug, citing the potential risk of severe liver injury to patients.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-08/cogent-biosciences-falls-after-fda-asks-for-more-safety-controls",
+  "published": "2026-12-08T12:14:14+00:00",
+  "seen": "2026-12-08T13:17:09+00:00"
  },
  {
   "id": "dea9a4b73b20",
@@ -3133,170 +3298,5 @@
   "link": "https://www.bloomberg.com/news/articles/2026-12-06/uk-homebuilder-selloff-nets-short-sellers-192-million-in-a-week",
   "published": "2026-12-06T09:50:53+00:00",
   "seen": "2026-12-06T19:17:31+00:00"
- },
- {
-  "id": "ad581cc593d1",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Australia House Auctions Struggle as Property Downturn Deepens",
-  "teaser": "Australia’s housing market continued to struggle, with fewer than half of homes put up for auction finding buyers for a fourth straight week, underscoring the deepening property downturn.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-06/australia-house-auctions-struggle-as-property-downturn-deepens",
-  "published": "2026-12-06T05:07:05+00:00",
-  "seen": "2026-12-06T08:30:14+00:00"
- },
- {
-  "id": "f7ba2edefaa0",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Could Buffett have thrived in a post-American world?",
-  "teaser": "The death of the Sage of Omaha echoes the death of a kind of US-centric capitalism",
-  "link": "https://www.ft.com/content/b14e945f-e862-4751-a485-6bd7e7355a81?syn-25a6b1a6=1",
-  "published": "2026-12-06T05:01:47+00:00",
-  "seen": "2026-12-06T05:44:15+00:00"
- },
- {
-  "id": "bada58b61f92",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "‘Buying a fire extinguisher from the arsonists’: Bankers fume about Big Tech’s AI risk",
-  "teaser": "Frustration mounts over the cost of protecting the world’s financial systems from cyber attacks",
-  "link": "https://www.ft.com/content/523d684d-0aca-409b-9ba6-5f8623f189f1?syn-25a6b1a6=1",
-  "published": "2026-12-06T05:00:15+00:00",
-  "seen": "2026-12-06T05:44:15+00:00"
- },
- {
-  "id": "1231bac298d9",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Wall Street prepares to pull an all-nighter on stock trading",
-  "teaser": "NYSE and Nasdaq extend their opening hours to cater to global investors",
-  "link": "https://www.ft.com/content/bc842478-fa8b-45c4-b277-7ae26898cf2f?syn-25a6b1a6=1",
-  "published": "2026-12-06T05:00:15+00:00",
-  "seen": "2026-12-06T05:44:15+00:00"
- },
- {
-  "id": "8a0c98032ab2",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Le Pen to meet Meloni in surprise rapprochement",
-  "teaser": "Far-right French presidential frontrunner and Italian prime minister seek common ground amid a rising conservative tide in Europe",
-  "link": "https://www.ft.com/content/382ba688-d94d-43c1-8c42-871618a28b8f?syn-25a6b1a6=1",
-  "published": "2026-12-06T05:00:15+00:00",
-  "seen": "2026-12-06T05:44:15+00:00"
- },
- {
-  "id": "edcea562ffc1",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "How the US dollar’s ‘yield supremacy’ shook off the bears",
-  "teaser": "The greenback has reached its strongest level since March 2025 against a basket of peers after a near-10% surge",
-  "link": "https://www.ft.com/content/207ea02a-e716-417e-b04a-4e5a3d66e094?syn-25a6b1a6=1",
-  "published": "2026-12-06T05:00:07+00:00",
-  "seen": "2026-12-06T05:44:15+00:00"
- },
- {
-  "id": "56da33856e28",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "BCG ties promotions to Saudi relocation for Dubai staff",
-  "teaser": "Firm urges UAE-based employees to move to Riyadh as pressure mounts on consultancies to shift operations",
-  "link": "https://www.ft.com/content/390aed63-e604-49b2-99e6-0aae0a1bac4f?syn-25a6b1a6=1",
-  "published": "2026-12-06T05:00:07+00:00",
-  "seen": "2026-12-06T10:26:30+00:00"
- },
- {
-  "id": "81786aa1e7ae",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Mathematicians must emerge from the stages of AI grief",
-  "teaser": "As we move to a world where the tech is first with the proofs, we must remember that moments of disruption are when you should enter a field",
-  "link": "https://www.ft.com/content/a6936c1c-62c8-40f3-86ee-2fdb1f279a3d",
-  "published": "2026-12-06T05:00:06+00:00",
-  "seen": "2026-12-06T05:44:15+00:00"
- },
- {
-  "id": "120d40664a1a",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Chipmakers seek to reduce dependence on Nvidia",
-  "teaser": "SK Hynix and TSMC rely on Jensen Huang’s company for nearly a fifth of their revenues",
-  "link": "https://www.ft.com/content/557f53e8-f2d7-4595-9525-d7c12f1b2d63?syn-25a6b1a6=1",
-  "published": "2026-12-06T05:00:06+00:00",
-  "seen": "2026-12-06T05:44:15+00:00"
- },
- {
-  "id": "4bc4b94df88c",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "The concert that pitted a hardline cleric against Iran’s president",
-  "teaser": "Dispute over whether to hold a classical music performance in the holy city of Mashhad highlights the challenges in keeping the population onside",
-  "link": "https://www.ft.com/content/192b11ca-fc9c-4efc-a87e-9a3789ba65a2?syn-25a6b1a6=1",
-  "published": "2026-12-06T05:00:06+00:00",
-  "seen": "2026-12-06T19:17:31+00:00"
- },
- {
-  "id": "27c867a76626",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Singapore on the hunt for energy security deals",
-  "teaser": "City-state that relies on imported fuel seeks to secure supply chains amid Middle East war",
-  "link": "https://www.ft.com/content/f871b662-ec4c-470f-9729-6d45dee76bd4?syn-25a6b1a6=1",
-  "published": "2026-12-06T03:55:19+00:00",
-  "seen": "2026-12-06T04:30:05+00:00"
- },
- {
-  "id": "308014b54110",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Reunite with North Korea? The ministry with an impossible job",
-  "teaser": "As ties with its historic foe remain frozen, Seoul is being forced to confront the idea of a permanently divided peninsula",
-  "link": "https://www.ft.com/content/1a74595f-4979-4376-b155-1807d113f43a",
-  "published": "2026-12-06T03:53:24+00:00",
-  "seen": "2026-12-06T04:30:05+00:00"
- },
- {
-  "id": "028e252560ae",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "The Hardest Financial Decision in Retirement Isn’t Your Portfolio. It’s Your House.",
-  "teaser": "Two retirees weigh the high cost of maintaining their beloved home against the emotional toll of letting go.",
-  "link": "https://www.wsj.com/finance/investing/retirement-selling-home-80f303bc?mod=rss_markets_main",
-  "published": "2026-12-06T01:00:00+00:00",
-  "seen": "2026-12-06T01:42:57+00:00"
- },
- {
-  "id": "cf773dc274e3",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "US Stocks to Trade Nearly 24 Hours: What Asian Investors Need to Know",
-  "teaser": "For decades, Asian investors seeking exposure to US stocks have had to work around Wall Street’s schedule, rely on alternative trading venues, or make proxy bets through related Asian shares. That’s changing as major US exchanges extend trading to nearly 24 hours a day.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-06/us-stocks-to-trade-nearly-24-hours-what-asian-investors-need-to-know",
-  "published": "2026-12-06T01:00:00+00:00",
-  "seen": "2026-12-06T01:42:57+00:00"
- },
- {
-  "id": "81bc83cc618e",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Iran to Lose All Oil Revenue by End of Year, CIA Chief Says",
-  "teaser": "Iran will have no more income from oil by the end of the year for the first time in 47 years, CIA Director John Ratcliffe said Saturday, noting that economic pressure will increase on the country’s leadership to accede to US demands.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-06/iran-to-lose-all-oil-revenue-by-end-of-year-cia-chief-says",
-  "published": "2026-12-06T00:13:07+00:00",
-  "seen": "2026-12-06T01:42:57+00:00"
  }
 ]
