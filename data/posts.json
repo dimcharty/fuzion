@@ -1,5 +1,65 @@
 [
  {
+  "id": "6474803ad144",
+  "source": "Financial Times",
+  "link": "https://www.ft.com/content/ac867f55-1e5e-44ae-8e6f-cef9e7520d0b?syn-25a6b1a6=1",
+  "title_uk": "Голова бюджетного відомства Конгресу США попередив про наслідки зростання держборгу",
+  "summary_uk": "Директор Бюджетного управління Конгресу Філліп Свейгел, який залишає посаду, застеріг, що стрімке зростання державного боргу США загрожує серйозними наслідками. Водночас він вважає, що в країни ще є час уникнути найгіршого сценарію.",
+  "category": "economy",
+  "published": "2026-12-09T05:00:24+00:00",
+  "added": "2026-12-09T16:29:56+00:00"
+ },
+ {
+  "id": "4bac2800d2a8",
+  "source": "The Wall Street Journal",
+  "link": "https://www.wsj.com/finance/commodities-futures/oil-flat-middle-east-flows-seem-resilient-6b2bddab?mod=rss_markets_main",
+  "title_uk": "Morgan Stanley знизив прогнози цін на нафту через очікуваний надлишок пропозиції",
+  "summary_uk": "Банк вважає, що невизначеність на Близькому Сході триватиме значну частину 2027 року. Проте базовий сценарій Morgan Stanley передбачає повернення нафтового ринку до профіциту, тому банк скоригував свої цінові прогнози вниз.",
+  "category": "energy",
+  "published": "2026-12-09T04:51:00+00:00",
+  "added": "2026-12-09T16:29:56+00:00"
+ },
+ {
+  "id": "bf1f24214794",
+  "source": "Bloomberg",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-09/vitol-in-talks-with-sk-innovation-over-buying-oil-refinery-stake",
+  "title_uk": "Vitol веде переговори про купівлю частки НПЗ південнокорейської SK Innovation",
+  "summary_uk": "Нафтотрейдер Vitol перебуває на завершальній стадії переговорів зі SK Innovation щодо придбання половини одного з її нафтопереробних заводів. Угода стала б ще одним прикладом того, як сировинні трейдери купують фізичні активи в нафтовому ланцюжку.",
+  "category": "energy",
+  "published": "2026-12-09T12:28:26+00:00",
+  "added": "2026-12-09T16:29:56+00:00"
+ },
+ {
+  "id": "5f8fa353fb67",
+  "source": "The Wall Street Journal",
+  "link": "https://www.wsj.com/business/melrose-considering-11-44-billion-takeover-proposal-from-advent-4ae9ae18?mod=rss_markets_main",
+  "title_uk": "Melrose розглядає пропозицію про поглинання від консорціуму Advent на 11,44 млрд доларів",
+  "summary_uk": "Британська аерокосмічна та оборонна компанія Melrose отримала пропозицію про купівлю від консорціуму на чолі з фондом прямих інвестицій Advent. Після цієї новини її акції подорожчали на 22%.",
+  "category": "companies",
+  "published": "2026-12-09T12:20:00+00:00",
+  "added": "2026-12-09T16:29:56+00:00"
+ },
+ {
+  "id": "26d5932a4099",
+  "source": "Financial Times",
+  "link": "https://www.ft.com/content/24157239-3d14-41c1-920e-e845786f4f5c?syn-25a6b1a6=1",
+  "title_uk": "Технологічні акції США під тиском напередодні рішення ФРС",
+  "summary_uk": "Ф'ючерси на індекс Nasdaq знижуються перед оголошенням рішення Федеральної резервної системи. Інвестори також чекають, чи встигне Nvidia до визначеного терміну подати відкладений квартальний звіт.",
+  "category": "markets",
+  "published": "2026-12-09T09:55:32+00:00",
+  "added": "2026-12-09T16:29:56+00:00"
+ },
+ {
+  "id": "1c8ff01f0b76",
+  "source": "Bloomberg",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-09/trump-demands-fed-governors-cut-rates-in-reported-email-video",
+  "title_uk": "Трамп, за повідомленнями, письмово закликав керівників ФРС знизити ставку",
+  "summary_uk": "Президент США, як повідомляється, звернувся безпосередньо до членів Ради керуючих Федеральної резервної системи з вимогою знизити ставку. Це посилює його тиск на ФРС напередодні рішення, від якого ринок здебільшого очікує не зниження, а підвищення ставки.",
+  "category": "policy",
+  "published": "2026-12-09T11:46:47+00:00",
+  "added": "2026-12-09T16:29:56+00:00"
+ },
+ {
   "id": "9173f87fea14",
   "source": "Bloomberg",
   "link": "https://www.bloomberg.com/news/articles/2026-12-09/houthis-strike-saudi-prince-alwaleed-s-iconic-tower-injuring-13",
@@ -1249,65 +1309,5 @@
   "category": "companies",
   "published": "2026-12-04T12:43:00+00:00",
   "added": "2026-12-05T00:30:13+00:00"
- },
- {
-  "id": "975ec438d502",
-  "source": "Bloomberg",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-04/bunge-plans-to-exit-sugar-trading-after-prolonged-market-slump",
-  "title_uk": "Bunge згортає торгівлю цукром після тривалого спаду на ринку",
-  "summary_uk": "Американський агрохолдинг Bunge Global поступово закриває свій бізнес із торгівлі цукром. Цей товар тиснув на прибутки компанії через низькі ціни та млявий попит.",
-  "category": "companies",
-  "published": "2026-12-04T19:14:02+00:00",
-  "added": "2026-12-05T00:30:13+00:00"
- },
- {
-  "id": "0e690a2c1375",
-  "source": "MarketWatch",
-  "link": "https://www.marketwatch.com/story/oracle-shares-sink-toward-their-worst-year-since-2001-as-debt-fears-mount-caa58e20?mod=mw_rss_topstories",
-  "title_uk": "Акції Oracle прямують до найгіршого року з 2001-го на тлі боргових побоювань",
-  "summary_uk": "Акції Oracle рухаються до найгіршого річного результату з 2001 року, а інвестори дедалі більше непокояться через борги компанії. Додатковий тиск на акції та облігації Oracle створюють нові сумніви щодо темпів зростання OpenAI.",
-  "category": "companies",
-  "published": "2026-12-04T20:16:00+00:00",
-  "added": "2026-12-05T00:30:13+00:00"
- },
- {
-  "id": "9c632706b486",
-  "source": "Bloomberg",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-04/treasuries-rise-after-weak-jobs-report-pares-fed-rate-hike-bets",
-  "title_uk": "Казначейські облігації США подорожчали після слабкого звіту про зайнятість",
-  "summary_uk": "Ціни на казначейські облігації США зросли після несподівано слабких даних про ринок праці. Трейдери зменшили ставки на те, наскільки агресивно Федеральна резервна система підвищуватиме ставку наступного року для стримування інфляції.",
-  "category": "markets",
-  "published": "2026-12-04T13:40:04+00:00",
-  "added": "2026-12-05T00:30:13+00:00"
- },
- {
-  "id": "c0de30b36ab7",
-  "source": "Економічна правда",
-  "link": "https://epravda.com.ua/biznes/eksport-zerna-z-ukrajini-skorotivsya-na-34-3-vidsotka-za-rik-828365/",
-  "title_uk": "Експорт українського зерна скоротився більш ніж на третину",
-  "summary_uk": "Від початку 2026/27 маркетингового року (з липня) до 4 грудня Україна експортувала 8,46 млн тонн зерна, зернобобових і борошна. Це на 34,29% менше, ніж за той самий період попереднього сезону. Аграрний експорт — одне з головних джерел валютних надходжень країни.",
-  "category": "ukraine",
-  "published": "2026-12-04T15:15:00+00:00",
-  "added": "2026-12-05T00:30:13+00:00"
- },
- {
-  "id": "b8b9797a6836",
-  "source": "Економічна правда",
-  "link": "https://epravda.com.ua/svit/uryad-ssha-otrimaye-17-5-vidsotka-u-zakordonnih-aktivah-lukoylu-828363/",
-  "title_uk": "Уряд США може отримати 17,5% у закордонних активах «Лукойлу»",
-  "summary_uk": "Міжнародні активи російської нафтової компанії «Лукойл» має придбати консорціум, який підтримує уряд США. За умовами угоди американська держава може отримати в цих активах частку 17,5%. Для України це питання тиску на російський нафтовий бізнес через санкції.",
-  "category": "ukraine",
-  "published": "2026-12-04T14:30:00+00:00",
-  "added": "2026-12-05T00:30:13+00:00"
- },
- {
-  "id": "e4b9b2fa59dc",
-  "source": "The Wall Street Journal",
-  "link": "https://www.wsj.com/finance/investing/nyse-and-nasdaq-are-about-to-open-overnight-its-only-the-beginning-f739d8e1?mod=rss_markets_main",
-  "title_uk": "Біржі США з 6 грудня запускають нічні торги акціями та ETF",
-  "summary_uk": "У ніч на 6 грудня Nasdaq, електронна платформа Нью-Йоркської фондової біржі та інші майданчики відкриють нову нічну сесію для торгівлі американськими акціями й біржовими фондами. Це розширить доступ до ринку США для інвесторів з інших часових поясів, зокрема з Європи та Азії.",
-  "category": "markets",
-  "published": "2026-12-04T17:02:00+00:00",
-  "added": "2026-12-04T20:30:23+00:00"
  }
 ]
