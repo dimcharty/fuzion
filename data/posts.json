@@ -1,5 +1,55 @@
 [
  {
+  "id": "eb9cbfe57628",
+  "source": "The Wall Street Journal",
+  "link": "https://www.wsj.com/finance/investing/apollo-global-names-john-zito-asset-management-ceo-overhauls-executive-pay-fd6502c9?mod=rss_markets_main",
+  "title_uk": "Apollo призначила Джона Зіто CEO підрозділу управління активами та змінила систему винагород",
+  "summary_uk": "Інвестиційна компанія Apollo Global Management оголосила кадрові призначення: Джон Зіто очолить напрям управління активами. Також топменеджерам продовжили контракти на п'ять років і переглянули систему оплати праці — фірма готується до наступного етапу зростання під керівництвом Марка Роуена.",
+  "category": "companies",
+  "published": "2026-12-09T14:17:00+00:00",
+  "added": "2026-12-09T20:29:57+00:00"
+ },
+ {
+  "id": "6003ed8d1494",
+  "source": "The Wall Street Journal",
+  "link": "https://www.wsj.com/finance/stocks/stock-futures-slide-with-nvidia-filing-fed-in-focus-d9903b71?mod=rss_markets_main",
+  "title_uk": "Ф'ючерси на акції США знижуються перед рішенням ФРС і звітом Nvidia",
+  "summary_uk": "Ф'ючерси на американські фондові індекси впали на початку насиченого дня. Ринок чекає на рішення Федеральної резервної системи щодо ставки та на подання Nvidia відкладеного квартального звіту.",
+  "category": "markets",
+  "published": "2026-12-09T09:56:00+00:00",
+  "added": "2026-12-09T20:29:57+00:00"
+ },
+ {
+  "id": "5fcb0cb7ad34",
+  "source": "Bloomberg",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-09/stocks-climb-in-toronto-after-dovish-hike-from-bank-of-canada",
+  "title_uk": "Банк Канади підвищив ставку, але інвестори сприйняли сигнал як м'який",
+  "summary_uk": "Банк Канади в середу підвищив облікову ставку, однак, на думку інвесторів, керівник центробанку Тіфф Маклем подав це рішення в «голубиному» тоні. Після цього акції на біржі в Торонто продовжили зростання.",
+  "category": "banks",
+  "published": "2026-12-09T15:21:58+00:00",
+  "added": "2026-12-09T20:29:57+00:00"
+ },
+ {
+  "id": "e8f942da95ef",
+  "source": "Financial Times",
+  "link": "https://www.ft.com/content/4d028654-23fb-4eee-8fb0-606d9ec30b73?syn-25a6b1a6=1",
+  "title_uk": "Продажі вторинного житла у США впали до мінімуму з 2010 року",
+  "summary_uk": "Річний темп угод із уже збудованим житлом у США опустився до найнижчого рівня за 16 років. Ринок нерухомості перебуває під тиском високої вартості запозичень. Слабкість житлового сектору — один із сигналів стану американської економіки напередодні рішення ФРС.",
+  "category": "economy",
+  "published": "2026-12-09T15:43:09+00:00",
+  "added": "2026-12-09T20:29:57+00:00"
+ },
+ {
+  "id": "6d4447f59194",
+  "source": "Bloomberg",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-09/uk-presses-jcb-on-report-diggers-shipped-to-russia-for-war-use",
+  "title_uk": "Уряд Британії вимагає пояснень від JCB через повідомлення про постачання техніки в Росію",
+  "summary_uk": "Британський уряд заявив, що до виробника будівельної техніки JCB є «серйозні запитання» після телевізійного розслідування. За даними репортажу, екскаватори компанії потрапляють до Росії й використовуються у війні проти України. Історія стосується ефективності західних санкцій та експортного контролю.",
+  "category": "ukraine",
+  "published": "2026-12-09T15:22:11+00:00",
+  "added": "2026-12-09T20:29:57+00:00"
+ },
+ {
   "id": "6474803ad144",
   "source": "Financial Times",
   "link": "https://www.ft.com/content/ac867f55-1e5e-44ae-8e6f-cef9e7520d0b?syn-25a6b1a6=1",
@@ -1259,55 +1309,5 @@
   "category": "ukraine",
   "published": "2026-12-04T17:55:00+00:00",
   "added": "2026-12-05T04:30:13+00:00"
- },
- {
-  "id": "f577624e2894",
-  "source": "Bloomberg",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-04/hedge-funds-add-bullish-oil-bets-at-fastest-pace-in-four-months",
-  "title_uk": "Хедж-фонди найшвидше з серпня нарощують ставки на подорожчання нафти Brent",
-  "summary_uk": "Спекулятивні фонди активно збільшують довгі позиції в нафті Brent — найшвидшими темпами за чотири місяці. Ескалація насильства на Близькому Сході відсунула на другий план побоювання щодо надлишку пропозиції на ринку.",
-  "category": "energy",
-  "published": "2026-12-04T21:36:32+00:00",
-  "added": "2026-12-05T04:30:13+00:00"
- },
- {
-  "id": "edd7eee61ee1",
-  "source": "Bloomberg",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-04/hungary-s-outlook-raised-at-fitch-completing-ratings-hat-trick",
-  "title_uk": "Fitch покращила прогноз рейтингу Угорщини до «стабільного»",
-  "summary_uk": "Агентство Fitch змінило прогноз суверенного рейтингу Угорщини з негативного на стабільний — після аналогічних кроків двох інших великих агентств. Підставою стали плани уряду Петера Мадяра скоротити дефіцит бюджету та в перспективі перейти на євро.",
-  "category": "economy",
-  "published": "2026-12-04T22:15:57+00:00",
-  "added": "2026-12-05T04:30:13+00:00"
- },
- {
-  "id": "ac660d77fb8c",
-  "source": "The Wall Street Journal",
-  "link": "https://www.wsj.com/finance/stocks/u-s-stocks-slide-as-openai-revenue-nvidia-controversy-weigh-b16be6b6?mod=rss_markets_main",
-  "title_uk": "Акції США різко впали через попередження OpenAI щодо виручки та ситуацію навколо Nvidia",
-  "summary_uk": "Фондовий ринок США завершив день значним падінням. Тиск чинили слабший прогноз зростання доходів OpenAI та непереконливі, на думку інвесторів, свідчення глави Nvidia в Сенаті, що поглибило сумніви щодо буму штучного інтелекту.",
-  "category": "markets",
-  "published": "2026-12-04T21:52:00+00:00",
-  "added": "2026-12-05T04:30:13+00:00"
- },
- {
-  "id": "9de0db8dc9d4",
-  "source": "Financial Times",
-  "link": "https://www.ft.com/content/5b6c122b-1b13-4d06-8f4e-b43705b68803?syn-25a6b1a6=1",
-  "title_uk": "Nvidia виявила «суттєві недоліки» контролю над фінзвітністю і не може подати квартальний звіт",
-  "summary_uk": "Виробник чипів повідомив, що наразі не в змозі подати квартальну звітність до регулятора через серйозні проблеми з внутрішнім контролем. Це відбувається на тлі розширення внутрішнього розслідування ради директорів щодо гендиректора Дженсена Хуанга.",
-  "category": "companies",
-  "published": "2026-12-04T23:08:10+00:00",
-  "added": "2026-12-05T04:30:13+00:00"
- },
- {
-  "id": "b4134e3b3b3a",
-  "source": "The Wall Street Journal",
-  "link": "https://www.wsj.com/pro/private-equity/pe-daily-apollo-cpp-investments-to-buy-capital-power-for-9-8-billion-264fce34?mod=rss_markets_main",
-  "title_uk": "Apollo і CPP Investments купують Capital Power за 9,8 млрд доларів",
-  "summary_uk": "Інвестиційна компанія Apollo та канадський пенсійний інвестор CPP Investments домовилися придбати компанію Capital Power за 9,8 млрд доларів. Крім того, Bain Capital продає компанію Harrington дистриб'ютору Core & Main за 2,05 млрд доларів.",
-  "category": "companies",
-  "published": "2026-12-04T12:43:00+00:00",
-  "added": "2026-12-05T00:30:13+00:00"
  }
 ]
