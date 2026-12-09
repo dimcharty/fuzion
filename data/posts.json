@@ -1,5 +1,36 @@
 [
  {
+  "id": "digest-2026-12-09",
+  "kind": "digest",
+  "category": "digest",
+  "title_uk": "Ранковий дайджест: 9 грудня",
+  "summary_uk": "Три головні події фінансового світу за минулу добу.",
+  "source": "Fuzion Societe",
+  "link": "https://t.me/fuzionsoc",
+  "items": [
+   {
+    "title_uk": "Трамп погрожує припинити допомогу Україні в разі шатдауну",
+    "summary_uk": "Президент США пригрозив зупинити допомогу Україні й перемістити війська із закордонних баз, якщо Конгрес не домовиться про бюджет і не уникне шатдауну.",
+    "source": "Bloomberg",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-08/bloomberg-brief-12-08-2026-video"
+   },
+   {
+    "title_uk": "Ринок облігацій майже впевнений у підвищенні ставки ФРС",
+    "summary_uk": "Свопи вказують на майже гарантоване підвищення ставки ФРС на чверть пункта в середу, але трейдери водночас страхуються від можливого розвороту політики.",
+    "source": "Bloomberg",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-08/traders-bet-on-fed-hikes-while-hedging-against-a-pivot-video"
+   },
+   {
+    "title_uk": "Катар звинуватив Іран в атаці на танкер зі зрідженим газом",
+    "summary_uk": "Катар назвав напад серйозною ескалацією: постійні атаки на торгові судна в Перській затоці ставлять під загрозу відновлення експорту з регіону.",
+    "source": "The Wall Street Journal",
+    "link": "https://www.wsj.com/world/middle-east/qatar-blames-iran-for-lng-tanker-attack-as-gulf-shipping-risks-mount-1369036b?mod=rss_markets_main"
+   }
+  ],
+  "published": "2026-12-09T05:44:25+00:00",
+  "added": "2026-12-09T05:44:25+00:00"
+ },
+ {
   "id": "f0483e83e4e5",
   "source": "CNBC",
   "link": "https://www.cnbc.com/2026/12/09/us-china-tech-industrial-policy.html",
@@ -1278,15 +1309,5 @@
   "category": "policy",
   "published": "2026-12-04T05:00:05+00:00",
   "added": "2026-12-04T16:30:02+00:00"
- },
- {
-  "id": "c7c8ad6e4c84",
-  "source": "Financial Times",
-  "link": "https://www.ft.com/content/70191d93-55a9-415c-98a0-b0791749739d",
-  "title_uk": "Anthropic у грудні увійде до індексу Nasdaq 100",
-  "summary_uk": "Розробник штучного інтелекту Anthropic стане частиною індексу технологічних компаній Nasdaq 100 уже цього місяця. Це стало можливим після того, як оператор біржі пом'якшив вимоги для включення до індексу.",
-  "category": "companies",
-  "published": "2026-12-04T08:03:12+00:00",
-  "added": "2026-12-04T12:30:09+00:00"
  }
 ]
