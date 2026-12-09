@@ -1,5 +1,137 @@
 [
  {
+  "id": "f6f88575f2da",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Five Questions with Trend Micro CEO Eva Chen",
+  "teaser": "What’s the one thing the CEO of a global cybersecurity giant refuses to do on her phone? We sat down with Trend Micro co-founder and CEO Eva Chen at Bloomberg #InvestTokyo for Five Questions. (Source: Bloomberg)",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-09/five-questions-with-trend-micro-ceo-eva-chen-video",
+  "published": "2026-12-09T05:27:47+00:00",
+  "seen": "2026-12-09T05:44:39+00:00"
+ },
+ {
+  "id": "9173f87fea14",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Houthis Strike Saudi Prince Alwaleed’s Iconic Tower, Injuring 13",
+  "teaser": "Iran-backed Houthi militants struck Riyadh’s landmark Kingdom Tower in an attack that injured 13 people and marked the latest in a series of tit-for-tat strikes between the militant group and Saudi Arabia.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-09/houthis-strike-saudi-prince-alwaleed-s-iconic-tower-injuring-13",
+  "published": "2026-12-09T05:26:20+00:00",
+  "seen": "2026-12-09T05:44:39+00:00"
+ },
+ {
+  "id": "62c98588904e",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "China shock 2.0 is shaking global trade",
+  "teaser": "The dominance of western producers is at an end",
+  "link": "https://www.ft.com/content/259dcf79-0aec-476c-8e47-1283e2894ee5?syn-25a6b1a6=1",
+  "published": "2026-12-09T05:00:24+00:00",
+  "seen": "2026-12-09T05:44:39+00:00"
+ },
+ {
+  "id": "c4dd257b27f5",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Young people’s financial desperation is being exploited",
+  "teaser": "Poor financial literacy and predatory products threaten young investors who are locked out of traditional routes to economic security",
+  "link": "https://www.ft.com/content/c1bf71b0-14a0-41da-87c8-cd789648538e?syn-25a6b1a6=1",
+  "published": "2026-12-09T05:00:24+00:00",
+  "seen": "2026-12-09T05:44:39+00:00"
+ },
+ {
+  "id": "6474803ad144",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "US budget watchdog chief warns of reckoning over ballooning debt",
+  "teaser": "Departing Congressional Budget Office director Phillip Swagel is still optimistic that the country has time to avert the worst",
+  "link": "https://www.ft.com/content/ac867f55-1e5e-44ae-8e6f-cef9e7520d0b?syn-25a6b1a6=1",
+  "published": "2026-12-09T05:00:24+00:00",
+  "seen": "2026-12-09T05:44:39+00:00"
+ },
+ {
+  "id": "9aa1a15d14aa",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Trump media group’s $2.5bn bitcoin bet unravels as crypto prices plummet",
+  "teaser": "Cryptocurrency’s sharp decline is squeezing the company’s balance sheet and has triggered multiple margin calls",
+  "link": "https://www.ft.com/content/16d2bb74-57a5-4391-8149-ed98c8385c58?syn-25a6b1a6=1",
+  "published": "2026-12-09T05:00:13+00:00",
+  "seen": "2026-12-09T05:44:39+00:00"
+ },
+ {
+  "id": "be5e9a049138",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Investors bet on higher interest rates into 2029",
+  "teaser": "Markets expect borrowing costs to remain above current levels across major economies despite economists’ predictions of inflation easing",
+  "link": "https://www.ft.com/content/44011f93-07c1-452a-8337-cd96a34acab8?syn-25a6b1a6=1",
+  "published": "2026-12-09T05:00:13+00:00",
+  "seen": "2026-12-09T05:44:39+00:00"
+ },
+ {
+  "id": "6e61317a2cbb",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Beijing’s bid to control the South China Sea",
+  "teaser": "The country is stepping up maritime patrols and land reclamation in one of the Pacific’s most strategic waterways",
+  "link": "https://ig.ft.com/south-china-sea/?syn-25a6b1a6=1",
+  "published": "2026-12-09T05:00:06+00:00",
+  "seen": "2026-12-09T05:44:39+00:00"
+ },
+ {
+  "id": "1a990444298c",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Polymarket’s $1bn fundraising held up as investors fret over political backlash",
+  "teaser": "The prediction market operator has fallen behind rival Kalshi while US Democrats have promised to crack down on the sector",
+  "link": "https://www.ft.com/content/c3d005d6-d140-4d17-80f8-954af1337234?syn-25a6b1a6=1",
+  "published": "2026-12-09T05:00:06+00:00",
+  "seen": "2026-12-09T05:44:39+00:00"
+ },
+ {
+  "id": "769b309a8300",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Trump aide Natalie Harp emailed Fed officials to demand rate cut",
+  "teaser": "Attempt set to reignite concerns that the US central bank’s independence is under threat from the White House",
+  "link": "https://www.ft.com/content/b7038898-3d17-49fd-a619-8093cab65a36?syn-25a6b1a6=1",
+  "published": "2026-12-09T04:51:58+00:00",
+  "seen": "2026-12-09T05:44:39+00:00"
+ },
+ {
+  "id": "4bac2800d2a8",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "Morgan Stanley Trims Oil Forecasts on Expected Surplus",
+  "teaser": "Middle East uncertainty is set to extend well into 2027, but Morgan Stanley’s baseline sees the oil market returning to surplus.",
+  "link": "https://www.wsj.com/finance/commodities-futures/oil-flat-middle-east-flows-seem-resilient-6b2bddab?mod=rss_markets_main",
+  "published": "2026-12-09T04:51:00+00:00",
+  "seen": "2026-12-09T05:44:39+00:00"
+ },
+ {
+  "id": "c9e79dcc391f",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Aussie-Kiwi Dollar Has Peaked on Rate Split, Strategists Say",
+  "teaser": "Australia’s dollar has likely peaked against its New Zealand peer as a hawkish monetary policy by the latter’s central bank contrasts with a softer stance in Sydney.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-09/aussie-kiwi-dollar-has-peaked-on-rate-split-strategists-say",
+  "published": "2026-12-09T04:39:00+00:00",
+  "seen": "2026-12-09T05:44:39+00:00"
+ },
+ {
   "id": "c04dabcd7bf0",
   "source": "Bloomberg",
   "lang": "en",
@@ -31,6 +163,17 @@
   "link": "https://www.bloomberg.com/news/articles/2026-12-09/how-india-s-powerful-home-minister-scored-a-key-win-for-modi",
   "published": "2026-12-09T04:01:05+00:00",
   "seen": "2026-12-09T04:30:06+00:00"
+ },
+ {
+  "id": "79474dab8203",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Surging dollar hits lucrative carry trades",
+  "teaser": "Growing expectations of US interest rate rises have increased appeal of greenback and weighed on emerging market and commodity currencies",
+  "link": "https://www.ft.com/content/b86fb1a2-f147-4a71-8da1-8376b93f8bc5?syn-25a6b1a6=1",
+  "published": "2026-12-09T04:00:02+00:00",
+  "seen": "2026-12-09T05:44:39+00:00"
  },
  {
   "id": "87fc06dda9a1",
@@ -3155,148 +3298,5 @@
   "link": "https://www.ft.com/content/ae8ec4f9-d4e3-4fa5-a685-e66d63892490?syn-25a6b1a6=1",
   "published": "2026-12-07T11:35:08+00:00",
   "seen": "2026-12-07T12:30:27+00:00"
- },
- {
-  "id": "9c4893aa8e49",
-  "source": "Економічна правда",
-  "lang": "uk",
-  "weight": 7,
-  "title": "Mercedes-Benz збереже виробництво в Німеччині, але працівникам висунули умову",
-  "teaser": "Автоконцерн Mercedes-Benz збереже всі виробничі майданчики в Німеччині та інвестує в них понад 7 млрд євро, а співробітники працюватимуть на 2,5 години на тиждень більше без додаткової оплати.",
-  "link": "https://epravda.com.ua/biznes/mercedes-benz-zberezhe-virobnictvo-v-nimechchini-ale-pracivnikam-visunuli-umovu-828418/",
-  "published": "2026-12-07T11:35:00+00:00",
-  "seen": "2026-12-07T12:30:27+00:00"
- },
- {
-  "id": "f34bc12643fd",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Polymarket-Betting Soldier Faces Gamble at Insider Trading Trial",
-  "teaser": "The first criminal prosecution of alleged insider trading using prediction markets is heading to the courtroom, and the outcome could determine if there will more cases like it in the future.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-07/polymarket-betting-soldier-faces-gamble-at-insider-trading-trial",
-  "published": "2026-12-07T11:30:00+00:00",
-  "seen": "2026-12-07T12:30:27+00:00"
- },
- {
-  "id": "beff10ee4936",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "Tech, Media & Telecom Roundup: Market Talk",
-  "teaser": "Find insight on Nvidia, Malaysian Pacific Industries and more in the latest Market Talks covering Technology, Media and Telecom.",
-  "link": "https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-31ac705e?mod=rss_markets_main",
-  "published": "2026-12-07T11:29:00+00:00",
-  "seen": "2026-12-07T11:37:43+00:00"
- },
- {
-  "id": "db261b5e68e9",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Tata Sons Said to Seek Stake Sale by Group Firms in IPO Plan",
-  "teaser": "Tata Sons Ltd.’s proposed initial public offering, potentially one of India’s largest ever, is expected to comprise a mix of new and existing shares, with some Tata Group companies likely to sell part of their holdings, according to people familiar with the matter.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-07/tata-sons-said-to-seek-stake-sale-by-group-firms-in-ipo-plan",
-  "published": "2026-12-07T11:29:00+00:00",
-  "seen": "2026-12-07T11:37:43+00:00"
- },
- {
-  "id": "e6bb9d498b90",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Wall Street Enters a New Sleepless Era",
-  "teaser": "The first overnight session finished without a hitch.",
-  "link": "https://www.bloomberg.com/news/newsletters/2026-12-07/wall-street-enters-a-new-sleepless-era",
-  "published": "2026-12-07T11:27:13+00:00",
-  "seen": "2026-12-07T11:37:43+00:00"
- },
- {
-  "id": "c94ceca9d709",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "Weighing U.S. Jobs Data and the Labor Supply",
-  "teaser": "Some of the best analysis and insight on investing, the wealth-management business and more.",
-  "link": "https://www.wsj.com/finance/investing/weighing-u-s-jobs-data-and-the-labor-supply-2a81edee?mod=rss_markets_main",
-  "published": "2026-12-07T11:25:00+00:00",
-  "seen": "2026-12-07T11:37:43+00:00"
- },
- {
-  "id": "853ca6893fdb",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "Nvidia Shares Extend Losses as Accounts, Huang Future in Focus",
-  "teaser": "Nvidia stock fell sharply in early extended trade, as investors scrutinized the chip company’s accounts and the congressional appearances of its leader, Jensen Huang.",
-  "link": "https://www.wsj.com/finance/stocks/nvidia-shares-extend-losses-as-accounts-huang-future-in-focus-902697d6?mod=rss_markets_main",
-  "published": "2026-12-07T11:24:00+00:00",
-  "seen": "2026-12-07T11:37:43+00:00"
- },
- {
-  "id": "a9559d13bdc3",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "Energy & Utilities Roundup: Market Talk",
-  "teaser": "Find insight on TotalEnergies, Shell, MidOcean and more in the latest Market Talks covering Energy and Utilities.",
-  "link": "https://www.wsj.com/business/energy-utilities-roundup-market-talk-7d2b6e61?mod=rss_markets_main",
-  "published": "2026-12-07T11:23:00+00:00",
-  "seen": "2026-12-07T11:37:43+00:00"
- },
- {
-  "id": "2ff82d1fb11d",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "Nonstop Stock Trading Is Hazardous to Your Wealth",
-  "teaser": "Plus, bitcoin’s wild ride.",
-  "link": "https://www.wsj.com/finance/stocks/nonstop-stock-trading-is-hazardous-to-your-wealth-cf2dc456?mod=rss_markets_main",
-  "published": "2026-12-07T11:22:00+00:00",
-  "seen": "2026-12-07T11:37:43+00:00"
- },
- {
-  "id": "d3bb859869b0",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "South East Water Is Speaking to Investors for Sterling Bond Sale",
-  "teaser": "South East Water Ltd is speaking to investors this week as it prepares to raise money from the debt markets after a previous attempt stalled three months ago.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-07/south-east-water-is-speaking-to-investors-for-sterling-bond-sale",
-  "published": "2026-12-07T11:20:57+00:00",
-  "seen": "2026-12-07T11:37:43+00:00"
- },
- {
-  "id": "353900f15b82",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "Financial Services Roundup: Market Talk",
-  "teaser": "Find insight on the ASX, Hong Leong Bank and more in the latest Market Talks covering Financial Services.",
-  "link": "https://www.wsj.com/business/financial-services-roundup-market-talk-9efd1fe4?mod=rss_markets_main",
-  "published": "2026-12-07T11:18:00+00:00",
-  "seen": "2026-12-07T11:37:43+00:00"
- },
- {
-  "id": "0972eb10b557",
-  "source": "Економічна правда",
-  "lang": "uk",
-  "weight": 7,
-  "title": "Кремль пропонує Африці обміняти російську нафту на золото – ЗМІ",
-  "teaser": "Росія хоче використати свою платіжну компанію для виклику західному фінансовому домінуванню і обговорює з Ганою бартер: африканцям запропонували обмінювати золото на російську нафту.",
-  "link": "https://epravda.com.ua/biznes/kreml-proponuye-africi-obminyati-rosiysku-naftu-na-zoloto-zmi-828416/",
-  "published": "2026-12-07T11:02:00+00:00",
-  "seen": "2026-12-07T12:30:27+00:00"
- },
- {
-  "id": "929868d719b6",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Morgan Stanley’s Caron Lifts Rates Exposure After Three-Year Gap",
-  "teaser": "Jim Caron at Morgan Stanley’s $2 trillion asset management arm is looking to buy long-dated US Treasuries, increasing his interest-rate exposure for the first time in three years.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-07/morgan-stanley-s-caron-lifts-rates-exposure-after-three-year-gap",
-  "published": "2026-12-07T11:01:21+00:00",
-  "seen": "2026-12-07T11:37:43+00:00"
  }
 ]
