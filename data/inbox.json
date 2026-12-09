@@ -1,5 +1,258 @@
 [
  {
+  "id": "281813240395",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Nvidia Fears Overshadow the FOMC: Market Analysis",
+  "teaser": "Anna Edwards, Tom Mackenzie and Mark Cudmore break down today's key themes for analysts and investors on \"Bloomberg: The Opening Trade.\" (Source: Bloomberg)",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-09/nvidia-fears-overshadow-the-fomc-3-minutes-mliv-video",
+  "published": "2026-12-09T08:13:12+00:00",
+  "seen": "2026-12-09T08:30:34+00:00"
+ },
+ {
+  "id": "466a1cfdd8ae",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Yen Weakens as Fed Decision Looms, Raising Intervention Risk",
+  "teaser": "The yen weakened against the dollar ahead of the Federal Reserve’s policy decision, nearing levels that have put traders on alert for possible intervention by Japanese authorities.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-09/yen-weakens-as-fed-decision-looms-raising-intervention-risk",
+  "published": "2026-12-09T08:07:02+00:00",
+  "seen": "2026-12-09T08:30:34+00:00"
+ },
+ {
+  "id": "54e2b4284925",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "The tax scheme that funded a coal baron’s private jets",
+  "teaser": "Documents reveal two Indonesian cabinet ministers were involved in a tycoon’s suspected tax evasion before they took office",
+  "link": "https://www.ft.com/content/b07b7109-424e-4886-a457-f5fe7e4db576?syn-25a6b1a6=1",
+  "published": "2026-12-09T07:59:01+00:00",
+  "seen": "2026-12-09T08:30:34+00:00"
+ },
+ {
+  "id": "70cde6ff1b80",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "HSBC's Liu Says Diversification, Broad AI Exposure Key",
+  "teaser": "Ida Liu, chief executive officer of HSBC Private Bank, says \"volatility is the new normal\" and that there are three key priorities investors should focus on: diversification, greater access to direct co-investment opportunities, and careful consideration of how to invest in AI.…",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-09/hsbc-s-liu-says-diversification-broad-ai-exposure-key-video",
+  "published": "2026-12-09T07:56:22+00:00",
+  "seen": "2026-12-09T08:30:34+00:00"
+ },
+ {
+  "id": "43b34c86dc86",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Apollo Says Power a Bottleneck for Data Center Projects",
+  "teaser": "Olivia Wassenaar, Global Head of Infrastructure at Apollo says they've been focusing on the power end of the data center build out. 'There is such a voracious need for power globally right now'. She speaks to Anna Edwards and Tom Mackenzie on 'The Opening Trade' in the lead up…",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-09/apollo-says-power-a-bottleneck-for-data-center-projects-video",
+  "published": "2026-12-09T07:55:57+00:00",
+  "seen": "2026-12-09T08:30:34+00:00"
+ },
+ {
+  "id": "907b66a01a56",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Нафта відреагувала на нові атаки хуситів по Саудівській Аравії",
+  "teaser": "",
+  "link": "https://epravda.com.ua/energetika/naftovi-cini-vpliv-atak-na-saudivsku-araviyu-ta-riziki-dlya-sudnoplavstva-828494/",
+  "published": "2026-12-09T07:55:00+00:00",
+  "seen": "2026-12-09T08:30:34+00:00"
+ },
+ {
+  "id": "a77230bb058e",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Volatility Is The New Normal, HSBC's Ida Liu Says",
+  "teaser": "Ida Liu, CEO of HSBC Private Bank on driving wealth creation amid AI jitters. Liu says 'we continue to be bullish on energy and healthcare' and says diversification across geography, and not only asset classes, is key. She speaks to Anna Edwards and Tom Mackenzie on 'The Opening…",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-09/volatility-is-the-new-normal-hsbc-s-ida-liu-says-video",
+  "published": "2026-12-09T07:38:37+00:00",
+  "seen": "2026-12-09T08:30:34+00:00"
+ },
+ {
+  "id": "89f746182aa0",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Hormuz Energy Shock Hit EU Jobs, says EU Commissioner",
+  "teaser": "Executive Vice-President of the European Commission for Social Rights and Skills, Quality Jobs and Preparedness Roxana Mînzatu says the energy shock stemming from the Strait of Hormuz slowed job creation across Europe, adding to pressures on the labour market. She also warns…",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-09/hormuz-energy-shock-hit-eu-jobs-says-eu-commissioner-video",
+  "published": "2026-12-09T07:35:32+00:00",
+  "seen": "2026-12-09T08:30:34+00:00"
+ },
+ {
+  "id": "2f1908a2b8e3",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "UK’s Consumer Stocks Lose Their Defensive Appeal",
+  "teaser": "Plus, Berkeley posts a revenue miss",
+  "link": "https://www.bloomberg.com/news/newsletters/2026-12-09/uk-s-consumer-stocks-lose-their-defensive-appeal",
+  "published": "2026-12-09T07:35:01+00:00",
+  "seen": "2026-12-09T08:30:34+00:00"
+ },
+ {
+  "id": "65997236f3fc",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Dangote Eyes Supplying Half of Africa’s Fuel With Egypt Refinery",
+  "teaser": "Nigerian billionaire Aliko Dangote announced plans for a new refinery in Egypt that would rank his company alongside the US’s biggest oil refiners and give it the capacity to meet much of Africa’s fuel demand.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-09/dangote-eyes-supplying-half-of-africa-s-fuel-with-egypt-refinery",
+  "published": "2026-12-09T07:34:15+00:00",
+  "seen": "2026-12-09T08:30:34+00:00"
+ },
+ {
+  "id": "aaa977fa14f2",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Carlsberg Is Said to Value India Unit at $2.7 Billion for IPO",
+  "teaser": "Carlsberg A/S has finalized a valuation of about 245 billion rupees ($2.7 billion) for the initial public offering of its Indian business, according to people familiar with the matter.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-09/carlsberg-is-said-to-value-india-unit-at-2-7-billion-for-ipo",
+  "published": "2026-12-09T07:33:39+00:00",
+  "seen": "2026-12-09T08:30:34+00:00"
+ },
+ {
+  "id": "a4be504341dd",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Houthi Strike Hits Kingdom Tower in Riyadh, Eisenkot Faces Knesset Vote",
+  "teaser": "Horizons Middle East & Africa is your daily spotlight on one of the world's fastest-growing regions. Live from Dubai, we bring you the latest global markets and analysis, plus news-making interviews, with a special focus on MEA. All that and more, as you head to the office in…",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-09/horizons-middle-east-africa-12-9-2026-video",
+  "published": "2026-12-09T07:32:42+00:00",
+  "seen": "2026-12-09T08:30:34+00:00"
+ },
+ {
+  "id": "0e568d7df728",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Хусити вдарили по 300-метровому хмарочосу саудівського мільярдера",
+  "teaser": "",
+  "link": "https://epravda.com.ua/svit/husiti-poshkodili-kingdom-tower-v-er-riyadi-13-poranenih-828493/",
+  "published": "2026-12-09T07:25:00+00:00",
+  "seen": "2026-12-09T08:30:34+00:00"
+ },
+ {
+  "id": "87b01672f574",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "РФ обстріляла Буковину: у Чернівцях пожежі на території ТЦ та ще кількох підприємствах, є постраждалий",
+  "teaser": "У ніч на 9 грудня та вранці росіяни атакували Чернівецьку область, виникли пожежі на території торговельного центру та декількох інших цивільних підприємствах у самих Чернівцях. Також зафіксовані пожежі у селі Магала.",
+  "link": "https://epravda.com.ua/power/biznes-u-chernivcyah-ataka-dronami-prizvela-do-pozhezh-828492/",
+  "published": "2026-12-09T07:22:00+00:00",
+  "seen": "2026-12-09T08:30:34+00:00"
+ },
+ {
+  "id": "8dc9620e5796",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Маркетолог після ШІ: що далі",
+  "teaser": "Штучний інтелект не скорочує маркетолога, а змінює і його роботу, і його клієнта. Вакансій меншає, зате з'являються сотні тисяч підприємців-одинаків, яким потрібна система продажів. Яку з трьох доріг обрати маркетологу у 2027 році?",
+  "link": "https://epravda.com.ua/tehnologiji/vpliv-shi-na-rinok-marketingovih-poslug-ta-biznes-procesi-u-2026-roci-828491/",
+  "published": "2026-12-09T07:20:00+00:00",
+  "seen": "2026-12-09T08:30:34+00:00"
+ },
+ {
+  "id": "b5bee9b27b45",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Truhina Says More Capital Must Reach Women Founders",
+  "teaser": "Alina Truhina, founder and managing partner at Utopia Capital Management, says “a dire number” of venture capital goes to female or women founders, and the number is even lower in emerging markets. “We need to change the game across the entire spectrum of venture capital,”…",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-09/truhina-says-more-capital-must-reach-women-founders-video",
+  "published": "2026-12-09T07:16:57+00:00",
+  "seen": "2026-12-09T08:30:34+00:00"
+ },
+ {
+  "id": "0a54e7ba937b",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Fed Hawkishness Is Peaking and Looks Priced In: Taking Stock",
+  "teaser": "The worries about tight US monetary policy are probably at a peak, especially considering that equities have de-rated like rarely before in the run-up to today’s meeting.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-09/fed-hawkishness-is-peaking-and-looks-priced-in-taking-stock",
+  "published": "2026-12-09T07:16:08+00:00",
+  "seen": "2026-12-09T08:30:34+00:00"
+ },
+ {
+  "id": "c6c877250c67",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "В Україні почалися аварійні відключення світла",
+  "teaser": "",
+  "link": "https://epravda.com.ua/energetika/v-ukrajini-zaprovadili-avariyni-vidklyuchennya-9-grudnya-828490/",
+  "published": "2026-12-09T07:03:00+00:00",
+  "seen": "2026-12-09T08:30:34+00:00"
+ },
+ {
+  "id": "dd276178ac6f",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "AI Fears Hammer Tech Stocks, Threaten Bitcoin's Future, Power India's Comeback Rally",
+  "teaser": "\"Insight with Haslinda Amin\" is a daily news program featuring in-depth, high-profile interviews and analysis to give viewers the complete picture on the stories that matter. The show features prominent leaders spanning the worlds of business, finance, politics and culture.…",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-09/insight-with-haslinda-amin-12-9-2026-video",
+  "published": "2026-12-09T07:00:42+00:00",
+  "seen": "2026-12-09T08:30:34+00:00"
+ },
+ {
+  "id": "212cf0be4cc2",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Japan’s M&A Boom Has Further to Run, Aozora Bank CEO Says",
+  "teaser": "Japan’s dealmaking boom is set to extend in 2027, but rising borrowing costs are forcing banks to become more selective about which acquisitions they fund, according to Aozora Bank Ltd. Chief Executive Hideto Oomi.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-09/japan-s-m-a-boom-has-further-to-run-aozora-bank-ceo-says",
+  "published": "2026-12-09T07:00:00+00:00",
+  "seen": "2026-12-09T08:30:34+00:00"
+ },
+ {
+  "id": "74b75ad8c52e",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Російська армія атакувала Київщину: пошкоджено склади та СТО",
+  "teaser": "Росіяни в ніч на 9 грудня атакували Броварський район Київської області, пошкоджень зазнали ряд будівель.",
+  "link": "https://epravda.com.ua/power/rosiyska-armiya-atakuvala-kijivshchinu-poshkodzheno-skladi-ta-sto-828489/",
+  "published": "2026-12-09T07:00:00+00:00",
+  "seen": "2026-12-09T08:30:34+00:00"
+ },
+ {
+  "id": "7fa03c9c8d9a",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "FTSE 100 Live: UK Stocks Set to Outperform as Tech Selloff Returns",
+  "teaser": "",
+  "link": "https://www.bloomberg.com/news/live-blog/2026-12-09/ftse-100-live-updates-pound-gilts-ai-stocks-iran-oil-prices-what-s-moving-uk-markets-right-now-markets-today-mxfrupzb",
+  "published": "2026-12-09T06:53:22+00:00",
+  "seen": "2026-12-09T08:30:34+00:00"
+ },
+ {
+  "id": "6a41da00341f",
+  "source": "CNBC",
+  "lang": "en",
+  "weight": 6,
+  "title": "Jamie Dimon, David Solomon to attend White House AI security meeting",
+  "teaser": "CEOs from JPMorgan Chase, Goldman Sachs and IBM are set to join JD Vance and Jay Clayton at a White House AI security roundtable.",
+  "link": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html",
+  "published": "2026-12-09T06:03:11+00:00",
+  "seen": "2026-12-09T08:30:34+00:00"
+ },
+ {
   "id": "f6f88575f2da",
   "source": "Bloomberg",
   "lang": "en",
@@ -20,6 +273,17 @@
   "link": "https://www.bloomberg.com/news/articles/2026-12-09/houthis-strike-saudi-prince-alwaleed-s-iconic-tower-injuring-13",
   "published": "2026-12-09T05:26:20+00:00",
   "seen": "2026-12-09T05:44:39+00:00"
+ },
+ {
+  "id": "56b31c269e0c",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Afghanistan, Pakistan Trade Strikes After Deadly Mine Attack",
+  "teaser": "Afghanistan said it launched retaliatory strikes against Pakistan, escalating tensions between the two neighbors after a deadly militant assault on a Canadian-run gold and copper mine near the border of both countries.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-09/afghanistan-pakistan-trade-strikes-after-deadly-mine-attack",
+  "published": "2026-12-09T05:22:38+00:00",
+  "seen": "2026-12-09T08:30:34+00:00"
  },
  {
   "id": "62c98588904e",
@@ -174,6 +438,17 @@
   "link": "https://www.ft.com/content/b86fb1a2-f147-4a71-8da1-8376b93f8bc5?syn-25a6b1a6=1",
   "published": "2026-12-09T04:00:02+00:00",
   "seen": "2026-12-09T05:44:39+00:00"
+ },
+ {
+  "id": "456724bb1671",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Від IT-компаній до військових бригад. Хто сьогодні полює на українських розробників",
+  "teaser": "Військові підрозділи полюють за програмістами, інженерами та технічними спеціалістами. Як армія переманює айтівців?",
+  "link": "https://epravda.com.ua/tehnologiji/it-rinok-i-miltech-v-ukrajini-dinamika-vakansiy-i-zmin-rinku-praci-828488/",
+  "published": "2026-12-09T04:00:00+00:00",
+  "seen": "2026-12-09T08:30:34+00:00"
  },
  {
   "id": "87fc06dda9a1",
@@ -880,6 +1155,17 @@
   "seen": "2026-12-08T20:30:14+00:00"
  },
  {
+  "id": "7f152a5a2d3f",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Новини 8 грудня: бізнес родини Гетманцева, правки до бюджету та блекаути",
+  "teaser": "",
+  "link": "https://epravda.com.ua/finances/novini-8-grudnya-getmancev-byudzhet-2027-ta-blekauti-828487/",
+  "published": "2026-12-08T19:00:00+00:00",
+  "seen": "2026-12-09T08:30:34+00:00"
+ },
+ {
   "id": "ec45f9114ea7",
   "source": "Bloomberg",
   "lang": "en",
@@ -911,6 +1197,17 @@
   "link": "https://www.ft.com/content/e0ff2f9f-2977-4d36-90fd-362a5db70122?syn-25a6b1a6=1",
   "published": "2026-12-08T18:42:58+00:00",
   "seen": "2026-12-08T20:30:14+00:00"
+ },
+ {
+  "id": "62b96cd36432",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "\"Видалити мій номер\": Садовий обурився планами ВР забрати у Львова 3 мільярди",
+  "teaser": "",
+  "link": "https://epravda.com.ua/finances/sadoviy-vistupiv-proti-viluchennya-u-lvova-3-mlrd-grn-u-byudzheti-2027-828486/",
+  "published": "2026-12-08T18:40:00+00:00",
+  "seen": "2026-12-09T08:30:34+00:00"
  },
  {
   "id": "51dbdfa377c4",
@@ -957,6 +1254,17 @@
   "seen": "2026-12-08T20:30:14+00:00"
  },
  {
+  "id": "8a78749f1974",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "У середу графіки відключень діятимуть цілодобово",
+  "teaser": "",
+  "link": "https://epravda.com.ua/energetika/elektroenergiya-pogodinni-vidklyuchennya-v-ukrajini-do-3-5-cherg-dani-ukrenergo-828485/",
+  "published": "2026-12-08T18:25:00+00:00",
+  "seen": "2026-12-09T08:30:34+00:00"
+ },
+ {
   "id": "ca6452ec3257",
   "source": "Bloomberg",
   "lang": "en",
@@ -979,6 +1287,17 @@
   "seen": "2026-12-08T20:30:14+00:00"
  },
  {
+  "id": "f041394abdb9",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Гетманцев розповів деталі про закордонний бізнес матері та безплатну роботу дружини",
+  "teaser": "",
+  "link": "https://epravda.com.ua/finances/getmancev-poyasniv-biznes-materi-ta-robotu-druzhini-na-kipri-828484/",
+  "published": "2026-12-08T18:00:00+00:00",
+  "seen": "2026-12-09T08:30:34+00:00"
+ },
+ {
   "id": "6da03430cef5",
   "source": "MarketWatch",
   "lang": "en",
@@ -988,6 +1307,17 @@
   "link": "https://www.marketwatch.com/story/a-new-batch-of-spacex-shares-will-soon-hit-the-market-heres-what-to-know-about-the-next-lockup-expiration-bd17bc7d?mod=mw_rss_topstories",
   "published": "2026-12-08T17:56:00+00:00",
   "seen": "2026-12-08T20:30:14+00:00"
+ },
+ {
+  "id": "28cda2745938",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Одна з найбільших у світі систем переказів завершила вихід із РФ",
+  "teaser": "",
+  "link": "https://epravda.com.ua/finances/western-union-zavershila-prodazh-rosiyskogo-biznesu-828483/",
+  "published": "2026-12-08T17:45:00+00:00",
+  "seen": "2026-12-09T08:30:34+00:00"
  },
  {
   "id": "8adf17b85592",
@@ -1010,6 +1340,28 @@
   "link": "https://www.bloomberg.com/news/articles/2026-12-08/sec-crackdown-on-foreign-stock-manipulation-cites-more-brokers",
   "published": "2026-12-08T17:37:50+00:00",
   "seen": "2026-12-08T20:30:14+00:00"
+ },
+ {
+  "id": "434ebdb7040e",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Корецький розповів, коли Україна очікує отримати новий транш МВФ",
+  "teaser": "",
+  "link": "https://epravda.com.ua/finances/ukrajina-ochikuye-shvalennya-transhu-mvf-na-1-6-mlrd-do-kincya-grudnya-828482/",
+  "published": "2026-12-08T17:20:00+00:00",
+  "seen": "2026-12-09T08:30:34+00:00"
+ },
+ {
+  "id": "d784425a21c1",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Дві третини тепломереж України вже відпрацювали нормативний строк",
+  "teaser": "",
+  "link": "https://epravda.com.ua/energetika/dvi-tretini-teplomerezh-ukrajini-pracyuyut-ponad-normativniy-strok-828481/",
+  "published": "2026-12-08T16:50:00+00:00",
+  "seen": "2026-12-09T08:30:34+00:00"
  },
  {
   "id": "fd7adc1fd662",
@@ -2946,357 +3298,5 @@
   "link": "https://www.ft.com/content/53c04fed-0a4d-4b1e-b737-631d9b0f51e7?syn-25a6b1a6=1",
   "published": "2026-12-07T21:00:53+00:00",
   "seen": "2026-12-08T02:04:59+00:00"
- },
- {
-  "id": "3b391f3b4673",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "UK demands India ‘immediately’ resolve whisky trade dispute",
-  "teaser": "The issue is set to be part of talks between chancellor John Healey and his Indian counterpart",
-  "link": "https://www.ft.com/content/e3e021bf-7020-427b-8918-4780b28b7f5a?syn-25a6b1a6=1",
-  "published": "2026-12-07T21:00:06+00:00",
-  "seen": "2026-12-08T02:04:59+00:00"
- },
- {
-  "id": "0e89d681c197",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "China’s Cheap Money Draws Iron Ore Giant to Panda Bond Market",
-  "teaser": "Fortescue Ltd. has spent the past two decades selling iron ore to China. Now, it’s increasingly turning to its biggest customer for funding, too.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-07/china-s-cheap-money-prompts-mining-giant-fortescue-to-sell-bond",
-  "published": "2026-12-07T21:00:00+00:00",
-  "seen": "2026-12-08T02:04:59+00:00"
- },
- {
-  "id": "280c6fb59196",
-  "source": "CNBC",
-  "lang": "en",
-  "weight": 6,
-  "title": "The Fed's looming interest rate increase is the easy part. What comes next will be harder",
-  "teaser": "Raising rates might be the easiest decision the Fed will have to make for a while.",
-  "link": "https://www.cnbc.com/2026/12/07/fed-rate-hike-december-2026-outlook.html",
-  "published": "2026-12-07T20:42:19+00:00",
-  "seen": "2026-12-08T02:04:59+00:00"
- },
- {
-  "id": "632f33139c22",
-  "source": "CNBC",
-  "lang": "en",
-  "weight": 6,
-  "title": "Kalshi wants the Supreme Court to punt on sports prediction markets case",
-  "teaser": "The event contract platform said in a brief on Monday that lower courts need to reconsider previous decisions based on new rules from regulators.",
-  "link": "https://www.cnbc.com/2026/12/07/kalshi-wants-scotus-to-punt-on-sports-prediction-markets-case.html",
-  "published": "2026-12-07T20:14:20+00:00",
-  "seen": "2026-12-08T02:04:59+00:00"
- },
- {
-  "id": "30855b047f06",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "TPG, Canada Pension Fund Buy ParetoHealth in $6.5 Billion Deal",
-  "teaser": "TPG Inc. and the Canada Pension Plan Investment Board agreed to acquire healthcare benefits company ParetoHealth in what Bloomberg News reported to be a $6.5 billion transaction.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-07/tpg-said-to-near-6-5-billion-deal-for-paretohealth",
-  "published": "2026-12-07T18:47:11+00:00",
-  "seen": "2026-12-08T02:04:59+00:00"
- },
- {
-  "id": "f645701d30db",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "Without Tesla, SpaceX Is on Its Own Dime",
-  "teaser": "The failed merger leaves Elon Musk’s rocket company to finance a massive AI build-out alone.",
-  "link": "https://www.wsj.com/business/without-tesla-spacex-is-on-its-own-dime-51a32031?mod=rss_markets_main",
-  "published": "2026-12-07T18:13:00+00:00",
-  "seen": "2026-12-08T02:04:59+00:00"
- },
- {
-  "id": "d7df4775d067",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "The $1.8 Trillion Apartment-Debt Problem Claims Its First Banking Victim",
-  "teaser": "An Indiana bank with nearly $6 billion in assets collapsed due to its heavy exposure to troubled loans on apartment buildings.",
-  "link": "https://www.wsj.com/finance/regulation/the-1-8-trillion-apartment-debt-problem-claims-its-first-banking-victim-483ada4a?mod=rss_markets_main",
-  "published": "2026-12-07T16:04:00+00:00",
-  "seen": "2026-12-08T02:04:59+00:00"
- },
- {
-  "id": "8634a0c22f97",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "AI could break Nato’s encryption sooner than feared, chief warns",
-  "teaser": "Mark Rutte says alliance is taking threat to its military secrets ‘extremely seriously’",
-  "link": "https://www.ft.com/content/0835c509-4463-4243-8a7c-4fa95bb553a7?syn-25a6b1a6=1",
-  "published": "2026-12-07T16:00:14+00:00",
-  "seen": "2026-12-08T02:04:59+00:00"
- },
- {
-  "id": "b6b4acdc4897",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Lula’s Spending Curbs, Bank and Tech Taxes Disappoint Investors",
-  "teaser": "President Luiz Inácio Lula da Silva’s government proposed tighter limits on spending growth and higher taxes on banks and big tech companies in a fiscal package that left investors skeptical about its ability to rein in Brazil’s mounting debt.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-07/lula-plans-tighter-spending-caps-as-brazil-debt-rises",
-  "published": "2026-12-07T15:22:39+00:00",
-  "seen": "2026-12-08T02:04:59+00:00"
- },
- {
-  "id": "6b2cfaaf243c",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "French billionaire Vincent Bolloré slapped inside courthouse",
-  "teaser": "Rightwing media mogul hit by former rival as he arrives for trial on corruption charges",
-  "link": "https://www.ft.com/content/a36b33e1-2c3e-4418-82fd-b3a6388c0d45?syn-25a6b1a6=1",
-  "published": "2026-12-07T15:20:29+00:00",
-  "seen": "2026-12-08T02:04:59+00:00"
- },
- {
-  "id": "cbb47ad7196a",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "11 of the Best Financial Advisor Companies: Well-Known Fiduciary Investment Firms to Consider",
-  "teaser": "We analyzed everything from advisor credentials to fees to portfolio options at some of the larger and more well-known registered investment advisor firms, to help you select a firm that could best connect you with a fiduciary financial advisor.",
-  "link": "https://www.wsj.com/buyside/personal-finance/financial-advisors/best-financial-advisors?mod=rss_markets_main",
-  "published": "2026-12-07T14:07:00+00:00",
-  "seen": "2026-12-08T02:04:59+00:00"
- },
- {
-  "id": "f745dddf0e89",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "Bitcoin Pares Gains as Concerns Over Cryptocurrency Outlook Persist",
-  "teaser": "Bitcoin pared earlier gains Monday after recovering some of its recent losses as artificial-intelligence companies OpenAI and Anthropic sought to ease concerns.",
-  "link": "https://www.wsj.com/finance/investing/bitcoin-rallies-as-ai-companies-seek-to-ease-encryption-fears-e383ba55?mod=rss_markets_main",
-  "published": "2026-12-07T14:05:00+00:00",
-  "seen": "2026-12-09T00:44:35+00:00"
- },
- {
-  "id": "73e3d74f1b1f",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "BOE, U.K. Watchdog Set out Plans for Regulating Blockchain-Based Assets",
-  "teaser": "The Bank of England and the U.K.’s markets regulator have set out a three-year timetable for introducing rules around tokenization, in a push to drive the adoption of digital assets.",
-  "link": "https://www.wsj.com/world/uk/boe-u-k-watchdog-set-out-plans-for-regulating-blockchain-based-assets-4163606a?mod=rss_markets_main",
-  "published": "2026-12-07T13:08:00+00:00",
-  "seen": "2026-12-08T02:04:59+00:00"
- },
- {
-  "id": "c52e45d7b187",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Iran-Linked Gas Tankers Hit as US Steps Up Blockade Pressure",
-  "teaser": "Two US-sanctioned tankers linked to Iranian liquefied petroleum gas shipments were attacked in the Gulf of Oman over the weekend as Washington seeks to tighten its maritime blockade on Tehran.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-07/iran-linked-gas-tankers-struck-as-us-steps-up-blockade-pressure",
-  "published": "2026-12-07T12:57:30+00:00",
-  "seen": "2026-12-08T02:04:59+00:00"
- },
- {
-  "id": "d8c717fa01a3",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "The Morning Risk Report: China Hawks Leverage Nvidia Crisis to Test Trump’s Truce",
-  "teaser": "Plus: The JPMorgan sexual assault lawsuit is having one problem after another; a third of everything is now made in China, a huge problem for everyone else.",
-  "link": "https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-china-hawks-leverage-nvidia-crisis-to-test-trumps-truce-5264b71b?mod=rss_markets_main",
-  "published": "2026-12-07T12:41:00+00:00",
-  "seen": "2026-12-08T02:04:59+00:00"
- },
- {
-  "id": "72f80488f5ad",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "How US-China rivalry makes AI more dangerous",
-  "teaser": "Britain’s plans for a global AI compact could be thwarted by mutual suspicion between Washington and Beijing",
-  "link": "https://www.ft.com/content/106d0898-d734-4ece-973d-621cdd721324?syn-25a6b1a6=1",
-  "published": "2026-12-07T12:29:58+00:00",
-  "seen": "2026-12-08T02:04:59+00:00"
- },
- {
-  "id": "3e82c114ed79",
-  "source": "Економічна правда",
-  "lang": "uk",
-  "weight": 7,
-  "title": "Фермерам компенсують 80% вартості зернових рукавів – Корецький",
-  "teaser": "Аграрії зможуть отримати компенсацію до 80% вартості зернових рукавів для тимчасового зберігання врожаю в умовах обмеженого морського експорту.",
-  "link": "https://epravda.com.ua/biznes/fermeram-kompensuyut-80-vartosti-zernovih-rukaviv-koreckiy-828424/",
-  "published": "2026-12-07T12:25:00+00:00",
-  "seen": "2026-12-07T12:30:27+00:00"
- },
- {
-  "id": "882e4986c8a0",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "What bitcoin’s worst two-day loss on record signals for the S&P 500’s next move",
-  "teaser": "Bitcoin pulled back from a fresh two-year low hit over the weekend and analysts are looking at what’s next, as well as its relation to the S&P 500.",
-  "link": "https://www.marketwatch.com/story/what-bitcoins-worst-two-day-loss-on-record-signals-for-the-s-p-500s-next-move-d4a43e14?mod=mw_rss_topstories",
-  "published": "2026-12-07T12:23:00+00:00",
-  "seen": "2026-12-07T12:30:27+00:00"
- },
- {
-  "id": "2a9094eedcee",
-  "source": "Економічна правда",
-  "lang": "uk",
-  "weight": 7,
-  "title": "Чому житлові програми для ветеранів буксують",
-  "teaser": "Для ветеранів держава передбачила щонайменше шість житлових механізмів, але скористатися ними вдається далеко не всім. Компенсацію оренди цього року отримали лише 116 людей із запланованих 8 тис. Що заважає програмам працювати і що треба змінити?",
-  "link": "https://epravda.com.ua/power/chomu-zhitlovi-programi-dlya-veteraniv-buksuyut-828422/",
-  "published": "2026-12-07T12:20:00+00:00",
-  "seen": "2026-12-07T12:30:27+00:00"
- },
- {
-  "id": "fb65a53443b1",
-  "source": "Економічна правда",
-  "lang": "uk",
-  "weight": 7,
-  "title": "Dragon Capital, Київстар, Inzhur: оголошуємо учасників інвестиційного форуму від ЕП",
-  "teaser": "",
-  "link": "https://epravda.com.ua/finances/investiciyniy-forum-arhitektura-investiciynih-ugod-v-ukrajini-2026-828423/",
-  "published": "2026-12-07T12:13:00+00:00",
-  "seen": "2026-12-07T12:30:27+00:00"
- },
- {
-  "id": "b44ef20fe0bb",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Why Julian Emanuel Is Buying Into Market Weakness",
-  "teaser": "Julian Emanuel, chief equity and quantitative strategist at Evercore ISI, explains why the firm advises buying into “fear” with tech valuations “now trading below the S&P 500 for only the second time since the word Internet.” He speaks on “Bloomberg Surveillance.” (Source:…",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-07/why-julian-emanuel-is-buying-into-market-weakness-video",
-  "published": "2026-12-07T12:11:23+00:00",
-  "seen": "2026-12-07T12:30:27+00:00"
- },
- {
-  "id": "d4906debe65c",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "Tesla’s stock slides as SpaceX merger talks are called off",
-  "teaser": "Elon Musk had been seeking to join his two major companies.",
-  "link": "https://www.marketwatch.com/story/teslas-stock-slides-as-spacex-merger-talks-are-called-off-f67d7d6a?mod=mw_rss_topstories",
-  "published": "2026-12-07T12:11:00+00:00",
-  "seen": "2026-12-07T12:30:27+00:00"
- },
- {
-  "id": "d66ce19891f3",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "The dollar is breaking out ahead of the Fed and key inflation data. Should the stock market worry?",
-  "teaser": "The dollar is at its highest level since March 2025. Here’s why the rally might not be over yet.",
-  "link": "https://www.marketwatch.com/story/u-s-dollar-rally-faces-a-major-test-as-the-fed-and-a-key-inflation-report-loom-ee34db5d?mod=mw_rss_topstories",
-  "published": "2026-12-07T12:06:00+00:00",
-  "seen": "2026-12-07T12:30:27+00:00"
- },
- {
-  "id": "dd57b0e73577",
-  "source": "Економічна правда",
-  "lang": "uk",
-  "weight": 7,
-  "title": "Спрощене оподаткування: Amazon хоче блокувати українських продавців, які не є платниками ПДВ",
-  "teaser": "Amazon з 1 січня обіцяє заблокувати магазини українських користувачів, які до кінця грудня не вкажуть номер платника ПДВ.",
-  "link": "https://epravda.com.ua/biznes/amazon-blokuye-ukrajinski-magazini-bez-nomera-platnika-pdv-z-1-sichnya-828421/",
-  "published": "2026-12-07T12:06:00+00:00",
-  "seen": "2026-12-07T12:30:27+00:00"
- },
- {
-  "id": "f06d33209416",
-  "source": "Економічна правда",
-  "lang": "uk",
-  "weight": 7,
-  "title": "Завдяки підвищенню тарифів обленерго отримають 15 мільярдів – ЗМІ",
-  "teaser": "Завдяки підвищенню тарифів наступного року тарифний прибуток обленерго подвоїться, також вони отримають компенсацію недоотриманих доходів за час війни.",
-  "link": "https://epravda.com.ua/biznes/zavdyaki-pidvishchennyu-tarifiv-oblenergo-otrimayut-15-milyardiv-zmi-828420/",
-  "published": "2026-12-07T12:05:00+00:00",
-  "seen": "2026-12-07T12:30:27+00:00"
- },
- {
-  "id": "d74047cb317e",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Yuan Borrowing Booms Even as Foreign Demand Wanes, BIS Says",
-  "teaser": "China’s low interest rates are making the yuan increasingly attractive to international borrowers while dampening its appeal to foreign bond investors, highlighting an uneven expansion of the currency’s global role, according to the Bank for International Settlements.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-07/yuan-borrowing-booms-even-as-foreign-demand-wanes-bis-says",
-  "published": "2026-12-07T12:00:00+00:00",
-  "seen": "2026-12-07T12:30:27+00:00"
- },
- {
-  "id": "38020a63a646",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "Plus-size clothing sales are falling as GLP-1 use grows: ‘This is a real turning point.’",
-  "teaser": "“It’s very difficult for plus-size retailers to capture that demand when people are changing sizes so rapidly,” one analyst says.",
-  "link": "https://www.marketwatch.com/story/plus-size-clothing-sales-are-falling-as-glp-1-use-grows-this-is-a-real-turning-point-841dbc74?mod=mw_rss_topstories",
-  "published": "2026-12-07T12:00:00+00:00",
-  "seen": "2026-12-07T12:30:27+00:00"
- },
- {
-  "id": "aeba406b47f2",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Tesla and SpaceX end talks over blockbuster merger",
-  "teaser": "Elon Musk’s companies failed to agree on terms including valuation",
-  "link": "https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2",
-  "published": "2026-12-07T11:59:01+00:00",
-  "seen": "2026-12-07T12:30:27+00:00"
- },
- {
-  "id": "a31822e581ba",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "Glencore Lifts Earnings View for Trading Unit on Boost from Volatile Energy Market",
-  "teaser": "The miner said it now expects full-year adjusted earnings from its marketing and trading division to exceed $5.5 billion, previously expecting $5 billion.",
-  "link": "https://www.wsj.com/business/energy-oil/glencore-lifts-earnings-view-for-trading-unit-on-boost-from-volatile-energy-market-2cfbb5d3?mod=rss_markets_main",
-  "published": "2026-12-07T11:51:00+00:00",
-  "seen": "2026-12-07T12:30:27+00:00"
- },
- {
-  "id": "2ed020db790a",
-  "source": "Економічна правда",
-  "lang": "uk",
-  "weight": 7,
-  "title": "Уже третя велика нафтокомпанія РФ обмежила продаж бензину по всій країні",
-  "teaser": "П'ята найбільша російська нафтова компанія \"Татнефть\" запровадила обмеження на продаж бензину на своїх АЗС по всій країні.",
-  "link": "https://epravda.com.ua/svit/tretya-naftova-kompaniya-rf-obmezhila-prodazh-benzinu-na-azs-828419/",
-  "published": "2026-12-07T11:50:00+00:00",
-  "seen": "2026-12-07T12:30:27+00:00"
- },
- {
-  "id": "fda47d5a867b",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "EU Eyes Economic ‘Kill Switch’ as China Trade Tensions Rise",
-  "teaser": "\"The Pulse With Francine Lacqua\" is all about conversations with high profile guests in the beating heart of global business, economics, finance and politics. Based in London, we go wherever the story is, bringing you exclusive interviews and market-moving scoops. Peter…",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-07/the-pulse-12-7-2026-video",
-  "published": "2026-12-07T11:44:23+00:00",
-  "seen": "2026-12-07T12:30:27+00:00"
- },
- {
-  "id": "d1f0f31e2ce5",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Accenture fires Americas chief over relationship with employee",
-  "teaser": "John Walsh forced out after 40-year career at IT consulting group",
-  "link": "https://www.ft.com/content/ae8ec4f9-d4e3-4fa5-a685-e66d63892490?syn-25a6b1a6=1",
-  "published": "2026-12-07T11:35:08+00:00",
-  "seen": "2026-12-07T12:30:27+00:00"
  }
 ]
