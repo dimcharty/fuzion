@@ -1,5 +1,16 @@
 [
  {
+  "id": "bf1f24214794",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Vitol in Talks With SK Innovation Over Buying Oil Refinery Stake",
+  "teaser": "Vitol Group is in late stage talks with South Korea’s SK Innovation Co. about acquiring half of one of the firm’s oil refineries, the latest example of commodity trading houses buying physical assets across the oil supply chain.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-09/vitol-in-talks-with-sk-innovation-over-buying-oil-refinery-stake",
+  "published": "2026-12-09T12:28:26+00:00",
+  "seen": "2026-12-09T12:49:30+00:00"
+ },
+ {
   "id": "a7bd117bda61",
   "source": "MarketWatch",
   "lang": "en",
@@ -31,6 +42,17 @@
   "link": "https://www.wsj.com/business/melrose-considering-11-44-billion-takeover-proposal-from-advent-4ae9ae18?mod=rss_markets_main",
   "published": "2026-12-09T12:20:00+00:00",
   "seen": "2026-12-09T12:30:30+00:00"
+ },
+ {
+  "id": "bff7dd5e3f35",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Stocks Fall Ahead of Fed Decision as Trump Demands Rate Cut",
+  "teaser": "US equity futures fall ahead of the Federal Reserve's final rate decision of 2026, with policymakers widely expected to raise rates. President Trump has reportedly written directly to Fed governors, urging them to cut rates instead. Nvidia rushes to file 10-Q as the chipmaker…",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-09/bloomberg-brief-12-09-2026-video",
+  "published": "2026-12-09T12:19:12+00:00",
+  "seen": "2026-12-09T12:49:30+00:00"
  },
  {
   "id": "c456cbf71110",
@@ -394,6 +416,17 @@
   "link": "https://www.marketwatch.com/story/trump-reportedly-emailed-fed-board-members-but-theres-still-one-line-he-hasnt-crossed-62ad23ab?mod=mw_rss_topstories",
   "published": "2026-12-09T09:19:00+00:00",
   "seen": "2026-12-09T12:30:30+00:00"
+ },
+ {
+  "id": "116f135d1219",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Investors Pile Into Adani’s Retail Bond Sale on First Day",
+  "teaser": "The latest bond issuance by the flagship company of Indian billionaire Gautam Adani targeting individual investors was oversubscribed on the first day they were offered, in a boost to the nation’s public debt market.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-09/investors-pile-into-adani-s-latest-retail-bond-sale-on-first-day",
+  "published": "2026-12-09T09:05:17+00:00",
+  "seen": "2026-12-09T12:49:30+00:00"
  },
  {
   "id": "281813240395",
@@ -1188,6 +1221,17 @@
   "seen": "2026-12-09T00:30:14+00:00"
  },
  {
+  "id": "a4231212148c",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "The WSJ Dollar Index Rises 0.09% to 99.43",
+  "teaser": "The WSJ Dollar index ticked higher, up eight of the past nine trading days.",
+  "link": "https://www.wsj.com/finance/currencies/aussie-dollar-down-but-not-out-as-rba-looms-f47bd335?mod=rss_markets_main",
+  "published": "2026-12-08T22:57:00+00:00",
+  "seen": "2026-12-09T12:49:30+00:00"
+ },
+ {
   "id": "3474cdc7a4e1",
   "source": "Bloomberg",
   "lang": "en",
@@ -1384,6 +1428,17 @@
   "link": "https://www.ft.com/content/131f55e9-352d-42d2-a053-9c91ad986dfe?syn-25a6b1a6=1",
   "published": "2026-12-08T21:00:02+00:00",
   "seen": "2026-12-09T00:30:14+00:00"
+ },
+ {
+  "id": "bca7f7bae372",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "Buyer of Bankrupt Hospitals Lands in Bankruptcy Itself",
+  "teaser": "American Healthcare Systems’ owner and CEO Michael Sarian has faced lawsuits alleging financial improprieties.",
+  "link": "https://www.wsj.com/pro/bankruptcy/buyer-of-bankrupt-hospitals-lands-in-bankruptcy-itself-7256e0a1?mod=rss_markets_main",
+  "published": "2026-12-08T20:58:00+00:00",
+  "seen": "2026-12-09T12:49:30+00:00"
  },
  {
   "id": "d38a66b77d57",
@@ -3242,61 +3297,6 @@
   "teaser": "Chinese crude oil imports topped 50 million tons in November, climbing above pre-war levels as refiners resumed stockpiling and more cargoes arrived from outside the Middle East.",
   "link": "https://www.bloomberg.com/news/articles/2026-12-08/china-rebuilds-oil-stocks-as-imports-jump-above-pre-war-levels",
   "published": "2026-12-08T02:52:08+00:00",
-  "seen": "2026-12-08T04:30:22+00:00"
- },
- {
-  "id": "9f1e2b05ab01",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "India Stock Rally Fuels Record Leveraged Bets by Retail Traders",
-  "teaser": "Outstanding margin trading loans hit a record 1.59 trillion rupees ($17.1 billion) last week.",
-  "link": "https://www.bloomberg.com/news/newsletters/2026-12-08/india-stock-rally-fuels-record-leveraged-bets-by-retail-traders",
-  "published": "2026-12-08T02:31:00+00:00",
-  "seen": "2026-12-08T04:30:22+00:00"
- },
- {
-  "id": "1f039c7e2cd9",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "Gold Falls as Investors Await Fed Policy Signals",
-  "teaser": "Gold has found support from weaker-than-expected U.S. nonfarm payrolls data, which has eased expectations for interest-rate hikes next year and weighed on the dollar, said Everbright Futures.",
-  "link": "https://www.wsj.com/finance/commodities-futures/gold-falls-as-investors-await-fed-policy-signals-9c6d9877?mod=rss_markets_main",
-  "published": "2026-12-08T02:25:00+00:00",
-  "seen": "2026-12-08T04:30:22+00:00"
- },
- {
-  "id": "44b0e9069230",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "Oil Falls; Crude Market Likely Remains Vulnerable",
-  "teaser": "Oil declined in early Asian trade. The market appears to be shrugging off the latest incidents in the Middle East, including a spate of attacks on tankers in the Middle East threatening Persian Gulf exports, said ANZ.",
-  "link": "https://www.wsj.com/finance/commodities-futures/oil-falls-crude-market-likely-remains-vulnerable-eb8d10cc?mod=rss_markets_main",
-  "published": "2026-12-08T02:17:00+00:00",
-  "seen": "2026-12-08T04:30:22+00:00"
- },
- {
-  "id": "1c48bf39f9ad",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Japan Investors Buy Most German Sovereign Bonds in 20 Months",
-  "teaser": "Japanese investors bought the largest amount of German sovereign bonds in 20 months in October as concerns over France’s fiscal health spurred an outflow from the nation’s debt.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-08/japan-investors-buy-most-german-sovereign-bonds-in-20-months",
-  "published": "2026-12-08T02:16:27+00:00",
-  "seen": "2026-12-08T04:30:22+00:00"
- },
- {
-  "id": "b2454a8160cb",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Copper Climbs After Two-Day Drop Ahead of Fed Decision on Rates",
-  "teaser": "Copper advanced after a two-day decline ahead of the Federal Reserve’s interest-rate decision on Wednesday, as metals continued to be whipsawed by broader market volatility.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-08/copper-climbs-after-two-day-drop-ahead-of-fed-decision-on-rates",
-  "published": "2026-12-08T02:08:51+00:00",
   "seen": "2026-12-08T04:30:22+00:00"
  }
 ]
