@@ -1,5 +1,82 @@
 [
  {
+  "id": "e9006890b4cb",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "India Stock Fund Inflows Sink to Multi-Year Low in November",
+  "teaser": "Indian investors sharply curtailed investments in equity mutual funds in November, driving net inflows to their lowest since July 2023 as a stock-market rally spurred profit-taking.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-10/india-stock-fund-inflows-sink-to-multi-year-low-in-november",
+  "published": "2026-12-10T05:11:15+00:00",
+  "seen": "2026-12-10T05:44:45+00:00"
+ },
+ {
+  "id": "167294c9d14d",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "How the plan to topple Iran’s regime fell apart",
+  "teaser": "What really happened in Kurdistan when Israel and the US launched their assault on the Islamic Republic?",
+  "link": "https://www.ft.com/content/8e924adc-264f-4338-a0f9-6c60f0df7cd0?syn-25a6b1a6=1",
+  "published": "2026-12-10T05:00:12+00:00",
+  "seen": "2026-12-10T05:44:45+00:00"
+ },
+ {
+  "id": "64c1e3dfa1a3",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Jensen Huang was not too big to fail. Neither is the AI trade",
+  "teaser": "Nvidia’s share price fall shows how easy it is to pierce the image of the indispensable CEO",
+  "link": "https://www.ft.com/content/34a873a7-078e-4348-a54e-07b0ddb9ee31?syn-25a6b1a6=1",
+  "published": "2026-12-10T05:00:12+00:00",
+  "seen": "2026-12-10T05:44:45+00:00"
+ },
+ {
+  "id": "5ccdebfd7484",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Ukraine’s postwar defence to cost up to $900bn",
+  "teaser": "Estimate covering 10 years after a truce with Russia would halve if Kyiv joined Nato, according to scenarios agreed with western partners",
+  "link": "https://www.ft.com/content/f353300e-8a62-40d6-9402-aefcf9201a55?syn-25a6b1a6=1",
+  "published": "2026-12-10T05:00:12+00:00",
+  "seen": "2026-12-10T05:44:45+00:00"
+ },
+ {
+  "id": "30832d4ad809",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "EU to ensure nobody gets fired by an AI agent",
+  "teaser": "Employment commissioner Roxana Mînzatu says companies should not delegate HR processes to artificial intelligence without human oversight",
+  "link": "https://www.ft.com/content/70a56cf2-6803-4d38-9956-6685c023752e?syn-25a6b1a6=1",
+  "published": "2026-12-10T05:00:11+00:00",
+  "seen": "2026-12-10T05:44:45+00:00"
+ },
+ {
+  "id": "3bb6427a9771",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Wheat Jumps Most in a Week on Dip-Buying Ahead of USDA Report",
+  "teaser": "Wheat futures rebounded as traders snapped up bargains after prices hit a nine-month low ahead of the release of the US Department of Agriculture’s global supply and demand report.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-10/wheat-jumps-most-in-a-week-on-dip-buying-ahead-of-usda-report",
+  "published": "2026-12-10T04:52:45+00:00",
+  "seen": "2026-12-10T05:44:45+00:00"
+ },
+ {
+  "id": "a7c4a07da02a",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "China Aims for Chip Self-Sufficiency: Goldman's Si Fu",
+  "teaser": "Goldman Sachs Senior China Equity Strategist Si Fu says persistent US-China friction is accelerating China’s push for technological self-sufficiency, creating opportunities in domestic semiconductor stocks. (Source: Bloomberg)",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-10/china-aims-for-chip-self-sufficiency-goldman-s-si-fu-video",
+  "published": "2026-12-10T04:46:41+00:00",
+  "seen": "2026-12-10T05:44:45+00:00"
+ },
+ {
   "id": "30e1c4e395f4",
   "source": "Bloomberg",
   "lang": "en",
@@ -3220,83 +3297,6 @@
   "teaser": "Value stocks this year have beaten growth stocks by the most in decades. But that doesn’t mean much for what’ll happen next year.",
   "link": "https://www.marketwatch.com/story/the-right-and-wrong-reasons-to-buy-value-stocks-in-2027-bef14cc0?mod=mw_rss_topstories",
   "published": "2026-12-08T18:30:00+00:00",
-  "seen": "2026-12-08T20:30:14+00:00"
- },
- {
-  "id": "3629c79350d7",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
-  "teaser": "“This is a luxury problem, I know, but I don’t want to blow this opportunity.”",
-  "link": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
-  "published": "2026-12-08T18:30:00+00:00",
-  "seen": "2026-12-08T20:30:14+00:00"
- },
- {
-  "id": "61706c755290",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "This alternative S&P 500 approach has beaten the market as the tech sector has struggled",
-  "teaser": "An exchange-traded fund that weights the S&P 500 by revenue has performed much better than the benchmark stock index this year, especially during the fourth quarter.",
-  "link": "https://www.marketwatch.com/story/this-alternative-s-p-500-approach-has-beaten-the-market-as-the-tech-sector-has-struggled-1d937055?mod=mw_rss_topstories",
-  "published": "2026-12-08T18:29:00+00:00",
-  "seen": "2026-12-08T20:30:14+00:00"
- },
- {
-  "id": "8a78749f1974",
-  "source": "Економічна правда",
-  "lang": "uk",
-  "weight": 7,
-  "title": "У середу графіки відключень діятимуть цілодобово",
-  "teaser": "",
-  "link": "https://epravda.com.ua/energetika/elektroenergiya-pogodinni-vidklyuchennya-v-ukrajini-do-3-5-cherg-dani-ukrenergo-828485/",
-  "published": "2026-12-08T18:25:00+00:00",
-  "seen": "2026-12-09T08:30:34+00:00"
- },
- {
-  "id": "ca6452ec3257",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Wall Street Joins Race to Save Crypto From Existential AI Threat",
-  "teaser": "The crypto industry is mobilizing to defend against advances in artificial intelligence that threaten to undermine its technological safeguards, an undertaking made all the more difficult by one of Bitcoin’s founding principles: decentralization.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-08/wall-street-joins-race-to-save-crypto-from-existential-ai-threat",
-  "published": "2026-12-08T18:24:20+00:00",
-  "seen": "2026-12-08T20:30:14+00:00"
- },
- {
-  "id": "44a4ad866fe1",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Wall Street Sees Record Muni Sales Above $600 Billion in 2027",
-  "teaser": "Wall Street banks mostly anticipate US municipal-bond sales will total more than $600 billion in 2027, potentially setting a record for a fourth straight year as local governments tackle deferred maintenance and increasing infrastructure needs.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-08/wall-street-sees-record-muni-sales-above-600-billion-in-2027",
-  "published": "2026-12-08T18:12:42+00:00",
-  "seen": "2026-12-08T20:30:14+00:00"
- },
- {
-  "id": "f041394abdb9",
-  "source": "Економічна правда",
-  "lang": "uk",
-  "weight": 7,
-  "title": "Гетманцев розповів деталі про закордонний бізнес матері та безплатну роботу дружини",
-  "teaser": "",
-  "link": "https://epravda.com.ua/finances/getmancev-poyasniv-biznes-materi-ta-robotu-druzhini-na-kipri-828484/",
-  "published": "2026-12-08T18:00:00+00:00",
-  "seen": "2026-12-09T08:30:34+00:00"
- },
- {
-  "id": "6da03430cef5",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "A new batch of SpaceX shares will soon hit the market. Here’s what to know about the next lockup expiration.",
-  "teaser": "Hundreds of millions of SpaceX shares are set to be unlocked for trading on Tuesday, but the stock’s decline may limit any selling, according to one analyst.",
-  "link": "https://www.marketwatch.com/story/a-new-batch-of-spacex-shares-will-soon-hit-the-market-heres-what-to-know-about-the-next-lockup-expiration-bd17bc7d?mod=mw_rss_topstories",
-  "published": "2026-12-08T17:56:00+00:00",
   "seen": "2026-12-08T20:30:14+00:00"
  }
 ]
