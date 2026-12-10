@@ -1,5 +1,36 @@
 [
  {
+  "id": "digest-2026-12-10",
+  "kind": "digest",
+  "category": "digest",
+  "title_uk": "Ранковий дайджест: 10 грудня",
+  "summary_uk": "Три головні події фінансового світу за минулу добу.",
+  "source": "Fuzion Societe",
+  "link": "https://t.me/fuzionsoc",
+  "items": [
+   {
+    "title_uk": "ФРС підвищила базову ставку на 25 базисних пунктів",
+    "summary_uk": "Через пів року під керівництвом Кевіна Ворша Федрезерв дає менше орієнтирів наперед, але опирається тиску Трампа сильніше, ніж очікували.",
+    "source": "Bloomberg",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-09/us-federal-reserve-raises-benchmark-rate-25-basis-points-video"
+   },
+   {
+    "title_uk": "Рубіо назвав Зеленського «невдячним» і применшив шанси на мирну угоду",
+    "summary_uk": "Держсекретар США засумнівався у швидкому завершенні війни Росії проти України — за кілька днів після візиту директора ФБР до Москви.",
+    "source": "Financial Times",
+    "link": "https://www.ft.com/content/a6b9b19d-57a2-457d-b068-905ec51b05cb?syn-25a6b1a6=1"
+   },
+   {
+    "title_uk": "Nvidia попередила про волатильність акцій і позови інвесторів у звіті 10-Q",
+    "summary_uk": "Чіп-гігант встиг оприлюднити квартальний звіт, на який чекав ринок, у межах продовженого терміну подання.",
+    "source": "MarketWatch",
+    "link": "https://www.marketwatch.com/story/nvidia-warns-of-stock-volatility-and-investor-lawsuits-as-it-finally-files-its-10-q-470f8667?mod=mw_rss_topstories"
+   }
+  ],
+  "published": "2026-12-10T05:44:31+00:00",
+  "added": "2026-12-10T05:44:31+00:00"
+ },
+ {
   "id": "a0a9334d3cc9",
   "source": "MarketWatch",
   "link": "https://www.marketwatch.com/story/broadcoms-stock-rises-as-the-chip-maker-expects-revenue-to-double-253d77cb?mod=mw_rss_topstories",
@@ -1278,15 +1309,5 @@
   "category": "crypto",
   "published": "2026-12-05T16:00:06+00:00",
   "added": "2026-12-05T20:30:03+00:00"
- },
- {
-  "id": "0bb5c88730b5",
-  "source": "Bloomberg",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-05/philippines-central-bank-says-may-raise-benchmark-rate-further",
-  "title_uk": "Центробанк Філіппін допускає подальше підвищення облікової ставки",
-  "summary_uk": "Голова центрального банку Філіппін Елі Ремолона заявив, що регулятор може знову підняти ключову ставку на засіданні пізніше в грудні. За його словами, масштаб можливого кроку залежатиме від оцінки останніх економічних даних.",
-  "category": "banks",
-  "published": "2026-12-05T09:45:02+00:00",
-  "added": "2026-12-05T16:29:41+00:00"
  }
 ]
