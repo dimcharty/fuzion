@@ -1,5 +1,65 @@
 [
  {
+  "id": "0c827d6c9a91",
+  "source": "Економічна правда",
+  "link": "https://epravda.com.ua/biznes/m-a-ugoda-kredi-agrikol-ukrajina-pridbav-bank-lviv-828557/",
+  "title_uk": "Креді Агріколь Банк завершив купівлю банку «Львів»",
+  "summary_uk": "Українська дочірня структура французької групи Crédit Agricole S.A. закрила угоду з придбання банку «Львів». Це одна з помітних угод на українському банківському ринку, де іноземна група розширює свою присутність.",
+  "category": "ukraine",
+  "published": "2026-12-10T10:48:00+00:00",
+  "added": "2026-12-10T20:30:04+00:00"
+ },
+ {
+  "id": "1ff1eda39929",
+  "source": "Bloomberg",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-10/china-reaffirms-pledges-to-cut-rates-maintain-fiscal-deficit",
+  "title_uk": "Китай зберігає курс економічної політики на 2027 рік, акцент на зайнятості та ШІ",
+  "summary_uk": "На ключовій нараді щодо економічної політики на 2027 рік Пекін загалом підтвердив свої фіскальні та монетарні підходи. Водночас влада більше уваги приділятиме зайнятості та ризикам, пов'язаним із розвитком штучного інтелекту.",
+  "category": "economy",
+  "published": "2026-12-10T10:19:38+00:00",
+  "added": "2026-12-10T20:30:04+00:00"
+ },
+ {
+  "id": "48acfc95a597",
+  "source": "Financial Times",
+  "link": "https://www.ft.com/content/00375092-f1a0-47d3-bb60-4b26c3ca1de6?syn-25a6b1a6=1",
+  "title_uk": "Трамп заявив, що США і Китай продовжать торговельне перемир'я",
+  "summary_uk": "Президент США Дональд Трамп повідомив про продовження торговельного перемир'я з Китаєм. Наступного тижня на саміті G20 він має зустрітися з лідером КНР Сі Цзіньпіном.",
+  "category": "world",
+  "published": "2026-12-10T14:36:18+00:00",
+  "added": "2026-12-10T20:30:04+00:00"
+ },
+ {
+  "id": "0477f71a6c63",
+  "source": "The Wall Street Journal",
+  "link": "https://www.wsj.com/finance/the-fed-is-set-to-finalize-bank-capital-rules-over-rare-dissent-3f1e6108?mod=rss_markets_main",
+  "title_uk": "ФРС затверджує нові правила капіталу для банків попри незгоду трьох керівників",
+  "summary_uk": "Федеральна резервна система завершує ухвалення правил щодо банківського капіталу, які дозволять американським банкам тримати на мільярди доларів менше резервів на випадок економічного спаду. Проти висловилися троє членів ради, призначених демократами, що буває рідко.",
+  "category": "banks",
+  "published": "2026-12-10T14:54:00+00:00",
+  "added": "2026-12-10T20:30:04+00:00"
+ },
+ {
+  "id": "58790479df45",
+  "source": "Bloomberg",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-10/dollar-rallies-to-20-month-high-as-cpi-cements-rate-hike-bets",
+  "title_uk": "Долар піднявся до максимуму за 20 місяців після даних про інфляцію",
+  "summary_uk": "Долар США зміцнився щодо всіх основних валют найбільше майже за три місяці. Дані про інфляцію закріпили очікування, що ФРС і далі підвищуватиме ставки. Для України рух долара на світових ринках впливає на крос-курси гривні, зокрема до євро.",
+  "category": "markets",
+  "published": "2026-12-10T15:36:41+00:00",
+  "added": "2026-12-10T20:30:04+00:00"
+ },
+ {
+  "id": "4a07b11c96af",
+  "source": "Financial Times",
+  "link": "https://www.ft.com/content/4e3aaec2-9a2c-4f4a-b178-18f5a59efe8d?syn-25a6b1a6=1",
+  "title_uk": "Інфляція в США в листопаді залишилася на рівні 3,7%",
+  "summary_uk": "Річна інфляція у США в листопаді не змінилася і становила 3,7%. Стійкий ціновий тиск посилює очікування ринку, що Федеральна резервна система продовжить підвищувати процентні ставки.",
+  "category": "economy",
+  "published": "2026-12-10T14:59:29+00:00",
+  "added": "2026-12-10T20:30:04+00:00"
+ },
+ {
   "id": "d8bd90ba90ce",
   "source": "Financial Times",
   "link": "https://www.ft.com/content/81919f0a-c7a1-4fc8-b209-e398bf685cff?syn-25a6b1a6=1",
@@ -1225,68 +1285,5 @@
   "category": "economy",
   "published": "2026-12-06T12:00:07+00:00",
   "added": "2026-12-06T20:29:57+00:00"
- },
- {
-  "id": "6e08dc32eefc",
-  "source": "Bloomberg",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-06/emerging-market-investors-are-getting-less-afraid-of-the-dollar",
-  "title_uk": "Інвестори ринків, що розвиваються, менше бояться сильного долара",
-  "summary_uk": "Зазвичай зміцнення долара та очікування подальшого підвищення ставок ФРС змушують інвесторів виходити з ринків, що розвиваються. Цього разу, за даними Bloomberg, вони залишаються на позиціях.",
-  "category": "markets",
-  "published": "2026-12-06T13:30:00+00:00",
-  "added": "2026-12-06T20:29:57+00:00"
- },
- {
-  "id": "9cea3ef3bd05",
-  "source": "Bloomberg",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-06/china-regulator-pushes-return-of-19-6-billion-yuan-in-firm-funds",
-  "title_uk": "Регулятор Китаю домігся повернення 19,6 млрд юанів коштів компаній",
-  "summary_uk": "Комісія з регулювання цінних паперів Китаю повідомила, що цього року змусила великих акціонерів 37 публічних компаній повернути понад 19,6 млрд юанів (близько $2,9 млрд) неналежно використаних корпоративних коштів. Це частина посилення нагляду за корпоративним управлінням.",
-  "category": "policy",
-  "published": "2026-12-06T10:47:17+00:00",
-  "added": "2026-12-06T20:29:57+00:00"
- },
- {
-  "id": "d558140a3934",
-  "source": "Financial Times",
-  "link": "https://www.ft.com/content/2b2fa36c-8213-40f1-bda6-bd3b86f4af33?syn-25a6b1a6=1",
-  "title_uk": "Standard Chartered зазнав збою цифрових сервісів під час оновлення систем безпеки",
-  "summary_uk": "Банк Standard Chartered тимчасово призупинив роботу інтернет- і мобільного банкінгу в низці країн Азії та Африки. За даними FT, збій стався під час модернізації систем безпеки банку.",
-  "category": "banks",
-  "published": "2026-12-06T15:39:40+00:00",
-  "added": "2026-12-06T20:29:57+00:00"
- },
- {
-  "id": "f0ce081b7118",
-  "source": "The Wall Street Journal",
-  "link": "https://www.wsj.com/opinion/silicon-valley-bank-report-michelle-bowman-bdeed3fb?mod=rss_markets_main",
-  "title_uk": "Opinion | How the Fed’s Regulators Failed at Silicon Valley Bank",
-  "summary_uk": "An independent probe shows the folly of Barr-Warren supervision.",
-  "category": "world",
-  "published": "2026-12-06T16:13:00+00:00",
-  "added": "2026-12-06T19:17:33+00:00",
-  "fallback": true
- },
- {
-  "id": "9b4827910e8f",
-  "source": "Bloomberg",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-06/bloomberg-this-weekend-12-6-2026-video",
-  "title_uk": "Bracing for Round-the-Clock Trading, CIA Director on Nvidia Scandal",
-  "summary_uk": "The news doesn’t stop when markets close. Hosts David Gura, Christina Ruffini and Lisa Mateo bring clarity, context and a bit of humor to the weekend’s biggest headlines, LIVE from New York. Joined by Acting US Navy Secretary Hung Cao, Northrop Grumman CEO Kathy Warden, Hadrian…",
-  "category": "world",
-  "published": "2026-12-06T16:43:45+00:00",
-  "added": "2026-12-06T19:17:33+00:00",
-  "fallback": true
- },
- {
-  "id": "3326536b7389",
-  "source": "Financial Times",
-  "link": "https://www.ft.com/content/a1a48746-3b9a-464f-bf2f-28797d861b00?syn-25a6b1a6=1",
-  "title_uk": "Man City leaders rebuked in full misconduct ruling",
-  "summary_uk": "Independent commission says club’s chair ‘sanctioned and approved’ scheme to disguise owner funding as sponsorship revenue",
-  "category": "world",
-  "published": "2026-12-06T17:28:28+00:00",
-  "added": "2026-12-06T19:17:33+00:00",
-  "fallback": true
  }
 ]
