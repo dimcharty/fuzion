@@ -1,5 +1,82 @@
 [
  {
+  "id": "d7ba318b3955",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Ukrainian Central Banker Resigns Citing Tension With Zelenskyy",
+  "teaser": "Ukraine’s central bank governor will step down later this month following a series of anti-graft raids and amid growing signs that President Volodymyr Zelenskyy was unhappy with him.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-10/ukrainian-central-banker-resigns-citing-tension-with-zelenskyy",
+  "published": "2026-12-10T20:24:37+00:00",
+  "seen": "2026-12-10T20:30:19+00:00"
+ },
+ {
+  "id": "c86c03335d77",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Gadi Eisenkot wins confidence vote to form new government in Israel",
+  "teaser": "Lawmakers back former general to establish coalition that breaks Benjamin Netanyahu’s grip on power",
+  "link": "https://www.ft.com/content/4c46e87e-b154-4bf3-a4cf-644e8532f421?syn-25a6b1a6=1",
+  "published": "2026-12-10T20:21:50+00:00",
+  "seen": "2026-12-10T20:30:19+00:00"
+ },
+ {
+  "id": "b0cc1a635879",
+  "source": "MarketWatch",
+  "lang": "en",
+  "weight": 6,
+  "title": "Jensen Huang outlines new plan to stop Nvidia chip smuggling as he appears before Congress once more",
+  "teaser": "Huang’s prepared remarks for House appearance reveal plans for a system that “would have addressed the diversion concerns raised about Megaspeed” had they been in place earlier.",
+  "link": "https://www.marketwatch.com/story/jensen-huang-outlines-new-plan-to-stop-nvidia-chip-smuggling-as-he-appears-before-congress-once-more-3dfd17f4?mod=mw_rss_topstories",
+  "published": "2026-12-10T20:19:00+00:00",
+  "seen": "2026-12-10T20:30:19+00:00"
+ },
+ {
+  "id": "e1e98b7879cd",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Wall Street Sees Record Muni Sales Above $600B in 2027",
+  "teaser": "Bloomberg’s Aashna Shah joins Scarlet Fu on “Bloomberg Real Yield.” Wall Street banks mostly anticipate US municipal-bond sales will total more than $600 billion in 2027, potentially setting a record for a fourth straight year as local governments tackle deferred maintenance and…",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-10/wall-street-sees-record-muni-sales-above-600b-in-2027-video",
+  "published": "2026-12-10T20:06:56+00:00",
+  "seen": "2026-12-10T20:30:19+00:00"
+ },
+ {
+  "id": "6c0bcdec7900",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "NYC Rich Bristle at Mamdani, Hochul Wealth Taxes",
+  "teaser": "Bloomberg’s Laura Nahmias joins Scarlet Fu on “Bloomberg Real Yield.” New York City Mayor Zohran Mamdani is calling for more than $8 billion a year in new taxes on the city’s highest earners and most profitable companies, escalating his plans to target the wealthy a day after…",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-10/nyc-rich-bristle-at-mamdani-hochul-wealth-taxes-video",
+  "published": "2026-12-10T20:02:51+00:00",
+  "seen": "2026-12-10T20:30:19+00:00"
+ },
+ {
+  "id": "970d2f4b53db",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Have To Do ‘Your Credit Work’ on AI: DoubleLine’s Cohen",
+  "teaser": "Robert Cohen, director of corporate credit at DoubleLine, and Oksana Aronov, head of market strategy, alternative fixed income at JPMorgan Asset Management, join Scarlet Fu on “Bloomberg Real Yield.” Concerns about corporate credit defaults steadily increased Thursday amid a…",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-10/have-to-do-your-credit-work-on-ai-doubleline-s-cohen-video",
+  "published": "2026-12-10T19:50:51+00:00",
+  "seen": "2026-12-10T20:30:19+00:00"
+ },
+ {
+  "id": "6238ae7bd4b5",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "What Wall Street Is Saying About the US Stocks Rout",
+  "teaser": "US stocks tumbled as sticky inflation reinforced expectations the Federal Reserve will keep raising interest rates while AI financing woes weighed on technology high-flyers.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-10/us-stocks-slide-amid-ai-rate-hike-worries-wall-street-reacts",
+  "published": "2026-12-10T19:49:55+00:00",
+  "seen": "2026-12-10T20:30:19+00:00"
+ },
+ {
   "id": "4e92a4468a62",
   "source": "Bloomberg",
   "lang": "en",
@@ -286,6 +363,17 @@
   "seen": "2026-12-10T19:44:49+00:00"
  },
  {
+  "id": "a3f9d17867ac",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Caterpillar Tumbles as Nscale Pause Threatens AI Growth Story",
+  "teaser": "Caterpillar Inc. shares tumbled Thursday after a data center developer paused construction on a West Virginia project, raising fresh doubts about the durability of the artificial intelligence spending boom that helped propel industrial stocks to highs earlier this year.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-10/caterpillar-shares-drop-as-nscale-pause-raises-ai-trade-fears",
+  "published": "2026-12-10T16:32:16+00:00",
+  "seen": "2026-12-10T20:30:19+00:00"
+ },
+ {
   "id": "edeaf3704891",
   "source": "Bloomberg",
   "lang": "en",
@@ -526,6 +614,17 @@
   "link": "https://www.bloomberg.com/news/articles/2026-12-10/lme-intervenes-in-aluminum-market-again-as-squeeze-escalates",
   "published": "2026-12-10T14:03:19+00:00",
   "seen": "2026-12-10T16:30:12+00:00"
+ },
+ {
+  "id": "f071a10d39ca",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Chanel CEO Leena Nair on Preserving Heritage, AI & Leadership | The David Rubenstein Show",
+  "teaser": "Chanel Global CEO Leena Nair sits down with David Rubenstein to discuss the iconic luxury brand's heritage, business in Asia and billions invested in boutiques, craftsmanship and creative talent. Nair also reflects on her unconventional path to leading one of the world's most…",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-10/chanel-ceo-leena-nair-the-david-rubenstein-show-video",
+  "published": "2026-12-10T13:53:22+00:00",
+  "seen": "2026-12-10T20:30:19+00:00"
  },
  {
   "id": "601224df9784",
@@ -3198,105 +3297,6 @@
   "teaser": "Brazilian hedge funds suffered the worst outflows in over a year last month, capping a brutal stretch for an industry left reeling by the market rout triggered by President Luiz Inacio Lula da Silva’s surprise re-election.",
   "link": "https://www.bloomberg.com/news/articles/2026-12-09/brazil-hedge-funds-hit-by-withdrawals-as-lula-win-hurt-returns",
   "published": "2026-12-09T12:00:15+00:00",
-  "seen": "2026-12-09T12:30:30+00:00"
- },
- {
-  "id": "3c25d16ac7ec",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "Health Care Roundup: Market Talk",
-  "teaser": "Find insight on Ipsen, Royal Philips, Siemens Healthineers and more in the latest Market Talks covering Health Care.",
-  "link": "https://www.wsj.com/business/health-care-roundup-market-talk-62a79198?mod=rss_markets_main",
-  "published": "2026-12-09T11:55:00+00:00",
-  "seen": "2026-12-09T12:30:30+00:00"
- },
- {
-  "id": "f1f7a6770ec0",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "Basic Materials Roundup: Market Talk",
-  "teaser": "Find insight on Rio Tinto, Bathurst Resources and more in the latest Market Talks covering Basic Materials.",
-  "link": "https://www.wsj.com/business/basic-materials-roundup-market-talk-8c4e4899?mod=rss_markets_main",
-  "published": "2026-12-09T11:51:00+00:00",
-  "seen": "2026-12-09T12:30:30+00:00"
- },
- {
-  "id": "4402029f5106",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Goldman’s Olson Sees Private Credit Caps as ‘Education by Fire’",
-  "teaser": "Goldman Sachs Group Inc.’s global head of alternatives for wealth has described a wave of private credit firms limiting fund withdrawals as part of a tough learning process for new investors.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-09/goldman-s-olson-sees-private-credit-caps-as-education-by-fire",
-  "published": "2026-12-09T11:47:48+00:00",
-  "seen": "2026-12-09T12:30:30+00:00"
- },
- {
-  "id": "1c8ff01f0b76",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Trump Demands Fed Governors Cut Rates in Reported Email",
-  "teaser": "President Donald Trump escalated his ongoing pressure campaign to get the Federal Reserve to abandon what’s widely expected to be a rate hike Wednesday. Trump reportedly wrote directly to members of the central bank’s Board of Governors urging them to lower rates, after sharply…",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-09/trump-demands-fed-governors-cut-rates-in-reported-email-video",
-  "published": "2026-12-09T11:46:47+00:00",
-  "seen": "2026-12-09T12:30:30+00:00"
- },
- {
-  "id": "4d39c3a7d8d8",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "Auto & Transport Roundup: Market Talk",
-  "teaser": "Find insight on Volkswagen, Tesla, and more in the latest Market Talks covering Auto and Transport.",
-  "link": "https://www.wsj.com/business/auto-transport-roundup-market-talk-e53f8d57?mod=rss_markets_main",
-  "published": "2026-12-09T11:46:00+00:00",
-  "seen": "2026-12-09T12:30:30+00:00"
- },
- {
-  "id": "ba0af84fd8d3",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "Financial Services Roundup: Market Talk",
-  "teaser": "Find insight on Allianz, UBS Group and more in the latest Market Talks covering Financial Services.",
-  "link": "https://www.wsj.com/business/financial-services-roundup-market-talk-3e6a4ae0?mod=rss_markets_main",
-  "published": "2026-12-09T11:42:00+00:00",
-  "seen": "2026-12-09T12:30:30+00:00"
- },
- {
-  "id": "00107197aaf6",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Nvidia Scrutiny Hits AI Trade, Bloomberg's Women, Money & Power Begins",
-  "teaser": "A freshly unsealed indictment by the US Justice Department amplified lawmakers’ concerns that Nvidia’s chips were being smuggled into China right under the noses of its senior leaders, adding to scrutiny around the AI trade. President Donald Trump reportedly wrote directly to…",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-09/the-opening-trade-12-09-2026-video",
-  "published": "2026-12-09T11:37:27+00:00",
-  "seen": "2026-12-09T12:30:30+00:00"
- },
- {
-  "id": "7443cc1cd56d",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Brazil’s Cosan to Sell 10% Rumo Stake to COFCO for $598 Million",
-  "teaser": "Brazilian conglomerate Cosan SA agreed to sell a 10% stake in rail operator Rumo SA to COFCO International Brasil for about 3.42 billion reais ($598 million), according to a regulatory filing Wednesday.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-09/brazil-s-cosan-to-sell-10-rumo-stake-to-cofco-for-598-million",
-  "published": "2026-12-09T11:36:12+00:00",
-  "seen": "2026-12-09T12:30:30+00:00"
- },
- {
-  "id": "857f1e560907",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Israel’s Eisenkot locked in last-ditch coalition talks",
-  "teaser": "Prime ministerial hopeful seeks to strike deal with ultra-Orthodox party before Thursday’s vote to form new government",
-  "link": "https://www.ft.com/content/1e21f9cc-ee22-461b-af53-af242f44c3f6?syn-25a6b1a6=1",
-  "published": "2026-12-09T11:34:17+00:00",
   "seen": "2026-12-09T12:30:30+00:00"
  }
 ]
