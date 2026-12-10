@@ -1,5 +1,55 @@
 [
  {
+  "id": "bb59d12452b7",
+  "source": "MarketWatch",
+  "link": "https://www.marketwatch.com/story/the-surprise-loser-of-the-nvidia-scandal-could-be-europes-most-valuable-company-ea8939da?mod=mw_rss_topstories",
+  "title_uk": "Нідерланди опираються тиску США щодо експортного контролю через MATCH Act",
+  "summary_uk": "Уряд Нідерландів виступає проти американського MATCH Act, який має змусити союзників узгодити власні правила експортного контролю зі США. MarketWatch вважає, що на тлі скандалу навколо Nvidia несподівано постраждати може найдорожча компанія Європи.",
+  "category": "world",
+  "published": "2026-12-09T14:41:00+00:00",
+  "added": "2026-12-10T00:30:14+00:00"
+ },
+ {
+  "id": "f53e15ede825",
+  "source": "Financial Times",
+  "link": "https://www.ft.com/content/0f42eb03-5976-4137-b98b-f53c0b0d8b93?syn-25a6b1a6=1",
+  "title_uk": "Глава Apollo: потрясіння навколо Nvidia можуть підірвати інвестиційний бум у ШІ",
+  "summary_uk": "Керівник Apollo Марк Роуен звернув увагу на ризики того, що Кремнієва долина залежить від Nvidia не лише як від постачальника обчислювальних потужностей, а й як від джерела капіталу. За його словами, турбулентність довкола чипмейкера може зашкодити буму інвестицій у штучний інтелект.",
+  "category": "companies",
+  "published": "2026-12-09T17:39:41+00:00",
+  "added": "2026-12-10T00:30:14+00:00"
+ },
+ {
+  "id": "d3683586afa7",
+  "source": "Bloomberg",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-09/citadel-securities-warns-credit-regime-shift-to-widen-spreads",
+  "title_uk": "Citadel Securities попереджає про зростання кредитних спредів у 2027 році",
+  "summary_uk": "Citadel Securities радить інвесторам готуватися до помітного підвищення премій за кредитний ризик наступного року. На її думку, рекордна пропозиція корпоративних облігацій обсягом $2,3 трлн збігається зі зростанням вартості позик і прискіпливішою увагою до віддачі від інвестицій.",
+  "category": "markets",
+  "published": "2026-12-09T16:06:10+00:00",
+  "added": "2026-12-10T00:30:14+00:00"
+ },
+ {
+  "id": "48103274a548",
+  "source": "The Wall Street Journal",
+  "link": "https://www.wsj.com/economy/central-banking/u-s-treasury-yields-fall-ahead-of-anticipated-25-basis-point-fed-interest-rate-hike-ab2ac4f0?mod=rss_markets_main",
+  "title_uk": "Дохідність трежерис коливається після підвищення ставки ФРС",
+  "summary_uk": "Після очікуваного рішення ФРС підняти ставку дохідність державних облігацій США спершу ненадовго зросла, а потім знову пішла вниз. Регулятор також дав зрозуміти, що посилення монетарної політики триватиме.",
+  "category": "markets",
+  "published": "2026-12-09T20:22:00+00:00",
+  "added": "2026-12-10T00:30:14+00:00"
+ },
+ {
+  "id": "925b8cb65ad2",
+  "source": "Bloomberg",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-09/fed-rejects-trump-and-raises-benchmark-rate-by-25-bps-video",
+  "title_uk": "ФРС підвищила ставку на 0,25 п.п. всупереч закликам Трампа",
+  "summary_uk": "Федеральна резервна система одноголосно, 12 голосами «за», підняла базову ставку на чверть процентного пункту — до діапазону 4–4,25%. Члени комітету прогнозують ще 0,5 п.п. підвищення у 2027 році. Президент Дональд Трамп натомість закликав регулятор знижувати вартість запозичень.",
+  "category": "policy",
+  "published": "2026-12-09T19:21:55+00:00",
+  "added": "2026-12-10T00:30:14+00:00"
+ },
+ {
   "id": "eb9cbfe57628",
   "source": "The Wall Street Journal",
   "link": "https://www.wsj.com/finance/investing/apollo-global-names-john-zito-asset-management-ceo-overhauls-executive-pay-fd6502c9?mod=rss_markets_main",
@@ -1238,76 +1288,5 @@
   "category": "banks",
   "published": "2026-12-05T02:00:00+00:00",
   "added": "2026-12-05T08:30:10+00:00"
- },
- {
-  "id": "c4dfd86fe6d6",
-  "source": "Financial Times",
-  "link": "https://www.ft.com/content/c03044cf-133c-4e95-a887-a314462cd148?syn-25a6b1a6=1",
-  "title_uk": "Біля Ірану втрачено американський винищувач F-16, пілота врятували",
-  "summary_uk": "Дональд Трамп підтвердив інцидент з американським F-16 поблизу Ормузької протоки, однак не уточнив, чи літак було збито. Пілота вдалося врятувати. Ормузька протока є одним із ключових маршрутів світового експорту нафти, тож напруженість у регіоні уважно відстежують енергетичні ринки.",
-  "category": "world",
-  "published": "2026-12-05T00:50:39+00:00",
-  "added": "2026-12-05T08:30:10+00:00"
- },
- {
-  "id": "9ff82ee3aec5",
-  "source": "Bloomberg",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-04/trump-loses-bid-to-sell-seized-oil-tanker-in-sanctions-blow",
-  "title_uk": "Суд у США відхилив спробу Мін'юсту продати захоплений нафтовий танкер",
-  "summary_uk": "Федеральний суддя у США відкинув позов Міністерства юстиції щодо продажу супертанкера, захопленого минулого року під час блокади Венесуели. Рішення ставить під сумнів підхід адміністрації Трампа, яка забезпечує дотримання санкцій через арешт і продаж суден.",
-  "category": "policy",
-  "published": "2026-12-04T21:42:09+00:00",
-  "added": "2026-12-05T08:30:10+00:00"
- },
- {
-  "id": "7e4342aff16f",
-  "source": "Bloomberg",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-04/samsung-is-said-to-near-15-billion-deal-for-modexus-solutions",
-  "title_uk": "Samsung веде переговори про купівлю Modexus Solutions приблизно за $15 млрд",
-  "summary_uk": "Samsung Electronics перебуває на просунутій стадії переговорів щодо придбання виробника систем охолодження Modexus Solutions, повідомляє Bloomberg з посиланням на обізнані джерела. Угода приблизно на 15 млрд доларів стала б найбільшим закордонним поглинанням в історії південнокорейських компаній.",
-  "category": "companies",
-  "published": "2026-12-04T21:07:06+00:00",
-  "added": "2026-12-05T08:30:10+00:00"
- },
- {
-  "id": "digest-2026-12-05",
-  "kind": "digest",
-  "category": "digest",
-  "title_uk": "Ранковий дайджест: 5 грудня",
-  "summary_uk": "Три головні події фінансового світу за минулу добу.",
-  "source": "Fuzion Societe",
-  "link": "https://t.me/fuzionsoc",
-  "items": [
-   {
-    "title_uk": "Nvidia відклала квартальний звіт для SEC через слабкі місця у контролі",
-    "summary_uk": "Чипмейкер не подав звіт вчасно, пославшись на суттєві недоліки внутрішнього контролю за фінзвітністю на тлі скандалу навколо CEO Дженсена Хуанга.",
-    "source": "Bloomberg",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-04/nvidia-to-delay-sec-report-in-wake-of-jensen-huang-scandal"
-   },
-   {
-    "title_uk": "Економіка США несподівано скоротила 6 тисяч робочих місць у листопаді",
-    "summary_uk": "Слабкі дані про зайнятість вийшли напередодні засідання Федеральної резервної системи, запланованого на наступний тиждень.",
-    "source": "Financial Times",
-    "link": "https://www.ft.com/content/6d88cf08-9b7b-419e-b8f9-dab49c6552ba?syn-25a6b1a6=1"
-   },
-   {
-    "title_uk": "Експорт українського зерна впав більш ніж на третину за рік",
-    "summary_uk": "Від початку маркетингового року станом на 4 грудня Україна вивезла 8,46 млн тонн зерна, зернобобових і борошна — на 34,3% менше, ніж роком раніше.",
-    "source": "Економічна правда",
-    "link": "https://epravda.com.ua/biznes/eksport-zerna-z-ukrajini-skorotivsya-na-34-3-vidsotka-za-rik-828365/"
-   }
-  ],
-  "published": "2026-12-05T05:43:49+00:00",
-  "added": "2026-12-05T05:43:49+00:00"
- },
- {
-  "id": "81f07e53de87",
-  "source": "Економічна правда",
-  "link": "https://epravda.com.ua/biznes/vtrati-vidobutku-ukrnafti-cherez-ataki-ta-vidklyuchennya-zrosli-v-shist-raziv-828374/",
-  "title_uk": "Втрати видобутку «Укрнафти» через удари й відключення зросли вшестеро",
-  "summary_uk": "Обстріли енергетичної інфраструктури та відключення електроенергії ушестеро збільшили втрати видобутку найбільшої нафтогазової компанії України, повідомляє «Економічна правда». Подробиці — в оригінальній публікації.",
-  "category": "ukraine",
-  "published": "2026-12-04T17:55:00+00:00",
-  "added": "2026-12-05T04:30:13+00:00"
  }
 ]
