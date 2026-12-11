@@ -1,5 +1,55 @@
 [
  {
+  "id": "b4675982c6c1",
+  "source": "The Wall Street Journal",
+  "link": "https://www.wsj.com/finance/currencies/bitcoin-below-47-000-as-fed-rate-hike-sends-risk-assets-tumbling-282c01e9?mod=rss_markets_main",
+  "title_uk": "Біткоїн опустився нижче $47 000 після підвищення ставки ФРС",
+  "summary_uk": "У п'ятницю біткоїн продовжив дешевшати. Рішення Федеральної резервної системи підвищити процентну ставку спричинило падіння ризикових активів, серед яких і криптовалюти.",
+  "category": "crypto",
+  "published": "2026-12-11T08:16:00+00:00",
+  "added": "2026-12-11T12:29:55+00:00"
+ },
+ {
+  "id": "dc26d6db463a",
+  "source": "Financial Times",
+  "link": "https://www.ft.com/content/067c9b3f-f836-4c78-aaa9-69535b3f3ada?syn-25a6b1a6=1",
+  "title_uk": "Ринкові інтервенції Бессента втрачають ефект: єна та трежеріс знову під тиском",
+  "summary_uk": "Єна майже повністю відіграла назад зміцнення, якого вдалося досягти завдяки інтервенції. Викуп американських держоблігацій також не допоміг підняти їхню ціну, а інвестори дедалі частіше ставлять проти дій Мінфіну США на чолі зі Скоттом Бессентом.",
+  "category": "markets",
+  "published": "2026-12-11T09:45:00+00:00",
+  "added": "2026-12-11T12:29:55+00:00"
+ },
+ {
+  "id": "0daec3a2671d",
+  "source": "The Wall Street Journal",
+  "link": "https://www.wsj.com/finance/stocks/nasdaq-futures-down-as-stock-market-selloff-set-to-continue-4929e23b?mod=rss_markets_main",
+  "title_uk": "Ф'ючерси на Nasdaq знижуються: розпродаж на фондовому ринку триває",
+  "summary_uk": "У п'ятницю ф'ючерси на американські індекси вказують на подальше падіння, найсильніше — на технологічний Nasdaq. Інвестори продовжують виходити з акцій після різкого обвалу в четвер.",
+  "category": "markets",
+  "published": "2026-12-11T09:35:00+00:00",
+  "added": "2026-12-11T12:29:55+00:00"
+ },
+ {
+  "id": "6e4e447f0538",
+  "source": "Bloomberg",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-11/iea-sees-russian-refining-at-decades-low-after-ukrainian-attacks",
+  "title_uk": "МЕА: удари України знизили нафтопереробку в Росії до мінімуму з пострадянських часів",
+  "summary_uk": "За оцінкою Міжнародного енергетичного агентства, українські атаки скоротили переробку нафти в Росії до найнижчого рівня після розпаду СРСР. Агентство також вказує на дефіцит пального в різних регіонах країни.",
+  "category": "energy",
+  "published": "2026-12-11T09:00:00+00:00",
+  "added": "2026-12-11T12:29:55+00:00"
+ },
+ {
+  "id": "d8179870f1d9",
+  "source": "Bloomberg",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-11/ukraine-loan-revives-debate-to-unlock-eu-s-sovereign-bond-status",
+  "title_uk": "Кредит ЄС для України на €45 млрд відновив дискусію про статус облігацій Євросоюзу",
+  "summary_uk": "Новий кредит Україні обсягом €45 млрд знову підштовхнув заклики класифікувати облігації ЄС як суверенний борг. Для України це важливо, бо підтримка фінансується саме через спільні запозичення Євросоюзу, і їхня вартість впливає на можливості допомоги.",
+  "category": "ukraine",
+  "published": "2026-12-11T07:41:27+00:00",
+  "added": "2026-12-11T12:29:55+00:00"
+ },
+ {
   "id": "af72af5b98db",
   "source": "The Wall Street Journal",
   "link": "https://www.wsj.com/finance/fintech-company-plaid-plans-long-awaited-ipo-next-year-a2a6040e?mod=rss_markets_main",
@@ -1234,56 +1284,5 @@
   "published": "2026-12-08T00:42:27+00:00",
   "added": "2026-12-08T02:05:01+00:00",
   "fallback": true
- },
- {
-  "id": "a4231212148c",
-  "source": "The Wall Street Journal",
-  "link": "https://www.wsj.com/finance/currencies/aussie-dollar-down-but-not-out-as-rba-looms-f47bd335?mod=rss_markets_main",
-  "title_uk": "Asian Currencies Mixed; Softer Dollar Likely Supportive",
-  "summary_uk": "Asian currencies were mixed against the dollar, but could receive support from a softer greenback.",
-  "category": "world",
-  "published": "2026-12-08T01:56:00+00:00",
-  "added": "2026-12-08T02:05:01+00:00",
-  "fallback": true
- },
- {
-  "id": "e8377b65fd76",
-  "source": "Financial Times",
-  "link": "https://www.ft.com/content/1b17b51d-8220-468f-9e90-b614c01c5102?syn-25a6b1a6=1",
-  "title_uk": "Столиці ЄС ведуть складні переговори щодо правил для автомобілів і викидів CO₂",
-  "summary_uk": "Париж, Берлін і Рим обмінюються поступками щодо двигунів внутрішнього згоряння, біопалива та вартості викидів вуглецю. Цей тиждень вважають вирішальним для промислової політики Європейського Союзу.",
-  "category": "policy",
-  "published": "2026-12-07T05:00:25+00:00",
-  "added": "2026-12-07T12:30:06+00:00"
- },
- {
-  "id": "aa1c0a3d80dd",
-  "source": "Bloomberg",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-07/vestas-shares-plunge-after-another-wind-turbine-blade-breaks",
-  "title_uk": "Акції Vestas обвалилися після чергової поломки лопаті вітрової турбіни",
-  "summary_uk": "Папери данського виробника вітрових турбін Vestas зазнали найбільшого падіння з березня. Причина — злам лопаті турбіни на нещодавно збудованій офшорній вітроелектростанції в Нідерландах; це щонайменше другий такий випадок з обладнанням компанії.",
-  "category": "companies",
-  "published": "2026-12-07T08:30:27+00:00",
-  "added": "2026-12-07T12:30:06+00:00"
- },
- {
-  "id": "c85320996cdd",
-  "source": "Bloomberg",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-07/uk-government-lays-out-road-map-for-tokenizing-financial-markets",
-  "title_uk": "Британія представила дорожню карту токенізації фінансових ринків",
-  "summary_uk": "Уряд Великої Британії оприлюднив план ширшого використання цифрових активів на оптових фінансових ринках. Так Лондон намагається зберегти конкурентоспроможність як фінансовий центр в умовах, коли нові технології змінюють світові фінанси.",
-  "category": "policy",
-  "published": "2026-12-07T10:41:48+00:00",
-  "added": "2026-12-07T12:30:06+00:00"
- },
- {
-  "id": "0eeba9623b1f",
-  "source": "The Wall Street Journal",
-  "link": "https://www.wsj.com/finance/commodities-futures/european-gas-prices-fall-on-higher-u-s-supplies-c3f2aeab?mod=rss_markets_main",
-  "title_uk": "Ціни на газ у Європі знизилися завдяки зростанню постачання зі США",
-  "summary_uk": "Європейський природний газ подешевшав і залишається нижче 80 євро за мегават-годину. Більші обсяги постачання зі США зменшили тривогу щодо дефіциту взимку — це важливо і для України, яка під час опалювального сезону імпортує газ з Європи.",
-  "category": "energy",
-  "published": "2026-12-07T08:45:00+00:00",
-  "added": "2026-12-07T12:30:06+00:00"
  }
 ]
