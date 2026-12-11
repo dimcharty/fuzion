@@ -1,5 +1,55 @@
 [
  {
+  "id": "ec99fe386712",
+  "source": "The Wall Street Journal",
+  "link": "https://www.wsj.com/cio-journal/ibm-offers-investors-a-business-case-for-quantum-computing-6202f9ee?mod=rss_markets_main",
+  "title_uk": "IBM оцінює потенціал квантових обчислень у понад $30 млрд річного доходу",
+  "summary_uk": "IBM представила інвесторам бізнес-обґрунтування свого напряму квантових обчислень. Компанія розраховує, що протягом десяти років потенційний річний дохід від цього напряму становитиме щонайменше $30 млрд.",
+  "category": "companies",
+  "published": "2026-12-11T12:00:00+00:00",
+  "added": "2026-12-11T20:30:01+00:00"
+ },
+ {
+  "id": "d2f53bb1d286",
+  "source": "MarketWatch",
+  "link": "https://www.marketwatch.com/story/congress-looks-poised-to-avert-a-government-shutdown-but-get-ready-for-more-budget-battles-next-year-d05192e5?mod=mw_rss_topstories",
+  "title_uk": "Конгрес США, схоже, уникне шатдауну, але бюджетні суперечки продовжаться у 2027 році",
+  "summary_uk": "Американські законодавці наближаються до рішення, яке дозволить уникнути призупинення роботи уряду. Водночас наступного року, коли демократи отримають контроль над Конгресом, на них чекають нові бюджетні протистояння з президентом Дональдом Трампом.",
+  "category": "economy",
+  "published": "2026-12-11T15:47:00+00:00",
+  "added": "2026-12-11T20:30:01+00:00"
+ },
+ {
+  "id": "fbd5c63b79f5",
+  "source": "The Wall Street Journal",
+  "link": "https://www.wsj.com/finance/commodities-futures/natural-gas-pushes-over-4-mmbtu-ahead-of-january-c86224cc?mod=rss_markets_main",
+  "title_uk": "Ф'ючерси на газ у США піднялися вище $4 за mmBtu",
+  "summary_uk": "Ціни ф'ючерсів на природний газ у США перевищили позначку $4 за мільйон британських теплових одиниць. Трейдери очікують холодної погоди в січні, що підтримує попит і ціни.",
+  "category": "energy",
+  "published": "2026-12-11T15:13:00+00:00",
+  "added": "2026-12-11T20:30:01+00:00"
+ },
+ {
+  "id": "d7633b778ca8",
+  "source": "Bloomberg",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-11/french-premier-counts-on-le-pen-not-ousting-him-over-budget-move",
+  "title_uk": "Прем'єр Франції обійшов голосування щодо бюджету, розраховуючи, що Ле Пен не повалить уряд",
+  "summary_uk": "Прем'єр-міністр Франції Себастьєн Лекорню вирішив ухвалити частину основного бюджету без голосування в Національних зборах. Він розраховує, що лідерка ультраправих Марін Ле Пен не ризикне спричинити потрясіння на фінансових ринках, відправивши уряд у відставку.",
+  "category": "world",
+  "published": "2026-12-11T15:51:31+00:00",
+  "added": "2026-12-11T20:30:01+00:00"
+ },
+ {
+  "id": "2ede485809c9",
+  "source": "Bloomberg",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-11/brazil-backs-lula-plan-to-curb-spending-tax-banks-and-big-techs",
+  "title_uk": "Конгрес Бразилії схвалив план Лули: обмеження видатків і нові податки для банків та бігтеху",
+  "summary_uk": "Бразильський Конгрес остаточно підтримав пакет президента Луїса Інасіу Лули да Сілви, покликаний стримати зростання державного боргу. Закон обмежує темпи зростання бюджетних видатків і підвищує податки на прибутки банків та на цифрові послуги великих технологічних компаній.",
+  "category": "policy",
+  "published": "2026-12-11T16:04:27+00:00",
+  "added": "2026-12-11T20:30:01+00:00"
+ },
+ {
   "id": "37942ef305d3",
   "source": "MarketWatch",
   "link": "https://www.marketwatch.com/story/principal-financial-stock-tumbles-as-wall-street-wakes-up-to-cyber-incident-that-is-locking-thousands-of-employees-from-their-401-k-plans-3fbba9ad?mod=mw_rss_topstories",
@@ -1211,76 +1261,5 @@
   "category": "world",
   "published": "2026-12-08T05:00:29+00:00",
   "added": "2026-12-08T08:30:13+00:00"
- },
- {
-  "id": "126e7f39fb82",
-  "source": "Bloomberg",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-07/japan-s-economic-contraction-confirmed-on-weak-net-exports",
-  "title_uk": "Економіка Японії в III кварталі скоротилася сильніше, ніж оцінювали спочатку",
-  "summary_uk": "Уточнені дані показали глибший спад ВВП Японії в липні–вересні. Інвестиції бізнесу виявилися сильнішими, ніж вважалося, але не компенсували слабшого експорту та більшого негативного впливу товарних запасів.",
-  "category": "economy",
-  "published": "2026-12-07T23:56:50+00:00",
-  "added": "2026-12-08T08:30:13+00:00"
- },
- {
-  "id": "a80a40d7318c",
-  "source": "Financial Times",
-  "link": "https://www.ft.com/content/dbbc1e78-b791-4429-8cbd-2392ef296cce?syn-25a6b1a6=1",
-  "title_uk": "Експорт Китаю зріс на третину попри протидію ЄС і США",
-  "summary_uk": "Китайський експорт різко збільшився, незважаючи на торговельний тиск з боку Європи та Сполучених Штатів. Дані з'явилися одночасно зі звітом, за яким нові мита Дональда Трампа вдарять по Пекіну сильніше, ніж по інших торговельних партнерах США.",
-  "category": "world",
-  "published": "2026-12-08T03:14:05+00:00",
-  "added": "2026-12-08T08:30:13+00:00"
- },
- {
-  "id": "b6d16c45617b",
-  "source": "Bloomberg",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-08/rba-holds-cash-rate-at-18-year-high-of-4-85-video",
-  "title_uk": "Резервний банк Австралії залишив ставку на 18-річному максимумі 4,85%",
-  "summary_uk": "Центробанк Австралії не змінив облікову ставку, призупинивши найагресивніший серед розвинених країн цикл підвищення. Регулятор хоче оцінити, як попереднє посилення вплинуло на економіку і на боротьбу з інфляцією, яка залишається високою.",
-  "category": "economy",
-  "published": "2026-12-08T05:04:28+00:00",
-  "added": "2026-12-08T08:30:13+00:00"
- },
- {
-  "id": "digest-2026-12-08",
-  "kind": "digest",
-  "category": "digest",
-  "title_uk": "Ранковий дайджест: 8 грудня",
-  "summary_uk": "Три головні події фінансового світу за минулу добу.",
-  "source": "Fuzion Societe",
-  "link": "https://t.me/fuzionsoc",
-  "items": [
-   {
-    "title_uk": "Трамп пригрозив скоротити військову допомогу Україні",
-    "summary_uk": "Погроза пролунала, коли Конгрес, де більшість мають республіканці, до кінця тижня має ухвалити закони про фінансування уряду США.",
-    "source": "Financial Times",
-    "link": "https://www.ft.com/content/b0d9f9c6-db6e-4fe2-9c12-2397f9d3859a?syn-25a6b1a6=1"
-   },
-   {
-    "title_uk": "Tesla і SpaceX припинили переговори про злиття",
-    "summary_uk": "Компанії Ілона Маска не дійшли згоди щодо умов масштабної угоди, зокрема щодо оцінки вартості бізнесу.",
-    "source": "Financial Times",
-    "link": "https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2"
-   },
-   {
-    "title_uk": "Акції Nvidia продовжують дешевшати",
-    "summary_uk": "Папери чипмейкера різко впали на розширених торгах: інвестори прискіпливо вивчають його звітність і виступи Дженсена Хуанга в Конгресі.",
-    "source": "The Wall Street Journal",
-    "link": "https://www.wsj.com/finance/stocks/nvidia-shares-extend-losses-as-accounts-huang-future-in-focus-902697d6?mod=rss_markets_main"
-   }
-  ],
-  "published": "2026-12-08T05:44:17+00:00",
-  "added": "2026-12-08T05:44:17+00:00"
- },
- {
-  "id": "32e7b6da3717",
-  "source": "Financial Times",
-  "link": "https://www.ft.com/content/a8daa3ef-3553-46d1-99c9-f6f2a4e0a32d?syn-25a6b1a6=1",
-  "title_uk": "Британські депутати підтримали закон про часткове зближення з ЄС після Brexit",
-  "summary_uk": "Палата громад схвалила законопроєкт, який закріплює угоду про часткове перезавантаження відносин Великої Британії з Євросоюзом і узгодження частини правил із нормами ЄС. Спроба консерваторів і Reform UK заблокувати документ провалилася.",
-  "category": "policy",
-  "published": "2026-12-07T22:58:55+00:00",
-  "added": "2026-12-08T04:30:03+00:00"
  }
 ]
