@@ -1,5 +1,65 @@
 [
  {
+  "id": "37942ef305d3",
+  "source": "MarketWatch",
+  "link": "https://www.marketwatch.com/story/principal-financial-stock-tumbles-as-wall-street-wakes-up-to-cyber-incident-that-is-locking-thousands-of-employees-from-their-401-k-plans-3fbba9ad?mod=mw_rss_topstories",
+  "title_uk": "Акції Principal Financial падають через кіберінцидент із пенсійними рахунками 401(k)",
+  "summary_uk": "Американська фінансова група Principal Financial повідомила про інцидент безпеки, через який тисячі працівників дедалі більшої кількості компаній-клієнтів втратили доступ до своїх пенсійних планів 401(k). Після цього акції компанії різко знизилися.",
+  "category": "companies",
+  "published": "2026-12-11T11:28:00+00:00",
+  "added": "2026-12-11T16:30:11+00:00"
+ },
+ {
+  "id": "1bbb0027d51b",
+  "source": "Financial Times",
+  "link": "https://www.ft.com/content/e6e26762-735b-4501-adae-aa2a164eb914?syn-25a6b1a6=1",
+  "title_uk": "Більшість запланованих дата-центрів у Техасі поки не мають клієнтів",
+  "summary_uk": "Оператор енергосистеми Техасу повідомив, що більшість заявлених у штаті проєктів дата-центрів не мають замовників. Це ставить під сумнів фінансову життєздатність об'єктів, на яких тримається бум штучного інтелекту.",
+  "category": "companies",
+  "published": "2026-12-11T05:01:59+00:00",
+  "added": "2026-12-11T16:30:11+00:00"
+ },
+ {
+  "id": "46f23ee18e74",
+  "source": "The Wall Street Journal",
+  "link": "https://www.wsj.com/economy/long-dated-u-s-treasury-yields-hit-two-week-low-225cc53a?mod=rss_markets_main",
+  "title_uk": "Дохідність довгих облігацій США опустилася до двотижневого мінімуму",
+  "summary_uk": "Під час азійських торгів у п'ятницю дохідність довгострокових облігацій Казначейства США знизилася до найнижчого рівня за два тижні. Інвестори переводять кошти в захисні активи на тлі падіння фондових ринків.",
+  "category": "markets",
+  "published": "2026-12-11T07:30:00+00:00",
+  "added": "2026-12-11T16:30:11+00:00"
+ },
+ {
+  "id": "49384f90d037",
+  "source": "Bloomberg",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-11/european-gas-set-for-fourth-weekly-drop-as-lng-flows-near-record",
+  "title_uk": "Газ у Європі дешевшає четвертий тиждень поспіль на тлі рекордного імпорту СПГ",
+  "summary_uk": "Європейські ціни на природний газ ідуть до четвертого поспіль тижневого зниження. На ринок тиснуть поставки зрідженого газу, які наближаються до історичного максимуму, а також очікування повернення м'якшої погоди в регіоні.",
+  "category": "energy",
+  "published": "2026-12-11T08:25:50+00:00",
+  "added": "2026-12-11T16:30:11+00:00"
+ },
+ {
+  "id": "7cc5de3c53b1",
+  "source": "Financial Times",
+  "link": "https://www.ft.com/content/ae1d8740-dca7-4230-ab81-7c242f0e7018?syn-25a6b1a6=1",
+  "title_uk": "Нафта Brent впала до чотиримісячного мінімуму на сподіваннях на мир з Іраном",
+  "summary_uk": "Ціна Brent знизилася більш ніж на 5% до найнижчого рівня за чотири місяці. Ринок відреагував на усунення Нетаньягу з посади прем'єра Ізраїлю та резолюцію Палати представників США про виведення військ, що посилило надії на мир з Іраном.",
+  "category": "energy",
+  "published": "2026-12-11T11:21:45+00:00",
+  "added": "2026-12-11T16:30:11+00:00"
+ },
+ {
+  "id": "90f51f754be0",
+  "source": "Bloomberg",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-11/fincantieri-ceo-renews-call-to-bolster-europe-s-maritime-defense",
+  "title_uk": "Глава Fincantieri закликав Європу посилити морську оборону через війну Росії проти України",
+  "summary_uk": "Генеральний директор італійської суднобудівної компанії Fincantieri П'єрроберто Фольджеро вважає, що Європі треба терміновіше зміцнювати захист на морі. За його словами, війна Росії проти України вже поширюється на Середземне море.",
+  "category": "world",
+  "published": "2026-12-11T08:30:00+00:00",
+  "added": "2026-12-11T16:30:11+00:00"
+ },
+ {
   "id": "b4675982c6c1",
   "source": "The Wall Street Journal",
   "link": "https://www.wsj.com/finance/currencies/bitcoin-below-47-000-as-fed-rate-hike-sends-risk-assets-tumbling-282c01e9?mod=rss_markets_main",
@@ -1222,67 +1282,5 @@
   "category": "policy",
   "published": "2026-12-07T22:58:55+00:00",
   "added": "2026-12-08T04:30:03+00:00"
- },
- {
-  "id": "73346e70ab42",
-  "source": "The Wall Street Journal",
-  "link": "https://www.wsj.com/finance/stocks/nikkei-falls-1-1-dragged-by-electronics-makers-trading-houses-12019405?mod=rss_markets_main",
-  "title_uk": "Японський індекс Nikkei знизився на 1,1% через падіння виробників електроніки",
-  "summary_uk": "Акції в Токіо дешевшають слідом за американськими технологічними паперами. Найбільше тиснуть на індекс виробники електроніки та торговельні доми, а інвесторів і далі непокоїть висока вартість запозичень.",
-  "category": "markets",
-  "published": "2026-12-08T00:23:00+00:00",
-  "added": "2026-12-08T04:30:03+00:00"
- },
- {
-  "id": "7786dbddeb79",
-  "source": "Bloomberg",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-07/latest-oil-market-news-and-analysis-for-dec-8",
-  "title_uk": "Нафта дешевшає четвертий день поспіль попри напади на танкери",
-  "summary_uk": "Ціни на нафту знижуються вже четвертий день. Стабільний експорт сировини з країн Перської затоки переважує для ринку ризики від частішання атак на танкери.",
-  "category": "energy",
-  "published": "2026-12-07T23:03:28+00:00",
-  "added": "2026-12-08T04:30:03+00:00"
- },
- {
-  "id": "798db787bae7",
-  "source": "Bloomberg",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-07/asian-stocks-to-drop-as-nvidia-woes-roil-ai-trade-markets-wrap",
-  "title_uk": "Азійські акції падають третій день поспіль, біткоїн дешевшає",
-  "summary_uk": "Фондові ринки Азії знижуються третю сесію поспіль: поглиблення кризи навколо Nvidia підриває довіру інвесторів до компаній, що заробляють на штучному інтелекті. Під тиском опинився і біткоїн.",
-  "category": "markets",
-  "published": "2026-12-07T22:06:56+00:00",
-  "added": "2026-12-08T04:30:03+00:00"
- },
- {
-  "id": "232bb70e885b",
-  "source": "The Wall Street Journal",
-  "link": "https://www.wsj.com/finance/stocks/u-s-stocks-fall-as-flight-from-tech-continues-46639942?mod=rss_markets_main",
-  "title_uk": "Акції США знову впали: інвестори продовжують виходити з техсектору",
-  "summary_uk": "Американський фондовий ринок завершив торги зниженням. Відтік коштів із технологічних компаній посилився після того, як зірвалися переговори про злиття двох ключових компаній Ілона Маска — SpaceX і Tesla.",
-  "category": "markets",
-  "published": "2026-12-07T23:01:00+00:00",
-  "added": "2026-12-08T04:30:03+00:00"
- },
- {
-  "id": "e55a4c1f2ee4",
-  "source": "Financial Times",
-  "link": "https://www.ft.com/content/28094d29-b65b-4a39-8c40-30ad0b4390ce?syn-25a6b1a6=1",
-  "title_uk": "AI encryption warnings prompt ‘panic and confusion’ in corporate America",
-  "summary_uk": "Companies are racing to assess just how vulnerable they are to advances in hacking capabilities",
-  "category": "world",
-  "published": "2026-12-07T23:53:27+00:00",
-  "added": "2026-12-08T02:05:01+00:00",
-  "fallback": true
- },
- {
-  "id": "810407b563a2",
-  "source": "Bloomberg",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-08/china-repeats-vow-to-support-stocks-real-estate-video",
-  "title_uk": "China Repeats Vow to Support Stocks, Real Estate",
-  "summary_uk": "China’s ruling Communist Party Politburo has pledged fresh support for the stock market, the struggling real estate sector and employment ahead of 2027. Bloomberg's Stephen Engle has more. (Source: Bloomberg)",
-  "category": "world",
-  "published": "2026-12-08T00:42:27+00:00",
-  "added": "2026-12-08T02:05:01+00:00",
-  "fallback": true
  }
 ]
