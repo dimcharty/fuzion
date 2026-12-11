@@ -1,5 +1,170 @@
 [
  {
+  "id": "49384f90d037",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "European Gas Set for Fourth Weekly Drop as LNG Flows Near Record",
+  "teaser": "European natural gas is set for a fourth weekly decline as LNG imports approach an all-time high and milder weather is seen returning to the region.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-11/european-gas-set-for-fourth-weekly-drop-as-lng-flows-near-record",
+  "published": "2026-12-11T08:25:50+00:00",
+  "seen": "2026-12-11T08:30:23+00:00"
+ },
+ {
+  "id": "89d486c60c92",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "European Stocks Fall Most in Three Weeks on Mounting AI Fears",
+  "teaser": "European equities fell, driving the regional benchmark to its biggest loss in three weeks, on concern that a funding crunch in AI will weigh on the broader economy.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-11/european-stocks-fall-most-in-three-weeks-on-mounting-ai-fears",
+  "published": "2026-12-11T08:20:30+00:00",
+  "seen": "2026-12-11T08:30:23+00:00"
+ },
+ {
+  "id": "c532e36756e6",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "‘Walls, Not Windows’ for Ukraine Peace",
+  "teaser": "Putin is using peace negotiations to buy time, circumvent sanctions and mislead the US delegation, rather than genuinely seeking an end to the war in Ukraine, former Ukrainian Prime Minister Arseniy Yatsenyuk told Bloomberg TV’s Oliver Crook in an interview on Friday. (Source:…",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-11/-walls-not-windows-for-ukraine-peace-video",
+  "published": "2026-12-11T08:17:07+00:00",
+  "seen": "2026-12-11T08:30:23+00:00"
+ },
+ {
+  "id": "b4675982c6c1",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "Bitcoin Below $47,000 as Fed Rate Hike Sends Risk Assets Tumbling",
+  "teaser": "Bitcoin fell further on Friday after the Federal Reserve’s interest-rate hike sent risk assets tumbling.",
+  "link": "https://www.wsj.com/finance/currencies/bitcoin-below-47-000-as-fed-rate-hike-sends-risk-assets-tumbling-282c01e9?mod=rss_markets_main",
+  "published": "2026-12-11T08:16:00+00:00",
+  "seen": "2026-12-11T08:30:23+00:00"
+ },
+ {
+  "id": "13e29d34bc25",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "UK Gilts to Stay Under Pressure Despite Weak GDP Data",
+  "teaser": "Plus, BAE Systems wins a £3.85 billion contract",
+  "link": "https://www.bloomberg.com/news/newsletters/2026-12-11/uk-gilts-to-stay-under-pressure-despite-weak-gdp-data",
+  "published": "2026-12-11T08:07:39+00:00",
+  "seen": "2026-12-11T08:30:23+00:00"
+ },
+ {
+  "id": "7f0b61ab4d4a",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Asian Stocks Hit Hard as AI Financing Risks Shake Markets",
+  "teaser": "Insight with Haslinda Amin, a daily news program featuring in-depth, high-profile interviews and analysis to give viewers the complete picture on the stories that matter. The show features prominent leaders spanning the worlds of business, finance, politics and culture. (Source:…",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-11/insight-with-haslinda-amin-12-11-2026-video",
+  "published": "2026-12-11T07:53:34+00:00",
+  "seen": "2026-12-11T08:30:23+00:00"
+ },
+ {
+  "id": "06c28e3943a1",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Sify Infinit Said to Be in Talks With Advent for Pre-IPO Deal",
+  "teaser": "Sify Infinit Spaces Ltd. is in advanced talks with private equity firm Advent International for an investment ahead of its planned initial public offering, according to people familiar with the matter.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-11/sify-infinit-said-to-be-in-talks-with-advent-for-pre-ipo-deal",
+  "published": "2026-12-11T07:48:08+00:00",
+  "seen": "2026-12-11T08:30:23+00:00"
+ },
+ {
+  "id": "8ad30d4a4048",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Spain’s Ibex 35 Gets First Membership Shake-Up in Two Years",
+  "teaser": "Engineering and construction company Tecnicas Reunidas SA will be added to Spain’s benchmark stock index as part of the first revamp of the blue-chip gauge in more than two years.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-11/spain-s-ibex-35-gets-first-membership-shake-up-in-two-years",
+  "published": "2026-12-11T07:45:02+00:00",
+  "seen": "2026-12-11T08:30:23+00:00"
+ },
+ {
+  "id": "d8179870f1d9",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Ukraine Loan Revives Calls to Unlock EU Sovereign Bond Status",
+  "teaser": "A new €45 billion ($48.9 billion) loan for Ukraine is renewing calls for the European Union to have its bonds classified as sovereign debt.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-11/ukraine-loan-revives-debate-to-unlock-eu-s-sovereign-bond-status",
+  "published": "2026-12-11T07:41:27+00:00",
+  "seen": "2026-12-11T08:30:23+00:00"
+ },
+ {
+  "id": "016c2854ccf0",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Bangladesh Seeks India Talks as Ganges Water Treaty Nears Expiry",
+  "teaser": "Bangladesh has sought immediate talks with India on sharing Ganges River water, a senior government adviser said, as a 30-year-old treaty is set to expire Saturday with no formal negotiations underway.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-11/bangladesh-seeks-india-talks-as-ganges-water-treaty-nears-expiry",
+  "published": "2026-12-11T07:40:48+00:00",
+  "seen": "2026-12-11T08:30:23+00:00"
+ },
+ {
+  "id": "bc50469620cb",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Market Guru Raamdeo Agrawal Sees Indian Stocks Gaining From AI Shift",
+  "teaser": "Motilal Oswal Financial Services Chairman and Co-Founder Raamdeo Agrawal says India could benefit as global investors diversify away from AI stocks. He also sees strong corporate earnings supporting further gains in Indian equities. (Source: Bloomberg)",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-11/billionaire-raamdeo-agrawal-on-indian-markets-video",
+  "published": "2026-12-11T07:39:43+00:00",
+  "seen": "2026-12-11T08:30:23+00:00"
+ },
+ {
+  "id": "46f23ee18e74",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "Long-Dated U.S. Treasury Yields Hit Two-Week Low",
+  "teaser": "Long-dated Treasury yields fell to two-week lows in Asian trade on Friday, as investors flocked to safe-haven assets from declining stock markets.",
+  "link": "https://www.wsj.com/economy/long-dated-u-s-treasury-yields-hit-two-week-low-225cc53a?mod=rss_markets_main",
+  "published": "2026-12-11T07:30:00+00:00",
+  "seen": "2026-12-11T08:30:23+00:00"
+ },
+ {
+  "id": "69f8c6e1da0d",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "FTSE 100 Live Updates: Investors Rotate Into Bonds as Stock Selloff Extends",
+  "teaser": "",
+  "link": "https://www.bloomberg.com/news/live-blog/2026-12-11/ftse-100-live-updates-uk-gdp-iip-pound-gilts-bonds-ai-stocks-nvidia-what-s-moving-uk-markets-right-now-markets-today",
+  "published": "2026-12-11T06:49:38+00:00",
+  "seen": "2026-12-11T08:30:23+00:00"
+ },
+ {
+  "id": "7b20e1a98dc9",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Reliance to Pay India $1.77 Billion to Settle Gas Dispute",
+  "teaser": "Reliance Industries Ltd. has agreed to pay the Indian government 163.7 billion rupees ($1.8 billion) to settle a decade-old dispute over natural gas that migrated from adjoining fields operated by state-run Oil & Natural Gas Corp. into its block off India’s east coast.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-11/reliance-to-pay-india-govt-1-77b-to-settle-kg-basin-case",
+  "published": "2026-12-11T06:40:47+00:00",
+  "seen": "2026-12-11T08:30:23+00:00"
+ },
+ {
+  "id": "4fbcb28318f1",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Treasuries Extend Gains as Tech Stock Losses Fuel Haven Bids",
+  "teaser": "Benchmark Treasuries headed for a third day of gains as losses in technology stocks fueled demand for the safety of US government debt.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-11/treasuries-extend-gains-as-tech-stock-losses-fuel-haven-bids",
+  "published": "2026-12-11T06:29:47+00:00",
+  "seen": "2026-12-11T08:30:23+00:00"
+ },
+ {
   "id": "7ed46d877b22",
   "source": "Financial Times",
   "lang": "en",
@@ -537,6 +702,17 @@
   "link": "https://www.bloomberg.com/news/articles/2026-12-10/goldman-s-trivedi-sees-growing-risk-of-repeat-yen-intervention",
   "published": "2026-12-10T22:26:56+00:00",
   "seen": "2026-12-11T00:30:40+00:00"
+ },
+ {
+  "id": "44cff419c2b8",
+  "source": "MarketWatch",
+  "lang": "en",
+  "weight": 6,
+  "title": "Private equity in your 401(k)? Trump says yes. Warren Buffett said no.",
+  "teaser": "Many 401(k) already offer hedge funds, gold and crypto. Few take the option to buy them — usually for good reason.",
+  "link": "https://www.marketwatch.com/story/private-equity-in-your-401-k-trump-says-yes-warren-buffett-said-no-e6565327?mod=mw_rss_topstories",
+  "published": "2026-12-10T22:26:00+00:00",
+  "seen": "2026-12-11T08:30:23+00:00"
  },
  {
   "id": "2ab00b2ac67b",
@@ -1219,6 +1395,17 @@
   "link": "https://www.bloomberg.com/news/videos/2026-12-10/investing-in-india-s-space-infrastructure-video",
   "published": "2026-12-10T15:59:51+00:00",
   "seen": "2026-12-10T16:30:12+00:00"
+ },
+ {
+  "id": "2715cd9bb177",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Bloomberg India Presents: Space, Defense and the New Economy",
+  "teaser": "India is emerging as a new frontier for space and defense technology. Bloomberg India senior editor Menaka Doshi speaks with guests at a Bloomberg.com subscriber event on how private capital, homegrown innovation and shifting geopolitical priorities are accelerating growth…",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-10/bloomberg-india-space-defense-and-the-new-economy-video",
+  "published": "2026-12-10T15:59:04+00:00",
+  "seen": "2026-12-11T08:30:23+00:00"
  },
  {
   "id": "1ad0c4742b43",
@@ -3111,192 +3298,5 @@
   "link": "https://www.bloomberg.com/news/articles/2026-12-09/jbs-national-beef-targeted-by-usda-in-new-meatpacker-probe",
   "published": "2026-12-09T20:59:55+00:00",
   "seen": "2026-12-10T00:30:25+00:00"
- },
- {
-  "id": "36ecaa3dd152",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "US pleads with shipowners to take more risk to get oil through Strait of Hormuz",
-  "teaser": "American officials ask companies to transport larger volumes of crude through the strategic waterway despite attacks by Iran",
-  "link": "https://www.ft.com/content/bee86882-cb78-49b4-8955-45af0e9ea78f?syn-25a6b1a6=1",
-  "published": "2026-12-09T20:46:57+00:00",
-  "seen": "2026-12-10T00:30:25+00:00"
- },
- {
-  "id": "0ef474a48065",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Europe Rewrites Merger Playbook",
-  "teaser": "Bloomberg’s Crystal Tse joins Guy Johnson on “Bloomberg Deals.” The European Union unveiled a revamped merger policy aimed at bolstering its ability to compete with American and Chinese business giants, paving the way for big deals it might once have vetoed. (Source: Bloomberg)",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-09/europe-rewrites-merger-playbook-video",
-  "published": "2026-12-09T20:22:47+00:00",
-  "seen": "2026-12-09T20:30:14+00:00"
- },
- {
-  "id": "48103274a548",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "U.S. Treasury Yields Choppy After Fed Rate Hike",
-  "teaser": "Treasury yields rose briefly before turning lower again after the Federal Reserve raised interest rates as expected and indicated more tightening ahead.",
-  "link": "https://www.wsj.com/economy/central-banking/u-s-treasury-yields-fall-ahead-of-anticipated-25-basis-point-fed-interest-rate-hike-ab2ac4f0?mod=rss_markets_main",
-  "published": "2026-12-09T20:22:00+00:00",
-  "seen": "2026-12-09T20:30:14+00:00"
- },
- {
-  "id": "fc59484452a7",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "US Federal Reserve Raises Benchmark Rate 25 Basis Points",
-  "teaser": "Six months into the Fed’s Kevin Warsh era, there is far less forward guidance day-to-day. But there is also more resistance to pressure from President Trump than many had anticipated. (Source: Bloomberg)",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-09/us-federal-reserve-raises-benchmark-rate-25-basis-points-video",
-  "published": "2026-12-09T20:11:39+00:00",
-  "seen": "2026-12-09T20:30:14+00:00"
- },
- {
-  "id": "573d9988cfcb",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Warsh Says Fed Is Not Behind the Curve on Rates",
-  "teaser": "Federal Reserve Chairman Kevin Warsh says the labor markets are largely in balance and inflation is too high during a news conference after the Fed decided to raise interest rates by a quarter percentage point. (Source: Bloomberg)",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-09/warsh-says-fed-is-not-behind-the-curve-on-rates-video",
-  "published": "2026-12-09T20:07:03+00:00",
-  "seen": "2026-12-09T20:30:14+00:00"
- },
- {
-  "id": "41f4a0ae078b",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Take Women’s Clubs Out Of The Men’s: Bex Smith",
-  "teaser": "Bex Smith, CEO and founder of Crux Football, joins Guy Johnson on “Bloomberg Deals.” They discuss why women’s football clubs deserve to be led by owners who are focused on women’s sports. Smith was part of Bloomberg’s “Women, Money & Power” conference in London. (Source:…",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-09/take-women-s-clubs-out-of-the-men-s-bex-smith-video",
-  "published": "2026-12-09T20:05:05+00:00",
-  "seen": "2026-12-09T20:30:14+00:00"
- },
- {
-  "id": "e619d34d0387",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Missouri Sues Mosaic (MOS), Nutrien (NTR), CF (CF) Over Fertilizer Price-Fixing",
-  "teaser": "The world’s top fertilizer producers conspired to restrict supplies of nitrogen, phosphorous and potassium to illegally inflate prices they charged to farmers, according to an antitrust lawsuit filed by Missouri’s attorney general.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-09/missouri-sues-mosaic-mos-nutrien-ntr-cf-cf-over-fertilizer-price-fixing",
-  "published": "2026-12-09T20:03:24+00:00",
-  "seen": "2026-12-10T04:12:04+00:00"
- },
- {
-  "id": "2f1a436020aa",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Fed Chair Warsh Says Inflation Is Too High",
-  "teaser": "Federal Reserve Chair Kevin Warsh says inflation has remained too high and it's an unfair burden on Americans. He speaks during a news conference after the Fed decided to raise interest rates by a quarter percentage point. (Source: Bloomberg)",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-09/fed-chair-warsh-says-inflation-is-too-high-video",
-  "published": "2026-12-09T19:59:32+00:00",
-  "seen": "2026-12-09T20:30:14+00:00"
- },
- {
-  "id": "e3e7777718cc",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Nvidia SEC Deadline, Broadcom Earnings Test",
-  "teaser": "Nvidia faces a critical SEC deadline, while Broadcom braces for an earnings test. The Fed prepares to hike rates, defying President Trump. Plus, global leaders tackle AI and geopolitical risks at Bloomberg’s Women, Money & Power Conference. And Citizens CEO Bruce Van Saun joins…",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-09/bloomberg-open-interest-12-9-2026-video",
-  "published": "2026-12-09T19:53:00+00:00",
-  "seen": "2026-12-09T20:30:14+00:00"
- },
- {
-  "id": "36c45aa2754f",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Crux Football Is Separating Women’s Clubs From Men’s: CEO",
-  "teaser": "Bex Smith, CEO and founder of Crux Football, joins Guy Johnson on “Bloomberg Deals.” They discuss why women’s football clubs deserve to be led by owners who are focused on women’s sports. Smith was part of Bloomberg’s “Women, Money & Power” conference in London. (Source:…",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-09/crux-football-is-splitting-women-s-clubs-from-men-s-ceo-video",
-  "published": "2026-12-09T19:51:07+00:00",
-  "seen": "2026-12-09T20:30:14+00:00"
- },
- {
-  "id": "17529219c68d",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Rate Hike Will Help Fed Hit Inflation Goal, Warsh Says",
-  "teaser": "Federal Reserve Chair Kevin Warsh says today's interest rate hike will help the committee reach it's target of 2% inflation. He speaks in Washington. (Source: Bloomberg)",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-09/rate-hike-will-help-fed-hit-inflation-goal-warsh-says-video",
-  "published": "2026-12-09T19:48:37+00:00",
-  "seen": "2026-12-09T20:30:14+00:00"
- },
- {
-  "id": "b233e665700e",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Dollar Gains as Fed Hikes, Traders Bet on Further Tightening",
-  "teaser": "The dollar climbed as the Federal Reserve delivered a widely expected interest-rate hike and signaled further policy tightening is ahead.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-09/dollar-gains-as-fed-hikes-traders-bet-on-further-tightening",
-  "published": "2026-12-09T19:43:29+00:00",
-  "seen": "2026-12-09T20:30:14+00:00"
- },
- {
-  "id": "edf78cb78630",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Bob Michele Says Fed’s Dot Plot Reveals ‘How Wrong We All Were’",
-  "teaser": "JPMorgan Asset Management’s Bob Michele said Federal Reserve policymakers’ forecast exposed their concern over the need for more interest-rate increases and taught Wall Street “how wrong we all were” about the outlook for 2027.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-09/bob-michele-says-fed-s-dot-plot-reveals-how-wrong-we-all-were",
-  "published": "2026-12-09T19:40:21+00:00",
-  "seen": "2026-12-09T20:30:14+00:00"
- },
- {
-  "id": "9aa65ab131ae",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "Planning to pay off debt and save more in 2027? What more Fed rate hikes mean for your financial resolutions.",
-  "teaser": "The Fed hiked its benchmark interest rate for the second time in 2026, and signaled more rate increases for next year",
-  "link": "https://www.marketwatch.com/story/planning-to-pay-off-debt-and-save-more-in-2027-why-wednesdays-fed-decision-is-critical-for-your-financial-resolutions-76e94eb6?mod=mw_rss_topstories",
-  "published": "2026-12-09T19:37:00+00:00",
-  "seen": "2026-12-09T20:30:14+00:00"
- },
- {
-  "id": "adc3ae6b236f",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Jeff Bezos Takes Stake in Liverpool FC",
-  "teaser": "Bloomberg’s Giles Turner joins Guy Johnson on “Bloomberg Deals.” They discuss the sale of a 38% stake in Liverpool FC to a group that includes Jeff Bezos. (Source: Bloomberg)",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-09/jeff-bezos-takes-stake-in-liverpool-fc-video",
-  "published": "2026-12-09T19:32:57+00:00",
-  "seen": "2026-12-09T20:30:14+00:00"
- },
- {
-  "id": "40bc80e0c20e",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Samsung to Buy Modexus, SpaceX-Tesla Merger Nixed",
-  "teaser": "Bloomberg’s Ryan Gould joins Guy Johnson on “Bloomberg Deals.” Samsung has agreed to acquire cooling-systems maker Modexus Solutions for an equity value of about $14.5 billion. They also discuss the unravelling of the Tesla and SpaceX merger. (Source: Bloomberg)",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-09/samsung-to-buy-modexus-spacex-tesla-merger-nixed-video",
-  "published": "2026-12-09T19:24:09+00:00",
-  "seen": "2026-12-09T20:30:14+00:00"
- },
- {
-  "id": "ea7c34b08bd2",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Wall St Surges Toward M&A Record",
-  "teaser": "Bloomberg’s Sree Vidya Bhaktavatsalam joins Guy Johnson on “Bloomberg Deals.” Wall Street nears a record year for mergers and acquisitions. (Source: Bloomberg)",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-09/wall-st-surges-toward-m-a-record-video",
-  "published": "2026-12-09T19:23:02+00:00",
-  "seen": "2026-12-09T20:30:14+00:00"
  }
 ]
