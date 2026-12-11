@@ -1,5 +1,65 @@
 [
  {
+  "id": "2876c4f42427",
+  "source": "Financial Times",
+  "link": "https://www.ft.com/content/a3bd3025-d6b1-4991-8272-c3a21265e5fa?syn-25a6b1a6=1",
+  "title_uk": "Регулятори США рідше визнаватимуть небанківські компанії системно важливими",
+  "summary_uk": "Адміністрація Трампа змінює підхід до нагляду за системними ризиками поза банківським сектором. Замість присвоєння статусу окремим установам регулятори зосередяться на ризикованих практиках на фінансових ринках загалом.",
+  "category": "policy",
+  "published": "2026-12-10T23:29:57+00:00",
+  "added": "2026-12-11T04:30:13+00:00"
+ },
+ {
+  "id": "716f698c8f53",
+  "source": "Bloomberg",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-10/drahi-s-optimum-eyes-possible-bankruptcy-as-soon-as-next-week",
+  "title_uk": "Optimum Патріка Драї може подати на банкрутство вже наступного тижня",
+  "summary_uk": "Американська компанія Optimum Communications готується подати заяву про банкрутство за главою 11 Кодексу США про банкрутство, повідомляють джерела Bloomberg. Процедура має допомогти реструктуризувати її борг, що перевищує $26 млрд.",
+  "category": "companies",
+  "published": "2026-12-10T21:36:23+00:00",
+  "added": "2026-12-11T04:30:13+00:00"
+ },
+ {
+  "id": "92fb8342686a",
+  "source": "Bloomberg",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-10/latest-oil-market-news-and-analysis-for-dec-11",
+  "title_uk": "Нафта прямує до тижневого зниження попри атаки на танкери",
+  "summary_uk": "Ціни на нафту рухаються до падіння за підсумками тижня: очікування рясних поставок на ринку переважують ризики від посилення атак на танкери на Близькому Сході. Від вартості нафти залежать ціни на пальне, зокрема в Україні, а також експортні доходи Росії.",
+  "category": "energy",
+  "published": "2026-12-10T23:04:47+00:00",
+  "added": "2026-12-11T04:30:13+00:00"
+ },
+ {
+  "id": "d9bac39dc9af",
+  "source": "The Wall Street Journal",
+  "link": "https://www.wsj.com/finance/stocks/nikkei-falls-3-3-dragged-by-chip-related-stocks-c1877d56?mod=rss_markets_main",
+  "title_uk": "Японський індекс Nikkei впав на 3,3% під тиском акцій чипмейкерів",
+  "summary_uk": "Фондовий ринок Японії різко знизився, найбільше втратили компанії, пов'язані з напівпровідниками. Тиск посилили свіжі дані про високу споживчу інфляцію в США, після яких зросла ймовірність подальших підвищень ставки ФРС.",
+  "category": "markets",
+  "published": "2026-12-11T00:19:00+00:00",
+  "added": "2026-12-11T04:30:13+00:00"
+ },
+ {
+  "id": "5668d06c4717",
+  "source": "The Wall Street Journal",
+  "link": "https://www.wsj.com/finance/investing/u-s-stocks-slide-on-inflation-nvidia-ai-funding-fears-b29dcc33?mod=rss_markets_main",
+  "title_uk": "Акції США знизилися через інфляцію, кризу навколо Nvidia та фінансування ШІ",
+  "summary_uk": "Американський фондовий ринок завершив день падінням. Стійка споживча інфляція та тривала криза навколо Nvidia посилили тривогу інвесторів щодо буму штучного інтелекту, який значною мірою фінансується в борг.",
+  "category": "markets",
+  "published": "2026-12-10T22:45:00+00:00",
+  "added": "2026-12-11T04:30:13+00:00"
+ },
+ {
+  "id": "cc15b9f1844f",
+  "source": "Економічна правда",
+  "link": "https://epravda.com.ua/biznes/nibulon-pripiniv-platiti-bankam-vidsotki-za-kreditami-828581/",
+  "title_uk": "«Нібулон» припинив сплачувати банкам відсотки за кредитами",
+  "summary_uk": "Агрохолдинг «Нібулон» зупинив виплату відсотків за банківськими кредитами, пояснивши це потребою зберегти ліквідність. Кредитний портфель компанії становить близько $540 млн, а 68% її потужностей наразі не працюють. Рішення безпосередньо зачіпає банки, які кредитують агрохолдинг.",
+  "category": "ukraine",
+  "published": "2026-12-10T16:45:00+00:00",
+  "added": "2026-12-11T04:30:13+00:00"
+ },
+ {
   "id": "4ddbfadb7070",
   "source": "CNBC",
   "link": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html",
@@ -1204,86 +1264,5 @@
   "category": "ukraine",
   "published": "2026-12-07T05:00:06+00:00",
   "added": "2026-12-07T08:30:00+00:00"
- },
- {
-  "id": "digest-2026-12-07",
-  "kind": "digest",
-  "category": "digest",
-  "title_uk": "Ранковий дайджест: 7 грудня",
-  "summary_uk": "Три головні події фінансового світу за минулу добу.",
-  "source": "Fuzion Societe",
-  "link": "https://t.me/fuzionsoc",
-  "items": [
-   {
-    "title_uk": "Біржі Волл-стріт переходять на торги 23 години на добу",
-    "summary_uk": "Американські біржі розпочали майже цілодобову торгівлю, тож нова сесія стартує вже вранці за азійським часом.",
-    "source": "Financial Times",
-    "link": "https://www.ft.com/content/091cb611-555f-4ff0-b295-cfec7b645651?syn-25a6b1a6=1"
-   },
-   {
-    "title_uk": "Фондовий ринок Тайваню впав на 5% через перевірку поставок Nvidia",
-    "summary_uk": "Індекс Taiex обвалився після заяви Nvidia про перегляд частини поставок на Тайвані на відповідність законам США.",
-    "source": "Bloomberg",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-07/taiwan-stocks-tumble-5-as-nvidia-reviews-chip-shipments"
-   },
-   {
-    "title_uk": "Золото дешевшає напередодні рішення ФРС щодо ставки",
-    "summary_uk": "Ціни на золото знизилися на азійських торгах: інвестори оцінюють курс ФРС перед її рішенням і даними про інфляцію.",
-    "source": "The Wall Street Journal",
-    "link": "https://www.wsj.com/finance/commodities-futures/gold-falls-as-investors-assess-outlook-for-u-s-monetary-policy-63f5b66b?mod=rss_markets_main"
-   }
-  ],
-  "published": "2026-12-07T05:44:03+00:00",
-  "added": "2026-12-07T05:44:03+00:00"
- },
- {
-  "id": "c52121750b60",
-  "source": "The Wall Street Journal",
-  "link": "https://www.wsj.com/finance/commodities-futures/oil-flat-risk-off-tone-likely-weighing-on-sentiment-12ba90fe?mod=rss_markets_main",
-  "title_uk": "Нафта торгується без змін на тлі обережних настроїв на ринках",
-  "summary_uk": "Ціни на нафту на азійських торгах залишалися стабільними. За оцінкою аналітиків ANZ, на настрої може тиснути загальне уникнення ризику: трейдери не поспішають відкривати великі позиції в Brent.",
-  "category": "energy",
-  "published": "2026-12-07T00:55:00+00:00",
-  "added": "2026-12-07T04:29:55+00:00"
- },
- {
-  "id": "fc9e9da38f7f",
-  "source": "The Wall Street Journal",
-  "link": "https://www.wsj.com/finance/commodities-futures/gold-falls-as-investors-assess-outlook-for-u-s-monetary-policy-63f5b66b?mod=rss_markets_main",
-  "title_uk": "Золото дешевшає напередодні рішення ФРС і даних про інфляцію",
-  "summary_uk": "На ранніх торгах в Азії ціни на золото знизилися. Інвестори зважують перспективи монетарної політики США перед засіданням Федеральної резервної системи та публікацією даних про інфляцію.",
-  "category": "markets",
-  "published": "2026-12-07T01:39:00+00:00",
-  "added": "2026-12-07T04:29:55+00:00"
- },
- {
-  "id": "d2fb4ffcbeaa",
-  "source": "Bloomberg",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-06/bond-traders-guessing-fed-s-path-in-2027-are-casting-a-wide-net",
-  "title_uk": "Інвестори в облігації найбільше з 2023 року розходяться в оцінках курсу ФРС на 2027 рік",
-  "summary_uk": "Думки власників облігацій щодо руху ставок у США наступного року розділилися найсильніше з 2023 року. Це відображає зростання сумнівів, чи зможе Федеральна резервна система знизити інфляцію, не загальмувавши економіку. Від курсу ФРС залежить вартість долара та запозичень у всьому світі.",
-  "category": "economy",
-  "published": "2026-12-06T19:53:07+00:00",
-  "added": "2026-12-07T04:29:55+00:00"
- },
- {
-  "id": "4b68faed1b61",
-  "source": "Bloomberg",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-07/taiwan-stocks-tumble-5-as-nvidia-reviews-chip-shipments",
-  "title_uk": "Фондовий індекс Тайваню впав на 5% після перегляду поставок чипів Nvidia",
-  "summary_uk": "Тайванський індекс Taiex у понеділок обвалився на 5%. Падіння сталося після того, як Nvidia повідомила, що переглядає частину поставок продукції на Тайвані, аби перевірити їхню відповідність законодавству США.",
-  "category": "markets",
-  "published": "2026-12-07T01:31:08+00:00",
-  "added": "2026-12-07T04:29:55+00:00"
- },
- {
-  "id": "5a7ec89fd1a8",
-  "source": "The Economist",
-  "link": "https://www.economist.com/finance-and-economics/2026/12/06/the-stock-market-has-become-impossible-to-value",
-  "title_uk": "The Economist: фондовий ринок стало майже неможливо оцінити",
-  "summary_uk": "За оцінкою The Economist, стрімке зростання прибутків компаній збиває звичні індикатори оцінки акцій. Через це традиційні мірила дорожнечі чи дешевизни ринку дають менш надійні сигнали.",
-  "category": "markets",
-  "published": "2026-12-06T18:19:02+00:00",
-  "added": "2026-12-07T00:29:54+00:00"
  }
 ]
