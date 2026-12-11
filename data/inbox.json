@@ -1,5 +1,214 @@
 [
  {
+  "id": "859f4445ed83",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Japan Bonds Rally as AI-Driven Stock Selloff Spurs Haven Demand",
+  "teaser": "Japanese government bonds broadly rallied Friday, tracking gains in US Treasuries, as a rout in technology shares fueled by concerns over the financing of the artificial intelligence boom drove investors toward havens.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-11/japan-bonds-rally-as-ai-driven-stock-selloff-spurs-haven-demand",
+  "published": "2026-12-11T04:03:50+00:00",
+  "seen": "2026-12-11T04:30:27+00:00"
+ },
+ {
+  "id": "59733bef7b6a",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Iron Ore Slumps to Three-Week Low on Weak China Steel Demand",
+  "teaser": "Iron ore fell for a second day to touch a three-week low as weak steel output in China and slow winter restocking weighed on demand.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-11/iron-ore-slumps-to-three-week-low-on-weak-china-steel-demand",
+  "published": "2026-12-11T03:38:32+00:00",
+  "seen": "2026-12-11T04:30:27+00:00"
+ },
+ {
+  "id": "cbb9afb50948",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "Asian Currencies Weaken as U.S. CPI Data Firms Rate-Hike Bets",
+  "teaser": "Asian currencies mostly weakened against the dollar after U.S. consumer-inflation data cemented expectations of further rate hikes from the Federal Reserve.",
+  "link": "https://www.wsj.com/finance/currencies/japan-might-tap-fed-facility-to-defend-yen-e9c942d6?mod=rss_markets_main",
+  "published": "2026-12-11T03:33:00+00:00",
+  "seen": "2026-12-11T04:30:27+00:00"
+ },
+ {
+  "id": "52fe6b678440",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "EM Stocks, Currencies Drop on Worries Over AI, Higher US Rates",
+  "teaser": "Emerging-market stocks slumped, driven by a selloff in technology shares, as signs that US borrowing costs may rise further deepened concerns over the massing funding needs of artificial intelligence projects.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-11/em-stocks-currencies-drop-on-worries-over-ai-higher-us-rates",
+  "published": "2026-12-11T03:31:14+00:00",
+  "seen": "2026-12-11T04:30:27+00:00"
+ },
+ {
+  "id": "642c61ff7bcb",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Israel’s Eisenkot Unseats Netanyahu After Narrow Vote",
+  "teaser": "Gadi Eisenkot replaced Benjamin Netanyahu as Israel’s prime minister following a parliamentary vote that passed with 58 lawmakers in favor of Eisenkot’s government against 50 in opposition. Bloomberg's Jon Herskovitz has more. (Source: Bloomberg)",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-11/israel-s-eisenkot-unseats-netanyahu-after-narrow-vote-video",
+  "published": "2026-12-11T03:29:57+00:00",
+  "seen": "2026-12-11T04:30:27+00:00"
+ },
+ {
+  "id": "79ccd9f00c26",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Sub-3% Debt Costs for Brazil, Fortescue Show Panda Bonds’ Appeal",
+  "teaser": "Brazil and Australian iron ore giant Fortescue Ltd. priced panda bonds this week with their lowest coupons in years, making them the latest issuers to seek out cheaper Chinese financing as dollar-denominated borrowing costs remain elevated.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-11/sub-3-debt-costs-for-brazil-fortescue-show-panda-bonds-appeal",
+  "published": "2026-12-11T03:20:28+00:00",
+  "seen": "2026-12-11T04:30:27+00:00"
+ },
+ {
+  "id": "8af967f48c05",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Asian markets tumble on fears of further US rate rises",
+  "teaser": "Falls follow sharp declines on Wall Street on Thursday, while yen also struggles",
+  "link": "https://www.ft.com/content/57c5e95a-0384-40ea-962c-c82fb2480faf?syn-25a6b1a6=1",
+  "published": "2026-12-11T03:19:09+00:00",
+  "seen": "2026-12-11T04:30:27+00:00"
+ },
+ {
+  "id": "ef903606557b",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Taiwan, Korea Stocks Lead Tech Rout in Asia as AI Jitters Deepen",
+  "teaser": "Asian stocks tumbled, led by technology-heavy markets in Taiwan and South Korea, on investor concerns over chip controls and financing for the artificial-intelligence buildout.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-11/taiwan-korea-stocks-lead-tech-rout-in-asia-as-ai-jitters-deepen",
+  "published": "2026-12-11T02:54:55+00:00",
+  "seen": "2026-12-11T04:30:27+00:00"
+ },
+ {
+  "id": "f07b7f2484d1",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Yen Intervention Seen as Less Effective Amid Dollar Strength",
+  "teaser": "As the yen weakens deeper into the 160-per-dollar range, raising the risk of Japanese government intervention, strategists warn that attempts to prop up the currency are less likely to succeed.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-11/yen-intervention-seen-as-less-effective-amid-dollar-strength",
+  "published": "2026-12-11T02:45:24+00:00",
+  "seen": "2026-12-11T04:30:27+00:00"
+ },
+ {
+  "id": "4a8b1b9900ff",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "Asian Markets Slide as Tech Selloff, Fed Concerns Weigh",
+  "teaser": "Investors trimmed technology holdings amid anxieties over AI financing, compounded by ongoing scrutiny surrounding Nvidia.",
+  "link": "https://www.wsj.com/finance/stocks/asian-markets-slide-as-tech-selloff-fed-concerns-weigh-f11019a0?mod=rss_markets_main",
+  "published": "2026-12-11T02:33:00+00:00",
+  "seen": "2026-12-11T04:30:27+00:00"
+ },
+ {
+  "id": "7b24782f6a0f",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "China’s Bond Rally Set to Extend After Key Meeting, Analysts Say",
+  "teaser": "China’s government bonds are finding solid support to sustain a rally, as the Communist Party’s high-level meeting suggests scope for monetary easing next year, according to analysts.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-11/china-s-bond-rally-set-to-extend-after-key-meeting-analysts-say",
+  "published": "2026-12-11T02:31:20+00:00",
+  "seen": "2026-12-11T04:30:27+00:00"
+ },
+ {
+  "id": "c51858546cdc",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "India Mutual Fund Investors Turn to Gold Amid November Stock Rally",
+  "teaser": "Gold ETFs drew inflows of 90.76 billion rupees, the highest in 10 months.",
+  "link": "https://www.bloomberg.com/news/newsletters/2026-12-11/india-mutual-fund-investors-turn-to-gold-amid-november-stock-rally",
+  "published": "2026-12-11T02:30:52+00:00",
+  "seen": "2026-12-11T04:30:27+00:00"
+ },
+ {
+  "id": "85b4dcddeba3",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Texas Buys $500 Million of Gold Bars With Rainy Day Fund",
+  "teaser": "Texas bought nearly $500 million in gold bars using money from its rainy day fund, the reserve it can draw on to cover budget shortfalls.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-11/texas-buys-500-million-of-gold-bars-with-rainy-day-fund",
+  "published": "2026-12-11T02:11:32+00:00",
+  "seen": "2026-12-11T04:30:27+00:00"
+ },
+ {
+  "id": "f048d467368b",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "The Warning Signs Flashing Red About America’s Unprecedented Bet on AI",
+  "teaser": "There are growing signs of strain in the artificial-intelligence build-out, from slowing construction at some data centers to soaring default risks, rising interest rates and more cautious backers.",
+  "link": "https://www.wsj.com/tech/ai/the-warnings-signs-flashing-red-about-americas-unprecedented-bet-on-ai-63324a4b?mod=rss_markets_main",
+  "published": "2026-12-11T02:00:00+00:00",
+  "seen": "2026-12-11T04:30:27+00:00"
+ },
+ {
+  "id": "5d82eb19af7e",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Australia Lowers Bond Issuance Plan as Yields Remain Elevated",
+  "teaser": "Australia has lowered its sovereign debt issuance plans as it seeks to curb spending and contain borrowing costs in the face of elevated bond yields.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-11/australia-lowers-bond-issuance-plan-as-yields-remain-elevated",
+  "published": "2026-12-11T01:54:44+00:00",
+  "seen": "2026-12-11T04:30:27+00:00"
+ },
+ {
+  "id": "3d30a07cadcb",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "Gold Falls on Further Rate Hike Expectations",
+  "teaser": "Gold fell in early Asian trade. Although the U.S. November CPI was in line with consensus, it failed to offer any relief, Commerzbank Research said.",
+  "link": "https://www.wsj.com/finance/commodities-futures/gold-falls-on-further-rate-hike-expectations-898b57cd?mod=rss_markets_main",
+  "published": "2026-12-11T01:48:00+00:00",
+  "seen": "2026-12-11T04:30:27+00:00"
+ },
+ {
+  "id": "2bee8de3328d",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Australia’s Bonds Extend Rally as Stock Slump Spurs Haven Demand",
+  "teaser": "Australian bonds extended a rally as a tech-driven slide in stocks and widespread cyberattacks lift demand for haven assets.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-11/australia-s-bonds-extend-rally-as-stock-slump-spurs-haven-demand",
+  "published": "2026-12-11T01:03:50+00:00",
+  "seen": "2026-12-11T04:30:27+00:00"
+ },
+ {
+  "id": "a39783351190",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Gulf Oil Exports to Rise Despite Tanker Attacks, Goldman Says",
+  "teaser": "Energy exports from the Persian Gulf are expected to rise this month despite escalating attacks on tankers, as shipowners adapt to persistent threats, according to Goldman Sachs Group Inc.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-11/gulf-oil-exports-to-rise-despite-tanker-attacks-goldman-says",
+  "published": "2026-12-11T00:58:57+00:00",
+  "seen": "2026-12-11T04:30:27+00:00"
+ },
+ {
+  "id": "4a0ba37067eb",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Europe seeks to halt global US controls on AI hardware",
+  "teaser": "Legislation proposed in Washington could stop the Netherlands’ ASML selling its chipmaking machines to China",
+  "link": "https://www.ft.com/content/a7889d28-94bf-4cbd-a622-0c0516730ba8?syn-25a6b1a6=1",
+  "published": "2026-12-11T00:20:29+00:00",
+  "seen": "2026-12-11T04:30:27+00:00"
+ },
+ {
   "id": "d9bac39dc9af",
   "source": "The Wall Street Journal",
   "lang": "en",
@@ -20,6 +229,17 @@
   "link": "https://www.bloomberg.com/news/articles/2026-12-11/korea-s-ls-to-supply-rare-earths-to-us-as-defense-demand-surges",
   "published": "2026-12-11T00:17:31+00:00",
   "seen": "2026-12-11T00:30:40+00:00"
+ },
+ {
+  "id": "e720946901e7",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Japan Stocks Sink as Higher Rate Prospects Hit AI Shares",
+  "teaser": "Japanese stocks plunged as mounting concerns over rising financing costs for the AI buildout and the prospect of further Federal Reserve tightening fueled a selloff in chip stocks.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-11/japan-stocks-skid-as-fed-rate-outlook-dents-high-growth-ai-trade",
+  "published": "2026-12-11T00:16:44+00:00",
+  "seen": "2026-12-11T04:30:27+00:00"
  },
  {
   "id": "dc14fbec769e",
@@ -1054,6 +1274,17 @@
   "link": "https://www.ft.com/content/00375092-f1a0-47d3-bb60-4b26c3ca1de6?syn-25a6b1a6=1",
   "published": "2026-12-10T14:36:18+00:00",
   "seen": "2026-12-10T16:30:12+00:00"
+ },
+ {
+  "id": "cbb47ad7196a",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "11 of the Best Financial Advisor Companies: Well-Known Fiduciary Investment Firms to Consider",
+  "teaser": "We analyzed everything from advisor credentials to fees to portfolio options at some of the larger and more well-known registered investment advisor firms, to help you select a firm that could best connect you with a fiduciary financial advisor.",
+  "link": "https://www.wsj.com/buyside/personal-finance/financial-advisors/best-financial-advisors?mod=rss_markets_main",
+  "published": "2026-12-10T14:25:00+00:00",
+  "seen": "2026-12-11T04:30:27+00:00"
  },
  {
   "id": "321c2120524c",
@@ -3067,236 +3298,5 @@
   "link": "https://www.marketwatch.com/story/this-mega-backdoor-roth-strategy-lets-high-earners-stash-75-000-in-their-401-k-in-2027-42f9c8df?mod=mw_rss_topstories",
   "published": "2026-12-09T18:21:00+00:00",
   "seen": "2026-12-09T20:30:14+00:00"
- },
- {
-  "id": "404b94bc561c",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Weil’s London staff angered over pay deal U-turn",
-  "teaser": "Junior lawyers at collapsed firm were initially offered upfront payment for their notice periods",
-  "link": "https://www.ft.com/content/dac64018-3eb6-4517-9aa3-29b91fd46faa?syn-25a6b1a6=1",
-  "published": "2026-12-09T18:15:24+00:00",
-  "seen": "2026-12-09T20:30:14+00:00"
- },
- {
-  "id": "6f879f1766c7",
-  "source": "Економічна правда",
-  "lang": "uk",
-  "weight": 7,
-  "title": "У Миколаєві відкрили другий \"МакДональдз\"",
-  "teaser": "Другий ресторан мережі в Миколаєві відкрився на вул. Будівельників, 3-Б. Він став 147-м рестораном \"МакДональдз\" в Україні.",
-  "link": "https://epravda.com.ua/biznes/u-mikolayevi-vidkrili-drugiy-makdonaldz-828536/",
-  "published": "2026-12-09T18:08:00+00:00",
-  "seen": "2026-12-10T04:12:04+00:00"
- },
- {
-  "id": "bb89bcb9676c",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Federal Reserve raises rates and signals further increases in 2027",
-  "teaser": "Decision defies Donald Trump’s calls for central bank to slash borrowing costs",
-  "link": "https://www.ft.com/content/9e89dbbc-e6db-44ba-81f9-fdd5bbde9e6a?syn-25a6b1a6=1",
-  "published": "2026-12-09T17:59:42+00:00",
-  "seen": "2026-12-09T20:30:14+00:00"
- },
- {
-  "id": "196b4d9beca7",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "The AI buildout is proving lucrative for SpaceX — and it shows no signs of slowing down",
-  "teaser": "SpaceX has made selling access to artificial-intelligence infrastructure core to its business, and demand doesn’t appear to be cooling, according to a key executive.",
-  "link": "https://www.marketwatch.com/story/the-ai-buildout-is-proving-lucrative-for-spacex-and-it-shows-no-signs-of-slowing-down-4d69601f?mod=mw_rss_topstories",
-  "published": "2026-12-09T17:59:00+00:00",
-  "seen": "2026-12-09T20:30:14+00:00"
- },
- {
-  "id": "09e3e2502fa1",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Canada Bonds Surge as Macklem Adopts a Neutral Rate Stance",
-  "teaser": "Canadian bonds rallied across the curve after the Bank of Canada raised its policy interest rate but hinted that it’s comfortable waiting to see more economic data before making another move.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-09/canada-bonds-surge-as-macklem-adopts-a-neutral-rate-stance",
-  "published": "2026-12-09T17:58:53+00:00",
-  "seen": "2026-12-10T00:30:25+00:00"
- },
- {
-  "id": "e146e7f564aa",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "Over 65? You have 2 years left to convert to a Roth with this tax break.",
-  "teaser": "The case against converting disregards an expiring tax break and what tax rates may be in the future",
-  "link": "https://www.marketwatch.com/story/over-65-you-have-2-years-left-to-convert-to-a-roth-with-this-tax-break-a7a2bf3a?mod=mw_rss_topstories",
-  "published": "2026-12-09T17:47:00+00:00",
-  "seen": "2026-12-09T20:30:14+00:00"
- },
- {
-  "id": "8125a0098399",
-  "source": "Економічна правда",
-  "lang": "uk",
-  "weight": 7,
-  "title": "В Естонії ухвалили закон про обмеження на придбання нерухомості росіянами і білорусами",
-  "teaser": "У середу, 9 грудня, Рійгікогу (парламент Естонії) ухвалив закон, що обмежує право громадян Росії та Білорусі купувати нерухомість в Естонії з 1 січня 2027 року.",
-  "link": "https://epravda.com.ua/svit/v-estoniji-uhvalili-zakon-pro-obmezhennya-na-pridbannya-neruhomosti-rosiyanami-i-bilorusami-828535/",
-  "published": "2026-12-09T17:47:00+00:00",
-  "seen": "2026-12-10T04:12:04+00:00"
- },
- {
-  "id": "f53e15ede825",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Apollo chief warns Nvidia turmoil could undermine AI investment boom",
-  "teaser": "Marc Rowan highlights risks of Silicon Valley’s dependence on the chipmaker for capital as well as computing power",
-  "link": "https://www.ft.com/content/0f42eb03-5976-4137-b98b-f53c0b0d8b93?syn-25a6b1a6=1",
-  "published": "2026-12-09T17:39:41+00:00",
-  "seen": "2026-12-09T20:30:14+00:00"
- },
- {
-  "id": "a25bec53a994",
-  "source": "European Central Bank",
-  "lang": "en",
-  "weight": 8,
-  "title": "Frank Elderson: Bank resilience in the age of AI and emerging risks to cryptography",
-  "teaser": "",
-  "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261209~e64049f200.en.html",
-  "published": "2026-12-09T17:30:00+00:00",
-  "seen": "2026-12-09T20:30:14+00:00"
- },
- {
-  "id": "d359b0634f8c",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Canada Touts G-7 Deals for $11 Billion in Minerals Projects",
-  "teaser": "Canada highlighted a series of critical minerals deals aimed at advancing 16 domestic projects worth C$15.7 billion ($11 billion), as the country seeks to expand mining and strengthen supply chains.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-09/canada-touts-11-billion-in-g-7-backed-critical-minerals-deals",
-  "published": "2026-12-09T17:30:00+00:00",
-  "seen": "2026-12-10T00:30:25+00:00"
- },
- {
-  "id": "3f0e6b3802bd",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "Tech, Media & Telecom Roundup: Market Talk",
-  "teaser": "Find insight on Dutch chip-equipment makers, NAND, Nvidia and more in the latest Market Talks covering Technology, Media and Telecom.",
-  "link": "https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-168191db?mod=rss_markets_main",
-  "published": "2026-12-09T17:25:00+00:00",
-  "seen": "2026-12-09T20:30:14+00:00"
- },
- {
-  "id": "6eac8d8ca1fb",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "Oracle’s stock sentiment is ‘near max negative.’ But that could be a good thing for the bulls, analysts say.",
-  "teaser": "One analyst argues that Oracle’s stock has been “overly punished” and that investors overlook its business units beyond data centers.",
-  "link": "https://www.marketwatch.com/story/oracles-stock-sentiment-is-near-max-negative-but-that-could-be-a-good-thing-for-the-bulls-analysts-say-678659eb?mod=mw_rss_topstories",
-  "published": "2026-12-09T17:23:00+00:00",
-  "seen": "2026-12-09T20:30:14+00:00"
- },
- {
-  "id": "e26be8059b6a",
-  "source": "Економічна правда",
-  "lang": "uk",
-  "weight": 7,
-  "title": "У центрі Чернігові ворог влучив у торгівельний обʼєкт: постраждала дитина",
-  "teaser": "Ввечері 9 грудня російські військові завдали удару дроном по торгівельному обʼєкту в центральній частині Чернігова.",
-  "link": "https://epravda.com.ua/infrastruktura/u-chernigovi-vorog-vluchiv-u-torgivelniy-ob-yekt-828534/",
-  "published": "2026-12-09T17:04:00+00:00",
-  "seen": "2026-12-10T04:12:04+00:00"
- },
- {
-  "id": "dbb32084c162",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "These inflation numbers will be key to the Fed’s interest-rate hikes in 2027. Here’s what to know.",
-  "teaser": "The consumer-price index could decline due to cheaper oil, but the problems go deeper than that.",
-  "link": "https://www.marketwatch.com/story/these-inflation-numbers-will-be-key-to-the-feds-interest-rate-hikes-in-2027-heres-what-to-know-4b21761c?mod=mw_rss_topstories",
-  "published": "2026-12-09T16:58:00+00:00",
-  "seen": "2026-12-09T20:30:14+00:00"
- },
- {
-  "id": "9625da3654c1",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "Apollo Elevates John Zito in CEO Succession Plan",
-  "teaser": "The private-capital giant shuffled its leadership ranks and unveiled new stock awards for top executives.",
-  "link": "https://www.wsj.com/finance/apollo-elevates-john-zito-in-ceo-succession-plan-31d955bc?mod=rss_markets_main",
-  "published": "2026-12-09T16:54:00+00:00",
-  "seen": "2026-12-09T20:30:14+00:00"
- },
- {
-  "id": "c4b4011877f3",
-  "source": "Економічна правда",
-  "lang": "uk",
-  "weight": 7,
-  "title": "Суд затвердив угоду з колишнім топменеджером Приватбанку",
-  "teaser": "Вищий антикорупційний суд затвердив угоду про визнання винуватості, укладену з колишнім першим заступником голови правління Приватбанку.",
-  "link": "https://epravda.com.ua/biznes/sud-zatverdiv-ugodu-z-kolishnim-topmenedzherom-privatbanku-828533/",
-  "published": "2026-12-09T16:34:00+00:00",
-  "seen": "2026-12-10T04:12:04+00:00"
- },
- {
-  "id": "4124d1e2c1af",
-  "source": "Економічна правда",
-  "lang": "uk",
-  "weight": 7,
-  "title": "Європейці стають дедалі песимістичнішими щодо своїх фінансів",
-  "teaser": "Європейці стають дедалі песимістичнішими щодо своїх фінансів та майбутнього, але все одно підтримують Європейський Союз і хочуть, щоб він виділяв більше коштів на зменшення залежності від інших країн у ключових секторах, таких як енергетика.",
-  "link": "https://epravda.com.ua/svit/yevropeyci-stayut-pesimistichnishimi-shchodo-svojih-finansiv-828532/",
-  "published": "2026-12-09T16:33:00+00:00",
-  "seen": "2026-12-10T04:12:04+00:00"
- },
- {
-  "id": "5ed9d03d5f00",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Dallas Mavericks CEO Says New Arena Will Boost Downtown",
-  "teaser": "Ethan Casson, the incoming chief executive officer of the NBA’s Dallas Mavericks, says the team’s new arena will deliver a crucial boost to the city’s downtown. The Mavs’ new home is a surprise pivot from a site in the northern part of the city selected just months earlier.…",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-09/dallas-mavericks-ceo-says-new-arena-will-boost-downtown-video",
-  "published": "2026-12-09T16:21:17+00:00",
-  "seen": "2026-12-09T16:30:11+00:00"
- },
- {
-  "id": "6f3b444ba244",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Senate Group Opposes E15 Measure in Threat to Farm Bill",
-  "teaser": "Six Republicans in the US Senate, including the chamber’s second-highest ranking member, said they could not support a farm bill that does not address what they see as onerous biofuel mandates.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-09/senate-group-opposes-e15-measure-in-threat-to-farm-bill",
-  "published": "2026-12-09T16:15:30+00:00",
-  "seen": "2026-12-09T16:30:11+00:00"
- },
- {
-  "id": "31d171be39d4",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Chewy Up on Guidance; Lululemon Lower on 'Reset Year' Warning | Stock Movers",
-  "teaser": "On this episode of Stock Movers: - Chewy (CHWY) shares are rising after the online pet food company’s third-quarter results topped expectations across major metrics and management boosted the annual net sales guidance. - Lululemon (LULU) shares are lower as new CEO Heidi O'Neill…",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-09/chewy-up-on-guidance-lululemon-lower-video",
-  "published": "2026-12-09T16:13:14+00:00",
-  "seen": "2026-12-09T16:30:11+00:00"
- },
- {
-  "id": "d3683586afa7",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Citadel Securities Warns Credit ‘Regime Shift’ to Widen Spreads",
-  "teaser": "Citadel Securities is warning investors to brace for a surge in credit risk premiums in 2027 as a record $2.3 trillion corporate bond deluge collides with rising borrowing costs and increased scrutiny of returns on the rampant artificial intelligence spending.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-09/citadel-securities-warns-credit-regime-shift-to-widen-spreads",
-  "published": "2026-12-09T16:06:10+00:00",
-  "seen": "2026-12-09T16:30:11+00:00"
  }
 ]
