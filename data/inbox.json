@@ -1,5 +1,38 @@
 [
  {
+  "id": "6d002bcde854",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "How to tell whether AI is safe",
+  "teaser": "A key problem with testing is that we cannot simulate history in a lab. Just ask the mammoths",
+  "link": "https://www.ft.com/content/a237e137-e9b6-44a8-be74-fbe781fbfb52",
+  "published": "2026-12-12T05:00:37+00:00",
+  "seen": "2026-12-12T05:45:59+00:00"
+ },
+ {
+  "id": "16c4a0048889",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Britain’s fatal laughter",
+  "teaser": "How the nation’s sense of humour has contributed to its malaise",
+  "link": "https://www.ft.com/content/4a06e3c7-79f0-40f9-8673-9f658cc257f6?syn-25a6b1a6=1",
+  "published": "2026-12-12T05:00:27+00:00",
+  "seen": "2026-12-12T05:45:59+00:00"
+ },
+ {
+  "id": "3fb01bbfd07f",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "The booming business of being alone",
+  "teaser": "Companies have discovered a lucrative market for solo leisure and living",
+  "link": "https://www.ft.com/content/7ec65521-8790-4b50-a947-acb6ddda0803?syn-25a6b1a6=1",
+  "published": "2026-12-12T05:00:09+00:00",
+  "seen": "2026-12-12T05:45:59+00:00"
+ },
+ {
   "id": "a883499a47b6",
   "source": "Bloomberg",
   "lang": "en",
@@ -295,6 +328,17 @@
   "link": "https://www.bloomberg.com/news/articles/2026-12-11/fintech-with-venezuelan-oil-stakes-is-in-ipo-talks-with-banks",
   "published": "2026-12-11T21:03:43+00:00",
   "seen": "2026-12-12T00:30:23+00:00"
+ },
+ {
+  "id": "8bd6dca5dcd7",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Cyber security stocks soar as AI fears mount",
+  "teaser": "Investors plough funds into sector as artificial intelligence threatens to turbocharge cyber threats",
+  "link": "https://www.ft.com/content/0a31936f-c3c5-4fac-a9b6-06970fa717f7?syn-25a6b1a6=1",
+  "published": "2026-12-11T21:00:06+00:00",
+  "seen": "2026-12-12T05:45:59+00:00"
  },
  {
   "id": "c677b864ad79",
@@ -3254,49 +3298,5 @@
   "link": "https://www.marketwatch.com/story/im-tired-of-being-gouged-buying-an-suv-could-break-my-rate-lock-and-double-my-1-700-car-insurance-what-can-i-do-1638e5f8?mod=mw_rss_topstories",
   "published": "2026-12-10T13:15:00+00:00",
   "seen": "2026-12-10T16:30:12+00:00"
- },
- {
-  "id": "0cb2e9e9b9d9",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Vanda Rejects Hostile Bausch Health Bid and Adopts Poison Pill",
-  "teaser": "Vanda Pharmaceuticals Inc. said it has rejected an unsolicited takeover offer from Bausch Health Cos. and adopted a so-called poison pill to defend against the hostile bid.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-10/bausch-health-is-said-to-make-hostile-vanda-bid-at-64-premium",
-  "published": "2026-12-10T12:30:00+00:00",
-  "seen": "2026-12-10T19:44:49+00:00"
- },
- {
-  "id": "413c5be0befd",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "One more Fed rate hike or three? Today’s inflation report could be the first test.",
-  "teaser": "The CPI report is in focus. Plus, Jensen Huang’s new $1 salary at Nvidia, Broadcom’s AI chip-sales boom and a “mega backdoor” Roth strategy for high earners.",
-  "link": "https://www.marketwatch.com/story/one-more-fed-rate-hike-or-three-todays-inflation-report-could-be-the-first-test-2977eb75?mod=mw_rss_topstories",
-  "published": "2026-12-10T12:27:00+00:00",
-  "seen": "2026-12-10T12:30:26+00:00"
- },
- {
-  "id": "23fd100b2b1e",
-  "source": "Економічна правда",
-  "lang": "uk",
-  "weight": 7,
-  "title": "Рада остаточно ухвалила бюджет-2027",
-  "teaser": "Верховна Рада ухвалила проєкт державного бюджету на 2027 рік у цілому.",
-  "link": "https://epravda.com.ua/finances/verhovna-rada-ostatochno-uhvalila-derzhbyudzhet-na-2027-rik-828565/",
-  "published": "2026-12-10T12:26:00+00:00",
-  "seen": "2026-12-10T12:30:26+00:00"
- },
- {
-  "id": "e54ac75df030",
-  "source": "Економічна правда",
-  "lang": "uk",
-  "weight": 7,
-  "title": "Зерно через Білорусь: квиток для калію",
-  "teaser": "Скільки зерна реально може пройти білоруським маршрутом до Балтії, хто на ньому заробить і чому справжній резерв для експорту лежить у Польщі.",
-  "link": "https://epravda.com.ua/infrastruktura/tranzit-ukrajinskogo-zerna-cherez-bilorus-obmezhennya-i-obsyagi-828555/",
-  "published": "2026-12-10T12:20:00+00:00",
-  "seen": "2026-12-10T12:30:26+00:00"
  }
 ]
