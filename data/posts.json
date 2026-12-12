@@ -1,5 +1,36 @@
 [
  {
+  "id": "digest-2026-12-12",
+  "kind": "digest",
+  "category": "digest",
+  "title_uk": "Ранковий дайджест: 12 грудня",
+  "summary_uk": "Три головні події фінансового світу за минулу добу.",
+  "source": "Fuzion Societe",
+  "link": "https://t.me/fuzionsoc",
+  "items": [
+   {
+    "title_uk": "Трамп заявив, що Путін погодився на святкове перемир'я в Україні",
+    "summary_uk": "За словами президента США, після «продуктивної» телефонної розмови російський лідер погодився призупинити бойові дії на свята.",
+    "source": "Financial Times",
+    "link": "https://www.ft.com/content/1f659276-6b8d-47a9-8eab-72d02a3b3b73?syn-25a6b1a6=1"
+   },
+   {
+    "title_uk": "Розпродаж технологічних акцій перекинувся на інші ринки",
+    "summary_uk": "Через тривогу щодо фінансування ШІ інвестори скидали різні активи, ф'ючерси на Nasdaq 100 втратили 1,2%, а попитом користувалися лише трежеріс.",
+    "source": "Bloomberg",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-11/the-opening-trade-12-11-2026-video"
+   },
+   {
+    "title_uk": "Нафта подешевшала до чотиримісячного мінімуму на надіях на мир з Іраном",
+    "summary_uk": "Brent упала більш ніж на 5% після усунення Нетаньяху з посади прем'єра Ізраїлю та резолюції Палати представників США про виведення військ.",
+    "source": "Financial Times",
+    "link": "https://www.ft.com/content/ae1d8740-dca7-4230-ab81-7c242f0e7018?syn-25a6b1a6=1"
+   }
+  ],
+  "published": "2026-12-12T05:45:45+00:00",
+  "added": "2026-12-12T05:45:45+00:00"
+ },
+ {
   "id": "e96b39323bad",
   "source": "The Wall Street Journal",
   "link": "https://www.wsj.com/pro/bankruptcy/icahn-enterprises-bondholders-split-into-factions-ahead-of-debt-showdown-9ef612d6?mod=rss_markets_main",
@@ -1251,15 +1282,5 @@
   "category": "ukraine",
   "published": "2026-12-08T13:42:00+00:00",
   "added": "2026-12-08T20:29:58+00:00"
- },
- {
-  "id": "e6092879fd95",
-  "source": "Bloomberg",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-08/japan-bonds-jgb-rally-demand-for-long-dated-debt-improves",
-  "title_uk": "Японські держоблігації подорожчали на тлі сильного попиту на аукціоні",
-  "summary_uk": "Ціни на облігації уряду Японії у вівторок зросли, найбільше — на довгострокові папери. Інвесторів підбадьорили високий попит на аукціоні та зусилля прем'єрки Санае Такаїчі вивільнити надлишкові кошти.",
-  "category": "markets",
-  "published": "2026-12-08T06:18:09+00:00",
-  "added": "2026-12-08T16:30:03+00:00"
  }
 ]
