@@ -1,5 +1,71 @@
 [
  {
+  "id": "a883499a47b6",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "China Orders State Firms to Back Property, Push Reforms",
+  "teaser": "China urged its state-owned companies to help create a new model for property development as part of reforms to revive the crisis-stricken industry.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-12/china-orders-state-firms-to-back-property-push-reforms",
+  "published": "2026-12-12T03:33:19+00:00",
+  "seen": "2026-12-12T04:14:13+00:00"
+ },
+ {
+  "id": "87187d00a650",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "US Senate averts shutdown by passing short-term funding bill",
+  "teaser": "Deal to maintain government spending at current levels will now go to Donald Trump to be signed",
+  "link": "https://www.ft.com/content/279cd337-c20c-4e8b-ba73-6fc95491b07c?syn-25a6b1a6=1",
+  "published": "2026-12-12T02:26:58+00:00",
+  "seen": "2026-12-12T04:14:13+00:00"
+ },
+ {
+  "id": "9a8b624de199",
+  "source": "MarketWatch",
+  "lang": "en",
+  "weight": 6,
+  "title": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
+  "teaser": "“I have $164,000 in equity in my home and own a piece of land valued at $60,000.”",
+  "link": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
+  "published": "2026-12-12T02:01:00+00:00",
+  "seen": "2026-12-12T04:14:13+00:00"
+ },
+ {
+  "id": "edbdf4686532",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "IMF Approves $1.2 Billion in Loans to Bolster Pakistan Finances",
+  "teaser": "The International Monetary Fund approved the release of $1.2 billion in loans to Pakistan, bolstering the South Asian nation’s finances as it grapples with the economic fallout from the Middle East conflict.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-12/imf-approves-1-2-billion-in-loans-to-bolster-pakistan-finances",
+  "published": "2026-12-12T01:21:50+00:00",
+  "seen": "2026-12-12T04:14:13+00:00"
+ },
+ {
+  "id": "27a7c458f347",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Modi Eyes Major Trade Deals in Global Trip as US Talks Drag On",
+  "teaser": "Indian Prime Minister Narendra Modi is looking to seal two major trade deals in just over a week, seeking to shed his country’s protectionist image and build new partnerships in the face of still uncertain US ties.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-12/modi-eyes-major-trade-deals-in-global-trip-as-us-talks-drag-on",
+  "published": "2026-12-12T01:00:00+00:00",
+  "seen": "2026-12-12T04:14:13+00:00"
+ },
+ {
+  "id": "dc20dce2ac74",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "US to Open Texas Port for Mexican Cattle Despite Screwworm Cases",
+  "teaser": "The US is reopening a port in Texas to live cattle shipments in the latest move by the Trump administration to ease a domestic beef shortage, even as cases of the parasitic New World screwworm surge.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-12/us-to-open-texas-port-for-mexican-cattle-despite-screwworm-cases",
+  "published": "2026-12-12T00:48:35+00:00",
+  "seen": "2026-12-12T04:14:13+00:00"
+ },
+ {
   "id": "379364a6caa3",
   "source": "MarketWatch",
   "lang": "en",
@@ -9,6 +75,17 @@
   "link": "https://www.marketwatch.com/story/netflixs-world-cup-deal-shows-its-getting-serious-about-sports-but-analysts-question-the-payoff-7070ba76?mod=mw_rss_topstories",
   "published": "2026-12-12T00:13:00+00:00",
   "seen": "2026-12-12T00:30:23+00:00"
+ },
+ {
+  "id": "5f3305466543",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Wall Street Week | Why Law Firms Fail, Beef Economics, Resilient Holiday Spending",
+  "teaser": "This week, Big Law has never been more profitable, and yet firms keep collapsing because, as Yale professor John Morley argues, death spiral dynamics are built into the structure of partnerships. And, Democrats won Congress on affordability, but Steven Rattner warns that the…",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-12/wall-street-week-beef-economics-holiday-spending-video",
+  "published": "2026-12-12T00:12:49+00:00",
+  "seen": "2026-12-12T04:14:13+00:00"
  },
  {
   "id": "d537958bc8b8",
@@ -2211,6 +2288,17 @@
   "seen": "2026-12-11T00:30:40+00:00"
  },
  {
+  "id": "858df01cdc3c",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "Basic Materials Roundup: Market Talk",
+  "teaser": "Find insight on Rio Tinto, DS Smith, Genesis Minerals and more in the latest Market Talks covering Basic Materials.",
+  "link": "https://www.wsj.com/business/basic-materials-roundup-market-talk-8bf1a19a?mod=rss_markets_main",
+  "published": "2026-12-10T21:52:00+00:00",
+  "seen": "2026-12-12T04:14:13+00:00"
+ },
+ {
   "id": "6777f57ec7a1",
   "source": "MarketWatch",
   "lang": "en",
@@ -3209,94 +3297,6 @@
   "teaser": "Скільки зерна реально може пройти білоруським маршрутом до Балтії, хто на ньому заробить і чому справжній резерв для експорту лежить у Польщі.",
   "link": "https://epravda.com.ua/infrastruktura/tranzit-ukrajinskogo-zerna-cherez-bilorus-obmezhennya-i-obsyagi-828555/",
   "published": "2026-12-10T12:20:00+00:00",
-  "seen": "2026-12-10T12:30:26+00:00"
- },
- {
-  "id": "6b32b8cb8797",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "Tech, Media & Telecom Roundup: Market Talk",
-  "teaser": "Find insight on Spotify, Adobe, Broadcom and more in the latest Market Talks covering Technology, Media and Telecom.",
-  "link": "https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-25a7b474?mod=rss_markets_main",
-  "published": "2026-12-10T12:11:00+00:00",
-  "seen": "2026-12-10T12:30:26+00:00"
- },
- {
-  "id": "ba65e87b0223",
-  "source": "Економічна правда",
-  "lang": "uk",
-  "weight": 7,
-  "title": "Уряд передав Фонду держмайна одразу 17 підприємств",
-  "teaser": "Уряд визначив Фонд державного майна (ФДМУ) органом управління, що контролює держкорпорацію \"Радон\" та держконцерн \"Ядерне паливо\", а також передав йому майнові комплекси 17 держпідприємств.",
-  "link": "https://epravda.com.ua/power/uryad-peredav-fondu-derzhmayna-17-pidpriyemstv-ta-derzhkorporaciji-828564/",
-  "published": "2026-12-10T12:10:00+00:00",
-  "seen": "2026-12-10T12:30:26+00:00"
- },
- {
-  "id": "4d4921df1995",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "Financial Services Roundup: Market Talk",
-  "teaser": "Find insight on Munich Re, Commerzbank, Nib Holdings and more in the latest Market Talks covering Financial Services.",
-  "link": "https://www.wsj.com/business/financial-services-roundup-market-talk-ac0398a4?mod=rss_markets_main",
-  "published": "2026-12-10T12:07:00+00:00",
-  "seen": "2026-12-10T12:30:26+00:00"
- },
- {
-  "id": "bfbc672a8d60",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Putin vows to expand Crimea corridor and fortify Kaliningrad",
-  "teaser": "Russian president issues veiled nuclear threat to European countries and brings up fake call between Andy Burnham and Emmanuel Macron",
-  "link": "https://www.ft.com/content/2aa21dbb-b39a-4cd3-bfa7-e2057910fa5c?syn-25a6b1a6=1",
-  "published": "2026-12-10T12:02:39+00:00",
-  "seen": "2026-12-10T12:30:26+00:00"
- },
- {
-  "id": "007143ad85b6",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "One more rate hike, two or three? Wall Street economists split after Kevin Warsh’s Fed press conference.",
-  "teaser": "Leading Wall Street economists were divided Thursday in how to react to the press conference from Federal Reserve Chairman Kevin Warsh after the central bank hiked interest rates and pointed toward two more rate increases next year.",
-  "link": "https://www.marketwatch.com/story/one-more-rate-hike-two-or-three-wall-street-economists-split-after-kevin-warshs-fed-press-conference-516939e6?mod=mw_rss_topstories",
-  "published": "2026-12-10T12:01:00+00:00",
-  "seen": "2026-12-10T12:30:26+00:00"
- },
- {
-  "id": "999278a19947",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "New AI Tool Aims to Foil Hackers Targeting the Crypto Industry",
-  "teaser": "BitGo Holdings Inc., which facilitates cryptocurrency transactions, is rolling out an artificial intelligence tool to help customers spot and prevent cyber-attacks.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-10/new-ai-tool-aims-to-foil-hackers-targeting-the-crypto-industry",
-  "published": "2026-12-10T12:00:00+00:00",
-  "seen": "2026-12-10T12:30:26+00:00"
- },
- {
-  "id": "0847f2b104d4",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "Energy & Utilities Roundup: Market Talk",
-  "teaser": "Find insight on BP, National Grid, Drax and more in the latest Market Talks covering Energy and Utilities.",
-  "link": "https://www.wsj.com/business/energy-utilities-roundup-market-talk-958754c2?mod=rss_markets_main",
-  "published": "2026-12-10T11:55:00+00:00",
-  "seen": "2026-12-10T12:30:26+00:00"
- },
- {
-  "id": "ff6c28c394a4",
-  "source": "Економічна правда",
-  "lang": "uk",
-  "weight": 7,
-  "title": "Перша черга метро на \"Виноградар\" може обійтись вже у 20 мільярдів: терміни також посунули",
-  "teaser": "Вартість будівництва першої черги метро на \"Виноградар\" може сягнути 20 мільярдів гривень замість передбачених раніше 13,8 мільярдів. За достатнього фінансування проєкт можна завершити до кінця 2028 року.",
-  "link": "https://epravda.com.ua/infrastruktura/budivnictvo-metro-na-vinogradar-vartist-zroste-do-20-mlrd-grn-828563/",
-  "published": "2026-12-10T11:55:00+00:00",
   "seen": "2026-12-10T12:30:26+00:00"
  }
 ]
