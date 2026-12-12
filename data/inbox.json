@@ -1,5 +1,60 @@
 [
  {
+  "id": "e146e7f564aa",
+  "source": "MarketWatch",
+  "lang": "en",
+  "weight": 6,
+  "title": "Over 65? You have 2 years left to convert to a Roth with this tax break.",
+  "teaser": "The case against converting disregards an expiring tax break and what tax rates may be in the future",
+  "link": "https://www.marketwatch.com/story/over-65-you-have-2-years-left-to-convert-to-a-roth-with-this-tax-break-a7a2bf3a?mod=mw_rss_topstories",
+  "published": "2026-12-12T19:16:00+00:00",
+  "seen": "2026-12-12T19:45:41+00:00"
+ },
+ {
+  "id": "f191de927f86",
+  "source": "MarketWatch",
+  "lang": "en",
+  "weight": 6,
+  "title": "Medicaid work-rule ‘grace period’ allows millions to keep health insurance for now",
+  "teaser": "At least 29 states and the District of Columbia will delay work requirements for Medicaid coverage, getting more time to sort through administrative burdens and educate the public about the new rules.",
+  "link": "https://www.marketwatch.com/story/medicaid-work-rule-grace-period-allows-millions-to-keep-health-insurance-for-now-bb24b5e4?mod=mw_rss_topstories",
+  "published": "2026-12-12T18:28:00+00:00",
+  "seen": "2026-12-12T19:45:41+00:00"
+ },
+ {
+  "id": "d35b54192b93",
+  "source": "CNBC",
+  "lang": "en",
+  "weight": 6,
+  "title": "'Not crawl under your desk' situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb",
+  "teaser": "Janus Henderson Investors' Michael Contopoulos warns a dilemma may be unfolding for the Federal Reserve.",
+  "link": "https://www.cnbc.com/2026/12/12/bull-market-warning-janus-henderson-reacts-to-fed-hikes-growth-scare.html",
+  "published": "2026-12-12T18:00:01+00:00",
+  "seen": "2026-12-12T19:45:41+00:00"
+ },
+ {
+  "id": "9bd7f5a99159",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Trump accuses Zelenskyy of obstructing peace efforts in tense call",
+  "teaser": "US president urges Ukrainian counterpart to travel to Moscow for direct negotiations with Vladimir Putin in 50-minute call between the leaders",
+  "link": "https://www.ft.com/content/2c8f0854-29f2-4970-a6c3-2870a58c8722?syn-25a6b1a6=1",
+  "published": "2026-12-12T17:11:14+00:00",
+  "seen": "2026-12-12T19:45:41+00:00"
+ },
+ {
+  "id": "9157cb14bba0",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "G-20 Summit in Miami, Govt shutdown averted, Lutnick to Testify",
+  "teaser": "The news doesn’t stop when markets close. Hosts David Gura, Christina Ruffini and Lisa Mateo bring clarity, context and a bit of humor to the weekend’s biggest headlines, LIVE from New York. Joined by Christopher Papakaliatis, Director, Writer, Actor, Adena Friedman, Nasdaq,…",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-12/bloomberg-this-weekend-12-12-2026-video",
+  "published": "2026-12-12T16:51:04+00:00",
+  "seen": "2026-12-12T19:45:41+00:00"
+ },
+ {
   "id": "9cc4203c1501",
   "source": "MarketWatch",
   "lang": "en",
@@ -3146,6 +3201,17 @@
   "seen": "2026-12-10T19:44:49+00:00"
  },
  {
+  "id": "0477f71a6c63",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "The Fed Finalizes Bank Capital Rules Over Rare Dissent",
+  "teaser": "Three Democratic-appointed governors questioned the rule, which will allow America’s banks to hold billions of dollars less in capital to protect against economic downturns.",
+  "link": "https://www.wsj.com/finance/the-fed-is-set-to-finalize-bank-capital-rules-over-rare-dissent-3f1e6108?mod=rss_markets_main",
+  "published": "2026-12-10T17:38:00+00:00",
+  "seen": "2026-12-12T19:45:41+00:00"
+ },
+ {
   "id": "86d7f58a58cf",
   "source": "The Wall Street Journal",
   "lang": "en",
@@ -3232,71 +3298,5 @@
   "link": "https://www.bloomberg.com/news/articles/2026-12-10/caterpillar-shares-drop-as-nscale-pause-raises-ai-trade-fears",
   "published": "2026-12-10T16:32:16+00:00",
   "seen": "2026-12-10T20:30:19+00:00"
- },
- {
-  "id": "edeaf3704891",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Odd Lots: Bloomberg’s Chief US Economist on a New Way to Track Inflation",
-  "teaser": "Last month, Bloomberg Economics released the Bloomberg Price Project — a newly-created index that tracks inflation. Bloomberg’s Chief US Economist Anna Wong joins Joe Weisenthal and Tracy Alloway on the Odd Lots podcast to discuss how the index draws from alternative data like…",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-10/bloomberg-s-chief-us-economist-on-new-inflation-tracker-video",
-  "published": "2026-12-10T16:24:02+00:00",
-  "seen": "2026-12-10T16:30:12+00:00"
- },
- {
-  "id": "e17e0b5e6e26",
-  "source": "Економічна правда",
-  "lang": "uk",
-  "weight": 7,
-  "title": "У кількох регіонах України – аварійні відключення",
-  "teaser": "",
-  "link": "https://epravda.com.ua/energetika/u-troh-oblastyah-diyut-avariyni-vidklyuchennya-svitla-828580/",
-  "published": "2026-12-10T16:20:00+00:00",
-  "seen": "2026-12-11T00:30:40+00:00"
- },
- {
-  "id": "165314ca5dd4",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Neocloud Operators Drop on Nscale News; Birkenstock Falls on Forecast | Stock Movers",
-  "teaser": "On this episode of Stock Movers: - Shares of neocloud operators drop after Bloomberg News reported that Nscale is facing financing challenges, pulling out of a deal to buy software startup Anyscale following delays in a crucial credit backstop discussion with Nvidia. -…",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-10/neocloud-operators-drop-birkenstock-falls-on-forecast-video",
-  "published": "2026-12-10T16:13:52+00:00",
-  "seen": "2026-12-10T16:30:12+00:00"
- },
- {
-  "id": "ec8ffdedfff1",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Expect 'Pause in January' from Fed, Says Tani Fukui",
-  "teaser": "It’s clear the majority of the FOMC has run out of patience with persistently elevated inflation. In addition to December’s unanimous hike, almost half of the committee — just a hair short of majority — forecast 75 basis points of further hikes next year. Tani Fukui, Senior…",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-10/expect-pause-in-january-from-fed-says-tani-fukui-video",
-  "published": "2026-12-10T16:12:11+00:00",
-  "seen": "2026-12-10T16:30:12+00:00"
- },
- {
-  "id": "c7b60c93e92b",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Skyroot CEO Recalls Modi’s Call for Weekly Launches",
-  "teaser": "Shown a photograph of himself with Prime Minister Narendra Modi, Pawan Kumar Chandana recalls their interaction, describing the PM’s remarks as “really positive” in a conversation with Menaka Doshi in Bloomberg India's subscriber event in Mumbai. (Source: Bloomberg)",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-10/skyroot-ceo-recalls-modi-s-call-for-weekly-launches",
-  "published": "2026-12-10T16:04:02+00:00",
-  "seen": "2026-12-10T16:30:12+00:00"
- },
- {
-  "id": "d05b6c6f0a9c",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Building India's Space Infrastructure",
-  "teaser": "At a Bloomberg.com subscriber event in Mumbai, Bloomberg India senior editor Menaka Doshi speaks with Pawan Kumar Chandana, CEO and co-founder of Skyroot Aerospace. (Source: Bloomberg)",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-10/building-india-s-space-infrastructure-video",
-  "published": "2026-12-10T16:02:11+00:00",
-  "seen": "2026-12-10T16:30:12+00:00"
  }
 ]
