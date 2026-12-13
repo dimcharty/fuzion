@@ -1,5 +1,93 @@
 [
  {
+  "id": "51295bc9ff93",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "‘Listen to Trump, smile, leave’: glitz and low expectations at the Miami G20",
+  "teaser": "The president will hold court at his Doral golf course as his standing at home and abroad is at a low point",
+  "link": "https://www.ft.com/content/ffe8a0c2-18c3-48aa-bf0d-747102e08cb5?syn-25a6b1a6=1",
+  "published": "2026-12-13T05:00:17+00:00",
+  "seen": "2026-12-13T05:45:38+00:00"
+ },
+ {
+  "id": "103069d4275f",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Is Gen X the forgotten middle child of US politics?",
+  "teaser": "Millennials could well leapfrog their immediate elders for the presidency in 2028, just as baby boomers leapfrogged the ‘silent generation’ before them",
+  "link": "https://www.ft.com/content/c56c6460-17d8-45c9-a390-a3afa9c7a34d?syn-25a6b1a6=1",
+  "published": "2026-12-13T05:00:17+00:00",
+  "seen": "2026-12-13T05:45:38+00:00"
+ },
+ {
+  "id": "1a19eaf87077",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "AstraZeneca nears $10bn deal to buy rare disease biotech Rhythm",
+  "teaser": "Addition of obesity treatment Imcivree would boost UK drugmaker’s efforts to increase revenues",
+  "link": "https://www.ft.com/content/fdf87dbc-c95a-4c37-a0b9-af5aee9ec22d?syn-25a6b1a6=1",
+  "published": "2026-12-13T05:00:17+00:00",
+  "seen": "2026-12-13T05:45:38+00:00"
+ },
+ {
+  "id": "3d086966e851",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Kremlin-backed fintech laundered $10bn using Tether",
+  "teaser": "Moscow’s A7 scheme leaned heavily on stablecoin USDT to help Russian businesses pay for imports despite western sanctions",
+  "link": "https://www.ft.com/content/524aa3d7-77c6-4ad4-b5ca-db953a6f5328?syn-25a6b1a6=1",
+  "published": "2026-12-13T05:00:09+00:00",
+  "seen": "2026-12-13T05:45:38+00:00"
+ },
+ {
+  "id": "04ae9f12b29a",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "The horribly high cost of jerks at work",
+  "teaser": "There is growing evidence they cause measurable financial harm",
+  "link": "https://www.ft.com/content/86dca238-6e84-4786-9bda-f6226d77ebf7?syn-25a6b1a6=1",
+  "published": "2026-12-13T05:00:09+00:00",
+  "seen": "2026-12-13T05:45:38+00:00"
+ },
+ {
+  "id": "c0b51480ab21",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Defence deals hit record as race for modern battlefield tech heats up",
+  "teaser": "Arms groups and investors deploy cash from booming order books to step up M&A",
+  "link": "https://www.ft.com/content/808c78dc-30e4-42fb-932b-45c7bfd6c61a?syn-25a6b1a6=1",
+  "published": "2026-12-13T05:00:09+00:00",
+  "seen": "2026-12-13T05:45:38+00:00"
+ },
+ {
+  "id": "720bd22128a4",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Europe vies for space at Davos to counter US dominance",
+  "teaser": "The UK, Germany and Italy will have their own venues at World Economic Forum after the US dominated this year’s event",
+  "link": "https://www.ft.com/content/ea4c9d48-1f27-4aac-ab09-584ddf9bddfd?syn-25a6b1a6=1",
+  "published": "2026-12-13T05:00:09+00:00",
+  "seen": "2026-12-13T05:45:38+00:00"
+ },
+ {
+  "id": "af3730b8b77b",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "UK petrol cars discounted more heavily than EVs amid battle for market share",
+  "teaser": "Jump in affordable Chinese offerings and rising EV popularity trigger a price war on combustion engine vehicles",
+  "link": "https://www.ft.com/content/54e7396b-b02a-4b04-b720-6a73dd9ccbb5?syn-25a6b1a6=1",
+  "published": "2026-12-13T05:00:09+00:00",
+  "seen": "2026-12-13T05:45:38+00:00"
+ },
+ {
   "id": "ab710b0d07be",
   "source": "Bloomberg",
   "lang": "en",
@@ -3091,6 +3179,17 @@
   "seen": "2026-12-11T00:30:40+00:00"
  },
  {
+  "id": "4ce240be5217",
+  "source": "CNBC",
+  "lang": "en",
+  "weight": 6,
+  "title": "Prediction markets whiff on Time ‘Person of the Year’ after Dario Amodei revealed as winner",
+  "teaser": "Anthropic CEO Dario Amodei had just a 1% chance of receiving the honor. New York City Mayor Zohran Mamdani had more than 90% odds.",
+  "link": "https://www.cnbc.com/2026/12/10/time-person-year-dario-amodei-prediction-markets.html",
+  "published": "2026-12-10T21:12:47+00:00",
+  "seen": "2026-12-13T05:45:38+00:00"
+ },
+ {
   "id": "d7ba318b3955",
   "source": "Bloomberg",
   "lang": "en",
@@ -3198,105 +3297,6 @@
   "teaser": "It might be easier than you think to get your money back on impulse buys.",
   "link": "https://www.marketwatch.com/story/i-used-to-avoid-returning-things-these-3-tips-helped-me-get-135-back-this-fall-3593c578?mod=mw_rss_topstories",
   "published": "2026-12-10T19:40:00+00:00",
-  "seen": "2026-12-10T19:44:49+00:00"
- },
- {
-  "id": "c93c85f84b67",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Nscale board considers selling off flagship West Virginia site",
-  "teaser": "Sale of 2,250-acre data centre campus would be one of a number of options to raise capital amid financial uncertainty",
-  "link": "https://www.ft.com/content/96aabc48-589f-44c3-8452-8213f2cddba3?syn-25a6b1a6=1",
-  "published": "2026-12-10T19:29:53+00:00",
-  "seen": "2026-12-10T19:44:49+00:00"
- },
- {
-  "id": "2613cec7eba3",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Fed Sent Message To Markets, DC: Skiba, Aronov",
-  "teaser": "Andrzej Skiba, head of BlueBay US fixed income at RBC Global Asset Management, and Oksana Aronov, head of market strategy, alternative fixed income at JPMorgan Asset Management, join Scarlet Fu on “Bloomberg Real Yield.” The Fed on Wednesday voted 12-0 to raise interest rates by…",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-10/fed-sent-message-to-markets-dc-skiba-aronov-video",
-  "published": "2026-12-10T19:25:10+00:00",
-  "seen": "2026-12-10T19:44:49+00:00"
- },
- {
-  "id": "578e2637970a",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "Time’s ‘Person of the Year’ Dario Amodei is now the face of AI",
-  "teaser": "Time chose Amodei ‘for pioneering a new form of intelligence’ and ‘giving voice to the promise and the risks of this new age;’ Editor-in-Chief Sam Jacobs wrote in a letter to readers",
-  "link": "https://www.marketwatch.com/story/times-person-of-the-year-dario-amodei-is-now-the-face-of-ai-8a904b1e?mod=mw_rss_topstories",
-  "published": "2026-12-10T19:25:00+00:00",
-  "seen": "2026-12-10T19:44:49+00:00"
- },
- {
-  "id": "d2bd2e14ddf7",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "The Iran war is costing American families $2,340 each. The Fed’s rate hikes could make things worse.",
-  "teaser": "Americans have felt inflation at the gas pump, grocery store and just about everywhere else since the Iran war began.",
-  "link": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
-  "published": "2026-12-10T19:21:00+00:00",
-  "seen": "2026-12-10T19:44:49+00:00"
- },
- {
-  "id": "9a3010ff74f9",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Younger Buyers Rev Up Collector-Car Market",
-  "teaser": "Hagerty Chairman & CEO McKeel Hagerty says younger generations are reshaping the collector-car market, drawn to everything from Toyota MR2s and Dodge Neon SRT4s to the last-generation Dodge Viper. He explains how Hagerty’s insurance, auctions, media, and events work together—and…",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-10/younger-buyers-rev-up-collector-car-market-video",
-  "published": "2026-12-10T19:19:27+00:00",
-  "seen": "2026-12-10T19:44:49+00:00"
- },
- {
-  "id": "57f6a8ddbab6",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Huang apologises for ‘poor judgment’ in intelligence committee testimony",
-  "teaser": "Lawmakers are seeking answers from Nvidia boss after 15 hours of questioning last week",
-  "link": "https://www.ft.com/content/3451a8b8-6dba-465f-be51-9821749da0f6?syn-25a6b1a6=1",
-  "published": "2026-12-10T19:16:16+00:00",
-  "seen": "2026-12-10T19:44:49+00:00"
- },
- {
-  "id": "2b0865c967a8",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Markets Test the Fed’s Resolve",
-  "teaser": "The Fed raised rates by a quarter point, but the path ahead remains uncertain. Goldman Sachs Chief US Economist David Mericle joined Bloomberg Open Interest to weigh whether policymakers will keep hiking gradually, how cooling inflation could shape the next move, and when market…",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-10/markets-test-the-fed-s-resolve-video",
-  "published": "2026-12-10T19:13:32+00:00",
-  "seen": "2026-12-10T19:44:49+00:00"
- },
- {
-  "id": "7db60947fb4b",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Nvidia's Huang Returns to Capitol Hill for Closed Hearing",
-  "teaser": "Nvidia CEO Jensen Huang is heading into another round of tough questioning from US lawmakers, with the House Intelligence Committee set to drill deeper into questions around Chinese espionage and protecting cutting-edge American technology. (Source: Bloomberg)",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-10/nvidia-s-huang-back-on-capitol-hill-for-closed-hearing-video",
-  "published": "2026-12-10T19:11:55+00:00",
-  "seen": "2026-12-10T19:44:49+00:00"
- },
- {
-  "id": "3b15d558b8d9",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Fleming Sees AI Cycle Continuing",
-  "teaser": "Rockefeller Capital CEO Greg Fleming joined Bloomberg Open Interest saying the AI investment cycle is still intact, even as some projects face delays and financing pressures. He also weighs in on market volatility, Fed rate cuts and why investors should stick with long-term…",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-10/fleming-sees-ai-cycle-continuing-video",
-  "published": "2026-12-10T19:03:59+00:00",
   "seen": "2026-12-10T19:44:49+00:00"
  }
 ]
