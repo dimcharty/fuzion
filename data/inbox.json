@@ -1,5 +1,82 @@
 [
  {
+  "id": "ab710b0d07be",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "India Clears Parliament Expansion Law in Political Win for Modi",
+  "teaser": "India has cleared the way to expand the lower house of Parliament by 50% and reserve a third of seats for women, handing Prime Minister Narendra Modi a major political victory.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-13/india-clears-parliament-expansion-law-in-political-win-for-modi",
+  "published": "2026-12-13T03:53:13+00:00",
+  "seen": "2026-12-13T04:30:03+00:00"
+ },
+ {
+  "id": "f3e1ee25f2a2",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Trump Says Putin Will ‘Zoom’ Into G20, Sidelines Zelenskyy",
+  "teaser": "President Donald Trump said his Russian counterpart Vladimir Putin would take part virtually in the two-day Group of 20 summit, while Ukraine’s leader has been sidelined from the gathering.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-13/trump-says-putin-will-zoom-into-g20-sidelines-zelenskyy",
+  "published": "2026-12-13T02:54:44+00:00",
+  "seen": "2026-12-13T04:30:03+00:00"
+ },
+ {
+  "id": "66aed75b9e02",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "China’s Xi Leaves for G20 Summit in US, CCTV Reports",
+  "teaser": "Chinese President Xi Jinping departed Beijing Sunday morning for the Group of 20 leaders’ summit in Miami at the invitation of US President Donald Trump, state broadcaster China Central Television reported.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-13/china-s-xi-leaves-for-g20-summit-in-us-cctv-reports",
+  "published": "2026-12-13T02:46:00+00:00",
+  "seen": "2026-12-13T04:30:03+00:00"
+ },
+ {
+  "id": "d291662e644f",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "Wall Street Crusader Carl Icahn Is Fighting to Save His Crumbling Empire",
+  "teaser": "His company is facing a mammoth debt payment in May and rival groups of bondholders are gearing up for a battle.",
+  "link": "https://www.wsj.com/articles/wall-street-crusader-carl-icahn-is-fighting-to-save-his-crumbling-empire-d545cfa1?mod=rss_markets_main",
+  "published": "2026-12-13T02:00:00+00:00",
+  "seen": "2026-12-13T04:30:03+00:00"
+ },
+ {
+  "id": "4bb6b0217cc6",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "India’s $814 Billion Comeback Faces a Test Beyond AI in 2027",
+  "teaser": "Indian stocks are close to salvaging a bruising year, keeping alive the prospect of a historic winning streak next year. But an enduring comeback faces several tests.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-13/india-s-814-billion-comeback-faces-a-test-beyond-ai-in-2027",
+  "published": "2026-12-13T02:00:00+00:00",
+  "seen": "2026-12-13T04:30:03+00:00"
+ },
+ {
+  "id": "92b5e77f52d3",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Most Australian Homes Go Unsold at Auction for Fifth Week in Row",
+  "teaser": "Most Australian homes put up for auction went unsold for a fifth straight week as the country’s housing market heads toward its deepest downturn in at least 40 years.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-13/most-australian-homes-go-unsold-at-auction-for-fifth-week-in-row",
+  "published": "2026-12-13T01:30:07+00:00",
+  "seen": "2026-12-13T04:30:03+00:00"
+ },
+ {
+  "id": "29dd587d059c",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "AI Fears Push Bitcoin’s Rebels Into an Unlikely Alliance With Wall Street",
+  "teaser": "Big fund managers are helping defend bitcoin from the threat of artificial intelligence, but the firms’ priorities might not always align with crypto developers.",
+  "link": "https://www.wsj.com/finance/currencies/ai-fears-push-bitcoins-rebels-into-an-unlikely-alliance-with-wall-street-ab217947?mod=rss_markets_main",
+  "published": "2026-12-13T01:00:00+00:00",
+  "seen": "2026-12-13T04:30:03+00:00"
+ },
+ {
   "id": "76a8b65b7679",
   "source": "The Wall Street Journal",
   "lang": "en",
@@ -86,6 +163,17 @@
   "link": "https://www.marketwatch.com/story/over-65-you-have-2-years-left-to-convert-to-a-roth-with-this-tax-break-a7a2bf3a?mod=mw_rss_topstories",
   "published": "2026-12-12T19:16:00+00:00",
   "seen": "2026-12-12T19:45:41+00:00"
+ },
+ {
+  "id": "137fef3b65b0",
+  "source": "MarketWatch",
+  "lang": "en",
+  "weight": 6,
+  "title": "These investors didn’t blink when their retirement accounts fell 30%",
+  "teaser": "Lessons about whether to “sell or stay” as prices fall off a cliff.",
+  "link": "https://www.marketwatch.com/story/could-you-stomach-a-bitcoin-funded-retirement-right-now-b555c08f?mod=mw_rss_topstories",
+  "published": "2026-12-12T18:41:00+00:00",
+  "seen": "2026-12-13T04:30:03+00:00"
  },
  {
   "id": "f191de927f86",
@@ -3209,94 +3297,6 @@
   "teaser": "Rockefeller Capital CEO Greg Fleming joined Bloomberg Open Interest saying the AI investment cycle is still intact, even as some projects face delays and financing pressures. He also weighs in on market volatility, Fed rate cuts and why investors should stick with long-term…",
   "link": "https://www.bloomberg.com/news/videos/2026-12-10/fleming-sees-ai-cycle-continuing-video",
   "published": "2026-12-10T19:03:59+00:00",
-  "seen": "2026-12-10T19:44:49+00:00"
- },
- {
-  "id": "ab450ac1a6e2",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "Fed rate hikes are flattening the yield curve again. Could a recession warning be next?",
-  "teaser": "Weakening bank stocks may flashing a red light ahead of a potential yield-curve inversion",
-  "link": "https://www.marketwatch.com/story/fed-rate-hikes-are-flattening-the-yield-curve-again-could-a-recession-warning-be-next-e8532034?mod=mw_rss_topstories",
-  "published": "2026-12-10T19:03:00+00:00",
-  "seen": "2026-12-10T19:44:49+00:00"
- },
- {
-  "id": "a405272f500d",
-  "source": "Економічна правда",
-  "lang": "uk",
-  "weight": 7,
-  "title": "Новини 10 грудня: бюджет-2027, ціна оборони без НАТО, Пишний йде з посади голови НБУ",
-  "teaser": "",
-  "link": "https://epravda.com.ua/finances/novini-10-grudnya-byudzhet-2027-oborona-bez-nato-ta-noviy-mitniy-kodeks-828586/",
-  "published": "2026-12-10T19:00:00+00:00",
-  "seen": "2026-12-11T00:30:40+00:00"
- },
- {
-  "id": "b4d5f7121b37",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Wall Street WhatsApp Retention Rules to Get SEC Overhaul",
-  "teaser": "The Securities and Exchange Commission is moving to significantly reduce the need for financial institutions to track and retain many messages sent by brokers and advisers on WhatsApp and other platforms.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-10/wall-street-whatsapp-retention-rules-to-get-sec-overhaul",
-  "published": "2026-12-10T18:57:48+00:00",
-  "seen": "2026-12-10T19:44:49+00:00"
- },
- {
-  "id": "9ef8f780ac71",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Energy Infrastructure’s $100 Trillion Opportunity",
-  "teaser": "As higher rates and inflation reshape investment strategies, Jed Laskowitz, JPMorgan Asset Management Global Head of Private Markets, joins Bloomberg Open Interest to explain why investors are watching energy infrastructure, AI-driven power demand, and private markets. He also…",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-10/energy-infrastructure-s-100-trillion-opportunity-video",
-  "published": "2026-12-10T18:53:03+00:00",
-  "seen": "2026-12-10T19:44:49+00:00"
- },
- {
-  "id": "cd7450865464",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Why Trump’s targeted tariffs are needed",
-  "teaser": "China is not the only country running an industrial policy playbook that exacerbates distortions in the system",
-  "link": "https://www.ft.com/content/693f823b-6b53-4905-92d6-016d60c8206c",
-  "published": "2026-12-10T18:49:07+00:00",
-  "seen": "2026-12-10T19:44:49+00:00"
- },
- {
-  "id": "4ce240be5217",
-  "source": "CNBC",
-  "lang": "en",
-  "weight": 6,
-  "title": "Prediction markets whiff on Time ‘Person of the Year’ after Dario Amodei revealed as winner",
-  "teaser": "Anthropic CEO Dario Amodei had just 1% chance of receiving the honor. New York City Zohran Mamdani had more than 90% odds.",
-  "link": "https://www.cnbc.com/2026/12/10/time-person-year-dario-amodei-prediction-markets.html",
-  "published": "2026-12-10T18:48:36+00:00",
-  "seen": "2026-12-10T19:44:49+00:00"
- },
- {
-  "id": "db40fd019a98",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Deutsche Bank Says Dollar Faces Faster Drop on AI Than Dot-Com",
-  "teaser": "The dollar could turn lower faster than it did after the dot-com bust if the artificial intelligence boom falters, according to Deutsche Bank.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-10/deutsche-bank-says-dollar-faces-faster-drop-on-ai-than-dot-com",
-  "published": "2026-12-10T18:47:45+00:00",
-  "seen": "2026-12-10T19:44:49+00:00"
- },
- {
-  "id": "086ba2ac69d5",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Nvidia Briefly Erases $952 Billion Jump After Huang’s Return",
-  "teaser": "Nvidia Corp. shares briefly wiped out the $952 billion rally that followed the chipmaker’s shocking decision to reinstate Jensen Huang as chief executive officer in the span of just a dozen trading days.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-10/nvidia-set-to-erase-952-billion-jump-from-huang-s-return-as-ceo",
-  "published": "2026-12-10T18:47:43+00:00",
   "seen": "2026-12-10T19:44:49+00:00"
  }
 ]
