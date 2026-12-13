@@ -1,5 +1,82 @@
 [
  {
+  "id": "5933cdddb0b1",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Trump Wanted a G20 Spectacle, But Hope for Big Deals Fading",
+  "teaser": "The long-planned Group of 20 summit in Florida is struggling to meet President Donald Trump’s lofty ambitions for a historic gathering that showcases his real estate empire and outshines China’s Asia-Pacific economic forum last month. Josh Wingrove reports. (Source: Bloomberg)",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-13/trump-wanted-a-g20-spectacle-but-hope-for-big-deals-fading",
+  "published": "2026-12-13T20:01:01+00:00",
+  "seen": "2026-12-13T20:30:02+00:00"
+ },
+ {
+  "id": "700e7d1c76a1",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Calls to ‘Sell America’ Give Way to Global Rush Into the Dollar",
+  "teaser": "One year after the “Sell America” trade coursed through global markets and sparked dire warnings of the end of dollar hegemony, the greenback is soaring into a new year.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-13/calls-to-sell-america-give-way-to-global-rush-into-the-dollar",
+  "published": "2026-12-13T20:00:00+00:00",
+  "seen": "2026-12-13T20:30:02+00:00"
+ },
+ {
+  "id": "481b9abd2c89",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Iraq Says It Will Remain OPEC Member Despite Oil Quotas Deadlock",
+  "teaser": "Iraq is holding more negotiations with OPEC over its desire to ramp up production and raise export quotas, reiterating that it will not part ways with the oil cartel over a protracted deadlock on the matter.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-13/iraq-says-it-will-remain-opec-member-despite-oil-quotas-deadlock",
+  "published": "2026-12-13T19:51:12+00:00",
+  "seen": "2026-12-13T20:30:02+00:00"
+ },
+ {
+  "id": "caddb5ae94ce",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Israel’s Eisenkot Plans to Visit Trump in Florida This Month",
+  "teaser": "Israeli Prime Minister Gadi Eisenkot is making arrangements to hold his first meeting with US President Donald Trump, people with knowledge of the matter said Sunday.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-13/israel-s-eisenkot-plans-to-visit-trump-at-mar-a-lago-next-week",
+  "published": "2026-12-13T18:30:01+00:00",
+  "seen": "2026-12-13T20:30:02+00:00"
+ },
+ {
+  "id": "2888128aace2",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "Hit By Harsh Winds in Crypto and Politics, Trumps Pivot to Hot New Market",
+  "teaser": "The company that runs Truth Social plans to merge with a nuclear-fusion firm just as Democrats take aim at president’s business dealings.",
+  "link": "https://www.wsj.com/finance/hit-by-harsh-winds-in-crypto-and-politics-trumps-pivot-to-hot-new-market-78d2393b?mod=rss_markets_main",
+  "published": "2026-12-13T18:00:00+00:00",
+  "seen": "2026-12-13T20:30:02+00:00"
+ },
+ {
+  "id": "098709e0a460",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Somali Airlines Aircraft Arrive in Mogadishu Ahead of Relaunch",
+  "teaser": "Three Somali Airlines aircraft landed at Mogadishu’s Aden Adde International Airport on Sunday as Somalia seeks to revive its national carrier, which has been grounded since the outbreak of civil war 35 years ago, state broadcaster SNTV reported.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-13/somali-airlines-aircraft-arrive-in-mogadishu-ahead-of-relaunch",
+  "published": "2026-12-13T16:56:30+00:00",
+  "seen": "2026-12-13T20:30:02+00:00"
+ },
+ {
+  "id": "cd9c7f2971be",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "G20 in Miami, Lutnick in the Hot Seat",
+  "teaser": "The news doesn’t stop when markets close. Hosts David Gura, Christina Ruffini and Lisa Mateo bring clarity, context and a bit of humor to the weekend’s biggest headlines, LIVE from New York. Joined by Dan Tannebaum, Oliver Wyman, Global Head of Geostrategy Practice, Michelle…",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-13/bloomberg-this-weekend-12-13-2026-video",
+  "published": "2026-12-13T16:39:06+00:00",
+  "seen": "2026-12-13T20:30:02+00:00"
+ },
+ {
   "id": "583ec10c911a",
   "source": "Bloomberg",
   "lang": "en",
@@ -3221,82 +3298,5 @@
   "link": "https://www.bloomberg.com/news/articles/2026-12-11/gulf-oil-exports-to-rise-despite-tanker-attacks-goldman-says",
   "published": "2026-12-11T00:58:57+00:00",
   "seen": "2026-12-11T04:30:27+00:00"
- },
- {
-  "id": "4a0ba37067eb",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Europe seeks to halt global US controls on AI hardware",
-  "teaser": "Legislation proposed in Washington could stop the Netherlands’ ASML selling its chipmaking machines to China",
-  "link": "https://www.ft.com/content/a7889d28-94bf-4cbd-a622-0c0516730ba8?syn-25a6b1a6=1",
-  "published": "2026-12-11T00:20:29+00:00",
-  "seen": "2026-12-11T04:30:27+00:00"
- },
- {
-  "id": "d9bac39dc9af",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "Nikkei Falls 3.3%, Dragged by Chip-Related Stocks",
-  "teaser": "Japanese stocks fell sharply after elevated U.S. consumer inflation data overnight bolstered prospects of the Fed’s further rate increases.",
-  "link": "https://www.wsj.com/finance/stocks/nikkei-falls-3-3-dragged-by-chip-related-stocks-c1877d56?mod=rss_markets_main",
-  "published": "2026-12-11T00:19:00+00:00",
-  "seen": "2026-12-11T00:30:40+00:00"
- },
- {
-  "id": "6fff78679af0",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Korea’s LS to Supply Rare Earths to US as Defense Demand Surges",
-  "teaser": "South Korea’s LS Group plans to begin producing a rare-earth metal used in fighter jets and missiles at a factory in Vietnam next month, and will prioritize shipments to the US as Washington seeks to secure supplies of critical materials outside China.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-11/korea-s-ls-to-supply-rare-earths-to-us-as-defense-demand-surges",
-  "published": "2026-12-11T00:17:31+00:00",
-  "seen": "2026-12-11T00:30:40+00:00"
- },
- {
-  "id": "e720946901e7",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Japan Stocks Sink as Higher Rate Prospects Hit AI Shares",
-  "teaser": "Japanese stocks plunged as mounting concerns over rising financing costs for the AI buildout and the prospect of further Federal Reserve tightening fueled a selloff in chip stocks.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-11/japan-stocks-skid-as-fed-rate-outlook-dents-high-growth-ai-trade",
-  "published": "2026-12-11T00:16:44+00:00",
-  "seen": "2026-12-11T04:30:27+00:00"
- },
- {
-  "id": "dc14fbec769e",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "GameStop’s stock drops 13% after the company proposes more than doubling its share count",
-  "teaser": "GameStop says the proceeds of a massive stock offering could go toward matters like financing a bid for eBay.",
-  "link": "https://www.marketwatch.com/story/gamestops-stock-drops-13-after-the-company-floats-more-than-double-its-share-count-430e37df?mod=mw_rss_topstories",
-  "published": "2026-12-11T00:16:00+00:00",
-  "seen": "2026-12-11T00:30:40+00:00"
- },
- {
-  "id": "af72af5b98db",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "Fintech Company Plaid Plans Long-Awaited IPO Next Year",
-  "teaser": "The company could seek a valuation of around $15 billion or more.",
-  "link": "https://www.wsj.com/finance/fintech-company-plaid-plans-long-awaited-ipo-next-year-a2a6040e?mod=rss_markets_main",
-  "published": "2026-12-11T00:03:00+00:00",
-  "seen": "2026-12-11T00:30:40+00:00"
- },
- {
-  "id": "37c9504da807",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Japan Pharma Shares Seen Rallying on New Drugs, Pricing Hopes",
-  "teaser": "Japanese pharmaceutical stocks are emerging as one of the most promising alternatives to the faltering AI trade, as hopes for an easing of US drug-price pressure and a stronger pipeline of new treatments add to their appeal.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-11/japan-pharma-shares-seen-rallying-on-new-drugs-pricing-hopes",
-  "published": "2026-12-11T00:00:17+00:00",
-  "seen": "2026-12-11T00:30:40+00:00"
  }
 ]
