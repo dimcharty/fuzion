@@ -1,5 +1,236 @@
 [
  {
+  "id": "583ec10c911a",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Bookmarked: News Stories On Our Reading List",
+  "teaser": "Join hosts David Gura, Lisa Mateo and Alexis Christoforous on Bloomberg This Weekend for Bookmarked, where they share stories that caught their attention over the past week. (Source: Bloomberg)",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-13/bookmarked-news-stories-on-our-reading-list-video",
+  "published": "2026-12-13T16:00:11+00:00",
+  "seen": "2026-12-13T16:30:26+00:00"
+ },
+ {
+  "id": "f63f07942c83",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Wall Street Fears Deeper ‘Washout’ Is Needed for Stocks Rebound",
+  "teaser": "For months, investors have looked in vain to a series of pivotal events that they hoped would revive Wall Street’s animal spirits and trigger a year-end rebound in stocks.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-13/wall-street-fears-deeper-washout-is-needed-for-stocks-rebound",
+  "published": "2026-12-13T16:00:00+00:00",
+  "seen": "2026-12-13T16:30:26+00:00"
+ },
+ {
+  "id": "e4fd0c2816a6",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Нацбанк за тиждень продав півтора мільярда доларів валюти",
+  "teaser": "За тиждень з 7 по 11 грудня Національний банк України продав на міжбанку 1,51 млрд дол, при цьому купив 300 тисяч дол.",
+  "link": "https://epravda.com.ua/finances/nacbank-znovu-prodav-ponad-milyard-dolariv-na-mizhbanku-828649/",
+  "published": "2026-12-13T16:00:00+00:00",
+  "seen": "2026-12-13T16:30:26+00:00"
+ },
+ {
+  "id": "2eba0cd8a6d1",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Mamdani Pushes for Higher Taxes on NYC Millionaires",
+  "teaser": "Politico reporter and New York Playbook co-author Madison Fernandez tells Bloomberg This Weekend hosts David Gura and Lisa Mateo how New York City Mayor Zohran Mamdani and Governor Kathy Hochul differ in their proposals to raise taxes on wealthy residents. Fernandez discusses…",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-13/mamdani-pushes-for-higher-taxes-on-nyc-millionaires-video",
+  "published": "2026-12-13T15:54:55+00:00",
+  "seen": "2026-12-13T16:30:26+00:00"
+ },
+ {
+  "id": "adf6f195583b",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Vance’s Globalism Remarks Set Tone for G20 Summit",
+  "teaser": "Bloomberg News reporters Eric Martin and Alex Vásquez join Bloomberg This Weekend host Christina Ruffini in Miami to discuss Vice President JD Vance’s remarks on globalization, diminishing expectations for US trade deals with Mexico and Canada and shifting global economic…",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-13/vance-s-globalism-remarks-set-tone-for-g20-summit-video",
+  "published": "2026-12-13T15:40:17+00:00",
+  "seen": "2026-12-13T16:30:26+00:00"
+ },
+ {
+  "id": "35b520baf444",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "До кінця року можуть бути продані перші 15% акцій Armani після смерті засновника",
+  "teaser": "Угода про продаж першої 15-відсоткової частки акцій італійського модного дому Giorgio Armani може бути укладена до кінця року, при цьому сторони працюють над узгодженням остаточних деталей угоди.",
+  "link": "https://epravda.com.ua/svit/armani-mozhe-rozpochati-sviy-prodazh-do-rizdva-828648/",
+  "published": "2026-12-13T15:26:00+00:00",
+  "seen": "2026-12-13T16:30:26+00:00"
+ },
+ {
+  "id": "3dc469227f22",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Tech Turbulence Is Set to Fuel More Volatility Spikes in 2027",
+  "teaser": "The tension between fear of missing out on the latest AI developments and concern about profitability is set to persist into 2027, keeping broader equity markets relatively calm even as individual stocks swing wildly.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-13/tech-turbulence-is-set-to-fuel-more-volatility-spikes-in-2027",
+  "published": "2026-12-13T15:00:00+00:00",
+  "seen": "2026-12-13T16:30:26+00:00"
+ },
+ {
+  "id": "c003d38f0ebd",
+  "source": "MarketWatch",
+  "lang": "en",
+  "weight": 6,
+  "title": "Micron could bump Nvidia as the S&P 500’s top profit grower this year. Its next big test is this week.",
+  "teaser": "Micron reports quarterly results on Thursday amid an ongoing memory-chip supply crunch.",
+  "link": "https://www.marketwatch.com/story/micron-could-bump-nvidia-as-the-s-p-500s-top-profit-grower-this-year-its-next-big-test-is-this-week-314611cc?mod=mw_rss_topstories",
+  "published": "2026-12-13T15:00:00+00:00",
+  "seen": "2026-12-13T16:30:26+00:00"
+ },
+ {
+  "id": "f54d189c72a3",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Netanyahu says bid to return to power has ‘only just begun’",
+  "teaser": "Thousands of rightwing Israelis answered now former premier’s call to rally in Tel Aviv on Saturday night",
+  "link": "https://www.ft.com/content/0dc1bd13-0a91-4e5e-9cf3-2a60b8d0ceff?syn-25a6b1a6=1",
+  "published": "2026-12-13T14:59:10+00:00",
+  "seen": "2026-12-13T16:30:26+00:00"
+ },
+ {
+  "id": "9a44e7f00e89",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Judge blocks Trump’s attempt to redesign historic public golf course",
+  "teaser": "Ruling is latest blow to president’s attempt to refashion Washington landmarks",
+  "link": "https://www.ft.com/content/963c4a6e-bb9c-4d2c-9af9-b58dd3d50f71?syn-25a6b1a6=1",
+  "published": "2026-12-13T14:53:51+00:00",
+  "seen": "2026-12-13T16:30:26+00:00"
+ },
+ {
+  "id": "1c749adbd6e0",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Burns Warns Chip Curbs Could Trigger China Retaliation",
+  "teaser": "Former US Ambassador to China and NATO Nicholas Burns tells Bloomberg This Weekend host David Gura that the Nvidia controversy and proposed congressional restrictions on advanced semiconductor exports could threaten US-China relations ahead of the G20 summit. Burns also…",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-13/burns-warns-chip-curbs-could-trigger-china-retaliation-video",
+  "published": "2026-12-13T14:05:23+00:00",
+  "seen": "2026-12-13T16:30:26+00:00"
+ },
+ {
+  "id": "e8315b79f77c",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Два райони Херсона залишилися без опалення після російських ударів по ТЕЦ",
+  "teaser": "Унаслідок критичного пошкодження Херсонської ТЕЦ без централізованого опалення залишилися близько 26 тисяч жителів міста.",
+  "link": "https://epravda.com.ua/energetika/dva-rayoni-hersona-zalishilisya-bez-opalennya-pislya-rosiyskih-udariv-po-tec-828647/",
+  "published": "2026-12-13T14:02:00+00:00",
+  "seen": "2026-12-13T16:30:26+00:00"
+ },
+ {
+  "id": "ad574841e2f6",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "US-China AI dialogue stalled ahead of Xi-Trump meeting in Miami",
+  "teaser": "Rules from Washington on access to chips and Nvidia scandal are complicating talks",
+  "link": "https://www.ft.com/content/4c3e92a9-8373-4b33-b30b-1f974cab3d06?syn-25a6b1a6=1",
+  "published": "2026-12-13T14:00:07+00:00",
+  "seen": "2026-12-13T16:30:26+00:00"
+ },
+ {
+  "id": "f76bbfa3b29e",
+  "source": "MarketWatch",
+  "lang": "en",
+  "weight": 6,
+  "title": "Markets fear tighter Fed policy will choke economic growth. These gauges show it’s already happening.",
+  "teaser": "Financial markets are flashing several warning signs about the U.S. economy’s resilience.",
+  "link": "https://www.marketwatch.com/story/markets-fear-tighter-fed-policy-will-choke-economic-growth-these-gauges-show-its-already-happening-d8c20cd4?mod=mw_rss_topstories",
+  "published": "2026-12-13T14:00:00+00:00",
+  "seen": "2026-12-13T16:30:26+00:00"
+ },
+ {
+  "id": "acab42f13331",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Israel’s New Government Faces Netanyahu Protests",
+  "teaser": "Bloomberg News Middle East correspondent Dan Williams tells Bloomberg This Weekend hosts David Gura and Lisa Mateo how former Israeli Prime Minister Benjamin Netanyahu is mobilizing opposition to Gadi Eisenkot’s new government following protests in Tel Aviv. Williams examines…",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-13/israel-s-new-government-faces-netanyahu-protests-video",
+  "published": "2026-12-13T13:34:01+00:00",
+  "seen": "2026-12-13T16:30:26+00:00"
+ },
+ {
+  "id": "ba096de2c31a",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Mastercard’s Meyer Sees Global Growth Accelerating in 2027",
+  "teaser": "Michelle Meyer of the Mastercard Economics Institute tells Bloomberg This Weekend hosts David Gura and Lisa Mateo why she expects global economic growth to accelerate to 3.5% in 2027 as inflation moderates and consumers remain resilient. Meyer also discusses the likelihood of…",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-13/mastercard-s-meyer-sees-global-growth-accelerating-video",
+  "published": "2026-12-13T13:23:25+00:00",
+  "seen": "2026-12-13T16:30:26+00:00"
+ },
+ {
+  "id": "8032892e6236",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "San Francisco Rents Surge 22% Amid AI Boom",
+  "teaser": "Bloomberg News reporter Sarah Holder tells Bloomberg This Weekend hosts David Gura and Lisa Mateo how the AI wealth boom, fueled in part by Anthropic’s IPO, is reshaping San Francisco’s housing market as median rents rise 22% from a year earlier. Holder discusses how tenants are…",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-13/san-francisco-rents-surge-22-amid-ai-boom-video",
+  "published": "2026-12-13T13:22:03+00:00",
+  "seen": "2026-12-13T16:30:26+00:00"
+ },
+ {
+  "id": "4b776d848226",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "На Дніпропетровщині діють екстрені відключення світла",
+  "teaser": "За командою \"Укренерго\" у частині Дніпропетровської області діють екстрені відключення світла.",
+  "link": "https://epravda.com.ua/energetika/u-dnipri-diyut-ekstreni-vidklyuchennya-svitla-828646/",
+  "published": "2026-12-13T13:08:00+00:00",
+  "seen": "2026-12-13T16:30:26+00:00"
+ },
+ {
+  "id": "aa0884e13cab",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "G20 Summit Faces Low Expectations for Progress",
+  "teaser": "Dan Tannebaum, Partner at Oliver Wyman and Senior Fellow at the Atlantic Council, joins Bloomberg This Weekend host Christina Ruffini to discuss expectations for the G20 summit and how proposed US chip export restrictions could complicate President Donald Trump’s relationship…",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-13/g20-summit-faces-low-expectations-for-progress-video",
+  "published": "2026-12-13T13:06:38+00:00",
+  "seen": "2026-12-13T16:30:26+00:00"
+ },
+ {
+  "id": "eaace80aadd8",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Emerging-Market Rally Has Room to Run, Wall Street Banks Say",
+  "teaser": "Emerging-market bonds are on track to outperform their developed-market peers for a sixth straight year, and some of Wall Street’s biggest banks forecast double-digit returns from the local-currency segment in 2027.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-13/emerging-market-rally-has-room-to-run-wall-street-banks-say",
+  "published": "2026-12-13T13:00:00+00:00",
+  "seen": "2026-12-13T16:30:26+00:00"
+ },
+ {
+  "id": "25672d9f4336",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Fermat Gains 10% as Bets on Catastrophe Bonds Defy Market Turmoil",
+  "teaser": "The world’s largest hedge-fund manager in insurance-linked securities is up more than 10% this year, as the strategy proves resilient to the broader market turmoil triggered by anxiety over investments in artificial intelligence.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-13/fermat-gains-10-as-bets-on-catastrophe-bonds-defy-market-turmoil",
+  "published": "2026-12-13T12:15:00+00:00",
+  "seen": "2026-12-13T16:30:26+00:00"
+ },
+ {
   "id": "2af8a9298183",
   "source": "Financial Times",
   "lang": "en",
@@ -9,6 +240,17 @@
   "link": "https://www.ft.com/content/d527a12a-28cf-4497-a8c2-d95828b584ce?syn-25a6b1a6=1",
   "published": "2026-12-13T12:00:09+00:00",
   "seen": "2026-12-13T12:30:04+00:00"
+ },
+ {
+  "id": "ab09968800f9",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Британське агентство з атомної енергії зазнало кібератаки",
+  "teaser": "Британське агентство з атомної енергії (UKAEA) зазнало кібератаки та в якості запобіжного заходу призупинило роботу деяких своїх сервісів Microsoft, про що йдеться в повідомленні на його веб-сайті.",
+  "link": "https://epravda.com.ua/svit/hakeri-atakuvali-britanske-atomne-agentstvo-828645/",
+  "published": "2026-12-13T12:00:00+00:00",
+  "seen": "2026-12-13T16:30:26+00:00"
  },
  {
   "id": "8ded298bcc33",
@@ -33,6 +275,17 @@
   "seen": "2026-12-13T12:30:04+00:00"
  },
  {
+  "id": "42ec55bdc15e",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Рада директорів PepsiCo розгляне кандидатів на заміну СЕО",
+  "teaser": "Рада директорів компанії PepsiCo розгляне кандидатів на заміну генерального директора Рамона Лагуарти та інші стратегічні зміни на тлі зростаючого невдоволення фінансовими результатами компанії, що виробляє снеки та напої.",
+  "link": "https://epravda.com.ua/biznes/rada-direktoriv-pepsico-rozglyane-kandidativ-na-zaminu-seo-828644/",
+  "published": "2026-12-13T10:57:00+00:00",
+  "seen": "2026-12-13T16:30:26+00:00"
+ },
+ {
   "id": "f596910d1962",
   "source": "The Wall Street Journal",
   "lang": "en",
@@ -55,6 +308,17 @@
   "seen": "2026-12-13T12:30:04+00:00"
  },
  {
+  "id": "1d464dfd6ca7",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Частина даних найбільшого авіаперевізника Польщі опинилась в руках хакерів",
+  "teaser": "Зовнішній постачальник послуг, який обробляє претензії для LOT Polish Airlines, зазнав кібератаки, що призвело до витоку даних, повідомила в суботу материнська компанія польського національного авіаперевізника Polish Aviation Group (PGL).",
+  "link": "https://epravda.com.ua/svit/chastina-danih-naybilshogo-aviapereviznika-polshchi-opinilas-v-rukah-hakeriv-828643/",
+  "published": "2026-12-13T10:09:00+00:00",
+  "seen": "2026-12-13T16:30:26+00:00"
+ },
+ {
   "id": "6c4641438e25",
   "source": "Bloomberg",
   "lang": "en",
@@ -64,6 +328,17 @@
   "link": "https://www.bloomberg.com/news/articles/2026-12-13/russia-now-has-sarmat-missile-system-on-combat-duty-putin-says",
   "published": "2026-12-13T09:38:39+00:00",
   "seen": "2026-12-13T12:30:04+00:00"
+ },
+ {
+  "id": "8acd5c695924",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "У Житомирі стався повний блекаут",
+  "teaser": "У зв'язку з проведенням аварійно-відновлювальних робіт тимчасово відсутнє електропостачання по всьому Житомиру.",
+  "link": "https://epravda.com.ua/energetika/u-zhitomiri-zniklo-svitlo-828642/",
+  "published": "2026-12-13T08:51:00+00:00",
+  "seen": "2026-12-13T16:30:26+00:00"
  },
  {
   "id": "602cdc5eb210",
@@ -141,6 +416,17 @@
   "link": "https://www.ft.com/content/fdf87dbc-c95a-4c37-a0b9-af5aee9ec22d?syn-25a6b1a6=1",
   "published": "2026-12-13T05:00:17+00:00",
   "seen": "2026-12-13T05:45:38+00:00"
+ },
+ {
+  "id": "3e33c9b1109b",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Gadi Eisenkot expected to take more ‘strategic’ approach to Iran",
+  "teaser": "The new Israeli prime minister will focus on preventing Iran from acquiring nuclear capability",
+  "link": "https://www.ft.com/content/85ddf31e-8496-4bab-ad63-5db2f6920cba?syn-25a6b1a6=1",
+  "published": "2026-12-13T05:00:17+00:00",
+  "seen": "2026-12-13T16:30:26+00:00"
  },
  {
   "id": "3d086966e851",
@@ -3011,292 +3297,6 @@
   "teaser": "Japanese pharmaceutical stocks are emerging as one of the most promising alternatives to the faltering AI trade, as hopes for an easing of US drug-price pressure and a stronger pipeline of new treatments add to their appeal.",
   "link": "https://www.bloomberg.com/news/articles/2026-12-11/japan-pharma-shares-seen-rallying-on-new-drugs-pricing-hopes",
   "published": "2026-12-11T00:00:17+00:00",
-  "seen": "2026-12-11T00:30:40+00:00"
- },
- {
-  "id": "f1c45ae54140",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Tokyo Woman’s University Targets 50% in Alternative Assets",
-  "teaser": "Tokyo Woman’s Christian University plans to allocate as much as half its investment portfolio to alternative assets over the next several years, joining a push by Japanese higher learning institutions to overhaul their investment strategies as inflation and higher interest rates…",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-11/tokyo-woman-s-university-targets-50-in-alternative-assets",
-  "published": "2026-12-11T00:00:00+00:00",
-  "seen": "2026-12-11T00:30:40+00:00"
- },
- {
-  "id": "71c5c5ca30dd",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Gold Holds Decline as Stubborn US Inflation Fuels Rate-Hike Bets",
-  "teaser": "Gold steadied — after the biggest one-day drop since September — as sticky US inflation cemented expectations for more rate hikes by the Federal Reserve.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-10/gold-holds-decline-as-stubborn-us-inflation-fuels-rate-hike-bets",
-  "published": "2026-12-10T23:35:47+00:00",
-  "seen": "2026-12-11T00:30:40+00:00"
- },
- {
-  "id": "572a9ca4cbe9",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "Costco says it’s using tariff refunds to cut prices on steaks and coffee, but the benefits could be running out",
-  "teaser": "Costco said it had received $489 million so far in refunds from Trump’s emergency-powers tariffs, or 90% of the refunds expected.",
-  "link": "https://www.marketwatch.com/story/costco-says-its-using-tariff-refunds-to-cut-prices-on-steaks-and-coffee-but-the-benefits-could-be-running-out-9269682d?mod=mw_rss_topstories",
-  "published": "2026-12-10T23:32:00+00:00",
-  "seen": "2026-12-11T00:30:40+00:00"
- },
- {
-  "id": "2876c4f42427",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "US regulators to scale back systemic risk designations for non-banks",
-  "teaser": "Trump administration to shift focus from individual institutions to risky practices across markets",
-  "link": "https://www.ft.com/content/a3bd3025-d6b1-4991-8272-c3a21265e5fa?syn-25a6b1a6=1",
-  "published": "2026-12-10T23:29:57+00:00",
-  "seen": "2026-12-11T00:30:40+00:00"
- },
- {
-  "id": "92fb8342686a",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Latest Oil Market News and Analysis for Dec. 11",
-  "teaser": "Oil headed for a weekly decline as the outlook for robust supply outweighed escalating attacks on tankers in the Middle East.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-10/latest-oil-market-news-and-analysis-for-dec-11",
-  "published": "2026-12-10T23:04:47+00:00",
-  "seen": "2026-12-11T00:30:40+00:00"
- },
- {
-  "id": "2c5c8852655f",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Peru Central Bank Unexpectedly Halts Interest Rate Increases",
-  "teaser": "Peru’s central bank unexpectedly held its benchmark interest rate at 4.50% on Thursday, betting that a surge in inflation will prove temporary.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-10/peru-central-bank-unexpectedly-halts-interest-rate-increases",
-  "published": "2026-12-10T23:01:57+00:00",
-  "seen": "2026-12-11T00:30:40+00:00"
- },
- {
-  "id": "47b2790bd1ee",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "The WSJ Dollar Index Rises 0.80% to 100.12",
-  "teaser": "The WSJ Dollar Index rose to its highest closing value since March 2025.",
-  "link": "https://www.wsj.com/finance/currencies/too-early-to-bet-against-the-dollar-a585c677?mod=rss_markets_main",
-  "published": "2026-12-10T22:52:00+00:00",
-  "seen": "2026-12-11T20:30:29+00:00"
- },
- {
-  "id": "f7820de33614",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "NFL Legend Joe Thomas on Hall of Fame Farms Business",
-  "teaser": "Joe Thomas, NFL Hall of Famer and Hall of Fame Farms cattle rancher and co-founder, joined Bloomberg’s Romaine Bostick to discuss rising beef costs, his foray into the cattle business and catering to the premium wagyu consumer. (Source: Bloomberg)",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-10/nfl-legend-joe-thomas-on-hall-of-fame-farms-business-video",
-  "published": "2026-12-10T22:47:51+00:00",
-  "seen": "2026-12-11T00:30:40+00:00"
- },
- {
-  "id": "5668d06c4717",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "U.S. Stocks Slide on Inflation, Nvidia, AI Funding Fears",
-  "teaser": "U.S. stocks slid as stubborn consumer inflation and the continuing Nvidia crisis exacerbated worries about the debt-fueled artificial-intelligence boom.",
-  "link": "https://www.wsj.com/finance/investing/u-s-stocks-slide-on-inflation-nvidia-ai-funding-fears-b29dcc33?mod=rss_markets_main",
-  "published": "2026-12-10T22:45:00+00:00",
-  "seen": "2026-12-11T00:30:40+00:00"
- },
- {
-  "id": "c6bccc720140",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "Clearing out my parents’ house was a legal nightmare. How can I downsize without putting my kids through the same ordeal?",
-  "teaser": "The Moneyist shares his five rules for downsizing.",
-  "link": "https://www.marketwatch.com/story/clearing-out-my-parents-house-was-a-legal-nightmare-how-can-i-downsize-without-putting-my-children-through-the-same-ordeal-6537d804?mod=mw_rss_topstories",
-  "published": "2026-12-10T22:45:00+00:00",
-  "seen": "2026-12-11T00:30:40+00:00"
- },
- {
-  "id": "2528ee706277",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "The Agency’s Umanski: 2026 Was Difficult for Real Estate",
-  "teaser": "Mauricio Umansky, The Agency’s Co-Founder and CEO, says 2026 has been a difficult year for real estate, with home sales at their lowest level since 1996. After months of weak demand, he is beginning to see a floor: buyers are returning, and sellers who reduce asking prices can…",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-10/the-agency-s-umanski-2026-was-difficult-for-real-estate-video",
-  "published": "2026-12-10T22:43:46+00:00",
-  "seen": "2026-12-11T00:30:40+00:00"
- },
- {
-  "id": "ced61c200a5e",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "Nvidia has lost nearly $1 trillion in market cap since Jensen Huang’s return",
-  "teaser": "The chip maker’s stock has basically erased all of the gains it racked up following its CEO’s reinstatement.",
-  "link": "https://www.marketwatch.com/story/nvidia-has-lost-nearly-1-trillion-in-market-cap-since-jensen-huangs-return-61f70ce4?mod=mw_rss_topstories",
-  "published": "2026-12-10T22:41:00+00:00",
-  "seen": "2026-12-11T00:30:40+00:00"
- },
- {
-  "id": "3cdcb26e2ea0",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Huang Departs Capitol Hill After House Panel Interview",
-  "teaser": "Nvidia CEO Jensen Huang left Capitol Hill after testifying before the US House Intelligence Committee Thursday, where he apologized to lawmakers for his behavior and promised to tighten security procedures. (Source: Bloomberg)",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-10/huang-departs-capitol-hill-after-house-panel-interview-video",
-  "published": "2026-12-10T22:39:11+00:00",
-  "seen": "2026-12-11T00:30:40+00:00"
- },
- {
-  "id": "076d7d43740a",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Goldman’s Trivedi Sees Growing Risk of Repeat Yen Intervention",
-  "teaser": "Risks are mounting that authorities will step in to support the yen as continued weakness in the currency and recent comments by Japanese and US officials suggests a willingness to act again, according to Kamakshya Trivedi at Goldman Sachs Group Inc.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-10/goldman-s-trivedi-sees-growing-risk-of-repeat-yen-intervention",
-  "published": "2026-12-10T22:26:56+00:00",
-  "seen": "2026-12-11T00:30:40+00:00"
- },
- {
-  "id": "44cff419c2b8",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "Private equity in your 401(k)? Trump says yes. Warren Buffett said no.",
-  "teaser": "Many 401(k) already offer hedge funds, gold and crypto. Few take the option to buy them — usually for good reason.",
-  "link": "https://www.marketwatch.com/story/private-equity-in-your-401-k-trump-says-yes-warren-buffett-said-no-e6565327?mod=mw_rss_topstories",
-  "published": "2026-12-10T22:26:00+00:00",
-  "seen": "2026-12-11T08:30:23+00:00"
- },
- {
-  "id": "2ab00b2ac67b",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Fake Mamdani Time Cover Stirs Manipulation Fears on Prediction Markets",
-  "teaser": "During a break at a prediction market conference in New York this week, traders in attendance were buzzing about social media posts that had just gone up, purporting to show a leaked cover photo of Time’s Person of the Year.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-10/fake-mamdani-time-cover-stirs-manipulation-fears-on-prediction-markets",
-  "published": "2026-12-10T22:23:13+00:00",
-  "seen": "2026-12-11T00:30:40+00:00"
- },
- {
-  "id": "dd4d74e82ecf",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Asian Stocks Slide as AI Jitters Sink Tech Firms: Markets Wrap",
-  "teaser": "Asian stocks fell alongside US equity-index futures as mounting concerns over the rising cost of financing the artificial-intelligence buildout and prospects of further Fed tightening sparked a rout in technology shares. The dollar held its biggest gain since May 2025 on haven…",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-10/stock-market-today-dow-s-p-live-updates",
-  "published": "2026-12-10T22:22:23+00:00",
-  "seen": "2026-12-11T00:30:40+00:00"
- },
- {
-  "id": "7c77bf67bdb8",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Eisenkot’s next test: ‘repair’ Israel",
-  "teaser": "The new prime minister and his unwieldy coalition must now try to unite a divided country and mend ties with the world",
-  "link": "https://www.ft.com/content/09d0c901-bbde-40de-931f-fc1b4dc86afb?syn-25a6b1a6=1",
-  "published": "2026-12-10T22:06:10+00:00",
-  "seen": "2026-12-11T00:30:40+00:00"
- },
- {
-  "id": "0115ee001469",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "U.S. Stocks Tumble on Fears Fed Might Break Bull Market",
-  "teaser": "Thursday’s inflation report reinforced bets that the central bank will keep fighting inflation through a series of interest-rate hikes, possibly overdoing it.",
-  "link": "https://www.wsj.com/finance/stocks/wall-street-fears-markets-rally-will-be-collateral-damage-in-fed-inflation-fight-d75e5e31?mod=rss_markets_main",
-  "published": "2026-12-10T21:58:00+00:00",
-  "seen": "2026-12-11T00:30:40+00:00"
- },
- {
-  "id": "858df01cdc3c",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "Basic Materials Roundup: Market Talk",
-  "teaser": "Find insight on Rio Tinto, DS Smith, Genesis Minerals and more in the latest Market Talks covering Basic Materials.",
-  "link": "https://www.wsj.com/business/basic-materials-roundup-market-talk-8bf1a19a?mod=rss_markets_main",
-  "published": "2026-12-10T21:52:00+00:00",
-  "seen": "2026-12-12T04:14:13+00:00"
- },
- {
-  "id": "6777f57ec7a1",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "Did the Fed just go too far in hiking rates? Cracks in AI debt and riskier credit say so.",
-  "teaser": "Wall Street just logged its ugliest day more than a month. A hawkish Fed is starting to choke off AI’s debt lifeline.",
-  "link": "https://www.marketwatch.com/story/did-the-fed-just-go-too-far-in-hiking-rates-cracks-in-ai-debt-and-riskier-credit-say-so-e97fa3da?mod=mw_rss_topstories",
-  "published": "2026-12-10T21:39:00+00:00",
-  "seen": "2026-12-11T00:30:40+00:00"
- },
- {
-  "id": "716f698c8f53",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Drahi’s Optimum Eyes Possible Bankruptcy as Soon as Next Week",
-  "teaser": "Optimum Communications Inc. is moving toward filing for Chapter 11 bankruptcy as soon as next week to restructure its more than $26 billion debt load, according to people familiar with the matter.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-10/drahi-s-optimum-eyes-possible-bankruptcy-as-soon-as-next-week",
-  "published": "2026-12-10T21:36:23+00:00",
-  "seen": "2026-12-11T00:30:40+00:00"
- },
- {
-  "id": "065601f4bdc5",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Blackstone-Backed Rowan Plans $1.25 Billion ABS for Data Center",
-  "teaser": "Data-center developer Rowan Digital Infrastructure Pty is looking to sell about $1.25 billion of asset-backed securities as early as the first quarter to finance the development of a Maryland campus.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-10/blackstone-backed-rowan-plans-1-25-billion-abs-for-data-center",
-  "published": "2026-12-10T21:34:14+00:00",
-  "seen": "2026-12-11T00:30:40+00:00"
- },
- {
-  "id": "0fc2f2651261",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Israel’s Eisenkot Unseats Netanyahu After Hard-Fought Vote",
-  "teaser": "Gadi Eisenkot replaced Benjamin Netanyahu as Israel’s prime minister following a parliamentary vote that sealed a dramatic end to the tenure of the country’s longest-serving leader. (Source: Bloomberg)",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-10/israel-s-eisenkot-unseats-netanyahu-as-prime-minister-video",
-  "published": "2026-12-10T21:34:01+00:00",
-  "seen": "2026-12-11T00:30:40+00:00"
- },
- {
-  "id": "07bd2c7991b4",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "50 Companies to Watch in 2027",
-  "teaser": "Analysts at Bloomberg Intelligence track thousands of companies in industries ranging from mining and medicine to consulting, construction and cars. They have identified as worth watching carefully in the year ahead — for better or worse. Their analysis challenges current market…",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-10/50-companies-to-watch-in-2027-video",
-  "published": "2026-12-10T21:31:47+00:00",
-  "seen": "2026-12-11T00:30:40+00:00"
- },
- {
-  "id": "7586703e4eed",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Nvidia’s Huang Voices Regret for ‘Poor Judgment’ on Security",
-  "teaser": "Nvidia CEO Jensen Huang apologized to US lawmakers for “poor judgment” about security in his extramarital affair with Alice Huang, a former Megaspeed International executive suspected of spying for China, and said the company would shore up its standards to prevent future…",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-10/nvidia-s-huang-voices-regret-for-poor-judgment-video",
-  "published": "2026-12-10T21:23:51+00:00",
   "seen": "2026-12-11T00:30:40+00:00"
  }
 ]
