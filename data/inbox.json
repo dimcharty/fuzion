@@ -11,6 +11,17 @@
   "seen": "2026-12-13T08:30:21+00:00"
  },
  {
+  "id": "58aa3a3a9bc1",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Politico: Трамп підписав тимчасовий бюджет, щоб уникнути шатдауну на свята",
+  "teaser": "Президент США Дональд Трамп 12 грудня підписав законопроєкт про фінансування уряду. Це дозволило уникнути призупинення роботи федеральних установ на період різдвяних і новорічних свят.",
+  "link": "https://epravda.com.ua/svit/politico-tramp-pidpisav-timchasoviy-byudzhet-shchob-uniknuti-shatdaunu-na-svyata-828641/",
+  "published": "2026-12-13T08:00:00+00:00",
+  "seen": "2026-12-13T08:37:16+00:00"
+ },
+ {
   "id": "fe6eff9b07c7",
   "source": "Bloomberg",
   "lang": "en",
@@ -3286,17 +3297,6 @@
   "teaser": "Lawmakers back former general to establish coalition that breaks Benjamin Netanyahu’s grip on power",
   "link": "https://www.ft.com/content/4c46e87e-b154-4bf3-a4cf-644e8532f421?syn-25a6b1a6=1",
   "published": "2026-12-10T20:21:50+00:00",
-  "seen": "2026-12-10T20:30:19+00:00"
- },
- {
-  "id": "b0cc1a635879",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "Jensen Huang outlines new plan to stop Nvidia chip smuggling as he appears before Congress once more",
-  "teaser": "Huang’s prepared remarks for House appearance reveal plans for a system that “would have addressed the diversion concerns raised about Megaspeed” had they been in place earlier.",
-  "link": "https://www.marketwatch.com/story/jensen-huang-outlines-new-plan-to-stop-nvidia-chip-smuggling-as-he-appears-before-congress-once-more-3dfd17f4?mod=mw_rss_topstories",
-  "published": "2026-12-10T20:19:00+00:00",
   "seen": "2026-12-10T20:30:19+00:00"
  }
 ]
