@@ -1,5 +1,55 @@
 [
  {
+  "id": "f191de927f86",
+  "source": "MarketWatch",
+  "link": "https://www.marketwatch.com/story/medicaid-work-rule-grace-period-allows-millions-to-keep-health-insurance-for-now-bb24b5e4?mod=mw_rss_topstories",
+  "title_uk": "Мільйони американців поки збережуть Medicaid завдяки відстрочці робочих вимог",
+  "summary_uk": "Щонайменше 29 штатів США та округ Колумбія відклали запровадження обов'язкових робочих вимог для отримання медичного страхування Medicaid. Додатковий час піде на подолання адміністративних труднощів і роз'яснення нових правил населенню.",
+  "category": "policy",
+  "published": "2026-12-12T18:28:00+00:00",
+  "added": "2026-12-13T00:30:01+00:00"
+ },
+ {
+  "id": "764ef90f0dd9",
+  "source": "Bloomberg",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-12/the-bitcoin-faithful-are-losing-their-religion-and-cashing-out",
+  "title_uk": "Частина відданих прихильників біткоїна розчаровується і продає монети",
+  "summary_uk": "Bloomberg пише про довгострокових власників біткоїна, які втрачають віру в криптовалюту та фіксують результат, продаючи свої монети. Детальніше — в оригінальному матеріалі.",
+  "category": "crypto",
+  "published": "2026-12-12T14:00:00+00:00",
+  "added": "2026-12-13T00:30:01+00:00"
+ },
+ {
+  "id": "437b5741dd33",
+  "source": "Bloomberg",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-12/software-loans-provide-edge-for-bold-debt-traders-credit-weekly",
+  "title_uk": "Кредитні інвестори охочіше купують борги софтверних компаній попри загрозу від ШІ",
+  "summary_uk": "Інвестори на ринку кредитів дедалі частіше купують або залишають у портфелях позики компаній-розробників програмного забезпечення. Вони виходять з того, що штучний інтелект створить у галузі переможців, хоча частині гравців серйозно зашкодить.",
+  "category": "markets",
+  "published": "2026-12-12T20:00:00+00:00",
+  "added": "2026-12-13T00:30:01+00:00"
+ },
+ {
+  "id": "52be28efc720",
+  "source": "Економічна правда",
+  "link": "https://epravda.com.ua/oborona/valyutni-rozrahunki-kabmin-proponuye-zbilshiti-strok-dlya-opk-do-365-dniv-828639/",
+  "title_uk": "Оборонним виробникам пропонують продовжити строк валютних розрахунків до року",
+  "summary_uk": "Уряд пропонує дати підприємствам оборонно-промислового комплексу 365 днів на завершення валютних розрахунків замість нинішніх шести місяців. Це може полегшити зовнішньоекономічні операції зброярів.",
+  "category": "policy",
+  "published": "2026-12-12T14:00:00+00:00",
+  "added": "2026-12-13T00:30:01+00:00"
+ },
+ {
+  "id": "530692ba2aa3",
+  "source": "Економічна правда",
+  "link": "https://epravda.com.ua/finances/finansuvannya-ukrajini-dodatkoviy-kredit-yes-45-mlrd-yevro-u-2027-roci-828638/",
+  "title_uk": "Рішення щодо додаткових 45 млрд євро для України очікують у наступному році",
+  "summary_uk": "За даними «Економічної правди», ухвалення рішення про ще 45 млрд євро фінансування для України очікується вже наступного року. Подробиці щодо умов і графіка — в оригінальній публікації.",
+  "category": "ukraine",
+  "published": "2026-12-12T15:00:00+00:00",
+  "added": "2026-12-13T00:30:01+00:00"
+ },
+ {
   "id": "9cc4203c1501",
   "source": "MarketWatch",
   "link": "https://www.marketwatch.com/story/is-the-money-in-my-401-k-safe-what-to-know-as-principal-financial-locks-people-out-of-their-retirement-accounts-2af5770d?mod=mw_rss_topstories",
@@ -1211,76 +1261,5 @@
   "category": "markets",
   "published": "2026-12-09T02:27:00+00:00",
   "added": "2026-12-09T08:30:12+00:00"
- },
- {
-  "id": "6bc14fa238cc",
-  "source": "Bloomberg",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-09/nvidia-rushes-to-file-10-q-with-key-fundraising-tool-at-risk",
-  "title_uk": "Nvidia поспішає подати квартальний звіт 10-Q до кінця середи",
-  "summary_uk": "Nvidia намагається завершити квартальну фінансову звітність до кінця дня в середу, коли спливає встановлений термін. За даними Bloomberg, на кону не лише довіра інвесторів, а й доступ компанії до важливого інструменту залучення капіталу.",
-  "category": "companies",
-  "published": "2026-12-09T01:22:46+00:00",
-  "added": "2026-12-09T08:30:12+00:00"
- },
- {
-  "id": "38cd9250a0d6",
-  "source": "Bloomberg",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-09/morgan-stanley-cuts-brent-crude-forecast-as-2027-surplus-looms",
-  "title_uk": "Morgan Stanley знизив прогноз ціни Brent на перший квартал на $5 за барель",
-  "summary_uk": "Morgan Stanley погіршив свій прогноз ціни нафти Brent на перший квартал на $5 за барель. Банк пояснює це ймовірним поверненням світового ринку нафти до надлишку пропозиції наступного року, хоча невизначеність на Близькому Сході, за його оцінкою, триватиме й у 2027-му.",
-  "category": "energy",
-  "published": "2026-12-09T02:54:15+00:00",
-  "added": "2026-12-09T08:30:12+00:00"
- },
- {
-  "id": "f8bfbefa5442",
-  "source": "Financial Times",
-  "link": "https://www.ft.com/content/b91733b0-5c3b-46a9-aadc-2ee6ba90993a?syn-25a6b1a6=1",
-  "title_uk": "Samsung купує американську компанію з охолодження дата-центрів Modexus за $14,5 млрд",
-  "summary_uk": "Samsung домовився про придбання американської Modexus, що спеціалізується на системах охолодження для центрів обробки даних, за $14,5 млрд. Це має стати найбільшим поглинанням в історії південнокорейських компаній.",
-  "category": "companies",
-  "published": "2026-12-09T01:49:33+00:00",
-  "added": "2026-12-09T08:30:12+00:00"
- },
- {
-  "id": "769b309a8300",
-  "source": "Financial Times",
-  "link": "https://www.ft.com/content/b7038898-3d17-49fd-a619-8093cab65a36?syn-25a6b1a6=1",
-  "title_uk": "Помічниця Трампа Наталі Гарп вимагала від посадовців ФРС знизити ставку",
-  "summary_uk": "За даними Financial Times, помічниця президента США Наталі Гарп надіслала посадовцям Федеральної резервної системи листи з вимогою зниження ставки. Цей крок, імовірно, знову загострить дискусію про те, чи не загрожує Білий дім незалежності американського центробанку.",
-  "category": "policy",
-  "published": "2026-12-09T04:51:58+00:00",
-  "added": "2026-12-09T08:30:12+00:00"
- },
- {
-  "id": "digest-2026-12-09",
-  "kind": "digest",
-  "category": "digest",
-  "title_uk": "Ранковий дайджест: 9 грудня",
-  "summary_uk": "Три головні події фінансового світу за минулу добу.",
-  "source": "Fuzion Societe",
-  "link": "https://t.me/fuzionsoc",
-  "items": [
-   {
-    "title_uk": "Трамп погрожує припинити допомогу Україні в разі шатдауну",
-    "summary_uk": "Президент США пригрозив зупинити допомогу Україні й перемістити війська із закордонних баз, якщо Конгрес не домовиться про бюджет і не уникне шатдауну.",
-    "source": "Bloomberg",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-08/bloomberg-brief-12-08-2026-video"
-   },
-   {
-    "title_uk": "Ринок облігацій майже впевнений у підвищенні ставки ФРС",
-    "summary_uk": "Свопи вказують на майже гарантоване підвищення ставки ФРС на чверть пункта в середу, але трейдери водночас страхуються від можливого розвороту політики.",
-    "source": "Bloomberg",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-08/traders-bet-on-fed-hikes-while-hedging-against-a-pivot-video"
-   },
-   {
-    "title_uk": "Катар звинуватив Іран в атаці на танкер зі зрідженим газом",
-    "summary_uk": "Катар назвав напад серйозною ескалацією: постійні атаки на торгові судна в Перській затоці ставлять під загрозу відновлення експорту з регіону.",
-    "source": "The Wall Street Journal",
-    "link": "https://www.wsj.com/world/middle-east/qatar-blames-iran-for-lng-tanker-attack-as-gulf-shipping-risks-mount-1369036b?mod=rss_markets_main"
-   }
-  ],
-  "published": "2026-12-09T05:44:25+00:00",
-  "added": "2026-12-09T05:44:25+00:00"
  }
 ]
