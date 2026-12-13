@@ -1,5 +1,71 @@
 [
  {
+  "id": "2af8a9298183",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "A year of unintended consequences",
+  "teaser": "2026 is a reminder of how simplistic and well-intentioned policies can boomerang",
+  "link": "https://www.ft.com/content/d527a12a-28cf-4497-a8c2-d95828b584ce?syn-25a6b1a6=1",
+  "published": "2026-12-13T12:00:09+00:00",
+  "seen": "2026-12-13T12:30:04+00:00"
+ },
+ {
+  "id": "8ded298bcc33",
+  "source": "The Economist",
+  "lang": "en",
+  "weight": 9,
+  "title": "European banks lack continental scale. Can they bulk up?",
+  "teaser": "Consolidation is happening, but only country by country",
+  "link": "https://www.economist.com/finance-and-economics/2026/12/13/european-banks-lack-continental-scale-can-they-bulk-up",
+  "published": "2026-12-13T11:27:47+00:00",
+  "seen": "2026-12-13T12:30:04+00:00"
+ },
+ {
+  "id": "926fddb78dca",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Serbia seeks cause of arms factory explosions as death toll rises",
+  "teaser": "So far 13 people have been confirmed dead as a result of the blasts outside Belgrade, with nearly 2,000 injured",
+  "link": "https://www.ft.com/content/5a81f058-c7b0-444c-86d3-c5d6a9ad548a?syn-25a6b1a6=1",
+  "published": "2026-12-13T11:07:46+00:00",
+  "seen": "2026-12-13T12:30:04+00:00"
+ },
+ {
+  "id": "f596910d1962",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "One Company Has Cracked the Code to Selling Luxury Online",
+  "teaser": "Online bargains for luxury goods are getting harder to find while this retailer is keeping things high-end.",
+  "link": "https://www.wsj.com/business/retail/one-company-has-cracked-the-code-to-selling-luxury-online-4d69fc84?mod=rss_markets_main",
+  "published": "2026-12-13T10:30:00+00:00",
+  "seen": "2026-12-13T12:30:04+00:00"
+ },
+ {
+  "id": "400757c57cfc",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "Markets Are Freaking Out—and That’s Fine With Kevin Warsh",
+  "teaser": "There are good reasons for the Fed to stay calm when tech stocks plunge.",
+  "link": "https://www.wsj.com/finance/stocks/markets-are-freaking-outand-thats-fine-with-kevin-warsh-4af86bf2?mod=rss_markets_main",
+  "published": "2026-12-13T10:30:00+00:00",
+  "seen": "2026-12-13T12:30:04+00:00"
+ },
+ {
+  "id": "6c4641438e25",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Russia Has Sarmat Missile System on Combat Duty, Putin Says",
+  "teaser": "Russia’s nuclear-capable Sarmat intercontinental ballistic missile is now on “combat duty” after a successful test earlier in the year, according to Vladimir Putin, fulfilling a vow the Russian president made in May.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-13/russia-now-has-sarmat-missile-system-on-combat-duty-putin-says",
+  "published": "2026-12-13T09:38:39+00:00",
+  "seen": "2026-12-13T12:30:04+00:00"
+ },
+ {
   "id": "602cdc5eb210",
   "source": "Bloomberg",
   "lang": "en",
@@ -3232,71 +3298,5 @@
   "link": "https://www.bloomberg.com/news/videos/2026-12-10/nvidia-s-huang-voices-regret-for-poor-judgment-video",
   "published": "2026-12-10T21:23:51+00:00",
   "seen": "2026-12-11T00:30:40+00:00"
- },
- {
-  "id": "535384037896",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "Nscale’s Data-Center Pause Sparks AI Selloff",
-  "teaser": "Plus, inflation eases and stocks fall.",
-  "link": "https://www.wsj.com/finance/stocks/nscales-data-center-pause-sparks-ai-selloff-f60cd0c3?mod=rss_markets_main",
-  "published": "2026-12-10T21:21:00+00:00",
-  "seen": "2026-12-11T00:30:40+00:00"
- },
- {
-  "id": "b2a019a034ea",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Who’s who in Eisenkot’s cabinet",
-  "teaser": "The new prime minister has managed to form a five-party coalition that spans the country’s political spectrum",
-  "link": "https://www.ft.com/content/328f5aa4-21a5-4001-85f3-035e7789b348?syn-25a6b1a6=1",
-  "published": "2026-12-10T21:15:28+00:00",
-  "seen": "2026-12-11T00:30:40+00:00"
- },
- {
-  "id": "4ce240be5217",
-  "source": "CNBC",
-  "lang": "en",
-  "weight": 6,
-  "title": "Prediction markets whiff on Time ‘Person of the Year’ after Dario Amodei revealed as winner",
-  "teaser": "Anthropic CEO Dario Amodei had just a 1% chance of receiving the honor. New York City Mayor Zohran Mamdani had more than 90% odds.",
-  "link": "https://www.cnbc.com/2026/12/10/time-person-year-dario-amodei-prediction-markets.html",
-  "published": "2026-12-10T21:12:47+00:00",
-  "seen": "2026-12-13T05:45:38+00:00"
- },
- {
-  "id": "d7ba318b3955",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Ukrainian Central Banker Resigns Citing Tension With Zelenskyy",
-  "teaser": "Ukraine’s central bank governor will step down later this month following a series of anti-graft raids and amid growing signs that President Volodymyr Zelenskyy was unhappy with him.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-10/ukrainian-central-banker-resigns-citing-tension-with-zelenskyy",
-  "published": "2026-12-10T20:24:37+00:00",
-  "seen": "2026-12-10T20:30:19+00:00"
- },
- {
-  "id": "569906df70f0",
-  "source": "Економічна правда",
-  "lang": "uk",
-  "weight": 7,
-  "title": "Пишний пояснив, чому йде з посади голови НБУ",
-  "teaser": "Андрій Пишний підтвердив, що він написав заяву про відставку з посади голови Національного банку України і пояснив, що зробив це через \"відсутність довіри між інституціям\".",
-  "link": "https://epravda.com.ua/biznes/golova-nbu-andriy-pishniy-pidtverdiv-shcho-napisav-zayavu-pro-vidstavku-828588/",
-  "published": "2026-12-10T20:23:00+00:00",
-  "seen": "2026-12-11T00:30:40+00:00"
- },
- {
-  "id": "c86c03335d77",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Gadi Eisenkot wins confidence vote to form new government in Israel",
-  "teaser": "Lawmakers back former general to establish coalition that breaks Benjamin Netanyahu’s grip on power",
-  "link": "https://www.ft.com/content/4c46e87e-b154-4bf3-a4cf-644e8532f421?syn-25a6b1a6=1",
-  "published": "2026-12-10T20:21:50+00:00",
-  "seen": "2026-12-10T20:30:19+00:00"
  }
 ]
