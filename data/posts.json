@@ -1,5 +1,36 @@
 [
  {
+  "id": "digest-2026-12-13",
+  "kind": "digest",
+  "category": "digest",
+  "title_uk": "Ранковий дайджест: 13 грудня",
+  "summary_uk": "Три головні події фінансового світу за минулу добу.",
+  "source": "Fuzion Societe",
+  "link": "https://t.me/fuzionsoc",
+  "items": [
+   {
+    "title_uk": "Трамп: Путін долучиться до саміту G20 онлайн, Зеленського відсторонено",
+    "summary_uk": "За словами Трампа, Путін візьме участь у дводенному саміті G20 у Маямі дистанційно, тоді як українського лідера до зустрічі не залучили.",
+    "source": "Bloomberg",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-13/trump-says-putin-will-zoom-into-g20-sidelines-zelenskyy"
+   },
+   {
+    "title_uk": "Іран розширює атаки, щоб обмежити експорт нафти з Перської затоки",
+    "summary_uk": "Після ударів по суднах біля Фуджейри в Оманській затоці судновласники переглядають схему перевантаження нафти з танкера на танкер.",
+    "source": "Financial Times",
+    "link": "https://www.ft.com/content/ed09fb88-32de-4cb7-b21b-5bcb855ac369?syn-25a6b1a6=1"
+   },
+   {
+    "title_uk": "Акції вартості випереджають акції зростання з найбільшим відривом з 2000 року",
+    "summary_uk": "На тлі згортання ШІ-буму інвестори масово перекладають кошти в акції компаній традиційної економіки.",
+    "source": "The Wall Street Journal",
+    "link": "https://www.wsj.com/finance/stocks/value-stocks-are-outperforming-high-growth-firms-by-widest-margin-since-2000-2704d28e?mod=rss_markets_main"
+   }
+  ],
+  "published": "2026-12-13T05:45:21+00:00",
+  "added": "2026-12-13T05:45:21+00:00"
+ },
+ {
   "id": "9e2da4898774",
   "source": "Bloomberg",
   "link": "https://www.bloomberg.com/news/articles/2026-12-12/peru-ends-informal-miners-permit-with-one-year-grace-period",
@@ -1251,15 +1282,5 @@
   "category": "policy",
   "published": "2026-12-09T11:46:47+00:00",
   "added": "2026-12-09T16:29:56+00:00"
- },
- {
-  "id": "9173f87fea14",
-  "source": "Bloomberg",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-09/houthis-strike-saudi-prince-alwaleed-s-iconic-tower-injuring-13",
-  "title_uk": "Хусити вдарили по Kingdom Tower в Ер-Ріяді, 13 людей поранено",
-  "summary_uk": "Підтримувані Іраном хусити атакували хмарочос Kingdom Tower у столиці Саудівської Аравії, що належить принцу Аль-Валіду. Удар продовжив серію взаємних атак між угрупованням і королівством.",
-  "category": "world",
-  "published": "2026-12-09T05:26:20+00:00",
-  "added": "2026-12-09T12:30:16+00:00"
  }
 ]
