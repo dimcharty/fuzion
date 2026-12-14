@@ -1,5 +1,258 @@
 [
  {
+  "id": "863bb3f47aea",
+  "source": "MarketWatch",
+  "lang": "en",
+  "weight": 6,
+  "title": "Nvidia could be at ‘higher risk’ as neoclouds struggle with financing, an analyst says",
+  "teaser": "An analyst cut his estimates for the chip maker’s future revenue as its neocloud partners face challenges with financing.",
+  "link": "https://www.marketwatch.com/story/nvidia-could-be-at-higher-risk-as-neoclouds-struggle-with-financing-an-analyst-says-27997abd?mod=mw_rss_topstories",
+  "published": "2026-12-14T15:39:00+00:00",
+  "seen": "2026-12-14T15:41:57+00:00"
+ },
+ {
+  "id": "7841b5abf0fd",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Wall Street’s Grand Bitcoin Experiment Is Showing Its Cracks",
+  "teaser": "Wall Street’s push to carve out a place for Bitcoin in conventional investment portfolios is looking increasingly ill-timed.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-14/wall-street-s-grand-bitcoin-experiment-is-showing-its-cracks",
+  "published": "2026-12-14T15:29:59+00:00",
+  "seen": "2026-12-14T15:41:57+00:00"
+ },
+ {
+  "id": "29bfc8d9cebb",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Indian Inflation, Record Trade Deficit Keep RBI Under Pressure",
+  "teaser": "India’s inflation breached the central bank’s 6% upper tolerance limit for a second straight month in November, while the trade deficit widened to a record high, suggesting policymakers still have more work to do.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-14/indian-inflation-record-trade-deficit-keep-rbi-under-pressure",
+  "published": "2026-12-14T15:25:06+00:00",
+  "seen": "2026-12-14T15:41:57+00:00"
+ },
+ {
+  "id": "e2b250f4c328",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Kazakh Central Bank to Slow Gold Sales Pace as Rebound Forecast",
+  "teaser": "Kazakhstan’s central bank will slow the pace of gold sales, with policymakers wary of offloading too much of the precious metal ahead of a potential price recovery.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-14/kazakh-central-bank-to-slow-gold-sales-pace-as-rebound-forecast",
+  "published": "2026-12-14T15:20:58+00:00",
+  "seen": "2026-12-14T15:41:57+00:00"
+ },
+ {
+  "id": "7ae86f4a4afa",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Birla Plans $1.5 Billion Cement Boost as Adani Fight Intensifies",
+  "teaser": "Tycoon Kumar Mangalam Birla-controlled UltraTech Cement Ltd. plans to invest 137.79 billion rupees ($1.5 billion) in capacity addition to tap growing demand, intensifying its battle for market share with a billionaire Gautam Adani-owned rival.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-14/birla-plans-1-5-billion-cement-boost-as-adani-fight-intensifies",
+  "published": "2026-12-14T15:13:19+00:00",
+  "seen": "2026-12-14T15:41:57+00:00"
+ },
+ {
+  "id": "ecd9f3c8df1f",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "French Miner Says Uranium Prices High Enough to Launch Projects",
+  "teaser": "Orano SA, the world’s third-largest uranium producer, says prices for the radioactive metal are high enough to justify new projects as demand could roughly double by 2040, driven by construction of dozens of nuclear reactors in China, the US and Europe.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-14/french-miner-says-uranium-prices-high-enough-to-launch-projects",
+  "published": "2026-12-14T15:07:52+00:00",
+  "seen": "2026-12-14T15:41:57+00:00"
+ },
+ {
+  "id": "75b1091a21e3",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "China Pledges Bigger Fiscal Spending in 2027 to Backstop Growth",
+  "teaser": "China said it will expand government spending next year, signaling an effort to ease a fiscal drag that has weighed on domestic demand in the world’s second-largest economy.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-14/china-pledges-bigger-fiscal-spending-in-2027-to-backstop-growth",
+  "published": "2026-12-14T15:06:20+00:00",
+  "seen": "2026-12-14T15:41:57+00:00"
+ },
+ {
+  "id": "af8748b3e20a",
+  "source": "MarketWatch",
+  "lang": "en",
+  "weight": 6,
+  "title": "They landed jobs in one of the worst markets for new grads in years. Here’s how they did it.",
+  "teaser": "Tech has made it easy to apply to hundreds of jobs. But it’s a mistake to approach the process as a numbers game, recent hires say. Here’s what they did instead.",
+  "link": "https://www.marketwatch.com/story/they-landed-jobs-in-one-of-the-worst-markets-for-new-grads-in-years-heres-how-they-did-it-ce63733d?mod=mw_rss_topstories",
+  "published": "2026-12-14T15:00:00+00:00",
+  "seen": "2026-12-14T15:41:57+00:00"
+ },
+ {
+  "id": "73173dea97af",
+  "source": "MarketWatch",
+  "lang": "en",
+  "weight": 6,
+  "title": "The ‘stunning’ failure of a stroke-prevention drug is rippling across several biopharma stocks",
+  "teaser": "Shares of Bristol-Myers Squibb and Johnson & Johnson were down on Monday morning.",
+  "link": "https://www.marketwatch.com/story/the-stunning-failure-of-a-stroke-prevention-drug-is-rippling-across-several-biopharma-stocks-bf93c94e?mod=mw_rss_topstories",
+  "published": "2026-12-14T15:00:00+00:00",
+  "seen": "2026-12-14T15:41:57+00:00"
+ },
+ {
+  "id": "670f12dcc938",
+  "source": "European Central Bank",
+  "lang": "en",
+  "weight": 8,
+  "title": "ECB adopts opinions on appointment of its future President and two Executive Board members",
+  "teaser": "",
+  "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html",
+  "published": "2026-12-14T15:00:00+00:00",
+  "seen": "2026-12-14T15:41:57+00:00"
+ },
+ {
+  "id": "0d69ab65e6ca",
+  "source": "MarketWatch",
+  "lang": "en",
+  "weight": 6,
+  "title": "Inside Marc Benioff’s race to save Salesforce from existential software doom",
+  "teaser": "‘We are bigger and better’: As the AI labs threaten traditional enterprise software, Benioff is reshaping his business.",
+  "link": "https://www.marketwatch.com/story/inside-marc-benioffs-race-to-save-salesforce-from-existential-software-doom-822cb488?mod=mw_rss_topstories",
+  "published": "2026-12-14T14:55:00+00:00",
+  "seen": "2026-12-14T15:41:57+00:00"
+ },
+ {
+  "id": "5f8717a83e96",
+  "source": "CNBC",
+  "lang": "en",
+  "weight": 6,
+  "title": "AI infrastructure spending could hit a ceiling next year, JPMorgan Chase M&A chief says",
+  "teaser": "JPMorgan global M&A chief Charlie Bouckaert said AI infrastructure spending will likely hit \"maximum velocity\" in 2027 before plateauing as constraints set in.",
+  "link": "https://www.cnbc.com/2026/12/14/ai-infrastructure-ceiling-jpmorgan-ma-chief.html",
+  "published": "2026-12-14T14:35:08+00:00",
+  "seen": "2026-12-14T15:41:57+00:00"
+ },
+ {
+  "id": "142736f52dda",
+  "source": "CNBC",
+  "lang": "en",
+  "weight": 6,
+  "title": "St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation",
+  "teaser": "Musalem spoke Monday to CNBC and voiced a hawkish tone on inflation.",
+  "link": "https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html",
+  "published": "2026-12-14T14:31:33+00:00",
+  "seen": "2026-12-14T15:41:57+00:00"
+ },
+ {
+  "id": "5cb0bde7b0e0",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Eight Ways The Global Economy Could Be Upended In 2027",
+  "teaser": "Bloomberg Economics is forecasting a slowdown in global growth to 3.1% next year, from 3.3% this year. But its economists have identified eight risks that could upend that outlook in 2027. They include the bursting of the AI bubble, which could wipe $1.7 trillion off the global…",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-14/eight-ways-the-global-economy-could-be-upended-in-2027-video",
+  "published": "2026-12-14T14:01:51+00:00",
+  "seen": "2026-12-14T15:41:57+00:00"
+ },
+ {
+  "id": "c7a22f209030",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Batista Family to Take JBS’s Top Seats Despite Investor Pushback",
+  "teaser": "JBS NV’s shareholder meeting is set to cement the billionaire Batista family’s control of the world’s largest meatpacker, even as some institutional investors object to what they see as a weakening of governance protections.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-14/batista-family-to-take-jbs-s-top-seats-despite-investor-pushback",
+  "published": "2026-12-14T14:00:00+00:00",
+  "seen": "2026-12-14T15:41:57+00:00"
+ },
+ {
+  "id": "7fe735f047a9",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "LME Makes Third Intervention to Rein In Aluminum Squeeze",
+  "teaser": "The London Metal Exchange will impose stricter controls to limit the short-term impact of a historic squeeze in the aluminum market, making a third intervention in a bid to maintain orderly trading.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-14/lme-makes-third-market-intervention-to-rein-in-aluminum-squeeze",
+  "published": "2026-12-14T13:48:23+00:00",
+  "seen": "2026-12-14T15:41:57+00:00"
+ },
+ {
+  "id": "2b6d37070098",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "UK Homebuilders at Cheapest Since 2006 Yet Few Investors Want In",
+  "teaser": "Shares in UK homebuilders are on course to end 2026 near their weakest valuations in two decades, by one measure at least, with analysts seeing few near-term catalysts to draw investors back to the sector.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-14/uk-homebuilders-at-cheapest-since-2006-yet-few-investors-want-in",
+  "published": "2026-12-14T13:24:32+00:00",
+  "seen": "2026-12-14T15:41:57+00:00"
+ },
+ {
+  "id": "7b64fddcad6e",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Data Center Insurers Weigh Catastrophe Bonds to Offload Risks",
+  "teaser": "Insurers are weighing up issuing catastrophe bonds to offload data center risk in a bid to create capacity to cover more projects, with the first transaction possible by the middle of next year.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-14/data-center-insurers-weigh-catastrophe-bonds-to-offload-risks",
+  "published": "2026-12-14T13:20:41+00:00",
+  "seen": "2026-12-14T15:41:57+00:00"
+ },
+ {
+  "id": "4667c0873c42",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "AI-powered hacking tools behind recent surge in attacks",
+  "teaser": "Senior executives warn wave of incidents beginning in November is ‘just the prelude’",
+  "link": "https://www.ft.com/content/29b48eba-6d9b-4665-bdaa-8bc01fe40808?syn-25a6b1a6=1",
+  "published": "2026-12-14T13:15:53+00:00",
+  "seen": "2026-12-14T15:41:57+00:00"
+ },
+ {
+  "id": "58e51bbacdbd",
+  "source": "MarketWatch",
+  "lang": "en",
+  "weight": 6,
+  "title": "The S&P 500 will rise 21% next year, according to these strategists. Here’s what investors are getting wrong about tech stocks.",
+  "teaser": "A team at Oppenheimer see the benchmark index reaching 8,550 points by the end of next year on strong fundamentals.",
+  "link": "https://www.marketwatch.com/story/the-s-p-500-will-rise-21-next-year-according-to-these-strategists-heres-what-investors-are-getting-wrong-about-tech-stocks-837e23fe?mod=mw_rss_topstories",
+  "published": "2026-12-14T13:11:00+00:00",
+  "seen": "2026-12-14T15:41:57+00:00"
+ },
+ {
+  "id": "4dc095d5887e",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Saudi Arabia Says Crude Production Retreated 12% Last Month",
+  "teaser": "Saudi Arabia said its crude production retreated 12% last month from the wartime peak reached in October amid a resurgence in Iranian attacks on tankers in the Persian Gulf.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-14/saudis-tell-opec-that-crude-production-retreated-12-last-month",
+  "published": "2026-12-14T13:00:00+00:00",
+  "seen": "2026-12-14T15:41:57+00:00"
+ },
+ {
+  "id": "aea30180ca3e",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "How Eisenkot can turn the page on Israel’s Netanyahu era",
+  "teaser": "Progress on peace with the Palestinians cannot be put into the ‘too difficult’ basket",
+  "link": "https://www.ft.com/content/02fd7bbc-1f9b-44e2-98cb-f05f175e0c90?syn-25a6b1a6=1",
+  "published": "2026-12-14T12:59:41+00:00",
+  "seen": "2026-12-14T15:41:57+00:00"
+ },
+ {
+  "id": "9ac9b7ebeed4",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "In praise of pointless diplomacy",
+  "teaser": "‘Nothing burger’ summits can help to build trust — and four US-China leader-level meetings in a year is unprecedented",
+  "link": "https://www.ft.com/content/89664f1a-4c2b-4f86-afa9-efd787585ddb",
+  "published": "2026-12-14T12:52:15+00:00",
+  "seen": "2026-12-14T15:41:57+00:00"
+ },
+ {
   "id": "972d73dfc374",
   "source": "Bloomberg",
   "lang": "en",
@@ -55,6 +308,17 @@
   "seen": "2026-12-14T12:30:17+00:00"
  },
  {
+  "id": "10037e1ef699",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "The Startup Racing to Put Mini Nuclear Reactors on Military Bases—and in Space",
+  "teaser": "Antares has raised nearly $1 billion this year in an effort to deliver reactors to the U.S. military beginning in 2028.",
+  "link": "https://www.wsj.com/business/energy-oil/antares-nuclear-reactors-0d93b7f4?mod=rss_markets_main",
+  "published": "2026-12-14T12:00:00+00:00",
+  "seen": "2026-12-14T15:41:57+00:00"
+ },
+ {
   "id": "198c5dca9fd6",
   "source": "The Wall Street Journal",
   "lang": "en",
@@ -86,6 +350,17 @@
   "link": "https://www.wsj.com/business/basic-materials-roundup-market-talk-2c2c1f06?mod=rss_markets_main",
   "published": "2026-12-14T11:55:00+00:00",
   "seen": "2026-12-14T12:30:17+00:00"
+ },
+ {
+  "id": "800b9a9c4965",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "EU calls for ‘terrorism’ probe into Serbia arms factory blast",
+  "teaser": "Destruction of Prva Iskra explosives facility south-west of Belgrade leaves Europe with diminished supplies for defence industry",
+  "link": "https://www.ft.com/content/71e04849-60e3-4f06-a3f1-4bcfdab410b0?syn-25a6b1a6=1",
+  "published": "2026-12-14T11:54:28+00:00",
+  "seen": "2026-12-14T15:41:57+00:00"
  },
  {
   "id": "5008bac110b3",
@@ -429,6 +704,17 @@
   "seen": "2026-12-14T08:30:19+00:00"
  },
  {
+  "id": "d8cddbd5b6bd",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Hungary Passes 2027 Budget, Targets Sharply Lower Debt Need",
+  "teaser": "Hungary’s parliament approved next year’s budget, with the need for debt financing dropping sharply as fiscal consolidation begins on the road toward euro adoption.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-14/hungarian-parliament-set-to-pass-2027-budget-in-vote-on-monday",
+  "published": "2026-12-14T08:24:45+00:00",
+  "seen": "2026-12-14T15:41:57+00:00"
+ },
+ {
   "id": "dfcb53a91916",
   "source": "Bloomberg",
   "lang": "en",
@@ -746,6 +1032,17 @@
   "link": "https://www.bloomberg.com/news/articles/2026-12-14/bp-investors-set-out-wish-lists-before-oil-major-strategy-day",
   "published": "2026-12-14T05:05:00+00:00",
   "seen": "2026-12-14T05:45:34+00:00"
+ },
+ {
+  "id": "29cdad55999e",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Wheat Wavers Near 10-Month Low on Ceasefire, Harvest Signals",
+  "teaser": "Wheat futures fluctuated as the market weighed signs of demand against upbeat harvest estimates from major producer Argentina and the prospect of a “holiday ceasefire” between Russia and Ukraine.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-14/wheat-extends-drop-on-argentina-outlook-ukraine-holiday-truce",
+  "published": "2026-12-14T05:03:38+00:00",
+  "seen": "2026-12-14T15:41:57+00:00"
  },
  {
   "id": "27b188e42da9",
@@ -3001,302 +3298,5 @@
   "link": "https://www.bloomberg.com/news/articles/2026-12-11/yen-hovers-near-levels-strategists-flag-for-intervention-risks",
   "published": "2026-12-11T18:33:02+00:00",
   "seen": "2026-12-11T20:30:29+00:00"
- },
- {
-  "id": "4311b88b8a9a",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "AI Credit ‘Bust’ Is Coming Next Year, TD’s Mikkelsen Says",
-  "teaser": "The AI funding boom will turn into a bust in the second half of 2027, according to TD Securities.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-11/ai-credit-bust-is-coming-next-year-td-s-mikkelsen-says",
-  "published": "2026-12-11T18:29:51+00:00",
-  "seen": "2026-12-11T20:30:29+00:00"
- },
- {
-  "id": "ce6560a0d74c",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Executive Dialogue: Financing China’s Transition",
-  "teaser": "China’s energy transition is becoming increasingly global, strengthening the links between its domestic economy and international capital markets. Growing demand for clean technology, competition in artificial intelligence and changes in global energy systems are driving Chinese…",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-11/executive-dialogue-financing-china-s-transition-video",
-  "published": "2026-12-11T18:20:47+00:00",
-  "seen": "2026-12-11T20:30:29+00:00"
- },
- {
-  "id": "8f6951fa2143",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Algo Traders Amplify Bearish Mood in Oil Market as Trading Thins",
-  "teaser": "Robot traders have turned bearish on oil for the first time since a brief lull in the Iran war this summer, just as their sway over prices is growing.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-11/algo-traders-amplify-bearish-mood-in-oil-market-as-trading-thins",
-  "published": "2026-12-11T18:16:47+00:00",
-  "seen": "2026-12-11T20:30:29+00:00"
- },
- {
-  "id": "e96b39323bad",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "Icahn Enterprises Bondholders Split Into Factions Ahead of Debt Showdown",
-  "teaser": "Creditors of Carl Icahn’s holding company are consulting with two separate law firms as a major debt maturity approaches.",
-  "link": "https://www.wsj.com/pro/bankruptcy/icahn-enterprises-bondholders-split-into-factions-ahead-of-debt-showdown-9ef612d6?mod=rss_markets_main",
-  "published": "2026-12-11T18:12:00+00:00",
-  "seen": "2026-12-11T20:30:29+00:00"
- },
- {
-  "id": "3c423ff62f1a",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Where to Eat in London When the Christmas Crowds Get Too Much",
-  "teaser": "Where to Eat in London When the Christmas Crowds Get Too Much Here are five top restaurants and pubs, from a hidden Tower Bridge Cantonese spot to Soho’s famed The Devonshire, that deliver when the city gets overwhelming. (Source: Bloomberg)",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-11/where-to-eat-in-london-this-christmas-video",
-  "published": "2026-12-11T18:11:07+00:00",
-  "seen": "2026-12-11T20:30:29+00:00"
- },
- {
-  "id": "cff2d50f0f0e",
-  "source": "Економічна правда",
-  "lang": "uk",
-  "weight": 7,
-  "title": "НАБУ заявило про масштабний витік персональних даних своїх працівників та родичів",
-  "teaser": "Національне антикорупційне бюро України повідомило про масштабний витік персональних даних своїх працівників та їхніх родичів. Зокрема у відкритому доступі опинилися відомості про місця проживання, номери телефонів та інші персональні дані.",
-  "link": "https://epravda.com.ua/power/nabu-zayavilo-pro-masshtabniy-vitik-personalnih-danih-svojih-pracivnikiv-ta-rodichiv-828629/",
-  "published": "2026-12-11T18:11:00+00:00",
-  "seen": "2026-12-11T20:30:29+00:00"
- },
- {
-  "id": "9d6963ef2fa2",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "What made the Fed change its tune on inflation — and start talking tough about raising rates",
-  "teaser": "Why are Federal Reserve officials suddenly talking and acting so aggressively after more than a year of stubbornly high U.S. inflation? In two words, spillover effects.",
-  "link": "https://www.marketwatch.com/story/what-made-the-fed-change-its-tune-on-inflation-and-start-talking-tough-about-raising-rates-7e07870b?mod=mw_rss_topstories",
-  "published": "2026-12-11T18:01:00+00:00",
-  "seen": "2026-12-11T20:30:29+00:00"
- },
- {
-  "id": "2fce2fceb2ec",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Donald Trump Jr’s VC firm receives $94mn loan for first real estate project",
-  "teaser": "Funding provided by Arkansas-based lender to help begin work on a housing development in Florida",
-  "link": "https://www.ft.com/content/d31626ad-c20b-4559-a969-14f50c90600f?syn-25a6b1a6=1",
-  "published": "2026-12-11T17:56:22+00:00",
-  "seen": "2026-12-11T20:30:29+00:00"
- },
- {
-  "id": "96ffd0af4fb5",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "Is tax-loss harvesting worth it as markets dip? Here’s when this tax play makes sense.",
-  "teaser": "As the year ends, stock investors are taking a tougher look at the artificial-intelligence buildout, bracing for higher interest rates — and hoping income-tax rules can soften 2026’s rocky finish.",
-  "link": "https://www.marketwatch.com/story/is-tax-loss-harvesting-worth-it-as-markets-dip-heres-when-this-tax-play-makes-sense-17fa8fcf?mod=mw_rss_topstories",
-  "published": "2026-12-11T17:49:00+00:00",
-  "seen": "2026-12-11T20:30:29+00:00"
- },
- {
-  "id": "64b4660dd50f",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Quantum Space CEO on the Next Space Race",
-  "teaser": "The space race has a new entrant. Newly public Quantum Space is developing the next generation of spacecraft — designed to maneuver and refuel in orbit — with a demonstration mission targeted for next year. Quantum Space CEO and former NASA Administrator Jim Bridenstine joins…",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-11/quantum-space-ceo-on-the-next-space-race-video",
-  "published": "2026-12-11T17:48:32+00:00",
-  "seen": "2026-12-11T20:30:29+00:00"
- },
- {
-  "id": "ee8ca90d7503",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "This ‘mega backdoor’ Roth strategy lets high earners stash $75,000 in their 401(k) in 2027",
-  "teaser": "Tax-savvy savers can funnel even more into their Roth retirement accounts next year.",
-  "link": "https://www.marketwatch.com/story/this-mega-backdoor-roth-strategy-lets-high-earners-stash-75-000-in-their-401-k-in-2027-42f9c8df?mod=mw_rss_topstories",
-  "published": "2026-12-11T17:48:00+00:00",
-  "seen": "2026-12-11T20:30:29+00:00"
- },
- {
-  "id": "4e8cb7010bb9",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Goldman Eyes Junior Banker Hiring Cuts as AI Savings Take Hold",
-  "teaser": "Goldman Sachs Group Inc. is contemplating significant cuts to the number of young bankers it hires in what’s set to be a bellwether for how firms on Wall Street and beyond respond to AI-driven productivity gains. Bloomberg's Todd Gillespie reports. (Source: Bloomberg)",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-11/goldman-eyes-junior-banker-hiring-cuts-video",
-  "published": "2026-12-11T17:23:57+00:00",
-  "seen": "2026-12-11T20:30:29+00:00"
- },
- {
-  "id": "8b436d2f8571",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Trump and Putin agreed a holiday ceasefire in Ukraine",
-  "teaser": "US president says Russian leader agreed to pause fighting after a ‘productive’ phone call",
-  "link": "https://www.ft.com/content/1f659276-6b8d-47a9-8eab-72d02a3b3b73?syn-25a6b1a6=1",
-  "published": "2026-12-11T17:19:01+00:00",
-  "seen": "2026-12-11T20:30:29+00:00"
- },
- {
-  "id": "2177918362f9",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "In the rough: small vendors burned by collapse of LIV golf league",
-  "teaser": "Saudi-backed venture has set aside just $30mn for unsecured creditors while paying millions to advisers",
-  "link": "https://www.ft.com/content/8a3c4e3a-550d-4aa7-88e9-265d34bfdb58?syn-25a6b1a6=1",
-  "published": "2026-12-11T17:10:32+00:00",
-  "seen": "2026-12-11T20:30:29+00:00"
- },
- {
-  "id": "0f9f7b7ea303",
-  "source": "Економічна правда",
-  "lang": "uk",
-  "weight": 7,
-  "title": "Очільник Херсонської ОВА закликав містян евакуюватись перед морозами",
-  "teaser": "Керівник Херсонської ОВА Олександр Прокудін закликав жителів Херсону евакуюватись до інших регіонів на час морочів через проблеми з опаленням в місті, які стали наслідком російських обстрілів.",
-  "link": "https://epravda.com.ua/energetika/hersonciv-zaklikali-evakuyuvatis-z-mista-828628/",
-  "published": "2026-12-11T17:10:00+00:00",
-  "seen": "2026-12-11T20:30:29+00:00"
- },
- {
-  "id": "e6d63609564c",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Stocks Halt AI-Led Rout",
-  "teaser": "Jonathan Ferro, Lisa Abramowicz and Annmarie Hordern speak daily with leaders and decision makers from Wall Street to Washington and beyond. No other program better positions investors and executives for the trading day than \"Bloomberg Surveillance.\" (Source: Bloomberg)",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-11/bloomberg-surveillance-12-11-2026-video",
-  "published": "2026-12-11T16:40:29+00:00",
-  "seen": "2026-12-11T20:30:29+00:00"
- },
- {
-  "id": "5303ff491f6d",
-  "source": "Економічна правда",
-  "lang": "uk",
-  "weight": 7,
-  "title": "ЄЦБ розглядає криптографічні заходи для захисту цифрового євро",
-  "teaser": "Європейський центральний банк (ЄЦБ) сподівається розробити ІТ-інфраструктуру свого цифрового євро таким чином, щоб полегшити адаптацію криптографічних алгоритмів до постійно мінливих кіберзагроз, заявив у п'ятницю високопоставлений представник банку.",
-  "link": "https://epravda.com.ua/tehnologiji/yecb-rozroblyaye-plan-zahistu-cifrovogo-yevro-828627/",
-  "published": "2026-12-11T16:30:00+00:00",
-  "seen": "2026-12-11T20:30:29+00:00"
- },
- {
-  "id": "bfccec67933b",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "US officials optimistic about post-Netanyahu Israel",
-  "teaser": "Gadi Eisenkot vows to implement Trump’s peace plan for Gaza and work with Arab citizens",
-  "link": "https://www.ft.com/content/eb7bea37-42cb-4fb6-8fc5-2e4dd6c1112c?syn-25a6b1a6=1",
-  "published": "2026-12-11T16:23:09+00:00",
-  "seen": "2026-12-11T20:30:29+00:00"
- },
- {
-  "id": "88ad7552429e",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Historian On “Dangerous” Collapse Of Postwar Order",
-  "teaser": "“It’s dangerous.” Historian Margaret MacMillan tells Mishal Husain that the post-WWII order is breaking down before our eyes. (Source: Bloomberg)",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-11/historian-on-dangerous-collapse-of-postwar-order-video",
-  "published": "2026-12-11T16:18:32+00:00",
-  "seen": "2026-12-11T16:30:25+00:00"
- },
- {
-  "id": "eec0422cbbe8",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "Nvidia is changing the way it supplies its new chips. Here’s what that could mean for revenue.",
-  "teaser": "The chip maker is aiming to crack down on chip diversion, and one analyst expects a “modest” hit for fiscal year 2028.",
-  "link": "https://www.marketwatch.com/story/nvidia-is-changing-the-way-it-supplies-its-new-chips-heres-what-that-could-mean-for-revenue-08c2ddaa?mod=mw_rss_topstories",
-  "published": "2026-12-11T16:08:00+00:00",
-  "seen": "2026-12-11T16:30:25+00:00"
- },
- {
-  "id": "2ede485809c9",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Brazil Backs Lula Plan to Curb Spending, Tax Banks and Big Techs",
-  "teaser": "Brazil’s Congress granted final approval to President Luiz Inácio Lula da Silva’s plan to rein in mounting public debt, backing legislation to limit spending growth while raising taxes on bank profits and digital services from large technology firms.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-11/brazil-backs-lula-plan-to-curb-spending-tax-banks-and-big-techs",
-  "published": "2026-12-11T16:04:27+00:00",
-  "seen": "2026-12-11T16:30:25+00:00"
- },
- {
-  "id": "d0d0930caf4f",
-  "source": "Federal Reserve",
-  "lang": "en",
-  "weight": 8,
-  "title": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
-  "teaser": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
-  "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm",
-  "published": "2026-12-11T16:00:00+00:00",
-  "seen": "2026-12-11T16:30:25+00:00"
- },
- {
-  "id": "f3a98411b768",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "House Passes Long-Delayed Farm Bill, Keeping E15 Hopes Alive",
-  "teaser": "The US House of Representatives passed a new version of the farm bill, which includes allowing year-round, nationwide sales of higher-ethanol E15 gasoline, handing a win to farm groups eager to boost demand for swelling corn supplies.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-11/house-passes-long-delayed-farm-bill-keeping-e15-hopes-alive",
-  "published": "2026-12-11T15:57:13+00:00",
-  "seen": "2026-12-11T16:30:25+00:00"
- },
- {
-  "id": "5c0de259aaf8",
-  "source": "Економічна правда",
-  "lang": "uk",
-  "weight": 7,
-  "title": "В Сенаті розслідують використання Трампом грошей TikTok на будівництво тріумфальної арки",
-  "teaser": "Четверо високопоставлених сенаторів-демократів у п'ятницю заявили, що розпочинають розслідування щодо рішення президента США Дональда Трампа використати щонайменше 300 мільйонів доларів з угоди з TikTok для фінансування будівництва запропонованої ним тріумфальної арки у…",
-  "link": "https://epravda.com.ua/svit/v-senati-rozsliduyut-vikoristannya-trampom-groshey-tiktok-na-budivnictvo-triumfalnoji-arki-828626/",
-  "published": "2026-12-11T15:56:00+00:00",
-  "seen": "2026-12-11T20:30:29+00:00"
- },
- {
-  "id": "93bce31d6a67",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Dude, where’s my Santa rally?",
-  "teaser": "Despite AI worries, the real damage to markets now is coming from a more prosaic source — the Fed",
-  "link": "https://www.ft.com/content/37fd131b-aa5e-4ce3-923a-0e01fcc0209d?syn-25a6b1a6=1",
-  "published": "2026-12-11T15:52:09+00:00",
-  "seen": "2026-12-11T20:30:29+00:00"
- },
- {
-  "id": "d7633b778ca8",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "French Premier Counts on Le Pen Not Ousting Him Over Budget Move",
-  "teaser": "French Prime Minister Sébastien Lecornu moved to bypass a vote on a portion of the main budget at the National Assembly, banking that far-right leader Marine Le Pen won’t want to risk turmoil in financial markets by toppling his government.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-11/french-premier-counts-on-le-pen-not-ousting-him-over-budget-move",
-  "published": "2026-12-11T15:51:31+00:00",
-  "seen": "2026-12-11T16:30:25+00:00"
- },
- {
-  "id": "d2f53bb1d286",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "Congress looks poised to avert a government shutdown — but get ready for more budget battles next year",
-  "teaser": "Budget battles are on deck next year as Democrats take over Congress and prepare to spar with President Donald Trump.",
-  "link": "https://www.marketwatch.com/story/congress-looks-poised-to-avert-a-government-shutdown-but-get-ready-for-more-budget-battles-next-year-d05192e5?mod=mw_rss_topstories",
-  "published": "2026-12-11T15:47:00+00:00",
-  "seen": "2026-12-11T16:30:25+00:00"
  }
 ]
