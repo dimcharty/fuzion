@@ -1,5 +1,115 @@
 [
  {
+  "id": "0dedff1507b8",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Aftermath of Deadly Blast At Explosives Maker in Serbia",
+  "teaser": "A deadly blast at an explosives maker in Serbia has killed multiple people and injured at least 1,700 others. The nation has declared three days of national mourning as it investigates the cause, including possible sabotage. (Source: Bloomberg)",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-14/aftermath-of-deadly-blast-at-explosives-maker-in-serbia-video",
+  "published": "2026-12-14T05:22:24+00:00",
+  "seen": "2026-12-14T05:45:34+00:00"
+ },
+ {
+  "id": "104088efbe6e",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "BP Investors Set Out Wish Lists Before Oil Major’s Strategy Day",
+  "teaser": "BP Plc will hold a strategy day for investors on Tuesday, eight months after Chief Executive Officer Meg O’Neill joined as the beleaguered company’s first-ever outsider CEO.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-14/bp-investors-set-out-wish-lists-before-oil-major-strategy-day",
+  "published": "2026-12-14T05:05:00+00:00",
+  "seen": "2026-12-14T05:45:34+00:00"
+ },
+ {
+  "id": "27b188e42da9",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "China keeps disappointing even the pessimists",
+  "teaser": "The world’s worst-performing major stock market reveals a lot about the country’s problems",
+  "link": "https://www.ft.com/content/aa930e3b-a67f-4e36-8bf4-41514d1b7e58?syn-25a6b1a6=1",
+  "published": "2026-12-14T05:00:19+00:00",
+  "seen": "2026-12-14T05:45:34+00:00"
+ },
+ {
+  "id": "83456a98f984",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Turf Wars and Price Cuts: Euronext and Euroclear Tussle Over Settlement",
+  "teaser": "A tussle in stock and bond settlement is shaking up an industry that banks blame for excessive trading costs.",
+  "link": "https://www.bloomberg.com/news/features/2026-12-14/turf-wars-and-price-cuts-euronext-and-euroclear-tussle-over-settlement",
+  "published": "2026-12-14T05:00:19+00:00",
+  "seen": "2026-12-14T05:45:34+00:00"
+ },
+ {
+  "id": "8ea238ef455a",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "The local lawmakers reining in AI",
+  "teaser": "Trump opposes robust regulation. Statehouses are stepping it up",
+  "link": "https://www.ft.com/content/57b389d7-7037-46c9-9c7d-f4fc1eeed99e?syn-25a6b1a6=1",
+  "published": "2026-12-14T05:00:10+00:00",
+  "seen": "2026-12-14T05:45:34+00:00"
+ },
+ {
+  "id": "2305f84c2323",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "SoftBank bet the house on AI. Now its gamble is under threat",
+  "teaser": "Collapsing share prices and credit market warning signs are forcing Masayoshi Son’s Japanese investment group on to the defensive",
+  "link": "https://www.ft.com/content/9a22fea9-e9da-4a3e-b09e-592d91b2d919?syn-25a6b1a6=1",
+  "published": "2026-12-14T05:00:10+00:00",
+  "seen": "2026-12-14T05:45:34+00:00"
+ },
+ {
+  "id": "d561303bd15a",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "US stocks to shake off AI jitters with double-digit gains in 2027, say Wall Street banks",
+  "teaser": "Big lenders bet that tech sell-off has run its course with bullish forecasts",
+  "link": "https://www.ft.com/content/4349e327-add7-47de-bdfe-8de83ab09af1?syn-25a6b1a6=1",
+  "published": "2026-12-14T05:00:10+00:00",
+  "seen": "2026-12-14T05:45:34+00:00"
+ },
+ {
+  "id": "f058cf245e66",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Xi Arrives in Florida for G20 Amid US-China Chip Tensions",
+  "teaser": "\"Bloomberg: The China Show is your definitive source for news and analysis on the world's second-biggest economy. From politics and policy to tech and trends, Yvonne Man and Annabelle Droulers give global investors unique insight, delivering in-depth discussions with the…",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-14/the-china-show-12-14-2026-video",
+  "published": "2026-12-14T04:55:58+00:00",
+  "seen": "2026-12-14T05:45:34+00:00"
+ },
+ {
+  "id": "7f3585722faf",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Asian Stocks Rise on Tech Rebound",
+  "teaser": "\"Bloomberg: The Asia Trade\" brings you everything you need to know to get ahead as the trading day begins in Asia. Bloomberg TV is live from Sydney and Singapore with Haidi Stroud-Watts and Avril Hong, getting insight and analysis from newsmakers and industry leaders on the…",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-14/the-asia-trade-12-14-2026-video",
+  "published": "2026-12-14T04:34:14+00:00",
+  "seen": "2026-12-14T05:45:34+00:00"
+ },
+ {
+  "id": "c6fa543558a3",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Stocks rise as traders hold out hope for ‘Santa rally’",
+  "teaser": "Asian equities are in positive territory and Wall Street is poised to gain at start of last full trading week of 2026",
+  "link": "https://www.ft.com/content/aa064e99-6c4b-4173-bdac-d3c1f9fa7070?syn-25a6b1a6=1",
+  "published": "2026-12-14T04:16:25+00:00",
+  "seen": "2026-12-14T05:45:34+00:00"
+ },
+ {
   "id": "0256bb2faa2a",
   "source": "Bloomberg",
   "lang": "en",
@@ -1749,6 +1859,17 @@
   "seen": "2026-12-12T00:30:23+00:00"
  },
  {
+  "id": "cbb9afb50948",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "The WSJ Dollar Index Rises 0.46% This Week to 99.96",
+  "teaser": "The WSJ Dollar Index declined on Friday, but ended the week higher.",
+  "link": "https://www.wsj.com/finance/currencies/japan-might-tap-fed-facility-to-defend-yen-e9c942d6?mod=rss_markets_main",
+  "published": "2026-12-11T23:02:00+00:00",
+  "seen": "2026-12-14T05:45:34+00:00"
+ },
+ {
   "id": "386a1593cae1",
   "source": "MarketWatch",
   "lang": "en",
@@ -3176,127 +3297,6 @@
   "teaser": "European natural gas is set for a fourth weekly decline as LNG imports approach an all-time high and milder weather is seen returning to the region.",
   "link": "https://www.bloomberg.com/news/articles/2026-12-11/european-gas-set-for-fourth-weekly-drop-as-lng-flows-near-record",
   "published": "2026-12-11T08:25:50+00:00",
-  "seen": "2026-12-11T08:30:23+00:00"
- },
- {
-  "id": "d9bac39dc9af",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "European Indexes Fall Across Board After U.S. Stock Selloff",
-  "teaser": "European stock indexes fell sharply with all sectors opening in the red, as the continent caught up with Thursday’s selloff in U.S. stocks.",
-  "link": "https://www.wsj.com/finance/stocks/nikkei-falls-3-3-dragged-by-chip-related-stocks-c1877d56?mod=rss_markets_main",
-  "published": "2026-12-11T08:22:00+00:00",
-  "seen": "2026-12-14T00:30:22+00:00"
- },
- {
-  "id": "89d486c60c92",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "European Stocks Fall Most in Three Weeks on Mounting AI Fears",
-  "teaser": "European equities fell, driving the regional benchmark to its biggest loss in three weeks, on concern that a funding crunch in AI will weigh on the broader economy.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-11/european-stocks-fall-most-in-three-weeks-on-mounting-ai-fears",
-  "published": "2026-12-11T08:20:30+00:00",
-  "seen": "2026-12-11T08:30:23+00:00"
- },
- {
-  "id": "c532e36756e6",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "‘Walls, Not Windows’ for Ukraine Peace",
-  "teaser": "Putin is using peace negotiations to buy time, circumvent sanctions and mislead the US delegation, rather than genuinely seeking an end to the war in Ukraine, former Ukrainian Prime Minister Arseniy Yatsenyuk told Bloomberg TV’s Oliver Crook in an interview on Friday. (Source:…",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-11/-walls-not-windows-for-ukraine-peace-video",
-  "published": "2026-12-11T08:17:07+00:00",
-  "seen": "2026-12-11T08:30:23+00:00"
- },
- {
-  "id": "b4675982c6c1",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "Bitcoin Below $47,000 as Fed Rate Hike Sends Risk Assets Tumbling",
-  "teaser": "Bitcoin fell further on Friday after the Federal Reserve’s interest-rate hike sent risk assets tumbling.",
-  "link": "https://www.wsj.com/finance/currencies/bitcoin-below-47-000-as-fed-rate-hike-sends-risk-assets-tumbling-282c01e9?mod=rss_markets_main",
-  "published": "2026-12-11T08:16:00+00:00",
-  "seen": "2026-12-11T08:30:23+00:00"
- },
- {
-  "id": "13e29d34bc25",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "UK Gilts to Stay Under Pressure Despite Weak GDP Data",
-  "teaser": "Plus, BAE Systems wins a £3.85 billion contract",
-  "link": "https://www.bloomberg.com/news/newsletters/2026-12-11/uk-gilts-to-stay-under-pressure-despite-weak-gdp-data",
-  "published": "2026-12-11T08:07:39+00:00",
-  "seen": "2026-12-11T08:30:23+00:00"
- },
- {
-  "id": "7f0b61ab4d4a",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Asian Stocks Hit Hard as AI Financing Risks Shake Markets",
-  "teaser": "Insight with Haslinda Amin, a daily news program featuring in-depth, high-profile interviews and analysis to give viewers the complete picture on the stories that matter. The show features prominent leaders spanning the worlds of business, finance, politics and culture. (Source:…",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-11/insight-with-haslinda-amin-12-11-2026-video",
-  "published": "2026-12-11T07:53:34+00:00",
-  "seen": "2026-12-11T08:30:23+00:00"
- },
- {
-  "id": "06c28e3943a1",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Sify Infinit Said to Be in Talks With Advent for Pre-IPO Deal",
-  "teaser": "Sify Infinit Spaces Ltd. is in advanced talks with private equity firm Advent International for an investment ahead of its planned initial public offering, according to people familiar with the matter.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-11/sify-infinit-said-to-be-in-talks-with-advent-for-pre-ipo-deal",
-  "published": "2026-12-11T07:48:08+00:00",
-  "seen": "2026-12-11T08:30:23+00:00"
- },
- {
-  "id": "8ad30d4a4048",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Spain’s Ibex 35 Gets First Membership Shake-Up in Two Years",
-  "teaser": "Engineering and construction company Tecnicas Reunidas SA will be added to Spain’s benchmark stock index as part of the first revamp of the blue-chip gauge in more than two years.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-11/spain-s-ibex-35-gets-first-membership-shake-up-in-two-years",
-  "published": "2026-12-11T07:45:02+00:00",
-  "seen": "2026-12-11T08:30:23+00:00"
- },
- {
-  "id": "d8179870f1d9",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Ukraine Loan Revives Calls to Unlock EU Sovereign Bond Status",
-  "teaser": "A new €45 billion ($48.9 billion) loan for Ukraine is renewing calls for the European Union to have its bonds classified as sovereign debt.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-11/ukraine-loan-revives-debate-to-unlock-eu-s-sovereign-bond-status",
-  "published": "2026-12-11T07:41:27+00:00",
-  "seen": "2026-12-11T08:30:23+00:00"
- },
- {
-  "id": "016c2854ccf0",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Bangladesh Seeks India Talks as Ganges Water Treaty Nears Expiry",
-  "teaser": "Bangladesh has sought immediate talks with India on sharing Ganges River water, a senior government adviser said, as a 30-year-old treaty is set to expire Saturday with no formal negotiations underway.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-11/bangladesh-seeks-india-talks-as-ganges-water-treaty-nears-expiry",
-  "published": "2026-12-11T07:40:48+00:00",
-  "seen": "2026-12-11T08:30:23+00:00"
- },
- {
-  "id": "bc50469620cb",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Market Guru Raamdeo Agrawal Sees Indian Stocks Gaining From AI Shift",
-  "teaser": "Motilal Oswal Financial Services Chairman and Co-Founder Raamdeo Agrawal says India could benefit as global investors diversify away from AI stocks. He also sees strong corporate earnings supporting further gains in Indian equities. (Source: Bloomberg)",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-11/billionaire-raamdeo-agrawal-on-indian-markets-video",
-  "published": "2026-12-11T07:39:43+00:00",
   "seen": "2026-12-11T08:30:23+00:00"
  }
 ]
