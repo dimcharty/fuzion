@@ -1,5 +1,16 @@
 [
  {
+  "id": "44e6ebb313d5",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "Nikkei Rises 2.0%; Tech Stocks Advance",
+  "teaser": "The Nikkei Stock Average rose 2.0% after Friday’s declines in crude oil prices and U.S. Treasury yields likely bolstered risk appetite.",
+  "link": "https://www.wsj.com/finance/stocks/nikkei-rises-2-0-tech-stocks-advance-843d0509?mod=rss_markets_main",
+  "published": "2026-12-14T00:30:00+00:00",
+  "seen": "2026-12-14T00:58:19+00:00"
+ },
+ {
   "id": "21a93837e471",
   "source": "Bloomberg",
   "lang": "en",
@@ -9,6 +20,17 @@
   "link": "https://www.bloomberg.com/news/videos/2026-12-14/australia-s-chalmers-on-rising-global-bond-yields-video",
   "published": "2026-12-14T00:17:10+00:00",
   "seen": "2026-12-14T00:30:22+00:00"
+ },
+ {
+  "id": "e8e16b9ad51a",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Xi Holds Talks With EU Chiefs as Brussels Toughens Trade Stance",
+  "teaser": "President Xi Jinping met with European Union leaders in Miami on Sunday, as Brussels steps up efforts to shield its industries from Chinese competition and reduce its reliance on the world’s second-largest economy.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-14/xi-holds-talks-with-eu-chiefs-as-brussels-toughens-trade-stance",
+  "published": "2026-12-14T00:07:44+00:00",
+  "seen": "2026-12-14T00:58:19+00:00"
  },
  {
   "id": "110f39c34c88",
@@ -1859,6 +1881,17 @@
   "seen": "2026-12-11T20:30:29+00:00"
  },
  {
+  "id": "3d30a07cadcb",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "Comex Gold Ends the Week 0.95% Lower at $3720.60",
+  "teaser": "Gold edged lower Friday, and silver fell 1.4%, with both falling for a second-consecutive session. For the week, both metals also posted losses.",
+  "link": "https://www.wsj.com/finance/commodities-futures/gold-falls-on-further-rate-hike-expectations-898b57cd?mod=rss_markets_main",
+  "published": "2026-12-11T18:47:00+00:00",
+  "seen": "2026-12-14T00:58:19+00:00"
+ },
+ {
   "id": "d724a7f7ee08",
   "source": "Економічна правда",
   "lang": "uk",
@@ -3264,39 +3297,6 @@
   "teaser": "Asian currencies mostly weakened against the dollar after U.S. consumer-inflation data cemented expectations of further rate hikes from the Federal Reserve.",
   "link": "https://www.wsj.com/finance/currencies/japan-might-tap-fed-facility-to-defend-yen-e9c942d6?mod=rss_markets_main",
   "published": "2026-12-11T03:33:00+00:00",
-  "seen": "2026-12-11T04:30:27+00:00"
- },
- {
-  "id": "52fe6b678440",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "EM Stocks, Currencies Drop on Worries Over AI, Higher US Rates",
-  "teaser": "Emerging-market stocks slumped, driven by a selloff in technology shares, as signs that US borrowing costs may rise further deepened concerns over the massing funding needs of artificial intelligence projects.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-11/em-stocks-currencies-drop-on-worries-over-ai-higher-us-rates",
-  "published": "2026-12-11T03:31:14+00:00",
-  "seen": "2026-12-11T04:30:27+00:00"
- },
- {
-  "id": "642c61ff7bcb",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Israel’s Eisenkot Unseats Netanyahu After Narrow Vote",
-  "teaser": "Gadi Eisenkot replaced Benjamin Netanyahu as Israel’s prime minister following a parliamentary vote that passed with 58 lawmakers in favor of Eisenkot’s government against 50 in opposition. Bloomberg's Jon Herskovitz has more. (Source: Bloomberg)",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-11/israel-s-eisenkot-unseats-netanyahu-after-narrow-vote-video",
-  "published": "2026-12-11T03:29:57+00:00",
-  "seen": "2026-12-11T04:30:27+00:00"
- },
- {
-  "id": "79ccd9f00c26",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Sub-3% Debt Costs for Brazil, Fortescue Show Panda Bonds’ Appeal",
-  "teaser": "Brazil and Australian iron ore giant Fortescue Ltd. priced panda bonds this week with their lowest coupons in years, making them the latest issuers to seek out cheaper Chinese financing as dollar-denominated borrowing costs remain elevated.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-11/sub-3-debt-costs-for-brazil-fortescue-show-panda-bonds-appeal",
-  "published": "2026-12-11T03:20:28+00:00",
   "seen": "2026-12-11T04:30:27+00:00"
  }
 ]
