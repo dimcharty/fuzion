@@ -1,5 +1,45 @@
 [
  {
+  "id": "c003d38f0ebd",
+  "source": "MarketWatch",
+  "link": "https://www.marketwatch.com/story/micron-could-bump-nvidia-as-the-s-p-500s-top-profit-grower-this-year-its-next-big-test-is-this-week-314611cc?mod=mw_rss_topstories",
+  "title_uk": "Micron може обійти Nvidia за темпами зростання прибутку в S&P 500 цього року",
+  "summary_uk": "Виробник пам'яті Micron претендує на перше місце за зростанням прибутку серед компаній індексу S&P 500, яке досі утримувала Nvidia. Квартальні результати компанія оприлюднить у четвер на тлі дефіциту чипів пам'яті.",
+  "category": "companies",
+  "published": "2026-12-13T15:00:00+00:00",
+  "added": "2026-12-14T00:30:07+00:00"
+ },
+ {
+  "id": "2888128aace2",
+  "source": "The Wall Street Journal",
+  "link": "https://www.wsj.com/finance/hit-by-harsh-winds-in-crypto-and-politics-trumps-pivot-to-hot-new-market-78d2393b?mod=rss_markets_main",
+  "title_uk": "Компанія-власник Truth Social планує злиття з розробником ядерного синтезу",
+  "summary_uk": "Компанія, якій належить соцмережа Дональда Трампа Truth Social, збирається об'єднатися з фірмою, що працює над ядерним синтезом. За даними WSJ, бізнес родини Трампа шукає нові напрями на тлі проблем у криптовалютах і критики з боку демократів.",
+  "category": "companies",
+  "published": "2026-12-13T18:00:00+00:00",
+  "added": "2026-12-14T00:30:07+00:00"
+ },
+ {
+  "id": "481b9abd2c89",
+  "source": "Bloomberg",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-13/iraq-says-it-will-remain-opec-member-despite-oil-quotas-deadlock",
+  "title_uk": "Ірак не виходитиме з ОПЕК попри безвихідь у суперечці про квоти на видобуток",
+  "summary_uk": "Ірак продовжує переговори з ОПЕК, бо хоче збільшити видобуток нафти й експортні квоти. Багдад наголосив, що затяжна суперечка не стане причиною розриву з картелем.",
+  "category": "energy",
+  "published": "2026-12-13T19:51:12+00:00",
+  "added": "2026-12-14T00:30:07+00:00"
+ },
+ {
+  "id": "700e7d1c76a1",
+  "source": "Bloomberg",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-13/calls-to-sell-america-give-way-to-global-rush-into-the-dollar",
+  "title_uk": "Через рік після закликів «продавати Америку» інвестори масово скуповують долар",
+  "summary_uk": "Торік угоди в дусі «Sell America» прокотилися світовими ринками й породили прогнози про кінець панування долара. Тепер, за даними Bloomberg, американська валюта стрімко дорожчає наприкінці року. Для України курс долара важливий через імпорт, зовнішній борг і курс гривні.",
+  "category": "markets",
+  "published": "2026-12-13T20:00:00+00:00",
+  "added": "2026-12-14T00:30:07+00:00"
+ },
+ {
   "id": "f76bbfa3b29e",
   "source": "MarketWatch",
   "link": "https://www.marketwatch.com/story/markets-fear-tighter-fed-policy-will-choke-economic-growth-these-gauges-show-its-already-happening-d8c20cd4?mod=mw_rss_topstories",
@@ -1221,66 +1261,5 @@
   "category": "energy",
   "published": "2026-12-10T04:18:16+00:00",
   "added": "2026-12-10T08:29:51+00:00"
- },
- {
-  "id": "094ab4e1b1ec",
-  "source": "The Economist",
-  "link": "https://www.economist.com/finance-and-economics/2026/12/09/do-blacklisted-russian-firms-still-channel-a-vital-alloy-to-america",
-  "title_uk": "The Economist: чи постачають підсанкційні російські компанії стратегічний сплав до США",
-  "summary_uk": "The Economist розбирається, чи потрапляє до Америки важливий для промисловості сплав від російських компаній, що перебувають під санкціями. Видання наголошує, що ризикованим джерелом стратегічних металів може бути не лише Китай.",
-  "category": "policy",
-  "published": "2026-12-09T22:23:54+00:00",
-  "added": "2026-12-10T08:29:51+00:00"
- },
- {
-  "id": "5ccdebfd7484",
-  "source": "Financial Times",
-  "link": "https://www.ft.com/content/f353300e-8a62-40d6-9402-aefcf9201a55?syn-25a6b1a6=1",
-  "title_uk": "Оборона України після війни може коштувати до $900 млрд",
-  "summary_uk": "За сценаріями, погодженими із західними партнерами, витрати на оборону України протягом десяти років після перемир'я з Росією можуть сягнути $900 млрд. У разі вступу Києва до НАТО ця сума зменшилася б удвічі, повідомляє Financial Times.",
-  "category": "ukraine",
-  "published": "2026-12-10T05:00:12+00:00",
-  "added": "2026-12-10T08:29:51+00:00"
- },
- {
-  "id": "digest-2026-12-10",
-  "kind": "digest",
-  "category": "digest",
-  "title_uk": "Ранковий дайджест: 10 грудня",
-  "summary_uk": "Три головні події фінансового світу за минулу добу.",
-  "source": "Fuzion Societe",
-  "link": "https://t.me/fuzionsoc",
-  "items": [
-   {
-    "title_uk": "ФРС підвищила базову ставку на 25 базисних пунктів",
-    "summary_uk": "Через пів року під керівництвом Кевіна Ворша Федрезерв дає менше орієнтирів наперед, але опирається тиску Трампа сильніше, ніж очікували.",
-    "source": "Bloomberg",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-09/us-federal-reserve-raises-benchmark-rate-25-basis-points-video"
-   },
-   {
-    "title_uk": "Рубіо назвав Зеленського «невдячним» і применшив шанси на мирну угоду",
-    "summary_uk": "Держсекретар США засумнівався у швидкому завершенні війни Росії проти України — за кілька днів після візиту директора ФБР до Москви.",
-    "source": "Financial Times",
-    "link": "https://www.ft.com/content/a6b9b19d-57a2-457d-b068-905ec51b05cb?syn-25a6b1a6=1"
-   },
-   {
-    "title_uk": "Nvidia попередила про волатильність акцій і позови інвесторів у звіті 10-Q",
-    "summary_uk": "Чіп-гігант встиг оприлюднити квартальний звіт, на який чекав ринок, у межах продовженого терміну подання.",
-    "source": "MarketWatch",
-    "link": "https://www.marketwatch.com/story/nvidia-warns-of-stock-volatility-and-investor-lawsuits-as-it-finally-files-its-10-q-470f8667?mod=mw_rss_topstories"
-   }
-  ],
-  "published": "2026-12-10T05:44:31+00:00",
-  "added": "2026-12-10T05:44:31+00:00"
- },
- {
-  "id": "a0a9334d3cc9",
-  "source": "MarketWatch",
-  "link": "https://www.marketwatch.com/story/broadcoms-stock-rises-as-the-chip-maker-expects-revenue-to-double-253d77cb?mod=mw_rss_topstories",
-  "title_uk": "Broadcom очікує подвоєння виручки, акції компанії зростають",
-  "summary_uk": "Виробник чипів Broadcom дав оптимістичний прогноз і розраховує на подвоєння виручки. Це сталося після того, як за останній квартал його дохід від чипів для штучного інтелекту зріс на 245%. Акції компанії після новини пішли вгору.",
-  "category": "companies",
-  "published": "2026-12-09T23:41:00+00:00",
-  "added": "2026-12-10T04:29:52+00:00"
  }
 ]
