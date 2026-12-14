@@ -1,5 +1,104 @@
 [
  {
+  "id": "aa76777c2db5",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "A Sense of Unease in the Financial System",
+  "teaser": "Trouble is bubbling in the plumbing.",
+  "link": "https://www.bloomberg.com/news/newsletters/2026-12-14/a-sense-of-unease-in-the-financial-system",
+  "published": "2026-12-14T16:23:47+00:00",
+  "seen": "2026-12-14T16:30:31+00:00"
+ },
+ {
+  "id": "76dcf7f0ed50",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Lula’s Budget Fight Is Early Warning for New Finance Chief",
+  "teaser": "The struggle to push Brazil’s latest fiscal package through Congress offers an early warning for incoming Finance Minister Luiz Carlos Trabuco: Winning investors’ confidence may prove easier than persuading President Luiz Inácio Lula da Silva and lawmakers to embrace the…",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-14/lula-s-budget-fight-is-early-warning-for-new-finance-chief",
+  "published": "2026-12-14T16:19:11+00:00",
+  "seen": "2026-12-14T16:30:31+00:00"
+ },
+ {
+  "id": "23edab58fc48",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "KKR’s McVey Shares Three Structural Investment Drivers for 2027",
+  "teaser": "Henry McVey, head of global macro and asset allocation at KKR, discusses the firm’s outlook for 2027 on \"Bloomberg Open Interest.” (Source: Bloomberg)",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-14/kkr-s-mcvey-3-structural-investment-drivers-for-2027-video",
+  "published": "2026-12-14T16:04:54+00:00",
+  "seen": "2026-12-14T16:30:31+00:00"
+ },
+ {
+  "id": "a6e4844903a6",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "California Targets Brokers in Fight Against Secret Home Listings",
+  "teaser": "California warned real estate agents that they could lose their licenses if they steer homeowners toward private listings so their brokerages can collect more in commissions.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-14/california-targets-brokers-in-fight-against-secret-home-listings",
+  "published": "2026-12-14T16:00:00+00:00",
+  "seen": "2026-12-14T16:30:31+00:00"
+ },
+ {
+  "id": "bd7f0fe827f5",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Office Workers’ Brain Data Under Scrutiny in EU Bid to Manage AI",
+  "teaser": "Europe may be far behind the US in advancing artificial intelligence, but Brussels is now moving faster than Washington in trying to protect white-collar workers increasingly in AI’s crosshairs.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-14/office-workers-brain-data-under-scrutiny-in-eu-bid-to-manage-ai",
+  "published": "2026-12-14T16:00:00+00:00",
+  "seen": "2026-12-14T16:30:31+00:00"
+ },
+ {
+  "id": "3812d6477e9f",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Saudis Ink Final Step Toward Massive F-35 Contract With Lockheed",
+  "teaser": "Saudi Arabia and the US have agreed on the kingdom’s purchase of up to 48 F-35 jets and to begin talks with Lockheed Martin Corp for a signed contract worth as much as $24.3 billion for the first-time sale, according to three people familiar with the situation.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-14/saudis-ink-final-step-toward-massive-f-35-contract-with-lockheed",
+  "published": "2026-12-14T15:53:29+00:00",
+  "seen": "2026-12-14T16:30:31+00:00"
+ },
+ {
+  "id": "81bc4370fe66",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Zimbabwe Pays a Further $20 Million in Farm Seizure Compensation",
+  "teaser": "Zimbabwe paid foreign governments a $20 million installment in farm seizure compensation last month, said Finance Minister Mthuli Ncube, taking the total paid out so far to $60 million.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-14/zimbabwe-pays-a-further-20-million-in-farm-seizure-compensation",
+  "published": "2026-12-14T15:48:14+00:00",
+  "seen": "2026-12-14T16:30:31+00:00"
+ },
+ {
+  "id": "6ddf204bd671",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Canadian Dollar Faces Further Weakness After Cooling Inflation",
+  "teaser": "The Canadian dollar weakened to its lowest level in 21 months against the US dollar after the country’s inflation decelerated, adding more pressure on the currency.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-14/canadian-dollar-faces-further-weakness-after-cooling-inflation",
+  "published": "2026-12-14T15:47:54+00:00",
+  "seen": "2026-12-14T16:30:31+00:00"
+ },
+ {
+  "id": "91ef878d1089",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Jane Street Emerges as Force to Be Reckoned With in Retail Options Trading",
+  "teaser": "Jane Street has emerged as a major force in the world of retail options trading in less than two years. It's already the third-biggest market maker behind Ken Griffin's Citadel Securities and an alliance between IMC and Dash Financial Technologies. Bloomberg's Denitsa Tsekova…",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-14/jane-street-emerges-as-force-to-be-reckoned-with-video",
+  "published": "2026-12-14T15:47:16+00:00",
+  "seen": "2026-12-14T16:30:31+00:00"
+ },
+ {
   "id": "863bb3f47aea",
   "source": "MarketWatch",
   "lang": "en",
@@ -9,6 +108,39 @@
   "link": "https://www.marketwatch.com/story/nvidia-could-be-at-higher-risk-as-neoclouds-struggle-with-financing-an-analyst-says-27997abd?mod=mw_rss_topstories",
   "published": "2026-12-14T15:39:00+00:00",
   "seen": "2026-12-14T15:41:57+00:00"
+ },
+ {
+  "id": "59fbb567cd5c",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Tech Propels Stocks Higher to Kick Off Busy Week",
+  "teaser": "Tech stocks pushed US equity indexes higher as investors gear up for Oracle Corp.’s earnings after the close and more inflation data this week. Steve Chiavarone, CIO: Global Equities at Federated Hermes, gives his market outlook for the rest of the year and into 2027. (Source:…",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-14/tech-propels-stocks-higher-to-kick-off-busy-week-video",
+  "published": "2026-12-14T15:36:49+00:00",
+  "seen": "2026-12-14T16:30:31+00:00"
+ },
+ {
+  "id": "0fe4d9b9b8e3",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Trump addresses world leaders at G20 in Miami",
+  "teaser": "Range of issues from AI regulation and cyber security to trade tensions and wars will be discussed at US president’s golf resort",
+  "link": "https://www.ft.com/content/7d55e808-1d68-4d2e-85e1-c3288b8e4f08?syn-25a6b1a6=1",
+  "published": "2026-12-14T15:34:53+00:00",
+  "seen": "2026-12-14T16:30:31+00:00"
+ },
+ {
+  "id": "50ce0dafd2e4",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "India Food Regulator Seeks Recall of Basmati Rice Brand Batch",
+  "teaser": "India’s central food regulator is seeking a recall of a batch of popular rice brand India Gate after it found a sample unsafe and is looking to prosecute its maker KRBL Ltd.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-14/india-food-regulator-seeks-recall-of-basmati-rice-brand-batch",
+  "published": "2026-12-14T15:34:35+00:00",
+  "seen": "2026-12-14T16:30:31+00:00"
  },
  {
   "id": "7841b5abf0fd",
@@ -42,6 +174,17 @@
   "link": "https://www.bloomberg.com/news/articles/2026-12-14/kazakh-central-bank-to-slow-gold-sales-pace-as-rebound-forecast",
   "published": "2026-12-14T15:20:58+00:00",
   "seen": "2026-12-14T15:41:57+00:00"
+ },
+ {
+  "id": "8856aa3fd59d",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Oil Tanker Hit for Second Time in Weeks in Latest Iranian Salvo",
+  "teaser": "An oil tanker was struck in the Middle East for the second time since early October, a sign of Tehran’s repeated attacks on shipping that are seeking to disrupt energy flows in the region.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-14/oil-tanker-hit-for-second-time-in-weeks-in-latest-iranian-salvo",
+  "published": "2026-12-14T15:20:46+00:00",
+  "seen": "2026-12-14T16:30:31+00:00"
  },
  {
   "id": "7ae86f4a4afa",
@@ -3154,149 +3297,6 @@
   "teaser": "Airline says incident occurred with payments processor Apexx and involved the names, addresses and booking numbers of customers",
   "link": "https://www.ft.com/content/48ce1d2e-c967-474a-b156-be59fdbd7565?syn-25a6b1a6=1",
   "published": "2026-12-11T19:55:42+00:00",
-  "seen": "2026-12-11T20:30:29+00:00"
- },
- {
-  "id": "e7d303bdad41",
-  "source": "CNBC",
-  "lang": "en",
-  "weight": 6,
-  "title": "Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes",
-  "teaser": "Goolsbee cited services inflation and items that are tied to the artificial intelligence buildout as worrying areas.",
-  "link": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html",
-  "published": "2026-12-11T19:52:02+00:00",
-  "seen": "2026-12-11T20:30:29+00:00"
- },
- {
-  "id": "60105ce57c6f",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "A Giant 401(k) Provider’s Tech Outage Has Blocked Customer Access for Nine Days",
-  "teaser": "Principal Financial took its customer-facing systems offline after a cyberattack last week, adding to the raft of technology gaffes hitting the financial system.",
-  "link": "https://www.wsj.com/finance/investing/principal-financial-outage-401k-customers-d49cfe51?mod=rss_markets_main",
-  "published": "2026-12-11T19:35:00+00:00",
-  "seen": "2026-12-11T20:30:29+00:00"
- },
- {
-  "id": "f21451933e8d",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Jim Chanos Says He’s Short ‘A Lot of’ Private Equity Companies",
-  "teaser": "Famed short seller Jim Chanos said he’s short private equity firms, citing weak performance and concerns about valuations in the private credit markets.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-11/jim-chanos-says-he-s-short-a-lot-of-private-equity-companies",
-  "published": "2026-12-11T19:25:34+00:00",
-  "seen": "2026-12-11T20:30:29+00:00"
- },
- {
-  "id": "b75b38da115f",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Nissan to Invest $1.4 Billion in US Plants",
-  "teaser": "Nissan Americas Chairman Christian Meunier says the automaker will invest $1.4 billion to upgrade facilities in Tennessee and Mississippi. The company will also upgrade facilities and support making SUVs, trucks and hybrid vehicles. (Source: Bloomberg)",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-11/nissan-to-invest-1-4-billion-in-us-plants-video",
-  "published": "2026-12-11T19:25:04+00:00",
-  "seen": "2026-12-11T20:30:29+00:00"
- },
- {
-  "id": "f92f2e156e8d",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "US Wants More Oil Tankers Through Hormuz, Chris Wright Says",
-  "teaser": "US officials asked shipowners and commodity traders to send more tankers through the Strait of Hormuz during a meeting in London about bolstering energy flows in the Middle East amid increased attacks, Energy Secretary Chris Wright said Friday.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-11/us-wants-more-oil-tankers-going-through-hormuz-energy-boss-says",
-  "published": "2026-12-11T19:06:58+00:00",
-  "seen": "2026-12-11T20:30:29+00:00"
- },
- {
-  "id": "ebb6f5a654a3",
-  "source": "Економічна правда",
-  "lang": "uk",
-  "weight": 7,
-  "title": "Новини 11 грудня: евакуація з Херсону",
-  "teaser": "Про що всі говорили сьогодні?",
-  "link": "https://epravda.com.ua/power/novini-11-grudnya-evakuaciya-z-hersonu-828631/",
-  "published": "2026-12-11T19:00:00+00:00",
-  "seen": "2026-12-11T20:30:29+00:00"
- },
- {
-  "id": "8d1a5c9a7235",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "Oil Tumbles Amid Broader Risk-Off Mood, Supply Outlook",
-  "teaser": "Oil prices tumbled amid a broader risk-off mood across markets and thinning year-end trading liquidity.",
-  "link": "https://www.wsj.com/business/energy-oil/oil-tumbles-amid-broader-risk-off-mood-supply-outlook-5d2fd3b0?mod=rss_markets_main",
-  "published": "2026-12-11T18:50:00+00:00",
-  "seen": "2026-12-11T20:30:29+00:00"
- },
- {
-  "id": "2d569587278f",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Revlon Wraps Up $1.5 Billion Loan at One of Year’s Highest Rates",
-  "teaser": "Revlon Group Holdings LLC has priced a $1.52 billion refinancing of bankruptcy debt at one of the US leveraged-loan market’s highest interest rates of the year.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-11/revlon-wraps-up-1-5-billion-loan-at-one-of-year-s-highest-rates",
-  "published": "2026-12-11T18:49:06+00:00",
-  "seen": "2026-12-11T20:30:29+00:00"
- },
- {
-  "id": "3d30a07cadcb",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "Comex Gold Ends the Week 0.95% Lower at $3720.60",
-  "teaser": "Gold edged lower Friday, and silver fell 1.4%, with both falling for a second-consecutive session. For the week, both metals also posted losses.",
-  "link": "https://www.wsj.com/finance/commodities-futures/gold-falls-on-further-rate-hike-expectations-898b57cd?mod=rss_markets_main",
-  "published": "2026-12-11T18:47:00+00:00",
-  "seen": "2026-12-14T00:58:19+00:00"
- },
- {
-  "id": "d724a7f7ee08",
-  "source": "Економічна правда",
-  "lang": "uk",
-  "weight": 7,
-  "title": "Україна, за оцінками МВФ, більше не може брати зовнішні кредити – Reuters",
-  "teaser": "Цього місяця представник МВФ повідомив інвесторам, що Україна не може випускати нові міжнародні боргові зобов'язання, не порушуючи при цьому правил Фонду щодо фінансової стійкості.",
-  "link": "https://epravda.com.ua/finances/ukrajina-bilshe-ne-mozhe-brati-zovnishni-krediti-bez-porushen-vimog-mvf-828630/",
-  "published": "2026-12-11T18:37:00+00:00",
-  "seen": "2026-12-11T20:30:29+00:00"
- },
- {
-  "id": "f1008bb35082",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "Finfluencer Tyler Gardner shares the key to rebalancing your portfolio — and it takes as little as 60 seconds",
-  "teaser": "You can tiptoe into investing with just a few dollars — but eventually you need a strategy for “real wealth.”",
-  "link": "https://www.marketwatch.com/story/tiktoks-tyler-gardner-shares-the-key-to-rebalancing-your-portfolio-and-it-takes-as-little-as-60-seconds-1bcd44fd?mod=mw_rss_topstories",
-  "published": "2026-12-11T18:35:00+00:00",
-  "seen": "2026-12-11T20:30:29+00:00"
- },
- {
-  "id": "08912438bdbb",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "Is it time to take Buffett’s advice to ‘be greedy’ while tech and AI fears run high?",
-  "teaser": "Also in Weekend Reads: A possible bottom for bitcoin, year-end tax moves and advice from the Moneyist.",
-  "link": "https://www.marketwatch.com/story/is-it-time-to-take-buffetts-advice-to-be-greedy-while-tech-and-ai-fears-run-high-2c37e412?mod=mw_rss_topstories",
-  "published": "2026-12-11T18:34:00+00:00",
-  "seen": "2026-12-11T20:30:29+00:00"
- },
- {
-  "id": "a68a0e297941",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Yen Hovers Near Levels Strategists Flag for Intervention Risks",
-  "teaser": "The yen is weakening for a sixth week out of seven, lingering near levels that led Japanese and US officials to jointly intervene in the market earlier this year.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-11/yen-hovers-near-levels-strategists-flag-for-intervention-risks",
-  "published": "2026-12-11T18:33:02+00:00",
   "seen": "2026-12-11T20:30:29+00:00"
  }
 ]
