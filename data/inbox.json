@@ -1,5 +1,258 @@
 [
  {
+  "id": "b0c52a9ebd88",
+  "source": "MarketWatch",
+  "lang": "en",
+  "weight": 6,
+  "title": "Nasdaq-100 forms ‘death cross’ in worrying sign for tech stocks",
+  "teaser": "The Nasdaq-100 has tallied its first “death cross” since the April 2025 tariff tantrum, as the stock market’s selloff intensifies.",
+  "link": "https://www.marketwatch.com/story/nasdaq-100-forms-death-cross-in-worrying-sign-for-tech-stocks-7309ae68?mod=mw_rss_topstories",
+  "published": "2026-12-15T20:23:00+00:00",
+  "seen": "2026-12-15T20:30:21+00:00"
+ },
+ {
+  "id": "2b28e9ae4d77",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Goldman Sued by Pension Fund Over ‘VIP’ Shareholder Voting Plan",
+  "teaser": "Goldman Sachs Group Inc. was sued by a Michigan pension fund opposed to the bank’s plan to allow individual shareholders to automatically vote in accordance with the board’s recommendations.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-15/goldman-sued-by-pension-fund-over-vip-shareholder-voting-plan",
+  "published": "2026-12-15T20:20:46+00:00",
+  "seen": "2026-12-15T20:30:21+00:00"
+ },
+ {
+  "id": "5f55c8288891",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "BP CEO: Hard To Envision a World With Less Volatility",
+  "teaser": "BP CEO Meg O’Neill sat down with Bloomberg’s Romaine Bostick fresh off the company’s Strategy Day to outline the oil company’s plan to deliver more shareholder value. (Source: Bloomberg)",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-15/bp-ceo-hard-to-envision-a-world-with-less-volatility-video",
+  "published": "2026-12-15T20:11:03+00:00",
+  "seen": "2026-12-15T20:30:21+00:00"
+ },
+ {
+  "id": "e1d82aef93d7",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "US Bank Regulators ‘Grappling’ With Evolving Threats as AI Booms",
+  "teaser": "Top US regulators are working to ensure banks are resilient to potential cyber attacks, with the head of the Federal Deposit Insurance Corp. saying the transition to a more secure post-quantum system needs to “speed up dramatically.”",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-15/us-bank-regulators-grappling-with-evolving-threats-as-ai-booms",
+  "published": "2026-12-15T20:07:06+00:00",
+  "seen": "2026-12-15T20:30:21+00:00"
+ },
+ {
+  "id": "a6fd109c15a1",
+  "source": "MarketWatch",
+  "lang": "en",
+  "weight": 6,
+  "title": "A blood test that screens for several cancers could soon be covered by Medicare",
+  "teaser": "The Galleri test just received approval from the Food and Drug Administration.",
+  "link": "https://www.marketwatch.com/story/a-blood-test-that-screens-for-several-cancers-could-soon-be-covered-by-medicare-9d07cf44?mod=mw_rss_topstories",
+  "published": "2026-12-15T20:06:00+00:00",
+  "seen": "2026-12-15T20:30:21+00:00"
+ },
+ {
+  "id": "f348ba1d50ba",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Absci Plunges After Hair-Loss Drug Made with AI Disappoints",
+  "teaser": "Absci shares tumbled after its experimental treatment for hair loss showed mixed results in an early, small trial, leaving investors mostly unimpressed about its progress toward a new cure for baldness. Norah Mulinda has more. (Source: Bloomberg)",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-15/absci-plunges-after-ai-made-hair-loss-drug-disappoints-video",
+  "published": "2026-12-15T19:52:58+00:00",
+  "seen": "2026-12-15T20:30:21+00:00"
+ },
+ {
+  "id": "fbebf6d65c65",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Trump’s Triumphal Arch is a matter of life or death, administration says",
+  "teaser": "Justice department argues that 250ft-high project is a ‘military and national security emergency’",
+  "link": "https://www.ft.com/content/33689aa8-7853-4079-9ace-96b1da4626ed?syn-25a6b1a6=1",
+  "published": "2026-12-15T19:45:11+00:00",
+  "seen": "2026-12-15T20:30:21+00:00"
+ },
+ {
+  "id": "5451871e3d9a",
+  "source": "CNBC",
+  "lang": "en",
+  "weight": 6,
+  "title": "New York Fed President Williams points to more rate hikes, cites AI's impact",
+  "teaser": "Williams expressed confidence that inflation will continue to drift lower, but sees the central bank needing to continue to hike.",
+  "link": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html",
+  "published": "2026-12-15T19:39:56+00:00",
+  "seen": "2026-12-15T20:30:21+00:00"
+ },
+ {
+  "id": "24c8485c894e",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Short-Term Treasuries Advance as S&P 500 Slide Spurs Haven Bids",
+  "teaser": "US Treasuries rallied as a slide in equities revived demand for haven assets, with shorter-dated maturities leading the advance.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-15/short-term-treasuries-advance-as-s-p-500-slide-spurs-haven-bids",
+  "published": "2026-12-15T19:31:05+00:00",
+  "seen": "2026-12-15T20:30:21+00:00"
+ },
+ {
+  "id": "0f036156899a",
+  "source": "CNBC",
+  "lang": "en",
+  "weight": 6,
+  "title": "Prediction markets see a lower likelihood of the S&P 500 ending the year in positive territory",
+  "teaser": "There is a seven-in-10 chance that the S&P 500 ends the year in the green, but that's down from more than 90% odds earlier this month.",
+  "link": "https://www.cnbc.com/2026/12/15/prediction-markets-sp-500-year-end-performance.html",
+  "published": "2026-12-15T19:25:23+00:00",
+  "seen": "2026-12-15T20:30:21+00:00"
+ },
+ {
+  "id": "3737d24c9ea4",
+  "source": "The Economist",
+  "lang": "en",
+  "weight": 9,
+  "title": "Europe’s banks measure up to America’s better than you might think",
+  "teaser": "Their Wall St envy is misplaced",
+  "link": "https://www.economist.com/finance-and-economics/2026/12/15/europes-banks-measure-up-to-americas-better-than-you-might-think",
+  "published": "2026-12-15T19:20:17+00:00",
+  "seen": "2026-12-15T20:30:21+00:00"
+ },
+ {
+  "id": "385380b6c595",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "BlackRock Joins AQR in Offering Hedge Fund With Income-Tax Break",
+  "teaser": "BlackRock Inc. is marketing a hedge fund that can generate ordinary losses to help investors cut their income taxes, a benefit popularized by AQR Capital Management that has drawn US Treasury scrutiny.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-15/blackrock-joins-aqr-in-offering-hedge-fund-with-income-tax-break",
+  "published": "2026-12-15T18:59:11+00:00",
+  "seen": "2026-12-15T20:30:21+00:00"
+ },
+ {
+  "id": "600bd055d184",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Fed’s Williams Says More Tightening Needed to Curb ‘Too High’ Inflation",
+  "teaser": "Federal Reserve Bank of New York President John Williams said interest rates will need to be raised further by the US central bank to rein in inflation that he called “persistently too high.” Williams spoke Tuesday in an event at Bloomberg. (Source: Bloomberg)",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-15/fed-s-williams-more-tightening-needed-to-curb-inflation-video",
+  "published": "2026-12-15T18:51:03+00:00",
+  "seen": "2026-12-15T20:30:21+00:00"
+ },
+ {
+  "id": "aeb10929ce9d",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Argentina’s YPF Mulls Restarting Oil Imports After 9-Year Pause",
+  "teaser": "Argentina’s state energy company, YPF SA, is considering resuming imports of crude oil to make up for a drop in the country’s heavy oil production, which recently reached the lowest level in at least 20 years.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-15/argentina-s-ypf-mulls-restarting-oil-imports-after-9-year-pause",
+  "published": "2026-12-15T18:44:45+00:00",
+  "seen": "2026-12-15T20:30:21+00:00"
+ },
+ {
+  "id": "2c0fd60d988d",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "LA Lakers’ cable-TV brawl mixes sport with high drama",
+  "teaser": "Charter Communications, under pressure from mobile video and streaming services, threatens to pull plug on broadcast deal",
+  "link": "https://www.ft.com/content/d416e7fc-2f2e-4ec0-b7d1-2f726cb066a6?syn-25a6b1a6=1",
+  "published": "2026-12-15T18:39:10+00:00",
+  "seen": "2026-12-15T20:30:21+00:00"
+ },
+ {
+  "id": "93e8828a45a0",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Soldier Says Maduro Ouster Trades Were Bets on His Own Life",
+  "teaser": "An Army special forces soldier on trial for using classified information to bet on the ouster of Nicolás Maduro said others were already making “morbid” wagers through prediction markets on military conflicts, so he decided to bet on his own life.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-15/soldier-says-maduro-ouster-trades-were-bets-on-his-own-life",
+  "published": "2026-12-15T18:01:16+00:00",
+  "seen": "2026-12-15T20:30:21+00:00"
+ },
+ {
+  "id": "dbd7718a7162",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "AI Optimism Meets Job Cuts",
+  "teaser": "Americans may be feeling more optimistic about AI, but companies are also announcing AI-related job cuts and scaling back workforce training. Just Capital CEO Martin Whittaker joins Bloomberg Open Interest to explain what the research shows, why entry-level workers may feel the…",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-15/ai-optimism-meets-job-cuts-video",
+  "published": "2026-12-15T17:56:07+00:00",
+  "seen": "2026-12-15T20:30:21+00:00"
+ },
+ {
+  "id": "bd0975990b5d",
+  "source": "MarketWatch",
+  "lang": "en",
+  "weight": 6,
+  "title": "Trump talks up nuclear fusion’s ‘tremendous potential’ a day after Trump Media shareholders OK fusion-company merger",
+  "teaser": "In a discussion with the president, Energy Secretary Chris Wright said the fusion industry is “going to be huge.”",
+  "link": "https://www.marketwatch.com/story/trump-talks-up-nuclear-fusions-tremendous-potential-a-day-after-trump-media-shareholders-ok-fusion-company-merger-0d5f6af8?mod=mw_rss_topstories",
+  "published": "2026-12-15T17:52:00+00:00",
+  "seen": "2026-12-15T20:30:21+00:00"
+ },
+ {
+  "id": "639dcc5b8ce2",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Where Ares Sees Real Estate Opportunity",
+  "teaser": "With $733 billion in commercial real estate mortgages maturing in 2027, refinancing risks and investment opportunities are coming sharply into focus. Julie Solomon, Partner and Head of Real Estate at Ares Management joined Bloomberg Open Interest to explain why property…",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-15/where-ares-sees-real-estate-opportunity-video",
+  "published": "2026-12-15T17:48:38+00:00",
+  "seen": "2026-12-15T20:30:21+00:00"
+ },
+ {
+  "id": "9a8b624de199",
+  "source": "MarketWatch",
+  "lang": "en",
+  "weight": 6,
+  "title": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
+  "teaser": "“I have $164,000 in equity in my home and own a piece of land valued at $60,000.”",
+  "link": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
+  "published": "2026-12-15T17:30:00+00:00",
+  "seen": "2026-12-15T20:30:21+00:00"
+ },
+ {
+  "id": "4c9b96dae9ef",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Imperial Rejects Initial Bid From Altria, Japan Tobacco: FT",
+  "teaser": "Imperial Brands Plc has rejected an initial takeover bid from rival cigarette companies Altria Group Inc. and Japan Tobacco Inc., the Financial Times reported, citing people familiar with the matter.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-15/imperial-rejects-initial-bid-from-altria-japan-tobacco-ft",
+  "published": "2026-12-15T17:24:13+00:00",
+  "seen": "2026-12-15T20:30:21+00:00"
+ },
+ {
+  "id": "3a4f2f9b482f",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Icahn Enterprises Downgraded by Moody’s On ‘Key Person Risk’",
+  "teaser": "Icahn Enterprises’ credit rating was downgraded two notches Tuesday and given a negative outlook by Moody’s, which cited risks associated with the publicly traded company’s chairman and controlling shareholder Carl Icahn.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-15/icahn-enterprises-downgraded-by-moody-s-on-key-person-risk",
+  "published": "2026-12-15T17:06:16+00:00",
+  "seen": "2026-12-15T20:30:21+00:00"
+ },
+ {
+  "id": "2e1ff9e9faac",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "US Natural Gas Futures Fall After Midday Forecasts Shift Warmer",
+  "teaser": "US natural gas futures ended lower after midday forecasts shifted to show warmer weather across the East. Milder winter weather indicates lower demand for the furnace fuel as consumers dial back their heating needs.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-15/us-natural-gas-wavers-on-cold-outlook-expected-storage-overhang",
+  "published": "2026-12-15T16:45:08+00:00",
+  "seen": "2026-12-15T20:30:21+00:00"
+ },
+ {
   "id": "09806c3bbf61",
   "source": "MarketWatch",
   "lang": "en",
@@ -64,6 +317,17 @@
   "link": "https://www.bloomberg.com/news/articles/2026-12-15/brazil-canada-and-mexico-launch-group-to-curb-trump-s-influence",
   "published": "2026-12-15T16:04:04+00:00",
   "seen": "2026-12-15T16:30:24+00:00"
+ },
+ {
+  "id": "ca3ce1f3bb09",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Nvidia’s weak governance should act as a warning",
+  "teaser": "If tech founders were sensible, they would give up controlling shares and urge regulators to protect companies from themselves",
+  "link": "https://www.ft.com/content/0310604e-8473-45c9-a5a6-9ad4ee3adf57",
+  "published": "2026-12-15T16:00:03+00:00",
+  "seen": "2026-12-15T20:30:21+00:00"
  },
  {
   "id": "7525e0400bee",
@@ -328,6 +592,17 @@
   "link": "https://www.marketwatch.com/story/nvidia-reportedly-gives-amazon-extra-time-to-pay-billions-for-ai-chips-testing-the-ai-boom-0b94a813?mod=mw_rss_topstories",
   "published": "2026-12-15T12:18:00+00:00",
   "seen": "2026-12-15T12:30:11+00:00"
+ },
+ {
+  "id": "a23b5ba70198",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "One Rock Weighs Potential Bid for Gerresheimer",
+  "teaser": "One Rock Capital Partners and CD&R are weighing a possible takeover of German specialty packaging maker Gerresheimer AG, people with knowledge of the matter said.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-15/one-rock-weighs-potential-bid-for-gerresheimer",
+  "published": "2026-12-15T12:12:43+00:00",
+  "seen": "2026-12-15T20:30:21+00:00"
  },
  {
   "id": "8b3eedbfffdb",
@@ -627,6 +902,17 @@
   "seen": "2026-12-15T12:30:11+00:00"
  },
  {
+  "id": "3498fde1e1c7",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "BlackRock-backed US utility seeks 18% rate rise after price freeze expires",
+  "teaser": "Minnesota Power filed request day after expiry of moratorium imposed as a condition of its $6.2bn takeover",
+  "link": "https://www.ft.com/content/86456843-6a53-4517-b295-d653ebf0b906?syn-25a6b1a6=1",
+  "published": "2026-12-15T11:00:07+00:00",
+  "seen": "2026-12-15T20:30:21+00:00"
+ },
+ {
   "id": "1183451e7a46",
   "source": "Bloomberg",
   "lang": "en",
@@ -702,6 +988,17 @@
   "link": "https://www.bloomberg.com/news/articles/2026-12-15/goldman-to-top-us-equity-sale-ranks-as-fees-fall-short-of-record",
   "published": "2026-12-15T10:30:00+00:00",
   "seen": "2026-12-15T12:30:11+00:00"
+ },
+ {
+  "id": "c653a6bdc564",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "The Pros and Cons of Claiming Social Security Earlier",
+  "teaser": "Many financial advisers have long recommended holding off on withdrawing benefits, but some are pointing to the advantages of earlier claims.",
+  "link": "https://www.wsj.com/personal-finance/retirement/the-pros-and-cons-of-claiming-social-security-earlier-5f9f6a12?mod=rss_markets_main",
+  "published": "2026-12-15T10:30:00+00:00",
+  "seen": "2026-12-15T20:30:21+00:00"
  },
  {
   "id": "1985fbab71e9",
@@ -1604,6 +1901,17 @@
   "link": "https://www.wsj.com/opinion/paul-martin-jr-dies-age-88-canada-finance-minister-24d30ecf?mod=rss_markets_main",
   "published": "2026-12-14T22:33:00+00:00",
   "seen": "2026-12-15T00:30:15+00:00"
+ },
+ {
+  "id": "f1ba953712be",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "The WSJ Dollar Index Rises 0.34% to 100.30",
+  "teaser": "The WSJ Dollar Index rose 0.3%, up two of the past three trading days.",
+  "link": "https://www.wsj.com/finance/currencies/yen-consolidates-but-may-strengthen-amid-forex-intervention-risks-a5609219?mod=rss_markets_main",
+  "published": "2026-12-14T22:30:00+00:00",
+  "seen": "2026-12-15T20:30:21+00:00"
  },
  {
   "id": "3b9f45a7a0bf",
@@ -2990,313 +3298,5 @@
   "link": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories",
   "published": "2026-12-14T10:15:00+00:00",
   "seen": "2026-12-14T12:30:17+00:00"
- },
- {
-  "id": "eda984899c73",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "A rare Nasdaq-100 pattern has only flashed in four bear markets since 1990 — and now even Apple is showing signs of breakdown",
-  "teaser": "The Nasdaq-100 has done this before — and it meant a selloff each time.",
-  "link": "https://www.marketwatch.com/story/a-rare-nasdaq-100-pattern-has-only-flashed-in-four-bear-markets-since-1990-and-now-even-apple-is-showing-signs-of-breakdown-f65bc1f4?mod=mw_rss_topstories",
-  "published": "2026-12-14T10:04:00+00:00",
-  "seen": "2026-12-14T12:30:17+00:00"
- },
- {
-  "id": "8957c71b5d24",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "India Posts Record Trade Gap as Gold Surges During Festivals",
-  "teaser": "India’s trade deficit hit a record high in November as gold imports surged during the country’s main religious festival and wedding season, keeping the rupee under pressure.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-14/india-november-trade-deficit-hits-record-high-as-imports-surge",
-  "published": "2026-12-14T10:03:05+00:00",
-  "seen": "2026-12-14T12:30:17+00:00"
- },
- {
-  "id": "7a75d7aec154",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "Stock Market Today: Fragile Rebound Set to Extend",
-  "teaser": "Stock futures tick up as week gets off to quiet start",
-  "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-14-2026?mod=rss_markets_main",
-  "published": "2026-12-14T09:54:23+00:00",
-  "seen": "2026-12-14T12:30:17+00:00"
- },
- {
-  "id": "c80b036907aa",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "U.S. Futures Rise Ahead of Busy Week For Central Bank Rate Decisions",
-  "teaser": "Stock futures were up ahead of a busy week for central bank decisions, U.S. inflation data and some major earnings.",
-  "link": "https://www.wsj.com/finance/stocks/u-s-futures-rise-ahead-of-busy-week-for-central-bank-rate-decisions-7689aa38?mod=rss_markets_main",
-  "published": "2026-12-14T09:28:00+00:00",
-  "seen": "2026-12-14T12:30:17+00:00"
- },
- {
-  "id": "727b3c8ca0f3",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "Eurozone Bond Yields Little Changed in Directionless Trade",
-  "teaser": "The 10-year German Bund yield edged up and Eurozone government bond yields struggled for direction as investors focus on the ECB meeting on Thursday.",
-  "link": "https://www.wsj.com/finance/jgbs-fall-as-risk-on-sentiment-weighs-fe273555?mod=rss_markets_main",
-  "published": "2026-12-14T08:26:00+00:00",
-  "seen": "2026-12-14T08:30:19+00:00"
- },
- {
-  "id": "d8cddbd5b6bd",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Hungary Passes 2027 Budget, Targets Sharply Lower Debt Need",
-  "teaser": "Hungary’s parliament approved next year’s budget, with the need for debt financing dropping sharply as fiscal consolidation begins on the road toward euro adoption.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-14/hungarian-parliament-set-to-pass-2027-budget-in-vote-on-monday",
-  "published": "2026-12-14T08:24:45+00:00",
-  "seen": "2026-12-14T15:41:57+00:00"
- },
- {
-  "id": "dfcb53a91916",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Saffron: New UAE Index to Help Capital Inflows",
-  "teaser": "The UAE has launched a new stock market index aimed at giving investors a unified national benchmark for the UAE’s capital markets. The index, developed by FTSE Russell, will run alongside the existing benchmarks of both exchanges. Ellecia Saffron, Founder & Managing Director at…",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-14/saffron-new-uae-index-to-help-capital-inflows-video",
-  "published": "2026-12-14T08:18:28+00:00",
-  "seen": "2026-12-14T08:30:19+00:00"
- },
- {
-  "id": "5134d24a4f2b",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "European Gas Prices Fall on Easing Supply Fears",
-  "teaser": "European natural-gas prices fell in early trading after recording their fourth straight weekly decline amid easing concerns over supply shortages during winter.",
-  "link": "https://www.wsj.com/finance/commodities-futures/european-gas-prices-fall-on-easing-supply-fears-64cedc44?mod=rss_markets_main",
-  "published": "2026-12-14T08:15:00+00:00",
-  "seen": "2026-12-14T08:30:19+00:00"
- },
- {
-  "id": "52c34465e4fa",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Energy Aspects Says Oil Market 'Precariously Balanced'",
-  "teaser": "Amrita Sen, founder and director of market intelligence at Energy Aspects, pushes back against the idea of an oil supply glut, saying \"it's not an oversupplied market, it's a precariously balanced market.\" She speaks on Bloomberg Television. (Source: Bloomberg)",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-14/energy-aspects-says-oil-market-precariously-balanbced-video",
-  "published": "2026-12-14T08:13:49+00:00",
-  "seen": "2026-12-14T08:30:19+00:00"
- },
- {
-  "id": "1ff25c859f31",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "Carlsberg Launches IPO of India Business",
-  "teaser": "Carlsberg is listing its India business, offering up to 86.4 million shares in an initial public offering.",
-  "link": "https://www.wsj.com/finance/stocks/carlsberg-launches-ipo-of-india-business-0ad2dd93?mod=rss_markets_main",
-  "published": "2026-12-14T08:12:00+00:00",
-  "seen": "2026-12-14T08:30:19+00:00"
- },
- {
-  "id": "ee2fe4ac28bc",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Five Questions With Skyroot CEO Pawan Chandana",
-  "teaser": "What did Narendra Modi have to say to the CEO of India’s first private space company to successfully launch a rocket? Menaka Doshi sat down with Skyroot’s Pawan Kumar Chandana for Five Questions at a Bloomberg subscriber event in Mumbai. (Source: Bloomberg)",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-14/five-questions-with-skyroot-ceo-pawan-chandana-video",
-  "published": "2026-12-14T08:10:24+00:00",
-  "seen": "2026-12-14T08:30:19+00:00"
- },
- {
-  "id": "b4436d7bb965",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "Rio Tinto Expects to Raise Iron Ore, Copper Output Next Year",
-  "teaser": "The ramp-up of a big iron-ore project in Guinea and an underground copper operation in Mongolia are set to increase production.",
-  "link": "https://www.wsj.com/business/rio-tinto-expects-higher-output-of-iron-ore-copper-in-2027-343bd5ec?mod=rss_markets_main",
-  "published": "2026-12-14T08:03:00+00:00",
-  "seen": "2026-12-14T08:30:19+00:00"
- },
- {
-  "id": "76772e370b32",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Nissan Debuts Revamped Skyline as Automaker Seeks Turnaround",
-  "teaser": "Nissan Motor Co. released a new model of the Skyline, as the embattled Japanese automaker hopes that the iconic sports sedan can help turn it around from its worst financial crisis in decades.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-14/nissan-debuts-revamped-skyline-as-automaker-seeks-turnaround",
-  "published": "2026-12-14T08:00:00+00:00",
-  "seen": "2026-12-14T08:30:19+00:00"
- },
- {
-  "id": "6f5c4fb89521",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Trump May Act Over Houthi Attacks on Saudi, Netanyahu Vows to Fight On Amid Israel Protests",
-  "teaser": "Horizons Middle East & Africa is your daily spotlight on one of the world's fastest-growing regions. Live from Dubai, we bring you the latest global markets and analysis, plus news-making interviews, with a special focus on MEA. All that and more, as you head to the office in…",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-14/horizons-middle-east-africa-12-14-2026-video",
-  "published": "2026-12-14T07:40:06+00:00",
-  "seen": "2026-12-14T08:30:19+00:00"
- },
- {
-  "id": "6b79b2fce49b",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "BP and Rio Tinto Streamline Portfolios With Asset Sales",
-  "teaser": "Plus, 2027 could be a good year for long-end gilts",
-  "link": "https://www.bloomberg.com/news/newsletters/2026-12-14/bp-and-rio-tinto-streamline-portfolios-with-asset-sales",
-  "published": "2026-12-14T07:39:25+00:00",
-  "seen": "2026-12-14T08:30:19+00:00"
- },
- {
-  "id": "2a8b7ad02713",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "This Looks Worryingly Like the Gloomy End to 2018: Taking Stock",
-  "teaser": "The resolutely hawkish Federal Reserve and a relentless technology selloff are threatening to undo what’s left of the rally and leave investors with few appealing equity choices.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-14/this-looks-worryingly-like-the-gloomy-end-to-2018-taking-stock",
-  "published": "2026-12-14T07:33:20+00:00",
-  "seen": "2026-12-14T08:30:19+00:00"
- },
- {
-  "id": "2a2a8c37371e",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Expert Advice on How to Maximize Your Australian Super",
-  "teaser": "Australia’s multi trillion-dollar superannuation system is envied around the world, but there’s a catch. Some experts say we may not be making the most of our money. Bloomberg's Amy Bainbridge explains. (Source: Bloomberg)",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-14/expert-advice-on-how-to-maximize-your-australian-super-video",
-  "published": "2026-12-14T07:24:54+00:00",
-  "seen": "2026-12-14T08:30:19+00:00"
- },
- {
-  "id": "7fa6f301aa97",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "India Court Rejects Volkswagen’s Plea in $1.2 Billion Tax Case",
-  "teaser": "Volkswagen AG suffered a setback in India after a court rejected its local unit’s challenge to a nearly 110-billion-rupee ($1.2 billion) tax demand, complicating the automaker’s efforts to revive its business in the world’s third-largest car market.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-14/india-court-rejects-volkswagen-s-plea-in-1-2-billion-tax-case",
-  "published": "2026-12-14T07:23:04+00:00",
-  "seen": "2026-12-14T08:30:19+00:00"
- },
- {
-  "id": "26e0ecb67c05",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "U.S. Two- to 10-Year Yield Spread Narrows to Two-Year Low on Prospect of More Fed Hikes",
-  "teaser": "The two- to 10-year Treasury yield spread narrowed to a two-year low on Monday amid market expectations of further Federal Reserve interest-rate hikes.",
-  "link": "https://www.wsj.com/economy/u-s-two-to-10-year-yield-spread-narrows-to-two-year-low-on-prospect-of-more-fed-hikes-3e4b113f?mod=rss_markets_main",
-  "published": "2026-12-14T07:07:00+00:00",
-  "seen": "2026-12-14T08:30:19+00:00"
- },
- {
-  "id": "eae04848806c",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Anti-Government Protest Rocks Tel Aviv",
-  "teaser": "Thousands of right-wing protesters, including freshly ousted members of Benjamin Netanyahu’s former government, faced off with riot police and shut down a Tel Aviv highway after he promised a “relentless struggle” to bring down his more centrist successor, PM Gadi Eisenkot.…",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-14/anti-government-protest-rocks-tel-aviv-video",
-  "published": "2026-12-14T07:05:37+00:00",
-  "seen": "2026-12-14T08:30:19+00:00"
- },
- {
-  "id": "5bbbe78fb316",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Russian spies attacked UK energy sector this summer, says Burnham",
-  "teaser": "Cyber operation linked to Russia’s FSB security service marks a rise in Moscow’s hybrid warfare campaign against Britain",
-  "link": "https://www.ft.com/content/f9807439-ae99-4d63-9994-a32091a36a31?syn-25a6b1a6=1",
-  "published": "2026-12-14T07:00:08+00:00",
-  "seen": "2026-12-14T08:30:19+00:00"
- },
- {
-  "id": "9321847a4abe",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "FTSE 100 Live: Pound Slips Below $1.29, UK Stocks and Gilts Muted",
-  "teaser": "",
-  "link": "https://www.bloomberg.com/news/live-blog/2026-12-14/ftse-100-live-updates-pound-gbp-g20-ai-stocks-oil-prices-eu-bp-astrazeneca-what-s-moving-uk-markets-right-now-markets-today",
-  "published": "2026-12-14T06:56:27+00:00",
-  "seen": "2026-12-14T08:30:19+00:00"
- },
- {
-  "id": "e0f485bcdd63",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "Asian Equities Rise as Tech Stocks Rebound",
-  "teaser": "Risk sentiment improved after oil prices and Treasury yields closed lower last week.",
-  "link": "https://www.wsj.com/finance/stocks/asian-equities-rise-as-tech-stocks-rebound-0c7d73bd?mod=rss_markets_main",
-  "published": "2026-12-14T06:56:00+00:00",
-  "seen": "2026-12-14T08:30:19+00:00"
- },
- {
-  "id": "5188c3b2ecf8",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Palm Oil Swings as Traders Weigh Supply Glut, Demand Outlook",
-  "teaser": "Palm oil fluctuated after a modest weekly decline as traders weighed record Malaysian stockpiles against a possible pickup in demand.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-14/palm-oil-swings-as-traders-weigh-supply-glut-demand-outlook",
-  "published": "2026-12-14T06:38:21+00:00",
-  "seen": "2026-12-14T08:30:19+00:00"
- },
- {
-  "id": "abc50d7b18df",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Markets are not scared enough",
-  "teaser": "Fear is spreading but capitulation is a ways off",
-  "link": "https://www.ft.com/content/3bac88d9-d504-4993-a8c6-8f86d4f58540?syn-25a6b1a6=1",
-  "published": "2026-12-14T06:30:09+00:00",
-  "seen": "2026-12-14T12:30:17+00:00"
- },
- {
-  "id": "e60f8195c780",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Key Nvidia China partner cuts financing for chip purchases",
-  "teaser": "Server supplier H3C halves credit guarantee for subsidiaries’ orders as companies prepare for tighter US controls",
-  "link": "https://www.ft.com/content/d465f39d-13d1-492d-8e24-7030dde260b0?syn-25a6b1a6=1",
-  "published": "2026-12-14T06:28:40+00:00",
-  "seen": "2026-12-14T12:30:17+00:00"
- },
- {
-  "id": "faa4d286c868",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Hyperscaler valuations are not OK",
-  "teaser": "The depreciation illusion that suppresses big-tech’s PE ratios",
-  "link": "https://www.ft.com/content/3e9d5554-0c97-4af5-99f5-a051fc6078ff",
-  "published": "2026-12-14T06:00:10+00:00",
-  "seen": "2026-12-14T08:30:19+00:00"
- },
- {
-  "id": "db8efd4aa85f",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Hedge Funds’ Basis Trades Risk More Scrutiny Under FSB Proposals",
-  "teaser": "Watchdogs should routinely gather data on hedge funds’ exposure to sovereign bond markets, the severity of their potential losses and their use of leverage, as part of proposals by the Financial Stability Board.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-14/hedge-funds-basis-trades-risk-more-scrutiny-under-fsb-proposals",
-  "published": "2026-12-14T06:00:00+00:00",
-  "seen": "2026-12-14T08:30:19+00:00"
  }
 ]
