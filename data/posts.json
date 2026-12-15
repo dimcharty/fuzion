@@ -1,5 +1,55 @@
 [
  {
+  "id": "dc3c9c6f4d67",
+  "source": "The Wall Street Journal",
+  "link": "https://www.wsj.com/finance/stocks/la-times-owners-fintech-firm-gets-nod-for-first-blockchain-venue-for-u-s-stocks-bb096e22?mod=rss_markets_main",
+  "title_uk": "У США схвалили перший майданчик для торгівлі акціями NYSE і Nasdaq на блокчейні",
+  "summary_uk": "Регулятор Finra дав дозвіл платформі NantX, що належить фінтех-компанії власника газети LA Times. На ній торгуватимуть справжніми акціями з лістингом на NYSE та Nasdaq у блокчейні, але за звичайними правилами американського ринку.",
+  "category": "markets",
+  "published": "2026-12-15T06:28:00+00:00",
+  "added": "2026-12-15T12:29:59+00:00"
+ },
+ {
+  "id": "58d60d74c540",
+  "source": "Financial Times",
+  "link": "https://www.ft.com/content/304ef6b2-c945-471b-87a0-f7ad7a916e64?syn-25a6b1a6=1",
+  "title_uk": "State Street вивчає можливість купівлі окремих бізнесів UBS",
+  "summary_uk": "Американська фінансова група розглядає, чи звертатися до UBS із пропозицією, пише Financial Times. Швейцарський банк тим часом оцінює варіанти, які зменшили б для нього вплив жорсткіших вимог до капіталу.",
+  "category": "banks",
+  "published": "2026-12-15T05:00:18+00:00",
+  "added": "2026-12-15T12:29:59+00:00"
+ },
+ {
+  "id": "c36edd6a11f2",
+  "source": "Financial Times",
+  "link": "https://www.ft.com/content/a825f06a-ebb9-42d8-9cae-433dc71b181d?syn-25a6b1a6=1",
+  "title_uk": "Nvidia дозволила Amazon відкласти оплату чипів на строк до року",
+  "summary_uk": "Виробник чипів пом'якшив умови розрахунків для найбільших покупців, повідомляє Financial Times. Amazon може відтермінувати платежі максимум на рік, вигідні умови отримала і Meta. Так Nvidia прагне зберегти прихильність ключових клієнтів.",
+  "category": "companies",
+  "published": "2026-12-15T05:00:17+00:00",
+  "added": "2026-12-15T12:29:59+00:00"
+ },
+ {
+  "id": "8e46b9457087",
+  "source": "Bloomberg",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-15/astrazeneca-to-buy-us-biotech-rhythm-for-up-to-11-2-billion",
+  "title_uk": "AstraZeneca купує американську біотех-компанію Rhythm за суму до $11,2 млрд",
+  "summary_uk": "Фармгрупа AstraZeneca домовилася про придбання Rhythm Pharmaceuticals зі США. Угода вартістю до 11,2 млрд доларів дасть їй експериментальні препарати від рідкісних хвороб, зокрема від нетипової форми ожиріння.",
+  "category": "companies",
+  "published": "2026-12-15T07:08:05+00:00",
+  "added": "2026-12-15T12:29:59+00:00"
+ },
+ {
+  "id": "f706990b2801",
+  "source": "Bloomberg",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-15/qatari-lng-tanker-damaged-after-attack-in-strait-hormuz",
+  "title_uk": "В Ормузькій протоці пошкоджено другий за місяць катарський СПГ-танкер",
+  "summary_uk": "Судно, що перевозить зріджений газ із Катару, зазнало пошкоджень від невідомого об'єкта під час проходження Ормузької протоки. Це вже другий такий випадок із катарським газовозом у грудні, а напади на кораблі на Близькому Сході частішають.",
+  "category": "energy",
+  "published": "2026-12-15T06:10:54+00:00",
+  "added": "2026-12-15T12:29:59+00:00"
+ },
+ {
   "id": "51d4a9521c6d",
   "source": "MarketWatch",
   "link": "https://www.marketwatch.com/story/boeings-turnaround-hits-turbulence-as-an-engine-fix-threatens-cash-flow-ramp-30984bb0?mod=mw_rss_topstories",
@@ -1231,56 +1281,6 @@
   "summary_uk": "Американська фінансова група Principal Financial повідомила про інцидент безпеки, через який тисячі працівників дедалі більшої кількості компаній-клієнтів втратили доступ до своїх пенсійних планів 401(k). Після цього акції компанії різко знизилися.",
   "category": "companies",
   "published": "2026-12-11T11:28:00+00:00",
-  "added": "2026-12-11T16:30:11+00:00"
- },
- {
-  "id": "1bbb0027d51b",
-  "source": "Financial Times",
-  "link": "https://www.ft.com/content/e6e26762-735b-4501-adae-aa2a164eb914?syn-25a6b1a6=1",
-  "title_uk": "Більшість запланованих дата-центрів у Техасі поки не мають клієнтів",
-  "summary_uk": "Оператор енергосистеми Техасу повідомив, що більшість заявлених у штаті проєктів дата-центрів не мають замовників. Це ставить під сумнів фінансову життєздатність об'єктів, на яких тримається бум штучного інтелекту.",
-  "category": "companies",
-  "published": "2026-12-11T05:01:59+00:00",
-  "added": "2026-12-11T16:30:11+00:00"
- },
- {
-  "id": "46f23ee18e74",
-  "source": "The Wall Street Journal",
-  "link": "https://www.wsj.com/economy/long-dated-u-s-treasury-yields-hit-two-week-low-225cc53a?mod=rss_markets_main",
-  "title_uk": "Дохідність довгих облігацій США опустилася до двотижневого мінімуму",
-  "summary_uk": "Під час азійських торгів у п'ятницю дохідність довгострокових облігацій Казначейства США знизилася до найнижчого рівня за два тижні. Інвестори переводять кошти в захисні активи на тлі падіння фондових ринків.",
-  "category": "markets",
-  "published": "2026-12-11T07:30:00+00:00",
-  "added": "2026-12-11T16:30:11+00:00"
- },
- {
-  "id": "49384f90d037",
-  "source": "Bloomberg",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-11/european-gas-set-for-fourth-weekly-drop-as-lng-flows-near-record",
-  "title_uk": "Газ у Європі дешевшає четвертий тиждень поспіль на тлі рекордного імпорту СПГ",
-  "summary_uk": "Європейські ціни на природний газ ідуть до четвертого поспіль тижневого зниження. На ринок тиснуть поставки зрідженого газу, які наближаються до історичного максимуму, а також очікування повернення м'якшої погоди в регіоні.",
-  "category": "energy",
-  "published": "2026-12-11T08:25:50+00:00",
-  "added": "2026-12-11T16:30:11+00:00"
- },
- {
-  "id": "7cc5de3c53b1",
-  "source": "Financial Times",
-  "link": "https://www.ft.com/content/ae1d8740-dca7-4230-ab81-7c242f0e7018?syn-25a6b1a6=1",
-  "title_uk": "Нафта Brent впала до чотиримісячного мінімуму на сподіваннях на мир з Іраном",
-  "summary_uk": "Ціна Brent знизилася більш ніж на 5% до найнижчого рівня за чотири місяці. Ринок відреагував на усунення Нетаньягу з посади прем'єра Ізраїлю та резолюцію Палати представників США про виведення військ, що посилило надії на мир з Іраном.",
-  "category": "energy",
-  "published": "2026-12-11T11:21:45+00:00",
-  "added": "2026-12-11T16:30:11+00:00"
- },
- {
-  "id": "90f51f754be0",
-  "source": "Bloomberg",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-11/fincantieri-ceo-renews-call-to-bolster-europe-s-maritime-defense",
-  "title_uk": "Глава Fincantieri закликав Європу посилити морську оборону через війну Росії проти України",
-  "summary_uk": "Генеральний директор італійської суднобудівної компанії Fincantieri П'єрроберто Фольджеро вважає, що Європі треба терміновіше зміцнювати захист на морі. За його словами, війна Росії проти України вже поширюється на Середземне море.",
-  "category": "world",
-  "published": "2026-12-11T08:30:00+00:00",
   "added": "2026-12-11T16:30:11+00:00"
  }
 ]
