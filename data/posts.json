@@ -1,5 +1,65 @@
 [
  {
+  "id": "d9e30dc5e9d8",
+  "source": "MarketWatch",
+  "link": "https://www.marketwatch.com/story/europe-just-cleared-teslas-assisted-driving-software-with-a-few-notable-catches-f5d00c78?mod=mw_rss_topstories",
+  "title_uk": "ЄС дозволив систему допомоги водієві Tesla, але із застереженнями",
+  "summary_uk": "У Євросоюзі проголосували за допуск програмного забезпечення Tesla для асистованого водіння, пише MarketWatch. Дозвіл супроводжується кількома суттєвими обмеженнями. Акції компанії у вівторок зростали на премаркеті.",
+  "category": "companies",
+  "published": "2026-12-15T11:17:00+00:00",
+  "added": "2026-12-15T16:30:08+00:00"
+ },
+ {
+  "id": "3aeb9143d01a",
+  "source": "The Wall Street Journal",
+  "link": "https://www.wsj.com/finance/currencies/crypto-crumbles-as-u-s-rate-rise-bets-hit-sentiment-20a86818?mod=rss_markets_main",
+  "title_uk": "Криптовалюти знову дешевшають на тлі очікувань підвищення ставок у США",
+  "summary_uk": "У вівторок криптовалюти знову опустилися нижче рівнів підтримки, повідомляє The Wall Street Journal. Інвестори виходять із ризикових активів, а на настрої тиснуть очікування щодо підвищення відсоткових ставок у США.",
+  "category": "crypto",
+  "published": "2026-12-15T09:29:00+00:00",
+  "added": "2026-12-15T16:30:08+00:00"
+ },
+ {
+  "id": "dca409998c9b",
+  "source": "Bloomberg",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-15/korea-stocks-sink-as-global-rate-hike-fears-hit-banks-and-tech",
+  "title_uk": "Південнокорейські акції та вона різко впали через побоювання щодо підвищення ставок",
+  "summary_uk": "У вівторок фондовий ринок Південної Кореї та національна валюта зазнали відчутних втрат. Іноземні інвестори скорочували вкладення у виробників чипів і банки, побоюючись подальшого посилення монетарної політики у світі.",
+  "category": "markets",
+  "published": "2026-12-15T06:44:43+00:00",
+  "added": "2026-12-15T16:30:08+00:00"
+ },
+ {
+  "id": "250274163d69",
+  "source": "Bloomberg",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-15/russia-resumes-crude-shipments-to-syria-after-halting-in-summer",
+  "title_uk": "Росія відновила постачання нафти до Сирії після літньої паузи",
+  "summary_uk": "Російська нафта знову надходить до Сирії, пише Bloomberg. Це перші поставки відтоді, як США переконали Дамаск різко скоротити її імпорт. Для України ця тема важлива, адже експорт нафти є одним із ключових джерел доходів Росії.",
+  "category": "energy",
+  "published": "2026-12-15T10:54:02+00:00",
+  "added": "2026-12-15T16:30:08+00:00"
+ },
+ {
+  "id": "88ded9761ca1",
+  "source": "Financial Times",
+  "link": "https://www.ft.com/content/b421feec-566b-4545-9dbc-60070c3d5aaf?syn-25a6b1a6=1",
+  "title_uk": "Прем'єр Британії Бернем заперечив послаблення підтримки України",
+  "summary_uk": "Прем'єр-міністр Великої Британії Енді Бернем підтвердив, що країна й надалі підтримуватиме Київ. Так він відреагував на слова Бориса Джонсона, який назвав зміну британської політики щодо України «катастрофічною».",
+  "category": "ukraine",
+  "published": "2026-12-15T10:37:24+00:00",
+  "added": "2026-12-15T16:30:08+00:00"
+ },
+ {
+  "id": "da0de5025fdc",
+  "source": "Financial Times",
+  "link": "https://www.ft.com/content/3282de62-6bba-4295-81b0-ea9ff4e54ca6?syn-25a6b1a6=1",
+  "title_uk": "МВФ готується схвалити нове фінансування для України на $1,6 млрд",
+  "summary_uk": "Міжнародний валютний фонд має намір погодити для України нові кредити на $1,6 млрд, повідомляє Financial Times. Рухатися далі фонд може тому, що зібрав достатньо зобов'язань від міжнародних партнерів Києва.",
+  "category": "ukraine",
+  "published": "2026-12-15T11:49:03+00:00",
+  "added": "2026-12-15T16:30:08+00:00"
+ },
+ {
   "id": "dc3c9c6f4d67",
   "source": "The Wall Street Journal",
   "link": "https://www.wsj.com/finance/stocks/la-times-owners-fintech-firm-gets-nod-for-first-blockchain-venue-for-u-s-stocks-bb096e22?mod=rss_markets_main",
@@ -1222,65 +1282,5 @@
   "category": "ukraine",
   "published": "2026-12-11T17:19:01+00:00",
   "added": "2026-12-12T00:30:07+00:00"
- },
- {
-  "id": "ec99fe386712",
-  "source": "The Wall Street Journal",
-  "link": "https://www.wsj.com/cio-journal/ibm-offers-investors-a-business-case-for-quantum-computing-6202f9ee?mod=rss_markets_main",
-  "title_uk": "IBM оцінює потенціал квантових обчислень у понад $30 млрд річного доходу",
-  "summary_uk": "IBM представила інвесторам бізнес-обґрунтування свого напряму квантових обчислень. Компанія розраховує, що протягом десяти років потенційний річний дохід від цього напряму становитиме щонайменше $30 млрд.",
-  "category": "companies",
-  "published": "2026-12-11T12:00:00+00:00",
-  "added": "2026-12-11T20:30:01+00:00"
- },
- {
-  "id": "d2f53bb1d286",
-  "source": "MarketWatch",
-  "link": "https://www.marketwatch.com/story/congress-looks-poised-to-avert-a-government-shutdown-but-get-ready-for-more-budget-battles-next-year-d05192e5?mod=mw_rss_topstories",
-  "title_uk": "Конгрес США, схоже, уникне шатдауну, але бюджетні суперечки продовжаться у 2027 році",
-  "summary_uk": "Американські законодавці наближаються до рішення, яке дозволить уникнути призупинення роботи уряду. Водночас наступного року, коли демократи отримають контроль над Конгресом, на них чекають нові бюджетні протистояння з президентом Дональдом Трампом.",
-  "category": "economy",
-  "published": "2026-12-11T15:47:00+00:00",
-  "added": "2026-12-11T20:30:01+00:00"
- },
- {
-  "id": "fbd5c63b79f5",
-  "source": "The Wall Street Journal",
-  "link": "https://www.wsj.com/finance/commodities-futures/natural-gas-pushes-over-4-mmbtu-ahead-of-january-c86224cc?mod=rss_markets_main",
-  "title_uk": "Ф'ючерси на газ у США піднялися вище $4 за mmBtu",
-  "summary_uk": "Ціни ф'ючерсів на природний газ у США перевищили позначку $4 за мільйон британських теплових одиниць. Трейдери очікують холодної погоди в січні, що підтримує попит і ціни.",
-  "category": "energy",
-  "published": "2026-12-11T15:13:00+00:00",
-  "added": "2026-12-11T20:30:01+00:00"
- },
- {
-  "id": "d7633b778ca8",
-  "source": "Bloomberg",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-11/french-premier-counts-on-le-pen-not-ousting-him-over-budget-move",
-  "title_uk": "Прем'єр Франції обійшов голосування щодо бюджету, розраховуючи, що Ле Пен не повалить уряд",
-  "summary_uk": "Прем'єр-міністр Франції Себастьєн Лекорню вирішив ухвалити частину основного бюджету без голосування в Національних зборах. Він розраховує, що лідерка ультраправих Марін Ле Пен не ризикне спричинити потрясіння на фінансових ринках, відправивши уряд у відставку.",
-  "category": "world",
-  "published": "2026-12-11T15:51:31+00:00",
-  "added": "2026-12-11T20:30:01+00:00"
- },
- {
-  "id": "2ede485809c9",
-  "source": "Bloomberg",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-11/brazil-backs-lula-plan-to-curb-spending-tax-banks-and-big-techs",
-  "title_uk": "Конгрес Бразилії схвалив план Лули: обмеження видатків і нові податки для банків та бігтеху",
-  "summary_uk": "Бразильський Конгрес остаточно підтримав пакет президента Луїса Інасіу Лули да Сілви, покликаний стримати зростання державного боргу. Закон обмежує темпи зростання бюджетних видатків і підвищує податки на прибутки банків та на цифрові послуги великих технологічних компаній.",
-  "category": "policy",
-  "published": "2026-12-11T16:04:27+00:00",
-  "added": "2026-12-11T20:30:01+00:00"
- },
- {
-  "id": "37942ef305d3",
-  "source": "MarketWatch",
-  "link": "https://www.marketwatch.com/story/principal-financial-stock-tumbles-as-wall-street-wakes-up-to-cyber-incident-that-is-locking-thousands-of-employees-from-their-401-k-plans-3fbba9ad?mod=mw_rss_topstories",
-  "title_uk": "Акції Principal Financial падають через кіберінцидент із пенсійними рахунками 401(k)",
-  "summary_uk": "Американська фінансова група Principal Financial повідомила про інцидент безпеки, через який тисячі працівників дедалі більшої кількості компаній-клієнтів втратили доступ до своїх пенсійних планів 401(k). Після цього акції компанії різко знизилися.",
-  "category": "companies",
-  "published": "2026-12-11T11:28:00+00:00",
-  "added": "2026-12-11T16:30:11+00:00"
  }
 ]
