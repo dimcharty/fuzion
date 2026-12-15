@@ -1,5 +1,170 @@
 [
  {
+  "id": "f2b3bcaad633",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Manycore Chairman Huang On Business Strategy",
+  "teaser": "Victor Huang, Co-founder & Chairman of Chinese spatial intelligence services provider Manycore Tech, discusses his company's business expansion plans and how it's managing potential challenges from US chip curbs. He speaks exclusively on \"Bloomberg: The China Show.\" (Source:…",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-15/manycore-chairman-huang-on-business-strategy-video",
+  "published": "2026-12-15T05:34:02+00:00",
+  "seen": "2026-12-15T05:45:31+00:00"
+ },
+ {
+  "id": "0b9d75528296",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "The case of the time-travelling CVs",
+  "teaser": "We are all trying to market ourselves to a world that keeps shifting beneath our feet",
+  "link": "https://www.ft.com/content/fa2f3a8b-f163-450c-8f5e-8eadc8d00521?syn-25a6b1a6=1",
+  "published": "2026-12-15T05:00:28+00:00",
+  "seen": "2026-12-15T05:45:31+00:00"
+ },
+ {
+  "id": "bbe25e492b6d",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Serbia blast intensifies Europe’s ammunition shortage",
+  "teaser": "Arms factory in Baric was one of two major facilities in Europe capable of producing chemicals for shells, mines and attack drones",
+  "link": "https://www.ft.com/content/95e9dc76-f8d5-45ae-92b4-8e3656eda078?syn-25a6b1a6=1",
+  "published": "2026-12-15T05:00:28+00:00",
+  "seen": "2026-12-15T05:45:31+00:00"
+ },
+ {
+  "id": "58d60d74c540",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "State Street explores deals for UBS businesses",
+  "teaser": "US lender weighs making approach as Swiss bank considers options to reduce its exposure to tougher capital rules",
+  "link": "https://www.ft.com/content/304ef6b2-c945-471b-87a0-f7ad7a916e64?syn-25a6b1a6=1",
+  "published": "2026-12-15T05:00:18+00:00",
+  "seen": "2026-12-15T05:45:31+00:00"
+ },
+ {
+  "id": "068efd0cb85e",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Iraq’s Oil Discounts Keep Crude Flowing Through Strait of Hormuz",
+  "teaser": "To keep crude flowing through the perilous Strait of Hormuz, Iraq slashed prices on its exports, offering huge profits for companies willing to risk the journey.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-15/iraq-s-oil-discounts-keep-crude-flowing-through-strait-of-hormuz",
+  "published": "2026-12-15T05:00:18+00:00",
+  "seen": "2026-12-15T05:45:31+00:00"
+ },
+ {
+  "id": "08971b011868",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Partners Group blames State Street for fund reporting error",
+  "teaser": "Swiss buyout group suffered share price fall on the back of investor withdrawals",
+  "link": "https://www.ft.com/content/36793eb0-1add-4ad6-8307-dac69b9f07e6?syn-25a6b1a6=1",
+  "published": "2026-12-15T05:00:17+00:00",
+  "seen": "2026-12-15T05:45:31+00:00"
+ },
+ {
+  "id": "ed901bced6ae",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Chinese borrowing costs sink to record lows as investors bet on deflation",
+  "teaser": "Ten-year yields have hit 1.5% as China defies global bond sell-off",
+  "link": "https://www.ft.com/content/9ec23ddf-39b0-4ed0-ae4c-31348ee693df?syn-25a6b1a6=1",
+  "published": "2026-12-15T05:00:17+00:00",
+  "seen": "2026-12-15T05:45:31+00:00"
+ },
+ {
+  "id": "c36edd6a11f2",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Nvidia tells Amazon it can delay chip payments for up to a year",
+  "teaser": "Meta was also given generous payment terms as the semiconductor giant looks to keep its largest customers happy",
+  "link": "https://www.ft.com/content/a825f06a-ebb9-42d8-9cae-433dc71b181d?syn-25a6b1a6=1",
+  "published": "2026-12-15T05:00:17+00:00",
+  "seen": "2026-12-15T05:45:31+00:00"
+ },
+ {
+  "id": "1c6c21f2ac6a",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Europe’s new migration bargain: work here, grow old elsewhere",
+  "teaser": "The new norm is driving the continent towards a two-tier society",
+  "link": "https://www.ft.com/content/dde9d24d-f2a4-4a68-9def-f0be8dc48d1f",
+  "published": "2026-12-15T05:00:10+00:00",
+  "seen": "2026-12-15T05:45:31+00:00"
+ },
+ {
+  "id": "875ca8e6845a",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Dubai investment group failures leave thousands chasing their savings",
+  "teaser": "Halted payouts from firms that promised extraordinary returns undermine emirate’s emergence as a wealth hub",
+  "link": "https://www.ft.com/content/9ecaf4ca-432a-4f4b-8de2-4b258274cc6e?syn-25a6b1a6=1",
+  "published": "2026-12-15T05:00:09+00:00",
+  "seen": "2026-12-15T05:45:31+00:00"
+ },
+ {
+  "id": "2aa7dccb4e16",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Deutsche AM Sets Up Retail Private Markets Fund With Russell",
+  "teaser": "Deutsche Asset Management is partnering with Russell Investments to set up a private markets fund targeting retail investors in Europe, as Germany’s largest asset manager seeks to further boost its alternatives unit.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-15/deutsche-asset-management-retail-private-markets-fund-russell-germany-europe",
+  "published": "2026-12-15T05:00:00+00:00",
+  "seen": "2026-12-15T05:45:31+00:00"
+ },
+ {
+  "id": "791841cb254f",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Four takeaways from Trump’s G20 summit",
+  "teaser": "US president hosts world leaders in Florida with Russia’s Putin appearing via video link",
+  "link": "https://www.ft.com/content/9af440e4-dd3f-4926-b934-1978ac7f4a6c",
+  "published": "2026-12-15T04:55:50+00:00",
+  "seen": "2026-12-15T05:45:31+00:00"
+ },
+ {
+  "id": "c994ed01dc11",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Australia’s Smaller DIY Pension Funds Are Making Just 1% a Year",
+  "teaser": "For thousands of Australians running their own pension funds, going it alone is proving pretty unrewarding.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-15/australia-s-smaller-diy-pension-funds-are-making-just-1-a-year",
+  "published": "2026-12-15T04:37:35+00:00",
+  "seen": "2026-12-15T05:45:31+00:00"
+ },
+ {
+  "id": "8bc9d9ac904e",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "US-India Trade Deal at G20, Oracle Fails to Dispel AI Worries",
+  "teaser": "\"Bloomberg: The Asia Trade\" brings you everything you need to know to get ahead as the trading day begins in Asia. Bloomberg TV is live from Sydney and Singapore with Haidi Stroud-Watts and Avril Hong, getting insight and analysis from newsmakers and industry leaders on the…",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-15/the-asia-trade-12-15-2026-video",
+  "published": "2026-12-15T04:22:32+00:00",
+  "seen": "2026-12-15T05:45:31+00:00"
+ },
+ {
+  "id": "96aa26255878",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "China’s economic activity falters in November",
+  "teaser": "Slowing industrial growth and worsening investment slump point to signs of strain in export-led model",
+  "link": "https://www.ft.com/content/a3722faf-93b0-4776-8f44-1104a675df3d?syn-25a6b1a6=1",
+  "published": "2026-12-15T04:15:18+00:00",
+  "seen": "2026-12-15T05:45:31+00:00"
+ },
+ {
   "id": "3f3a7e213574",
   "source": "Bloomberg",
   "lang": "en",
@@ -693,6 +858,17 @@
   "seen": "2026-12-14T20:30:01+00:00"
  },
  {
+  "id": "6d3ecd12affc",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Новини 14 грудня: майбутнє Пишного та безоплатний проїзд у Києві",
+  "teaser": "",
+  "link": "https://epravda.com.ua/finances/golovni-novini-ekonomiki-14-grudnya-pishniy-i-bezoplatniy-projizd-828695/",
+  "published": "2026-12-14T19:00:00+00:00",
+  "seen": "2026-12-15T05:45:31+00:00"
+ },
+ {
   "id": "e30ce8cc4b37",
   "source": "Bloomberg",
   "lang": "en",
@@ -713,6 +889,17 @@
   "link": "https://www.ft.com/content/d5618e36-dd36-4e34-aab3-051ed25357f7?syn-25a6b1a6=1",
   "published": "2026-12-14T18:52:30+00:00",
   "seen": "2026-12-14T20:30:01+00:00"
+ },
+ {
+  "id": "3d9693eba3bf",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "У Чорнобильській зоні готують 203 гектари під енергопроєкти власника ОККО",
+  "teaser": "Кабмін дозволив компаніям власника ОККО Віталія Антонова готувати землевпорядну документацію для енергопроєктів на 203 га у Чорнобильській зоні.",
+  "link": "https://epravda.com.ua/energetika/energoproyekti-okko-pogodzheno-orendu-203-ga-v-chornobilskiy-zoni-828693/",
+  "published": "2026-12-14T18:50:00+00:00",
+  "seen": "2026-12-15T05:45:31+00:00"
  },
  {
   "id": "8235b40ef322",
@@ -737,6 +924,17 @@
   "seen": "2026-12-14T20:30:01+00:00"
  },
  {
+  "id": "71124f5dc00d",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Уряд пообіцяв безоплатний проїзд у Києві найближчими днями",
+  "teaser": "",
+  "link": "https://epravda.com.ua/infrastruktura/bezoplatniy-projizd-u-kiyevi-obicyayut-zapustiti-nayblizhchimi-dnyami-828694/",
+  "published": "2026-12-14T18:40:00+00:00",
+  "seen": "2026-12-15T05:45:31+00:00"
+ },
+ {
   "id": "3d638718ae33",
   "source": "Bloomberg",
   "lang": "en",
@@ -759,6 +957,17 @@
   "seen": "2026-12-14T20:30:01+00:00"
  },
  {
+  "id": "17dbf3a170c4",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Укренерго попередило про цілодобові графіки відключень 15 грудня",
+  "teaser": "",
+  "link": "https://epravda.com.ua/energetika/vidklyuchennya-svitla-15-grudnya-grafiki-diyatimut-cilodobovo-828692/",
+  "published": "2026-12-14T18:15:00+00:00",
+  "seen": "2026-12-15T05:45:31+00:00"
+ },
+ {
   "id": "75833632eead",
   "source": "Financial Times",
   "lang": "en",
@@ -779,6 +988,17 @@
   "link": "https://www.bloomberg.com/news/articles/2026-12-14/imf-says-zimbabwe-s-performance-under-program-has-been-strong",
   "published": "2026-12-14T17:45:58+00:00",
   "seen": "2026-12-14T20:30:01+00:00"
+ },
+ {
+  "id": "387b2f193615",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Цього року ШІ \"озолотив\" хакерів криптовалют на мільярди доларів",
+  "teaser": "",
+  "link": "https://epravda.com.ua/finances/kriptovalyuti-hakerski-ataki-u-2026-roci-zrosli-do-9-mlrd-lidiruye-binance-828690/",
+  "published": "2026-12-14T17:45:00+00:00",
+  "seen": "2026-12-15T05:45:31+00:00"
  },
  {
   "id": "49626313cfb0",
@@ -847,6 +1067,17 @@
   "seen": "2026-12-14T20:30:01+00:00"
  },
  {
+  "id": "9c689bd9af56",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Зеленський зустрівся з Пишним: йому вже обрали нову посаду",
+  "teaser": "",
+  "link": "https://epravda.com.ua/finances/pishniy-pislya-vidstavki-z-nbu-predstavlyatime-ukrajinu-pri-mvf-828691/",
+  "published": "2026-12-14T17:10:00+00:00",
+  "seen": "2026-12-15T05:45:31+00:00"
+ },
+ {
   "id": "ede2a6a2b776",
   "source": "Bloomberg",
   "lang": "en",
@@ -880,6 +1111,17 @@
   "seen": "2026-12-14T20:30:01+00:00"
  },
  {
+  "id": "8fb2b48c1c58",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "АРМА знову спробує продати дев’ять суден, знизивши ціну",
+  "teaser": "Агентство з розшуку та менеджменту активів виставило на аукціон девʼять арештованих суден, вдвічі знизивши ціну лоту з попереднього аукціону – до 75,8 мільйона гривень.",
+  "link": "https://epravda.com.ua/biznes/arma-znovu-sprobuye-prodati-dev-yat-suden-znizivshi-cinu-828689/",
+  "published": "2026-12-14T16:40:00+00:00",
+  "seen": "2026-12-15T05:45:31+00:00"
+ },
+ {
   "id": "c59decc0d33c",
   "source": "Bloomberg",
   "lang": "en",
@@ -900,6 +1142,17 @@
   "link": "https://www.bloomberg.com/news/newsletters/2026-12-14/a-sense-of-unease-in-the-financial-system",
   "published": "2026-12-14T16:23:47+00:00",
   "seen": "2026-12-14T16:30:31+00:00"
+ },
+ {
+  "id": "fc37aae63755",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Автогаз пережив найбільше подорожчання за дев'ять років",
+  "teaser": "",
+  "link": "https://epravda.com.ua/energetika/avtogaz-podorozhchav-na-27-za-misyac-828688/",
+  "published": "2026-12-14T16:20:00+00:00",
+  "seen": "2026-12-15T05:45:31+00:00"
  },
  {
   "id": "76dcf7f0ed50",
@@ -946,6 +1199,17 @@
   "seen": "2026-12-14T16:30:31+00:00"
  },
  {
+  "id": "0f09035daa5f",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Родинний клуб: факти про компанію, акції та історії реальних переможців",
+  "teaser": "",
+  "link": "https://epravda.com.ua/biznes/rodinniy-klub-fakti-pro-kompaniyu-akciji-ta-peremozhciv-828521/",
+  "published": "2026-12-14T16:00:00+00:00",
+  "seen": "2026-12-15T05:45:31+00:00"
+ },
+ {
   "id": "3812d6477e9f",
   "source": "Bloomberg",
   "lang": "en",
@@ -955,6 +1219,17 @@
   "link": "https://www.bloomberg.com/news/articles/2026-12-14/saudis-ink-final-step-toward-massive-f-35-contract-with-lockheed",
   "published": "2026-12-14T15:53:29+00:00",
   "seen": "2026-12-14T16:30:31+00:00"
+ },
+ {
+  "id": "7ebbea74993a",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Нацбанк показав курс валют на вівторок 15 грудня",
+  "teaser": "",
+  "link": "https://epravda.com.ua/finances/valyutni-kursi-nbu-dolar-zrostaye-do-45-33-grn-yevro-znizhuyetsya-do-48-78-grn-828686/",
+  "published": "2026-12-14T15:50:00+00:00",
+  "seen": "2026-12-15T05:45:31+00:00"
  },
  {
   "id": "81bc4370fe66",
@@ -988,6 +1263,17 @@
   "link": "https://www.bloomberg.com/news/videos/2026-12-14/jane-street-emerges-as-force-to-be-reckoned-with-video",
   "published": "2026-12-14T15:47:16+00:00",
   "seen": "2026-12-14T16:30:31+00:00"
+ },
+ {
+  "id": "a069e45354d8",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Українці купують менше навіть у акційні періоди – дослідження",
+  "teaser": "Цьогорічна Чорна пʼятниця не продемонструвала великого зростання: за акційний тиждень дохід у досліджуваних категоріях зріс лише на 2% у доларах порівняно з аналогічним періодом минулого року.",
+  "link": "https://epravda.com.ua/biznes/ukrajinci-kupuyut-menshe-navit-u-akciyni-periodi-doslidzhennya-828687/",
+  "published": "2026-12-14T15:45:00+00:00",
+  "seen": "2026-12-15T05:45:31+00:00"
  },
  {
   "id": "863bb3f47aea",
@@ -1078,6 +1364,17 @@
   "seen": "2026-12-14T16:30:31+00:00"
  },
  {
+  "id": "58e371996474",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Уряд ухвалив постанову щодо подальшої роботи системи \"єЧерга\"",
+  "teaser": "Уряд забезпечив роботу системи \"єЧерга\" для перетину кордону ще на два роки.",
+  "link": "https://epravda.com.ua/biznes/uryad-uhvaliv-postanovu-shchodo-podalshoji-roboti-sistemi-yecherga-828685/",
+  "published": "2026-12-14T15:20:00+00:00",
+  "seen": "2026-12-15T05:45:31+00:00"
+ },
+ {
   "id": "7ae86f4a4afa",
   "source": "Bloomberg",
   "lang": "en",
@@ -1087,6 +1384,17 @@
   "link": "https://www.bloomberg.com/news/articles/2026-12-14/birla-plans-1-5-billion-cement-boost-as-adani-fight-intensifies",
   "published": "2026-12-14T15:13:19+00:00",
   "seen": "2026-12-14T15:41:57+00:00"
+ },
+ {
+  "id": "0cb03ce4101b",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "У Держстаті показали, наскільки за рік зросли зарплати українців",
+  "teaser": "У жовтні 2026 року середня офіційна зарплата на руки після сплати податків становила 25 800 грн – на 24% більше, ніж у жовтні 2025 року.",
+  "link": "https://epravda.com.ua/finances/serednya-zarplata-v-ukrajini-zrosla-na-24-vidsotki-za-rik-828684/",
+  "published": "2026-12-14T15:10:00+00:00",
+  "seen": "2026-12-15T05:45:31+00:00"
  },
  {
   "id": "ecd9f3c8df1f",
@@ -1153,6 +1461,17 @@
   "link": "https://www.marketwatch.com/story/inside-marc-benioffs-race-to-save-salesforce-from-existential-software-doom-822cb488?mod=mw_rss_topstories",
   "published": "2026-12-14T14:55:00+00:00",
   "seen": "2026-12-14T15:41:57+00:00"
+ },
+ {
+  "id": "7839b52f1e63",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Недостовірне декларування на 46 мільйонів: ексдепутата з Житомирщини оштрафували",
+  "teaser": "Ексдепутата сільської ради на Житомирщині, який приховав від декларування активи на 46 мільйонів гривень, оштрафували на 85 тисяч гривень і на два роки позбавлили права обіймати посади, пов`язані з виконанням функцій держави або місцевого самоврядування.",
+  "link": "https://epravda.com.ua/biznes/nedostovirne-deklaruvannya-na-46-milyoniv-eksdeputata-z-zhitomirshchini-oshtrafuvali-828683/",
+  "published": "2026-12-14T14:50:00+00:00",
+  "seen": "2026-12-15T05:45:31+00:00"
  },
  {
   "id": "5f8717a83e96",
@@ -2979,324 +3298,5 @@
   "link": "https://epravda.com.ua/svit/politico-tramp-pidpisav-timchasoviy-byudzhet-shchob-uniknuti-shatdaunu-na-svyata-828641/",
   "published": "2026-12-13T08:00:00+00:00",
   "seen": "2026-12-13T08:37:16+00:00"
- },
- {
-  "id": "fe6eff9b07c7",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Kingdom Holding in Pact to Buy Riyad Bank Stake from Wealth Fund",
-  "teaser": "Saudi billionaire Prince Alwaleed Bin Talal’s investment company is looking to buy a stake in one of the country’s largest banks from the Public Investment Fund for 14.3 billion riyals ($3.8 billion).",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-13/kingdom-holding-in-pact-to-buy-riyad-bank-stake-from-wealth-fund",
-  "published": "2026-12-13T06:38:15+00:00",
-  "seen": "2026-12-13T08:30:21+00:00"
- },
- {
-  "id": "e169d64ca376",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Tanker Hit in Hormuz Had 19 Indian Sailors Aboard, Ministry Says",
-  "teaser": "A Marshall Islands-flagged oil and chemical tanker with several Indian crew members aboard was struck by an unidentified projectile while sailing through the Strait of Hormuz on Dec. 11, India’s Shipping Minister Sarbananda Sonowal said late Saturday.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-13/tanker-hit-in-hormuz-had-19-indian-sailors-aboard-ministry-says",
-  "published": "2026-12-13T05:46:45+00:00",
-  "seen": "2026-12-13T08:30:21+00:00"
- },
- {
-  "id": "51295bc9ff93",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "‘Listen to Trump, smile, leave’: glitz and low expectations at the Miami G20",
-  "teaser": "The president will hold court at his Doral golf course as his standing at home and abroad is at a low point",
-  "link": "https://www.ft.com/content/ffe8a0c2-18c3-48aa-bf0d-747102e08cb5?syn-25a6b1a6=1",
-  "published": "2026-12-13T05:00:17+00:00",
-  "seen": "2026-12-13T05:45:38+00:00"
- },
- {
-  "id": "103069d4275f",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Is Gen X the forgotten middle child of US politics?",
-  "teaser": "Millennials could well leapfrog their immediate elders for the presidency in 2028, just as baby boomers leapfrogged the ‘silent generation’ before them",
-  "link": "https://www.ft.com/content/c56c6460-17d8-45c9-a390-a3afa9c7a34d?syn-25a6b1a6=1",
-  "published": "2026-12-13T05:00:17+00:00",
-  "seen": "2026-12-13T05:45:38+00:00"
- },
- {
-  "id": "1a19eaf87077",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "AstraZeneca nears $10bn deal to buy rare disease biotech Rhythm",
-  "teaser": "Addition of obesity treatment Imcivree would boost UK drugmaker’s efforts to increase revenues",
-  "link": "https://www.ft.com/content/fdf87dbc-c95a-4c37-a0b9-af5aee9ec22d?syn-25a6b1a6=1",
-  "published": "2026-12-13T05:00:17+00:00",
-  "seen": "2026-12-13T05:45:38+00:00"
- },
- {
-  "id": "3e33c9b1109b",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Gadi Eisenkot expected to take more ‘strategic’ approach to Iran",
-  "teaser": "The new Israeli prime minister will focus on preventing Iran from acquiring nuclear capability",
-  "link": "https://www.ft.com/content/85ddf31e-8496-4bab-ad63-5db2f6920cba?syn-25a6b1a6=1",
-  "published": "2026-12-13T05:00:17+00:00",
-  "seen": "2026-12-13T16:30:26+00:00"
- },
- {
-  "id": "3d086966e851",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Kremlin-backed fintech laundered $10bn using Tether",
-  "teaser": "Moscow’s A7 scheme leaned heavily on stablecoin USDT to help Russian businesses pay for imports despite western sanctions",
-  "link": "https://www.ft.com/content/524aa3d7-77c6-4ad4-b5ca-db953a6f5328?syn-25a6b1a6=1",
-  "published": "2026-12-13T05:00:09+00:00",
-  "seen": "2026-12-13T05:45:38+00:00"
- },
- {
-  "id": "04ae9f12b29a",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "The horribly high cost of jerks at work",
-  "teaser": "There is growing evidence they cause measurable financial harm",
-  "link": "https://www.ft.com/content/86dca238-6e84-4786-9bda-f6226d77ebf7?syn-25a6b1a6=1",
-  "published": "2026-12-13T05:00:09+00:00",
-  "seen": "2026-12-13T05:45:38+00:00"
- },
- {
-  "id": "c0b51480ab21",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Defence deals hit record as race for modern battlefield tech heats up",
-  "teaser": "Arms groups and investors deploy cash from booming order books to step up M&A",
-  "link": "https://www.ft.com/content/808c78dc-30e4-42fb-932b-45c7bfd6c61a?syn-25a6b1a6=1",
-  "published": "2026-12-13T05:00:09+00:00",
-  "seen": "2026-12-13T05:45:38+00:00"
- },
- {
-  "id": "720bd22128a4",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Europe vies for space at Davos to counter US dominance",
-  "teaser": "The UK, Germany and Italy will have their own venues at World Economic Forum after the US dominated this year’s event",
-  "link": "https://www.ft.com/content/ea4c9d48-1f27-4aac-ab09-584ddf9bddfd?syn-25a6b1a6=1",
-  "published": "2026-12-13T05:00:09+00:00",
-  "seen": "2026-12-13T05:45:38+00:00"
- },
- {
-  "id": "af3730b8b77b",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "UK petrol cars discounted more heavily than EVs amid battle for market share",
-  "teaser": "Jump in affordable Chinese offerings and rising EV popularity trigger a price war on combustion engine vehicles",
-  "link": "https://www.ft.com/content/54e7396b-b02a-4b04-b720-6a73dd9ccbb5?syn-25a6b1a6=1",
-  "published": "2026-12-13T05:00:09+00:00",
-  "seen": "2026-12-13T05:45:38+00:00"
- },
- {
-  "id": "7cec45c23c24",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "AI boom drives record rise in computer prices",
-  "teaser": "Prices are rising at more than twice the rate of overall inflation in the US, Eurozone, Canada and UK",
-  "link": "https://www.ft.com/content/f94c9738-82b4-4f29-80db-116f5a722e06?syn-25a6b1a6=1",
-  "published": "2026-12-13T05:00:09+00:00",
-  "seen": "2026-12-13T08:30:21+00:00"
- },
- {
-  "id": "f06dacb5803e",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "How AI is helping bosses hack Christmas",
-  "teaser": "From sifting emails to managing festive rotas and shopping, senior executives share tips on making the most of tech tools",
-  "link": "https://www.ft.com/content/39f01a38-644d-4765-bfff-d9949eb7c6a6?syn-25a6b1a6=1",
-  "published": "2026-12-13T05:00:09+00:00",
-  "seen": "2026-12-13T08:30:21+00:00"
- },
- {
-  "id": "ab710b0d07be",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "India Clears Parliament Expansion Law in Political Win for Modi",
-  "teaser": "India has cleared the way to expand the lower house of Parliament by 50% and reserve a third of seats for women, handing Prime Minister Narendra Modi a major political victory.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-13/india-clears-parliament-expansion-law-in-political-win-for-modi",
-  "published": "2026-12-13T03:53:13+00:00",
-  "seen": "2026-12-13T04:30:03+00:00"
- },
- {
-  "id": "f3e1ee25f2a2",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Trump Says Putin Will ‘Zoom’ Into G20, Sidelines Zelenskyy",
-  "teaser": "President Donald Trump said his Russian counterpart Vladimir Putin would take part virtually in the two-day Group of 20 summit, while Ukraine’s leader has been sidelined from the gathering.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-13/trump-says-putin-will-zoom-into-g20-sidelines-zelenskyy",
-  "published": "2026-12-13T02:54:44+00:00",
-  "seen": "2026-12-13T04:30:03+00:00"
- },
- {
-  "id": "66aed75b9e02",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "China’s Xi Leaves for G20 Summit in US, CCTV Reports",
-  "teaser": "Chinese President Xi Jinping departed Beijing Sunday morning for the Group of 20 leaders’ summit in Miami at the invitation of US President Donald Trump, state broadcaster China Central Television reported.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-13/china-s-xi-leaves-for-g20-summit-in-us-cctv-reports",
-  "published": "2026-12-13T02:46:00+00:00",
-  "seen": "2026-12-13T04:30:03+00:00"
- },
- {
-  "id": "d291662e644f",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "Wall Street Crusader Carl Icahn Is Fighting to Save His Crumbling Empire",
-  "teaser": "His company is facing a mammoth debt payment in May and rival groups of bondholders are gearing up for a battle.",
-  "link": "https://www.wsj.com/articles/wall-street-crusader-carl-icahn-is-fighting-to-save-his-crumbling-empire-d545cfa1?mod=rss_markets_main",
-  "published": "2026-12-13T02:00:00+00:00",
-  "seen": "2026-12-13T04:30:03+00:00"
- },
- {
-  "id": "4bb6b0217cc6",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "India’s $814 Billion Comeback Faces a Test Beyond AI in 2027",
-  "teaser": "Indian stocks are close to salvaging a bruising year, keeping alive the prospect of a historic winning streak next year. But an enduring comeback faces several tests.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-13/india-s-814-billion-comeback-faces-a-test-beyond-ai-in-2027",
-  "published": "2026-12-13T02:00:00+00:00",
-  "seen": "2026-12-13T04:30:03+00:00"
- },
- {
-  "id": "92b5e77f52d3",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Most Australian Homes Go Unsold at Auction for Fifth Week in Row",
-  "teaser": "Most Australian homes put up for auction went unsold for a fifth straight week as the country’s housing market heads toward its deepest downturn in at least 40 years.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-13/most-australian-homes-go-unsold-at-auction-for-fifth-week-in-row",
-  "published": "2026-12-13T01:30:07+00:00",
-  "seen": "2026-12-13T04:30:03+00:00"
- },
- {
-  "id": "29dd587d059c",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "AI Fears Push Bitcoin’s Rebels Into an Unlikely Alliance With Wall Street",
-  "teaser": "Big fund managers are helping defend bitcoin from the threat of artificial intelligence, but the firms’ priorities might not always align with crypto developers.",
-  "link": "https://www.wsj.com/finance/currencies/ai-fears-push-bitcoins-rebels-into-an-unlikely-alliance-with-wall-street-ab217947?mod=rss_markets_main",
-  "published": "2026-12-13T01:00:00+00:00",
-  "seen": "2026-12-13T04:30:03+00:00"
- },
- {
-  "id": "76a8b65b7679",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "Value Stocks Are Outperforming High-Growth Firms by Widest Margin Since 2000",
-  "teaser": "As the AI trade unravels, investors are piling into old-economy stalwarts.",
-  "link": "https://www.wsj.com/finance/stocks/value-stocks-are-outperforming-high-growth-firms-by-widest-margin-since-2000-2704d28e?mod=rss_markets_main",
-  "published": "2026-12-13T00:00:00+00:00",
-  "seen": "2026-12-13T00:30:19+00:00"
- },
- {
-  "id": "96e7e10a424f",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "AI Boom’s Biggest Leveraged ETF Bet Ends in Crash and Reckoning",
-  "teaser": "Few investments captured the boom and bust of this year’s artificial intelligence trade like a leveraged product betting on South Korean chipmaker SK Hynix Inc. Its spectacular rise and collapse offer a cautionary tale about the perils of chasing outsize returns, and are now…",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-13/ai-boom-s-biggest-leveraged-etf-bet-ends-in-crash-and-reckoning",
-  "published": "2026-12-13T00:00:00+00:00",
-  "seen": "2026-12-13T00:30:19+00:00"
- },
- {
-  "id": "80c89d3eefc1",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Vance declares end of globalism as he hones populist pitch",
-  "teaser": "Vice-president tells business executives they face socialist ‘retribution’ if workers do not share in economic success",
-  "link": "https://www.ft.com/content/ef91c505-17dc-4c0a-8553-7d03a43ea5d3?syn-25a6b1a6=1",
-  "published": "2026-12-12T23:24:37+00:00",
-  "seen": "2026-12-13T00:30:19+00:00"
- },
- {
-  "id": "c3c19639fefe",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Canada and India sign deal to cut or lower 95% of tariffs",
-  "teaser": "Agreement comes at the close of Narendra Modi’s visit and marks a turnaround in relations between the two nations",
-  "link": "https://www.ft.com/content/70e1687d-5dcb-4671-a2ed-1d74edb8ee49?syn-25a6b1a6=1",
-  "published": "2026-12-12T23:21:34+00:00",
-  "seen": "2026-12-13T00:30:19+00:00"
- },
- {
-  "id": "9e2da4898774",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Peru Ends Informal Miners’ Permit With One-Year Grace Period",
-  "teaser": "Peru’s Senate voted to end a controversial permit that has allowed informal gold and copper miners to operate with loose requirements amid warnings that the lucrative practice had come to conceal organized crime.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-12/peru-ends-informal-miners-permit-with-one-year-grace-period",
-  "published": "2026-12-12T20:45:47+00:00",
-  "seen": "2026-12-13T00:30:19+00:00"
- },
- {
-  "id": "cbb47ad7196a",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "11 of the Best Financial Advisor Companies: Well-Known Fiduciary Investment Firms to Consider",
-  "teaser": "We analyzed everything from advisor credentials to fees to portfolio options at some of the larger and more well-known registered investment advisor firms, to help you select a firm that could best connect you with a fiduciary financial advisor.",
-  "link": "https://www.wsj.com/buyside/personal-finance/financial-advisors/best-financial-advisors?mod=rss_markets_main",
-  "published": "2026-12-12T20:17:00+00:00",
-  "seen": "2026-12-13T00:30:19+00:00"
- },
- {
-  "id": "437b5741dd33",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "AI Drives Select Gains in Software Debt, Despite Distressed Loan Swings",
-  "teaser": "Credit investors are growing more willing to buy or hold onto software company loans, recognizing that artificial intelligence will mint winners in the sector even as it clobbers others.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-12/software-loans-provide-edge-for-bold-debt-traders-credit-weekly",
-  "published": "2026-12-12T20:00:00+00:00",
-  "seen": "2026-12-12T20:30:11+00:00"
- },
- {
-  "id": "d2bd2e14ddf7",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "The Iran war is costing American families $2,340 each. The Fed’s rate hikes could make things worse.",
-  "teaser": "Americans have felt inflation at the gas pump, grocery store and just about everywhere else since the Iran war began.",
-  "link": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
-  "published": "2026-12-12T19:50:00+00:00",
-  "seen": "2026-12-13T08:30:21+00:00"
- },
- {
-  "id": "e146e7f564aa",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "Over 65? You have 2 years left to convert to a Roth with this tax break.",
-  "teaser": "The case against converting disregards an expiring tax break and what tax rates may be in the future",
-  "link": "https://www.marketwatch.com/story/over-65-you-have-2-years-left-to-convert-to-a-roth-with-this-tax-break-a7a2bf3a?mod=mw_rss_topstories",
-  "published": "2026-12-12T19:16:00+00:00",
-  "seen": "2026-12-12T19:45:41+00:00"
  }
 ]
