@@ -1,5 +1,38 @@
 [
  {
+  "id": "afc54ab32d23",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Inflation Is Everywhere, Moving in the Wrong Direction, Says RBC Economist Donald",
+  "teaser": "Frances Donald, chief economist at RBC, says two or three interest-rate hikes from the Federal Reserve aren’t likely to do much to combat inflation and that increasing interest rates slowly due to the “precariously balanced” economy will be a challenge for the central bank. She…",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-15/inflation-is-everywhere-moving-in-wrong-direction-rbc-video",
+  "published": "2026-12-15T12:31:34+00:00",
+  "seen": "2026-12-15T12:42:19+00:00"
+ },
+ {
+  "id": "2e9b457b7a45",
+  "source": "MarketWatch",
+  "lang": "en",
+  "weight": 6,
+  "title": "Stocks are in correction. A recession signal is close.",
+  "teaser": "The rebound for stocks is on a slippery slope, plus Oracle results, why the Fed will look past cheaper oil and more.",
+  "link": "https://www.marketwatch.com/story/stocks-are-in-correction-a-recession-signal-is-close-138362f9?mod=mw_rss_topstories",
+  "published": "2026-12-15T12:31:00+00:00",
+  "seen": "2026-12-15T12:42:19+00:00"
+ },
+ {
+  "id": "10fd27334a6d",
+  "source": "MarketWatch",
+  "lang": "en",
+  "weight": 6,
+  "title": "Gold and bitcoin buckled in 2026 as bond yields rose. Here is how the ‘store of value’ debate is shifting.",
+  "teaser": "Purchasing power has been a dominant economic theme, and gold and bitcoin both failed to preserve it in 2026.",
+  "link": "https://www.marketwatch.com/story/gold-and-bitcoin-buckled-in-2026-as-bond-yields-rose-here-is-how-the-store-of-value-debate-is-shifting-291c9e52?mod=mw_rss_topstories",
+  "published": "2026-12-15T12:30:00+00:00",
+  "seen": "2026-12-15T12:42:19+00:00"
+ },
+ {
   "id": "4316b176b5fc",
   "source": "Bloomberg",
   "lang": "en",
@@ -53,6 +86,28 @@
   "link": "https://www.bloomberg.com/news/articles/2026-12-15/magyar-vows-to-consult-with-hungarian-banks-on-new-deal-fund",
   "published": "2026-12-15T12:03:41+00:00",
   "seen": "2026-12-15T12:30:11+00:00"
+ },
+ {
+  "id": "88315dfab7ef",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Whoever masters AI phobia will succeed Trump",
+  "teaser": "No one in US politics has yet found a vocabulary to channel the public’s anxieties about the technology",
+  "link": "https://www.ft.com/content/2bc5c5c0-c12e-4c1e-934d-6b792bec5f3c?syn-25a6b1a6=1",
+  "published": "2026-12-15T12:03:27+00:00",
+  "seen": "2026-12-15T12:42:19+00:00"
+ },
+ {
+  "id": "dfdab2bb6037",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Trump Elevates Xi to G20 Spotlight, Bitcoin Falls Below $44K",
+  "teaser": "President Donald Trump bent the the Group of 20 summit in his image, staging a made-for-TV event at a pair of his Florida resorts that put Xi Jinping firmly in the spotlight and sidelined other friendly leaders. US equity-index futures rose after better-than-expected results…",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-15/the-opening-trade-12-15-2026-video",
+  "published": "2026-12-15T12:02:17+00:00",
+  "seen": "2026-12-15T12:42:19+00:00"
  },
  {
   "id": "6cccb643390a",
@@ -130,6 +185,17 @@
   "link": "https://www.marketwatch.com/story/despite-the-stock-market-selloff-fund-managers-are-still-bullish-and-thats-why-bank-of-america-is-still-bearish-eba6f920?mod=mw_rss_topstories",
   "published": "2026-12-15T11:53:00+00:00",
   "seen": "2026-12-15T12:30:11+00:00"
+ },
+ {
+  "id": "da0de5025fdc",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "IMF to approve fresh funding for Ukraine",
+  "teaser": "Fund secures enough pledges from Kyiv’s international partners to proceed with new $1.6bn of loans",
+  "link": "https://www.ft.com/content/3282de62-6bba-4295-81b0-ea9ff4e54ca6?syn-25a6b1a6=1",
+  "published": "2026-12-15T11:49:03+00:00",
+  "seen": "2026-12-15T12:42:19+00:00"
  },
  {
   "id": "19cb2a8f5e64",
@@ -306,6 +372,17 @@
   "link": "https://www.bloomberg.com/news/articles/2026-12-15/russia-resumes-crude-shipments-to-syria-after-halting-in-summer",
   "published": "2026-12-15T10:54:02+00:00",
   "seen": "2026-12-15T12:30:11+00:00"
+ },
+ {
+  "id": "88ded9761ca1",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Burnham denies weakening British support for Ukraine",
+  "teaser": "UK prime minister confirms commitment to Kyiv after Boris Johnson’s claim of ‘catastrophic’ shift in policy",
+  "link": "https://www.ft.com/content/b421feec-566b-4545-9dbc-60070c3d5aaf?syn-25a6b1a6=1",
+  "published": "2026-12-15T10:37:24+00:00",
+  "seen": "2026-12-15T12:42:19+00:00"
  },
  {
   "id": "3dd918bd8dca",
@@ -3220,83 +3297,6 @@
   "teaser": "Baker Hughes will hold a stake of about 47% in the combined company, enabling it to maintain a footprint in the subsea market.",
   "link": "https://www.wsj.com/business/energy-oil/baker-hughes-to-sell-subsea-and-flexibles-business-to-expro-in-3-5-billion-deal-ceb051a3?mod=rss_markets_main",
   "published": "2026-12-14T02:49:00+00:00",
-  "seen": "2026-12-14T04:30:00+00:00"
- },
- {
-  "id": "772475771ce3",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "India Stocks in Focus as Canada Trade Pact, US Talks Fuel Optimism",
-  "teaser": "Meanwhile, IPO fundraising in India has hit a record for the third straight year.",
-  "link": "https://www.bloomberg.com/news/newsletters/2026-12-14/india-stocks-in-focus-as-canada-trade-pact-us-talks-fuel-optimism",
-  "published": "2026-12-14T02:39:44+00:00",
-  "seen": "2026-12-14T04:30:00+00:00"
- },
- {
-  "id": "ed22ebd68f2c",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Another Record Year for Indian IPOs",
-  "teaser": "India has set an IPO fundraising record for a third straight year with the tally set to climb further. Next year is shaping up to be another busy one with 116 companies cleared to go public and another 90 awaiting approval. Here’s what Bloomberg’s Anthony Stephens is watching in…",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-14/another-record-year-for-indian-ipos-video",
-  "published": "2026-12-14T02:25:34+00:00",
-  "seen": "2026-12-14T04:30:00+00:00"
- },
- {
-  "id": "14f0fdfd2f9f",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "Americans Headed Into Retirement Are Loaded With Stocks—and Rethinking the Risks",
-  "teaser": "Over 60% of portfolios for investors ages 60 to 64 were allocated to equities last year, up from 53% in 2012.",
-  "link": "https://www.wsj.com/finance/investing/americans-headed-into-retirement-are-loaded-with-stocksand-rethinking-the-risks-dcaf3f5c?mod=rss_markets_main",
-  "published": "2026-12-14T02:00:00+00:00",
-  "seen": "2026-12-14T04:30:00+00:00"
- },
- {
-  "id": "8f30f960d300",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Blackstone Hires BCG’s Jindal to Lead AI Deployment in Asia",
-  "teaser": "Blackstone Inc. hired Gaurav Jindal, a partner at Boston Consulting Group in India, for a newly created role to help incorporate and deploy artificial intelligence across its portfolio companies in Asia.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-14/blackstone-hires-bcg-s-jindal-to-lead-ai-deployment-in-asia",
-  "published": "2026-12-14T02:00:00+00:00",
-  "seen": "2026-12-14T04:30:00+00:00"
- },
- {
-  "id": "75b80c89d364",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Sembcorp to Buy Stakes in Units of Thai Power Supplier B.Grimm",
-  "teaser": "Sembcorp Industries Ltd. has agreed to pay S$441 million ($340 million) to acquire minority stakes in two units of Thai electricity producer B.Grimm Power Pcl, a move that will help the Singaporean company tap into growing demand in Thailand.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-14/sembcorp-to-buy-stakes-in-units-of-thai-power-supplier-b-grimm",
-  "published": "2026-12-14T01:51:10+00:00",
-  "seen": "2026-12-14T04:30:00+00:00"
- },
- {
-  "id": "5131010eb3c3",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "India Rate Swaps Signal Traders See End to RBI’s Hiking Cycle",
-  "teaser": "Traders in India’s swaps market are betting that the central bank’s larger-than-expected interest rate hike this month may mark the end of its tightening cycle, even as policymakers leave the door open to future increases.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-14/india-rate-swaps-signal-traders-see-end-to-rbi-s-hiking-cycle",
-  "published": "2026-12-14T01:30:00+00:00",
-  "seen": "2026-12-14T04:30:00+00:00"
- },
- {
-  "id": "6bbf6e326eca",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Asset Managers Slash Bearish Aussie Dollar Bets by Record Amount",
-  "teaser": "Asset managers cut bearish bets on the Australian dollar by a record amount, in a sign of possible profit-taking as the currency slid to its weakest level in more than a year.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-14/asset-managers-slash-bearish-aussie-dollar-bets-by-record-amount",
-  "published": "2026-12-14T01:23:22+00:00",
   "seen": "2026-12-14T04:30:00+00:00"
  }
 ]
