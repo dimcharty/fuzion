@@ -1,5 +1,65 @@
 [
  {
+  "id": "75833632eead",
+  "source": "Financial Times",
+  "link": "https://www.ft.com/content/a8e673c4-2763-442a-8576-5835e762ce70?syn-25a6b1a6=1",
+  "title_uk": "Затверджено злиття Trump Media з компанією з розробки термоядерного синтезу",
+  "summary_uk": "Власник соцмережі Truth Social отримав схвалення на об'єднання з компанією, що прагне комерціалізувати термоядерний синтез. Обидві компанії збиткові, а угода стала черговою зміною напряму діяльності для Trump Media.",
+  "category": "companies",
+  "published": "2026-12-14T17:52:19+00:00",
+  "added": "2026-12-15T00:30:02+00:00"
+ },
+ {
+  "id": "7f12bfc78912",
+  "source": "MarketWatch",
+  "link": "https://www.marketwatch.com/story/senators-push-for-an-immediate-halt-of-nvidia-ai-chip-sales-to-china-and-southeast-asia-66c2ec36?mod=mw_rss_topstories",
+  "title_uk": "Сенатори США вимагають негайно зупинити продаж ШІ-чипів Nvidia до Китаю",
+  "summary_uk": "Четверо сенаторів від обох партій закликали скасувати частину експортних ліцензій, що дозволяють Nvidia постачати чипи та серверні системи для штучного інтелекту до Китаю і Південно-Східної Азії.",
+  "category": "policy",
+  "published": "2026-12-14T19:37:00+00:00",
+  "added": "2026-12-15T00:30:02+00:00"
+ },
+ {
+  "id": "228d57002064",
+  "source": "The Wall Street Journal",
+  "link": "https://www.wsj.com/business/deals/goldman-sachs-record-deal-fee-ea4a71f9?mod=rss_markets_main",
+  "title_uk": "Goldman Sachs отримає рекордну комісію $134 млн за угоду Sanofi та Insmed",
+  "summary_uk": "Goldman Sachs консультував біотехнологічну компанію Insmed під час її продажу французькій Sanofi за $41 млрд. Винагорода банку може стати найбільшою публічно розкритою комісією, яку один банк отримав за одну угоду злиття чи поглинання.",
+  "category": "banks",
+  "published": "2026-12-14T18:42:00+00:00",
+  "added": "2026-12-15T00:30:02+00:00"
+ },
+ {
+  "id": "29bfc8d9cebb",
+  "source": "Bloomberg",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-14/indian-inflation-record-trade-deficit-keep-rbi-under-pressure",
+  "title_uk": "Інфляція в Індії другий місяць поспіль перевищила 6%, торговий дефіцит — рекордний",
+  "summary_uk": "У листопаді споживча інфляція в Індії знову вийшла за верхню межу допустимого коридору центробанку в 6%. Водночас дефіцит зовнішньої торгівлі країни сягнув історичного максимуму, тож Резервний банк Індії залишається під тиском.",
+  "category": "economy",
+  "published": "2026-12-14T15:25:06+00:00",
+  "added": "2026-12-15T00:30:02+00:00"
+ },
+ {
+  "id": "d6a96a0e9e3b",
+  "source": "Bloomberg",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-14/treasuries-rise-as-gains-fade-for-us-stocks-and-oil-prices",
+  "title_uk": "Казначейські облігації США подорожчали, акції та нафта втратили ранній ріст",
+  "summary_uk": "Американські акції та нафта не втримали підйому на початку торгів, і інвестори знову звернулися до державних облігацій США як до захисту від ризиків. Казначейські папери за підсумками сесії зросли в ціні.",
+  "category": "markets",
+  "published": "2026-12-14T17:34:31+00:00",
+  "added": "2026-12-15T00:30:02+00:00"
+ },
+ {
+  "id": "2badab0dfd68",
+  "source": "Financial Times",
+  "link": "https://www.ft.com/content/a9ad3da2-286c-49b8-8b18-df141e93b50c?syn-25a6b1a6=1",
+  "title_uk": "Виступ Путіна на G20 затьмарив саміт Трампа в Маямі",
+  "summary_uk": "Участь президента Росії в саміті «Групи двадцяти», який приймає Дональд Трамп у Флориді, відтягнула на себе увагу від решти порядку денного. Європейські лідери засудили жорсткі заяви Путіна, зроблені під час зустрічі.",
+  "category": "world",
+  "published": "2026-12-14T20:11:51+00:00",
+  "added": "2026-12-15T00:30:02+00:00"
+ },
+ {
   "id": "73173dea97af",
   "source": "MarketWatch",
   "link": "https://www.marketwatch.com/story/the-stunning-failure-of-a-stroke-prevention-drug-is-rippling-across-several-biopharma-stocks-bf93c94e?mod=mw_rss_topstories",
@@ -1222,65 +1282,5 @@
   "category": "policy",
   "published": "2026-12-10T23:29:57+00:00",
   "added": "2026-12-11T04:30:13+00:00"
- },
- {
-  "id": "716f698c8f53",
-  "source": "Bloomberg",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-10/drahi-s-optimum-eyes-possible-bankruptcy-as-soon-as-next-week",
-  "title_uk": "Optimum Патріка Драї може подати на банкрутство вже наступного тижня",
-  "summary_uk": "Американська компанія Optimum Communications готується подати заяву про банкрутство за главою 11 Кодексу США про банкрутство, повідомляють джерела Bloomberg. Процедура має допомогти реструктуризувати її борг, що перевищує $26 млрд.",
-  "category": "companies",
-  "published": "2026-12-10T21:36:23+00:00",
-  "added": "2026-12-11T04:30:13+00:00"
- },
- {
-  "id": "92fb8342686a",
-  "source": "Bloomberg",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-10/latest-oil-market-news-and-analysis-for-dec-11",
-  "title_uk": "Нафта прямує до тижневого зниження попри атаки на танкери",
-  "summary_uk": "Ціни на нафту рухаються до падіння за підсумками тижня: очікування рясних поставок на ринку переважують ризики від посилення атак на танкери на Близькому Сході. Від вартості нафти залежать ціни на пальне, зокрема в Україні, а також експортні доходи Росії.",
-  "category": "energy",
-  "published": "2026-12-10T23:04:47+00:00",
-  "added": "2026-12-11T04:30:13+00:00"
- },
- {
-  "id": "d9bac39dc9af",
-  "source": "The Wall Street Journal",
-  "link": "https://www.wsj.com/finance/stocks/nikkei-falls-3-3-dragged-by-chip-related-stocks-c1877d56?mod=rss_markets_main",
-  "title_uk": "Японський індекс Nikkei впав на 3,3% під тиском акцій чипмейкерів",
-  "summary_uk": "Фондовий ринок Японії різко знизився, найбільше втратили компанії, пов'язані з напівпровідниками. Тиск посилили свіжі дані про високу споживчу інфляцію в США, після яких зросла ймовірність подальших підвищень ставки ФРС.",
-  "category": "markets",
-  "published": "2026-12-11T00:19:00+00:00",
-  "added": "2026-12-11T04:30:13+00:00"
- },
- {
-  "id": "5668d06c4717",
-  "source": "The Wall Street Journal",
-  "link": "https://www.wsj.com/finance/investing/u-s-stocks-slide-on-inflation-nvidia-ai-funding-fears-b29dcc33?mod=rss_markets_main",
-  "title_uk": "Акції США знизилися через інфляцію, кризу навколо Nvidia та фінансування ШІ",
-  "summary_uk": "Американський фондовий ринок завершив день падінням. Стійка споживча інфляція та тривала криза навколо Nvidia посилили тривогу інвесторів щодо буму штучного інтелекту, який значною мірою фінансується в борг.",
-  "category": "markets",
-  "published": "2026-12-10T22:45:00+00:00",
-  "added": "2026-12-11T04:30:13+00:00"
- },
- {
-  "id": "cc15b9f1844f",
-  "source": "Економічна правда",
-  "link": "https://epravda.com.ua/biznes/nibulon-pripiniv-platiti-bankam-vidsotki-za-kreditami-828581/",
-  "title_uk": "«Нібулон» припинив сплачувати банкам відсотки за кредитами",
-  "summary_uk": "Агрохолдинг «Нібулон» зупинив виплату відсотків за банківськими кредитами, пояснивши це потребою зберегти ліквідність. Кредитний портфель компанії становить близько $540 млн, а 68% її потужностей наразі не працюють. Рішення безпосередньо зачіпає банки, які кредитують агрохолдинг.",
-  "category": "ukraine",
-  "published": "2026-12-10T16:45:00+00:00",
-  "added": "2026-12-11T04:30:13+00:00"
- },
- {
-  "id": "4ddbfadb7070",
-  "source": "CNBC",
-  "link": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html",
-  "title_uk": "Трамп підписав закон про прискорення погодження енергетичних проєктів у США",
-  "summary_uk": "Президент США Дональд Трамп підписав закон, що має скоротити терміни федеральних дозвільних процедур для енергетичних проєктів. CNBC розбирає, що це означає для споживачів і бізнесу та які групи, ймовірно, виграють від нововведення.",
-  "category": "energy",
-  "published": "2026-12-10T15:04:52+00:00",
-  "added": "2026-12-11T00:30:19+00:00"
  }
 ]
