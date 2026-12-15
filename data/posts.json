@@ -1,5 +1,36 @@
 [
  {
+  "id": "digest-2026-12-15",
+  "kind": "digest",
+  "category": "digest",
+  "title_uk": "Ранковий дайджест: 15 грудня",
+  "summary_uk": "Три головні події фінансового світу за минулу добу.",
+  "source": "Fuzion Societe",
+  "link": "https://t.me/fuzionsoc",
+  "items": [
+   {
+    "title_uk": "Ринок акцій США знизився через тривоги щодо ШІ та політики ФРС",
+    "summary_uk": "Більшість американських акцій подешевшала: інвестори сумніваються у ставці на штучний інтелект і зважають на жорсткіший тон представників ФРС.",
+    "source": "The Wall Street Journal",
+    "link": "https://www.wsj.com/finance/stocks/u-s-stocks-fall-as-tech-fears-fed-outlook-cast-long-shadow-343d9dfa?mod=rss_markets_main"
+   },
+   {
+    "title_uk": "Газ у Європі вперше за опалювальний сезон подешевшав нижче €70",
+    "summary_uk": "Ціна мегават-години опустилася нижче €70 — різкий розворот для ринку, який досі жив побоюваннями нової енергетичної кризи.",
+    "source": "Bloomberg",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-14/european-gas-drops-below-70-for-first-time-since-september"
+   },
+   {
+    "title_uk": "Економіка Китаю в листопаді знову виявилася слабшою за очікування",
+    "summary_uk": "Інвестиції у другій за розміром економіці світу й далі скорочуються, а ключові показники за листопад не виправдали прогнозів.",
+    "source": "CNBC",
+    "link": "https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html"
+   }
+  ],
+  "published": "2026-12-15T05:45:15+00:00",
+  "added": "2026-12-15T05:45:15+00:00"
+ },
+ {
   "id": "1e8d73013e5b",
   "source": "The Wall Street Journal",
   "link": "https://www.wsj.com/finance/regulation/attorneys-general-sue-cftc-over-sports-betting-rule-9afe046b?mod=rss_markets_main",
@@ -1250,16 +1281,6 @@
   "summary_uk": "Plaid, розміщення акцій якої ринок чекав давно, планує провести IPO у 2027 році. Компанія може орієнтуватися на оцінку приблизно в $15 млрд або вище.",
   "category": "companies",
   "published": "2026-12-11T00:03:00+00:00",
-  "added": "2026-12-11T08:30:12+00:00"
- },
- {
-  "id": "dc14fbec769e",
-  "source": "MarketWatch",
-  "link": "https://www.marketwatch.com/story/gamestops-stock-drops-13-after-the-company-floats-more-than-double-its-share-count-430e37df?mod=mw_rss_topstories",
-  "title_uk": "Акції GameStop впали на 13% через план більш ніж подвоїти кількість акцій",
-  "summary_uk": "GameStop запропонувала більш ніж удвічі збільшити кількість своїх акцій, і котирування компанії знизилися на 13%. За словами GameStop, кошти від масштабного розміщення можуть піти, зокрема, на фінансування можливої пропозиції щодо купівлі eBay.",
-  "category": "companies",
-  "published": "2026-12-11T00:16:00+00:00",
   "added": "2026-12-11T08:30:12+00:00"
  }
 ]
