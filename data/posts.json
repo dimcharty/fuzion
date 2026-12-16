@@ -1,5 +1,65 @@
 [
  {
+  "id": "6f96af28ea34",
+  "source": "MarketWatch",
+  "link": "https://www.marketwatch.com/story/did-new-york-fed-president-john-williams-just-tip-the-central-banks-hand-goldman-sachs-thinks-so-865311a8?mod=mw_rss_topstories",
+  "title_uk": "Goldman Sachs очікує лише одного підвищення ставки ФРС у 2027 році",
+  "summary_uk": "Економісти Goldman Sachs майже наодинці серед великих банків Волл-стрит вважають, що наступного року ФРС підвищить ставку ще тільки раз. Самі керівники регулятора прогнозували два, а можливо, і три підвищення, пише MarketWatch.",
+  "category": "policy",
+  "published": "2026-12-16T09:23:00+00:00",
+  "added": "2026-12-16T16:29:58+00:00"
+ },
+ {
+  "id": "fc0377a5e3a3",
+  "source": "The Wall Street Journal",
+  "link": "https://www.wsj.com/finance/regulation/guggenheim-walter-insurers-are-told-they-are-no-longer-target-subject-in-criminal-probe-8ab6a1a2?mod=rss_markets_main",
+  "title_uk": "Guggenheim Partners і три страховики більше не є фігурантами розслідування у США",
+  "summary_uk": "Компанії, пов'язані з власником «Доджерс» Марком Волтером, більше не є цілями федерального кримінального розслідування, повідомляє The Wall Street Journal. Водночас саме розслідування, за словами влади, триває.",
+  "category": "companies",
+  "published": "2026-12-16T07:59:00+00:00",
+  "added": "2026-12-16T16:29:58+00:00"
+ },
+ {
+  "id": "13095eede1c2",
+  "source": "Bloomberg",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-16/zara-owner-tops-lvmh-in-market-value-for-first-time-since-2017",
+  "title_uk": "Власник Zara Inditex обганяє LVMH за ринковою капіталізацією вперше з 2017 року",
+  "summary_uk": "Іспанська Inditex готувалася випередити французьку LVMH і стати найдорожчою модною компанією Європи на біржі. Попит на доступніший одяг залишається стійким, тоді як витрати на товари розкоші сповільнюються, пише Bloomberg.",
+  "category": "companies",
+  "published": "2026-12-16T08:16:48+00:00",
+  "added": "2026-12-16T16:29:58+00:00"
+ },
+ {
+  "id": "cf1261584593",
+  "source": "Bloomberg",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-16/excess-liquidity-falls-below-2-trillion-first-time-since-2020",
+  "title_uk": "Надлишкова ліквідність у єврозоні вперше з 2020 року впала нижче €2 трлн",
+  "summary_uk": "Обсяг вільних коштів у економіці єврозони скоротився до рівня, меншого за €2 трлн (близько $2,1 трлн). Востаннє такий показник фіксували у 2020 році, повідомляє Bloomberg.",
+  "category": "banks",
+  "published": "2026-12-16T10:43:45+00:00",
+  "added": "2026-12-16T16:29:58+00:00"
+ },
+ {
+  "id": "a34a16c66d9c",
+  "source": "Економічна правда",
+  "link": "https://epravda.com.ua/biznes/rosiyani-vdarili-po-infrastrukturi-naftogazu-na-sumshchini-828759/",
+  "title_uk": "Росія атакувала видобувний об'єкт Нафтогазу на Сумщині",
+  "summary_uk": "Унаслідок російського удару на Сумщині виникла пожежа на об'єкті Нафтогазу. Ідеться про інфраструктуру, що використовується для видобутку.",
+  "category": "energy",
+  "published": "2026-12-16T09:57:00+00:00",
+  "added": "2026-12-16T16:29:58+00:00"
+ },
+ {
+  "id": "c86f044c53e1",
+  "source": "Економічна правда",
+  "link": "https://epravda.com.ua/finances/finansuvannya-zaliznic-ukrajina-ta-svitoviy-bank-uklali-ugodu-na-525-mln-828768/",
+  "title_uk": "Світовий банк виділяє $525 млн на підтримку української залізниці",
+  "summary_uk": "Мінфін України уклав зі Світовим банком угоду на $525 млн. Кошти призначені для залізничної галузі країни.",
+  "category": "ukraine",
+  "published": "2026-12-16T12:05:00+00:00",
+  "added": "2026-12-16T16:29:58+00:00"
+ },
+ {
   "id": "9e1b4340107d",
   "source": "The Wall Street Journal",
   "link": "https://www.wsj.com/finance/commodities-futures/gold-falls-as-data-firms-fed-rate-hike-case-79c62cb2?mod=rss_markets_main",
@@ -1222,65 +1282,5 @@
   "category": "world",
   "published": "2026-12-12T23:21:34+00:00",
   "added": "2026-12-13T04:29:51+00:00"
- },
- {
-  "id": "f191de927f86",
-  "source": "MarketWatch",
-  "link": "https://www.marketwatch.com/story/medicaid-work-rule-grace-period-allows-millions-to-keep-health-insurance-for-now-bb24b5e4?mod=mw_rss_topstories",
-  "title_uk": "Мільйони американців поки збережуть Medicaid завдяки відстрочці робочих вимог",
-  "summary_uk": "Щонайменше 29 штатів США та округ Колумбія відклали запровадження обов'язкових робочих вимог для отримання медичного страхування Medicaid. Додатковий час піде на подолання адміністративних труднощів і роз'яснення нових правил населенню.",
-  "category": "policy",
-  "published": "2026-12-12T18:28:00+00:00",
-  "added": "2026-12-13T00:30:01+00:00"
- },
- {
-  "id": "764ef90f0dd9",
-  "source": "Bloomberg",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-12/the-bitcoin-faithful-are-losing-their-religion-and-cashing-out",
-  "title_uk": "Частина відданих прихильників біткоїна розчаровується і продає монети",
-  "summary_uk": "Bloomberg пише про довгострокових власників біткоїна, які втрачають віру в криптовалюту та фіксують результат, продаючи свої монети. Детальніше — в оригінальному матеріалі.",
-  "category": "crypto",
-  "published": "2026-12-12T14:00:00+00:00",
-  "added": "2026-12-13T00:30:01+00:00"
- },
- {
-  "id": "437b5741dd33",
-  "source": "Bloomberg",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-12/software-loans-provide-edge-for-bold-debt-traders-credit-weekly",
-  "title_uk": "Кредитні інвестори охочіше купують борги софтверних компаній попри загрозу від ШІ",
-  "summary_uk": "Інвестори на ринку кредитів дедалі частіше купують або залишають у портфелях позики компаній-розробників програмного забезпечення. Вони виходять з того, що штучний інтелект створить у галузі переможців, хоча частині гравців серйозно зашкодить.",
-  "category": "markets",
-  "published": "2026-12-12T20:00:00+00:00",
-  "added": "2026-12-13T00:30:01+00:00"
- },
- {
-  "id": "52be28efc720",
-  "source": "Економічна правда",
-  "link": "https://epravda.com.ua/oborona/valyutni-rozrahunki-kabmin-proponuye-zbilshiti-strok-dlya-opk-do-365-dniv-828639/",
-  "title_uk": "Оборонним виробникам пропонують продовжити строк валютних розрахунків до року",
-  "summary_uk": "Уряд пропонує дати підприємствам оборонно-промислового комплексу 365 днів на завершення валютних розрахунків замість нинішніх шести місяців. Це може полегшити зовнішньоекономічні операції зброярів.",
-  "category": "policy",
-  "published": "2026-12-12T14:00:00+00:00",
-  "added": "2026-12-13T00:30:01+00:00"
- },
- {
-  "id": "530692ba2aa3",
-  "source": "Економічна правда",
-  "link": "https://epravda.com.ua/finances/finansuvannya-ukrajini-dodatkoviy-kredit-yes-45-mlrd-yevro-u-2027-roci-828638/",
-  "title_uk": "Рішення щодо додаткових 45 млрд євро для України очікують у наступному році",
-  "summary_uk": "За даними «Економічної правди», ухвалення рішення про ще 45 млрд євро фінансування для України очікується вже наступного року. Подробиці щодо умов і графіка — в оригінальній публікації.",
-  "category": "ukraine",
-  "published": "2026-12-12T15:00:00+00:00",
-  "added": "2026-12-13T00:30:01+00:00"
- },
- {
-  "id": "9cc4203c1501",
-  "source": "MarketWatch",
-  "link": "https://www.marketwatch.com/story/is-the-money-in-my-401-k-safe-what-to-know-as-principal-financial-locks-people-out-of-their-retirement-accounts-2af5770d?mod=mw_rss_topstories",
-  "title_uk": "Principal Financial заблокувала клієнтам доступ до пенсійних рахунків 401(k)",
-  "summary_uk": "Американська фінансова компанія Principal Financial зіткнулася зі збоєм, через який люди втратили доступ до своїх пенсійних накопичень, пише MarketWatch. Деталі збою — в оригінальній публікації.",
-  "category": "companies",
-  "published": "2026-12-12T16:06:00+00:00",
-  "added": "2026-12-12T20:29:49+00:00"
  }
 ]
