@@ -1,5 +1,55 @@
 [
  {
+  "id": "3a4f2f9b482f",
+  "source": "Bloomberg",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-15/icahn-enterprises-downgraded-by-moody-s-on-key-person-risk",
+  "title_uk": "Moody's знизило рейтинг Icahn Enterprises на два щаблі",
+  "summary_uk": "Агентство Moody's погіршило кредитний рейтинг холдингу Icahn Enterprises одразу на два щаблі та встановило негативний прогноз. Причиною названо ризики, пов'язані із залежністю публічної компанії від її голови та контрольного акціонера Карла Айкана.",
+  "category": "companies",
+  "published": "2026-12-15T17:06:16+00:00",
+  "added": "2026-12-16T04:29:51+00:00"
+ },
+ {
+  "id": "44c8e26a17d2",
+  "source": "Bloomberg",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-15/foreign-holdings-of-us-treasuries-climb-to-highest-since-june",
+  "title_uk": "Іноземні вкладення в держоблігації США зросли до максимуму з червня",
+  "summary_uk": "У жовтні обсяг казначейських облігацій США у власності іноземних інвесторів відновився до найвищого рівня з червня. Найбільше до цього долучилися Франція та Японія, які наростили свої портфелі.",
+  "category": "economy",
+  "published": "2026-12-15T21:32:22+00:00",
+  "added": "2026-12-16T04:29:51+00:00"
+ },
+ {
+  "id": "8cebed90606e",
+  "source": "The Wall Street Journal",
+  "link": "https://www.wsj.com/finance/stocks/nikkei-falls-2-4-tracking-wall-street-losses-fa12c4b1?mod=rss_markets_main",
+  "title_uk": "Японський Nikkei впав на 2,4% слідом за Волл-стрит",
+  "summary_uk": "Індекс Nikkei у середу знизився на 2,4%, до 56 814,47 пункту. Токійський ринок повторив динаміку американських бірж, які напередодні закрилися в мінусі.",
+  "category": "markets",
+  "published": "2026-12-16T00:28:00+00:00",
+  "added": "2026-12-16T04:29:51+00:00"
+ },
+ {
+  "id": "11cb9947be53",
+  "source": "MarketWatch",
+  "link": "https://www.marketwatch.com/story/nvidias-stock-has-officially-shed-50-in-less-than-50-trading-days-we-think-it-will-be-hard-for-a-while-781ee437?mod=mw_rss_topstories",
+  "title_uk": "Акції Nvidia подешевшали вдвічі менш ніж за 50 торгових днів",
+  "summary_uk": "Папери виробника чипів втратили 50% вартості менш ніж за 50 торгових сесій. Аналітики закликають до терпіння: на котирування одночасно впливають ризики та фундаментальні показники бізнесу, і складний період, за однією з оцінок, може тривати ще певний час.",
+  "category": "companies",
+  "published": "2026-12-15T23:07:00+00:00",
+  "added": "2026-12-16T04:29:51+00:00"
+ },
+ {
+  "id": "8f94d3c5af8c",
+  "source": "The Wall Street Journal",
+  "link": "https://www.wsj.com/finance/stocks/dow-and-nasdaq-lose-2026-gains-amid-tech-inflation-fears-a0a638a8?mod=rss_markets_main",
+  "title_uk": "Dow Jones і Nasdaq втратили весь приріст 2026 року",
+  "summary_uk": "Американські фондові індекси завершили торги вівторка зниженням, і Dow Jones та Nasdaq розгубили все, що здобули від початку року. Наприкінці року інвесторів непокоять перспективи штучного інтелекту та інфляція.",
+  "category": "markets",
+  "published": "2026-12-15T21:47:00+00:00",
+  "added": "2026-12-16T04:29:51+00:00"
+ },
+ {
   "id": "648bc9e12471",
   "source": "MarketWatch",
   "link": "https://www.marketwatch.com/story/principal-financials-401-k-plans-are-back-online-following-cybersecurity-outage-e7fa4735?mod=mw_rss_topstories",
@@ -1211,76 +1261,5 @@
   "category": "companies",
   "published": "2026-12-12T00:13:00+00:00",
   "added": "2026-12-12T08:30:44+00:00"
- },
- {
-  "id": "8bd6dca5dcd7",
-  "source": "Financial Times",
-  "link": "https://www.ft.com/content/0a31936f-c3c5-4fac-a9b6-06970fa717f7?syn-25a6b1a6=1",
-  "title_uk": "Акції компаній з кібербезпеки стрімко зросли на тлі побоювань щодо ШІ",
-  "summary_uk": "Інвестори активно вкладають гроші в сектор кібербезпеки. Ринок побоюється, що штучний інтелект може різко посилити кіберзагрози, а отже, попит на захист зростатиме.",
-  "category": "markets",
-  "published": "2026-12-11T21:00:06+00:00",
-  "added": "2026-12-12T08:30:44+00:00"
- },
- {
-  "id": "a2a6453603cd",
-  "source": "Bloomberg",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-11/sec-moves-to-overhaul-short-seller-securities-lending-reporting",
-  "title_uk": "SEC запропонувала переглянути правила звітності для коротких продавців",
-  "summary_uk": "Комісія з цінних паперів і бірж США виступила з пропозицією змінити вимоги до звітування про короткі продажі та пов'язане з ними кредитування цінних паперів. Це ще один крок регулятора під керівництвом Пола Аткінса до пом'якшення регуляторного навантаження.",
-  "category": "policy",
-  "published": "2026-12-11T21:58:25+00:00",
-  "added": "2026-12-12T08:30:44+00:00"
- },
- {
-  "id": "d537958bc8b8",
-  "source": "Bloomberg",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-11/cmbs-bondholders-suffer-100-loss-in-unprecedented-wipeout",
-  "title_uk": "Власники CMBS, пов'язаних із найбільшим ТРЦ Нью-Йорка, втратили 100% вкладень",
-  "summary_uk": "Інвестори в цінні папери, забезпечені комерційною іпотекою під найбільший торговельний центр Нью-Йорка, повністю втратили вкладені кошти. За даними Bloomberg, такого удару по цьому класу активів ще не було.",
-  "category": "markets",
-  "published": "2026-12-11T23:36:40+00:00",
-  "added": "2026-12-12T08:30:44+00:00"
- },
- {
-  "id": "87187d00a650",
-  "source": "Financial Times",
-  "link": "https://www.ft.com/content/279cd337-c20c-4e8b-ba73-6fc95491b07c?syn-25a6b1a6=1",
-  "title_uk": "Сенат США ухвалив тимчасове фінансування й відвернув шатдаун уряду",
-  "summary_uk": "Сенатори схвалили короткостроковий законопроєкт, який зберігає державні видатки на поточному рівні. Тепер документ має підписати Дональд Трамп, після чого загроза зупинки роботи федерального уряду буде знята.",
-  "category": "policy",
-  "published": "2026-12-12T02:26:58+00:00",
-  "added": "2026-12-12T08:30:44+00:00"
- },
- {
-  "id": "digest-2026-12-12",
-  "kind": "digest",
-  "category": "digest",
-  "title_uk": "Ранковий дайджест: 12 грудня",
-  "summary_uk": "Три головні події фінансового світу за минулу добу.",
-  "source": "Fuzion Societe",
-  "link": "https://t.me/fuzionsoc",
-  "items": [
-   {
-    "title_uk": "Трамп заявив, що Путін погодився на святкове перемир'я в Україні",
-    "summary_uk": "За словами президента США, після «продуктивної» телефонної розмови російський лідер погодився призупинити бойові дії на свята.",
-    "source": "Financial Times",
-    "link": "https://www.ft.com/content/1f659276-6b8d-47a9-8eab-72d02a3b3b73?syn-25a6b1a6=1"
-   },
-   {
-    "title_uk": "Розпродаж технологічних акцій перекинувся на інші ринки",
-    "summary_uk": "Через тривогу щодо фінансування ШІ інвестори скидали різні активи, ф'ючерси на Nasdaq 100 втратили 1,2%, а попитом користувалися лише трежеріс.",
-    "source": "Bloomberg",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-11/the-opening-trade-12-11-2026-video"
-   },
-   {
-    "title_uk": "Нафта подешевшала до чотиримісячного мінімуму на надіях на мир з Іраном",
-    "summary_uk": "Brent упала більш ніж на 5% після усунення Нетаньяху з посади прем'єра Ізраїлю та резолюції Палати представників США про виведення військ.",
-    "source": "Financial Times",
-    "link": "https://www.ft.com/content/ae1d8740-dca7-4230-ab81-7c242f0e7018?syn-25a6b1a6=1"
-   }
-  ],
-  "published": "2026-12-12T05:45:45+00:00",
-  "added": "2026-12-12T05:45:45+00:00"
  }
 ]
