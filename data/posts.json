@@ -1,5 +1,55 @@
 [
  {
+  "id": "648bc9e12471",
+  "source": "MarketWatch",
+  "link": "https://www.marketwatch.com/story/principal-financials-401-k-plans-are-back-online-following-cybersecurity-outage-e7fa4735?mod=mw_rss_topstories",
+  "title_uk": "Principal Financial відновила доступ до пенсійних рахунків після кіберінциденту",
+  "summary_uk": "Клієнти американської Principal Financial знову можуть проводити операції в пенсійних планах 401(k). Раніше через інцидент із кібербезпекою тисячі людей втратили доступ до своїх рахунків, повідомляє MarketWatch.",
+  "category": "companies",
+  "published": "2026-12-15T15:47:00+00:00",
+  "added": "2026-12-16T00:29:52+00:00"
+ },
+ {
+  "id": "21dc767d7744",
+  "source": "Financial Times",
+  "link": "https://www.ft.com/content/f704b453-3781-4075-9f4a-dc639f801972?syn-25a6b1a6=1",
+  "title_uk": "FT: за теплими зустрічами Трампа і Сі приховується глибока напруга між США та Китаєм",
+  "summary_uk": "Лідери США та Китаю провели чотири зустрічі за 12 місяців, що Financial Times називає історичним показником. Водночас, за оцінкою видання, урочистостей на них було багато, а змістовних результатів — мало. Глибокі суперечності між двома країнами зберігаються.",
+  "category": "world",
+  "published": "2026-12-15T16:04:23+00:00",
+  "added": "2026-12-16T00:29:52+00:00"
+ },
+ {
+  "id": "b0c52a9ebd88",
+  "source": "MarketWatch",
+  "link": "https://www.marketwatch.com/story/nasdaq-100-forms-death-cross-in-worrying-sign-for-tech-stocks-7309ae68?mod=mw_rss_topstories",
+  "title_uk": "Nasdaq-100 сформував «хрест смерті» вперше з квітня 2025 року",
+  "summary_uk": "На графіку технологічного індексу Nasdaq-100 з'явився «хрест смерті» — сигнал технічного аналізу, який вважають тривожним для ринку. Востаннє таке траплялося під час тарифних потрясінь у квітні 2025 року. Розпродаж американських акцій тим часом посилюється, зазначає MarketWatch.",
+  "category": "markets",
+  "published": "2026-12-15T20:23:00+00:00",
+  "added": "2026-12-16T00:29:52+00:00"
+ },
+ {
+  "id": "4c9b96dae9ef",
+  "source": "Bloomberg",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-15/imperial-rejects-initial-bid-from-altria-japan-tobacco-ft",
+  "title_uk": "Imperial Brands відхилила пропозицію про поглинання від Altria і Japan Tobacco",
+  "summary_uk": "Тютюнова компанія Imperial Brands відмовилася від першої пропозиції про купівлю, яку зробили її конкуренти Altria Group і Japan Tobacco. Про це повідомляє Bloomberg із посиланням на Financial Times, яка спирається на обізнані джерела.",
+  "category": "companies",
+  "published": "2026-12-15T17:24:13+00:00",
+  "added": "2026-12-16T00:29:52+00:00"
+ },
+ {
+  "id": "600bd055d184",
+  "source": "Bloomberg",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-15/fed-s-williams-more-tightening-needed-to-curb-inflation-video",
+  "title_uk": "Глава ФРБ Нью-Йорка Вільямс: ставки у США доведеться підвищувати й надалі",
+  "summary_uk": "Президент Федерального резервного банку Нью-Йорка Джон Вільямс вважає, що ФРС має продовжити посилення монетарної політики. Інфляцію у США він назвав стійкою та надто високою. Про це Вільямс сказав у вівторок на заході Bloomberg.",
+  "category": "policy",
+  "published": "2026-12-15T18:51:03+00:00",
+  "added": "2026-12-16T00:29:52+00:00"
+ },
+ {
   "id": "fe15a31ef7b6",
   "source": "Financial Times",
   "link": "https://www.ft.com/content/37fa2e9c-9074-439f-bc87-785448890f1d?syn-25a6b1a6=1",
@@ -1232,55 +1282,5 @@
   ],
   "published": "2026-12-12T05:45:45+00:00",
   "added": "2026-12-12T05:45:45+00:00"
- },
- {
-  "id": "e96b39323bad",
-  "source": "The Wall Street Journal",
-  "link": "https://www.wsj.com/pro/bankruptcy/icahn-enterprises-bondholders-split-into-factions-ahead-of-debt-showdown-9ef612d6?mod=rss_markets_main",
-  "title_uk": "Кредитори Icahn Enterprises розкололися на два табори перед погашенням боргу",
-  "summary_uk": "Власники облігацій холдингу Карла Айкана радяться з двома різними юридичними фірмами. Це відбувається напередодні великого погашення боргу компанії, яке може перетворитися на протистояння з кредиторами.",
-  "category": "companies",
-  "published": "2026-12-11T18:12:00+00:00",
-  "added": "2026-12-12T04:29:58+00:00"
- },
- {
-  "id": "d2de4c9e7f8d",
-  "source": "The Wall Street Journal",
-  "link": "https://www.wsj.com/finance/stocks/u-s-stocks-mixed-as-major-indexes-slide-for-the-week-430c7b4f?mod=rss_markets_main",
-  "title_uk": "Американські індекси завершили тиждень зниженням попри стабілізацію в п'ятницю",
-  "summary_uk": "У п'ятницю фондовий ринок США закрився різноспрямовано і не зміг відіграти значні втрати за тиждень. Різке падіння цін на нафту врівноважило побоювання інвесторів, що масштабне будівництво інфраструктури для штучного інтелекту доведеться згорнути.",
-  "category": "markets",
-  "published": "2026-12-11T22:13:00+00:00",
-  "added": "2026-12-12T04:29:58+00:00"
- },
- {
-  "id": "6f1904e0b12f",
-  "source": "Financial Times",
-  "link": "https://www.ft.com/content/48ce1d2e-c967-474a-b156-be59fdbd7565?syn-25a6b1a6=1",
-  "title_uk": "Ryanair повідомила про витік даних 500 тисяч клієнтів",
-  "summary_uk": "За даними авіакомпанії, інцидент стався на боці платіжного процесора Apexx. До сторонніх потрапили імена, адреси та номери бронювань близько пів мільйона пасажирів.",
-  "category": "companies",
-  "published": "2026-12-11T19:55:42+00:00",
-  "added": "2026-12-12T04:29:58+00:00"
- },
- {
-  "id": "edbdf4686532",
-  "source": "Bloomberg",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-12/imf-approves-1-2-billion-in-loans-to-bolster-pakistan-finances",
-  "title_uk": "МВФ схвалив виділення Пакистану $1,2 млрд кредитів",
-  "summary_uk": "Міжнародний валютний фонд погодив транш на $1,2 млрд для Пакистану. Кошти мають підтримати державні фінанси країни, яка відчуває економічні наслідки конфлікту на Близькому Сході.",
-  "category": "world",
-  "published": "2026-12-12T01:21:50+00:00",
-  "added": "2026-12-12T04:29:58+00:00"
- },
- {
-  "id": "a883499a47b6",
-  "source": "Bloomberg",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-12/china-orders-state-firms-to-back-property-push-reforms",
-  "title_uk": "Китай доручив держкомпаніям підтримати ринок нерухомості та реформи",
-  "summary_uk": "Влада Китаю закликала державні компанії допомогти сформувати нову модель девелопменту. Це частина реформ, покликаних оживити галузь нерухомості, яка перебуває в глибокій кризі. Стан китайського будівництва впливає на світовий попит на сировину, зокрема сталь і руду.",
-  "category": "economy",
-  "published": "2026-12-12T03:33:19+00:00",
-  "added": "2026-12-12T04:29:58+00:00"
  }
 ]
