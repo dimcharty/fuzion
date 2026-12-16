@@ -1,5 +1,60 @@
 [
  {
+  "id": "e97ba4cfe139",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "DP World's Potential Stake Sale in London Terminal",
+  "teaser": "Dubai’s DP World is evaluating a range of options including potentially selling a minority stake in its London Gateway terminal to fund the spending required to transform it into the UK’s largest container port. Bloomberg News' Omar El Chmouri discusses with Abeer Abu Omar on…",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-16/dp-world-s-potential-stake-sale-in-london-terminal-video",
+  "published": "2026-12-16T06:21:16+00:00",
+  "seen": "2026-12-16T06:35:21+00:00"
+ },
+ {
+  "id": "c1e8d14acb66",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Putin Tells Aides He’ll Take All of Ukraine’s Donbas by June",
+  "teaser": "President Vladimir Putin has told advisers he’s confident that Russian forces will capture the rest of the Donbas region by June, according to people familiar with his thinking. Bloomberg’s Michael Heath has more. (Source: Bloomberg)",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-16/putin-sees-donbas-capture-by-june-sources-say-video",
+  "published": "2026-12-16T05:54:39+00:00",
+  "seen": "2026-12-16T06:35:21+00:00"
+ },
+ {
+  "id": "6597094c88a5",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "‘China Recession’ Risk Is Back on BofA’s Radar After Over Decade",
+  "teaser": "Bank of America Corp. thinks it’s time for investors to start taking the possibility of a severe economic downturn in China more seriously.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-16/-china-recession-risk-is-back-on-bofa-s-radar-after-over-decade",
+  "published": "2026-12-16T05:52:29+00:00",
+  "seen": "2026-12-16T06:35:21+00:00"
+ },
+ {
+  "id": "8228b6296ecf",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Trump Warns Against Pushing Nvidia’s Huang to China",
+  "teaser": "\"Bloomberg: The Asia Trade\" brings you everything you need to know to get ahead as the trading day begins in Asia. Bloomberg TV is live from Sydney and Hong Kong with Haidi Stroud-Watts and Annabelle Droulers, getting insight and analysis from newsmakers and industry leaders on…",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-16/the-asia-trade-12-16-2026-video",
+  "published": "2026-12-16T05:35:09+00:00",
+  "seen": "2026-12-16T06:35:21+00:00"
+ },
+ {
+  "id": "76764e2c32e7",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Taiwan Stocks Bounce Back on Suspected Buying by Government Fund",
+  "teaser": "Taiwanese stocks staged a sharp rebound from an early selloff, with traders pointing to likely intervention by the island’s government-backed stabilization fund.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-16/taiwan-stocks-bounce-back-on-suspected-buying-by-government-fund",
+  "published": "2026-12-16T05:34:55+00:00",
+  "seen": "2026-12-16T06:35:21+00:00"
+ },
+ {
   "id": "a9f47f3720db",
   "source": "Bloomberg",
   "lang": "en",
@@ -3242,61 +3297,6 @@
   "teaser": "Europe may be far behind the US in advancing artificial intelligence, but Brussels is now moving faster than Washington in trying to protect white-collar workers increasingly in AI’s crosshairs.",
   "link": "https://www.bloomberg.com/news/articles/2026-12-14/office-workers-brain-data-under-scrutiny-in-eu-bid-to-manage-ai",
   "published": "2026-12-14T16:00:00+00:00",
-  "seen": "2026-12-14T16:30:31+00:00"
- },
- {
-  "id": "0f09035daa5f",
-  "source": "Економічна правда",
-  "lang": "uk",
-  "weight": 7,
-  "title": "Родинний клуб: факти про компанію, акції та історії реальних переможців",
-  "teaser": "",
-  "link": "https://epravda.com.ua/biznes/rodinniy-klub-fakti-pro-kompaniyu-akciji-ta-peremozhciv-828521/",
-  "published": "2026-12-14T16:00:00+00:00",
-  "seen": "2026-12-15T05:45:31+00:00"
- },
- {
-  "id": "3812d6477e9f",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Saudis Ink Final Step Toward Massive F-35 Contract With Lockheed",
-  "teaser": "Saudi Arabia and the US have agreed on the kingdom’s purchase of up to 48 F-35 jets and to begin talks with Lockheed Martin Corp for a signed contract worth as much as $24.3 billion for the first-time sale, according to three people familiar with the situation.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-14/saudis-ink-final-step-toward-massive-f-35-contract-with-lockheed",
-  "published": "2026-12-14T15:53:29+00:00",
-  "seen": "2026-12-14T16:30:31+00:00"
- },
- {
-  "id": "7ebbea74993a",
-  "source": "Економічна правда",
-  "lang": "uk",
-  "weight": 7,
-  "title": "Нацбанк показав курс валют на вівторок 15 грудня",
-  "teaser": "",
-  "link": "https://epravda.com.ua/finances/valyutni-kursi-nbu-dolar-zrostaye-do-45-33-grn-yevro-znizhuyetsya-do-48-78-grn-828686/",
-  "published": "2026-12-14T15:50:00+00:00",
-  "seen": "2026-12-15T05:45:31+00:00"
- },
- {
-  "id": "21c43e38f0dd",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "Real-Estate Investors Have Found a Neat New Way to Offset Tax: Buy a Carwash",
-  "teaser": "Property owners are buying carwash businesses because their favorable tax treatment under Trump’s tax law helps offset capital gains.",
-  "link": "https://www.wsj.com/finance/investing/real-estate-investors-have-found-a-neat-new-way-to-offset-tax-buy-a-carwash-299b4e3c?mod=rss_markets_main",
-  "published": "2026-12-14T15:49:00+00:00",
-  "seen": "2026-12-16T04:30:02+00:00"
- },
- {
-  "id": "81bc4370fe66",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Zimbabwe Pays a Further $20 Million in Farm Seizure Compensation",
-  "teaser": "Zimbabwe paid foreign governments a $20 million installment in farm seizure compensation last month, said Finance Minister Mthuli Ncube, taking the total paid out so far to $60 million.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-14/zimbabwe-pays-a-further-20-million-in-farm-seizure-compensation",
-  "published": "2026-12-14T15:48:14+00:00",
   "seen": "2026-12-14T16:30:31+00:00"
  }
 ]
