@@ -1,5 +1,65 @@
 [
  {
+  "id": "5ed5485c2e18",
+  "source": "Bloomberg",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-16/altria-japan-tobacco-offer-28-5-billion-for-imperial-brands",
+  "title_uk": "Altria і Japan Tobacco підвищили пропозицію за Imperial Brands до £28,5 млрд",
+  "summary_uk": "Тютюнові компанії Altria та Japan Tobacco подали нову, вищу пропозицію про купівлю британської Imperial Brands — близько $36,3 млрд. Дві попередні спроби Imperial Brands відхилила.",
+  "category": "companies",
+  "published": "2026-12-16T16:17:50+00:00",
+  "added": "2026-12-16T20:29:53+00:00"
+ },
+ {
+  "id": "ffc3bf57b305",
+  "source": "The Wall Street Journal",
+  "link": "https://www.wsj.com/finance/currencies/the-dollar-is-on-an-ai-fueled-bull-run-7cfe7f5b?mod=rss_markets_main",
+  "title_uk": "Долар зміцнився до максимуму майже за два роки на хвилі ШІ",
+  "summary_uk": "Американська валюта досягла найвищого рівня майже за два роки. The Wall Street Journal пов'язує це зростання з бумом штучного інтелекту й навіть пропонує для нього окрему назву — «чіподолар».",
+  "category": "markets",
+  "published": "2026-12-16T17:55:00+00:00",
+  "added": "2026-12-16T20:29:53+00:00"
+ },
+ {
+  "id": "97ceca6842a7",
+  "source": "Financial Times",
+  "link": "https://www.ft.com/content/23ab4256-96d2-4321-b0ef-de661412e14e?syn-25a6b1a6=1",
+  "title_uk": "У ФРС попередили про загрозу фінансовій стабільності через бум ШІ",
+  "summary_uk": "Заступниця голови ФРС з банківського нагляду Мішель Боумен вказала на ризики, пов'язані з ажіотажем навколо штучного інтелекту. За її словами, акції можуть різко подешевшати, якщо віддача від вкладень у технології не виправдає сподівань.",
+  "category": "markets",
+  "published": "2026-12-16T16:29:09+00:00",
+  "added": "2026-12-16T20:29:53+00:00"
+ },
+ {
+  "id": "7ae183a431dc",
+  "source": "Bloomberg",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-16/opec-chief-rejects-widespread-forecasts-for-global-oil-surplus",
+  "title_uk": "Очільник ОПЕК відкинув прогнози надлишку нафти у світі",
+  "summary_uk": "Найвищий посадовець ОПЕК заявив, що організація зовсім не очікує глобального профіциту нафти. Його позиція розходиться з поширеними прогнозами, за якими пропозиція на ринку перевищить попит.",
+  "category": "energy",
+  "published": "2026-12-16T16:44:53+00:00",
+  "added": "2026-12-16T20:29:53+00:00"
+ },
+ {
+  "id": "9e06f39c3450",
+  "source": "Financial Times",
+  "link": "https://www.ft.com/content/4cd7dc53-ae26-4334-bc1f-3c11f7c075c6?syn-25a6b1a6=1",
+  "title_uk": "Іран посилив атаки на танкери біля Ормузької протоки",
+  "summary_uk": "Тиждень став для суден одним із найважчих за кількістю нападів від початку останньої війни США та Ізраїлю проти Ірану. За даними Financial Times, у такий спосіб Тегеран намагається тиснути на торгівлю нафтою.",
+  "category": "energy",
+  "published": "2026-12-16T16:36:33+00:00",
+  "added": "2026-12-16T20:29:53+00:00"
+ },
+ {
+  "id": "67b8c2ee4de0",
+  "source": "MarketWatch",
+  "link": "https://www.marketwatch.com/story/global-central-banks-are-poised-for-a-rare-wave-of-synchronized-rate-hikes-here-is-what-markets-expect-7bd13d3b?mod=mw_rss_topstories",
+  "title_uk": "ЄЦБ, Банк Англії та Банк Японії готуються підвищити ставки майже одночасно",
+  "summary_uk": "Цього тижня ринки чекають на підвищення ставок одразу від трьох великих центробанків: європейського, британського та японського. MarketWatch зазначає, що така синхронність трапляється рідко. Для України рішення ЄЦБ важливе через тісні торговельні та фінансові зв'язки з єврозоною.",
+  "category": "policy",
+  "published": "2026-12-16T15:41:00+00:00",
+  "added": "2026-12-16T20:29:53+00:00"
+ },
+ {
   "id": "6f96af28ea34",
   "source": "MarketWatch",
   "link": "https://www.marketwatch.com/story/did-new-york-fed-president-john-williams-just-tip-the-central-banks-hand-goldman-sachs-thinks-so-865311a8?mod=mw_rss_topstories",
@@ -1201,86 +1261,5 @@
   "category": "ukraine",
   "published": "2026-12-13T02:54:44+00:00",
   "added": "2026-12-13T08:30:05+00:00"
- },
- {
-  "id": "digest-2026-12-13",
-  "kind": "digest",
-  "category": "digest",
-  "title_uk": "Ранковий дайджест: 13 грудня",
-  "summary_uk": "Три головні події фінансового світу за минулу добу.",
-  "source": "Fuzion Societe",
-  "link": "https://t.me/fuzionsoc",
-  "items": [
-   {
-    "title_uk": "Трамп: Путін долучиться до саміту G20 онлайн, Зеленського відсторонено",
-    "summary_uk": "За словами Трампа, Путін візьме участь у дводенному саміті G20 у Маямі дистанційно, тоді як українського лідера до зустрічі не залучили.",
-    "source": "Bloomberg",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-13/trump-says-putin-will-zoom-into-g20-sidelines-zelenskyy"
-   },
-   {
-    "title_uk": "Іран розширює атаки, щоб обмежити експорт нафти з Перської затоки",
-    "summary_uk": "Після ударів по суднах біля Фуджейри в Оманській затоці судновласники переглядають схему перевантаження нафти з танкера на танкер.",
-    "source": "Financial Times",
-    "link": "https://www.ft.com/content/ed09fb88-32de-4cb7-b21b-5bcb855ac369?syn-25a6b1a6=1"
-   },
-   {
-    "title_uk": "Акції вартості випереджають акції зростання з найбільшим відривом з 2000 року",
-    "summary_uk": "На тлі згортання ШІ-буму інвестори масово перекладають кошти в акції компаній традиційної економіки.",
-    "source": "The Wall Street Journal",
-    "link": "https://www.wsj.com/finance/stocks/value-stocks-are-outperforming-high-growth-firms-by-widest-margin-since-2000-2704d28e?mod=rss_markets_main"
-   }
-  ],
-  "published": "2026-12-13T05:45:21+00:00",
-  "added": "2026-12-13T05:45:21+00:00"
- },
- {
-  "id": "9e2da4898774",
-  "source": "Bloomberg",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-12/peru-ends-informal-miners-permit-with-one-year-grace-period",
-  "title_uk": "Перу скасовує спецдозвіл для неформальних золотих і мідних копалень",
-  "summary_uk": "Сенат Перу проголосував за припинення дії дозволу, який давав змогу неформальним видобувачам золота й міді працювати за спрощеними вимогами; на перехід відведено рік. Раніше лунали попередження, що прибутковий видобуток прикривав діяльність організованої злочинності.",
-  "category": "world",
-  "published": "2026-12-12T20:45:47+00:00",
-  "added": "2026-12-13T04:29:51+00:00"
- },
- {
-  "id": "80c89d3eefc1",
-  "source": "Financial Times",
-  "link": "https://www.ft.com/content/ef91c505-17dc-4c0a-8553-7d03a43ea5d3?syn-25a6b1a6=1",
-  "title_uk": "Венс оголосив кінець глобалізму, відточуючи популістську риторику",
-  "summary_uk": "Віцепрезидент США Джей Ді Венс заявив представникам бізнесу про кінець епохи глобалізму. За його словами, якщо працівники не отримають частки економічного успіху, компанії можуть зіткнутися з «відплатою» з боку соціалістів.",
-  "category": "policy",
-  "published": "2026-12-12T23:24:37+00:00",
-  "added": "2026-12-13T04:29:51+00:00"
- },
- {
-  "id": "96e7e10a424f",
-  "source": "Bloomberg",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-13/ai-boom-s-biggest-leveraged-etf-bet-ends-in-crash-and-reckoning",
-  "title_uk": "Кредитний ETF на акції SK Hynix пережив стрімкий злет і обвал разом з ШІ-бумом",
-  "summary_uk": "Біржовий фонд із кредитним плечем, що ставив на акції південнокорейського виробника чипів SK Hynix, став одним із символів цьогорічного злету й падіння ринку штучного інтелекту. Його історія показує ризики гонитви за надвисокою дохідністю.",
-  "category": "markets",
-  "published": "2026-12-13T00:00:00+00:00",
-  "added": "2026-12-13T04:29:51+00:00"
- },
- {
-  "id": "76a8b65b7679",
-  "source": "The Wall Street Journal",
-  "link": "https://www.wsj.com/finance/stocks/value-stocks-are-outperforming-high-growth-firms-by-widest-margin-since-2000-2704d28e?mod=rss_markets_main",
-  "title_uk": "Акції вартості випереджають компанії швидкого зростання з найбільшим відривом з 2000 року",
-  "summary_uk": "Розрив між дохідністю акцій вартості та паперів компаній швидкого зростання став найбільшим із 2000 року. На тлі згортання буму навколо штучного інтелекту інвестори переводять кошти в компанії традиційної економіки.",
-  "category": "markets",
-  "published": "2026-12-13T00:00:00+00:00",
-  "added": "2026-12-13T04:29:51+00:00"
- },
- {
-  "id": "c3c19639fefe",
-  "source": "Financial Times",
-  "link": "https://www.ft.com/content/70e1687d-5dcb-4671-a2ed-1d74edb8ee49?syn-25a6b1a6=1",
-  "title_uk": "Канада та Індія домовилися скасувати або знизити 95% мит",
-  "summary_uk": "Канада й Індія підписали угоду, за якою мита на 95% товарів будуть скасовані або зменшені. Документ ухвалили наприкінці візиту прем'єра Індії Нарендри Моді, і він означає помітне потепління у стосунках двох країн.",
-  "category": "world",
-  "published": "2026-12-12T23:21:34+00:00",
-  "added": "2026-12-13T04:29:51+00:00"
  }
 ]
