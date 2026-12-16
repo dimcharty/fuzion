@@ -1,5 +1,126 @@
 [
  {
+  "id": "1025223d3f04",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Strong Stocks Rebound Is No Green Light: Market Analysis",
+  "teaser": "Anna Edwards, Valerie Tytel and Mark Cudmore break down today's key themes for analysts and investors on \"Bloomberg: The Opening Trade.\" (Source: Bloomberg)",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-16/strong-stocks-rebound-is-no-green-light-3-minutes-mliv-video",
+  "published": "2026-12-16T08:25:35+00:00",
+  "seen": "2026-12-16T08:30:10+00:00"
+ },
+ {
+  "id": "13095eede1c2",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Zara Owner Tops LVMH in Market Value for First Time Since 2017",
+  "teaser": "Zara owner Inditex SA was set to overtake French luxury giant LVMH in market capitalization to be Europe’s most valuable fashion stock, as resilient demand for more affordable clothing contrasts with a slowdown in luxury spending.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-16/zara-owner-tops-lvmh-in-market-value-for-first-time-since-2017",
+  "published": "2026-12-16T08:16:48+00:00",
+  "seen": "2026-12-16T08:30:10+00:00"
+ },
+ {
+  "id": "6b4c04690008",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Pimco Says Bonds Signal Confidence in Fed’s Inflation Fight",
+  "teaser": "Pimco President Christian Stracke discusses the outlook for bond yields and Federal Reserve policy. \"What's happening with the shape of the curve, what's happening with breakeven inflation rates, all speaks to the market believing that the Fed has credibility, will succeed in…",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-16/pimco-bonds-signal-confidence-in-fed-s-inflation-fight-video",
+  "published": "2026-12-16T08:00:34+00:00",
+  "seen": "2026-12-16T08:30:10+00:00"
+ },
+ {
+  "id": "fc0377a5e3a3",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "Companies Tied to Dodgers Owner Mark Walter Get All-Clear in Federal Criminal Probe",
+  "teaser": "Three insurers and Guggenheim Partners are no longer targets in the investigation, which authorities told the firms is ongoing.",
+  "link": "https://www.wsj.com/finance/regulation/guggenheim-walter-insurers-are-told-they-are-no-longer-target-subject-in-criminal-probe-8ab6a1a2?mod=rss_markets_main",
+  "published": "2026-12-16T07:59:00+00:00",
+  "seen": "2026-12-16T08:30:10+00:00"
+ },
+ {
+  "id": "c7990649ebb4",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Pound Falls After UK Inflation Comes in Cooler Than Forecast",
+  "teaser": "Plus, Imperial Brands is reported to have rejected a takeover bid from rivals",
+  "link": "https://www.bloomberg.com/news/newsletters/2026-12-16/pound-falls-after-uk-inflation-comes-in-cooler-than-forecast",
+  "published": "2026-12-16T07:56:50+00:00",
+  "seen": "2026-12-16T08:30:10+00:00"
+ },
+ {
+  "id": "3e290f12b934",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Mark Walter’s Insurance Firms No Longer Subject of DOJ Probe",
+  "teaser": "The insurance companies controlled by Mark Walter were notified that they are no longer the subject of an investigation by US prosecutors, who had been probing their failure to disclose billions of dollars of inter-company loans.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-16/mark-walter-s-insurance-firms-no-longer-subject-of-doj-probe",
+  "published": "2026-12-16T07:37:29+00:00",
+  "seen": "2026-12-16T08:30:10+00:00"
+ },
+ {
+  "id": "fd799c1567c0",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "U.S. Treasury Yields Little Changed as Inflation Risks, Tech Concerns Prevail",
+  "teaser": "Treasury yields were little changed in Asian trade as investors weighed persistent inflation risks and concerns over artificial-intelligence spending in the technology sector.",
+  "link": "https://www.wsj.com/finance/commodities-futures/u-s-treasury-yields-little-changed-as-inflation-risks-tech-concerns-prevail-378b41de?mod=rss_markets_main",
+  "published": "2026-12-16T07:32:00+00:00",
+  "seen": "2026-12-16T08:30:10+00:00"
+ },
+ {
+  "id": "f503703054c8",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "China says Trump and Xi agreed to ‘co-operate’ on chips",
+  "teaser": "US president offered to export more semiconductors despite scrutiny over Nvidia scandal, Chinese state media says",
+  "link": "https://www.ft.com/content/4dde5305-3c91-4275-b672-f2de32cfc536?syn-25a6b1a6=1",
+  "published": "2026-12-16T07:12:40+00:00",
+  "seen": "2026-12-16T08:30:10+00:00"
+ },
+ {
+  "id": "94185c8dbad3",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Trump-Xi Talks Yield Little Progress on Trade & AI",
+  "teaser": "Insight with Haslinda Amin, a daily news program featuring in-depth, high-profile interviews and analysis to give viewers the complete picture on the stories that matter. The show features prominent leaders spanning the worlds of business, finance, politics and culture. (Source:…",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-16/insight-with-haslinda-amin-12-16-26-video",
+  "published": "2026-12-16T07:05:21+00:00",
+  "seen": "2026-12-16T08:30:10+00:00"
+ },
+ {
+  "id": "1ae8b47c9956",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "French Stocks, Bonds Tempt Bargain Hunters Looking for a Bounce",
+  "teaser": "France’s beaten-down stocks and bonds are staging an end-of-year rally on speculation the country might be able to avert some of the scenarios that investors fear the most.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-16/french-stocks-bonds-tempt-bargain-hunters-looking-for-a-bounce",
+  "published": "2026-12-16T07:00:00+00:00",
+  "seen": "2026-12-16T08:30:10+00:00"
+ },
+ {
+  "id": "4ef14b49235d",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "FTSE 100 Live: Pound Hits 20-Month Low as Traders Trim BOE Hike Bets",
+  "teaser": "",
+  "link": "https://www.bloomberg.com/news/live-blog/2026-12-16/ftse-100-live-updates-inflation-cpi-data-ai-stocks-pound-bonds-nvidia-g20-bitcoin-what-s-moving-uk-markets-right-now-markets-today",
+  "published": "2026-12-16T06:48:18+00:00",
+  "seen": "2026-12-16T08:30:10+00:00"
+ },
+ {
   "id": "e97ba4cfe139",
   "source": "Bloomberg",
   "lang": "en",
@@ -108,6 +229,17 @@
   "link": "https://www.ft.com/content/03583f89-f8b2-4b82-8fc3-ee14fea4a323?syn-25a6b1a6=1",
   "published": "2026-12-16T05:00:25+00:00",
   "seen": "2026-12-16T05:45:21+00:00"
+ },
+ {
+  "id": "c881c326e05b",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Far-right German regional premier moves to dismantle public broadcasters",
+  "teaser": "AfD leader of Saxony-Anhalt accuses public service media of being ‘woke, anti-German and manipulative’",
+  "link": "https://www.ft.com/content/03b48fc7-873f-4b03-886c-a5555da04d9c?syn-25a6b1a6=1",
+  "published": "2026-12-16T05:00:25+00:00",
+  "seen": "2026-12-16T08:30:10+00:00"
  },
  {
   "id": "45402057f932",
@@ -3166,137 +3298,5 @@
   "link": "https://www.bloomberg.com/news/videos/2026-12-14/nigeria-is-deadliest-country-after-ukraine-report-finds-video",
   "published": "2026-12-14T17:17:02+00:00",
   "seen": "2026-12-14T20:30:01+00:00"
- },
- {
-  "id": "9c689bd9af56",
-  "source": "Економічна правда",
-  "lang": "uk",
-  "weight": 7,
-  "title": "Зеленський зустрівся з Пишним: йому вже обрали нову посаду",
-  "teaser": "",
-  "link": "https://epravda.com.ua/finances/pishniy-pislya-vidstavki-z-nbu-predstavlyatime-ukrajinu-pri-mvf-828691/",
-  "published": "2026-12-14T17:10:00+00:00",
-  "seen": "2026-12-15T05:45:31+00:00"
- },
- {
-  "id": "ede2a6a2b776",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Venezuela’s Gold Mines Draw UK-Indian Group to the Table",
-  "teaser": "A British-Indian conglomerate is in talks with Venezuela to gain access to some of the country’s most coveted gold deposits, as the government accelerates efforts to reopen mining to foreign investment.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-14/venezuela-s-gold-mines-draw-uk-indian-group-to-the-table",
-  "published": "2026-12-14T17:04:47+00:00",
-  "seen": "2026-12-14T20:30:01+00:00"
- },
- {
-  "id": "4f5218d67b83",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Nscale executive accused of stealing trade secrets from rival",
-  "teaser": "Lawsuit filed by Applied Digital accused UK neocloud’s chief revenue officer of ‘ongoing corporate espionage’ after leaving competitor",
-  "link": "https://www.ft.com/content/06004b65-6c63-458f-a7b3-da166ff5c0ad?syn-25a6b1a6=1",
-  "published": "2026-12-14T16:45:47+00:00",
-  "seen": "2026-12-14T20:30:01+00:00"
- },
- {
-  "id": "21526084bf38",
-  "source": "European Central Bank",
-  "lang": "en",
-  "weight": 8,
-  "title": "ECB selects design for new euro banknotes",
-  "teaser": "",
-  "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html",
-  "published": "2026-12-14T16:40:00+00:00",
-  "seen": "2026-12-14T20:30:01+00:00"
- },
- {
-  "id": "8fb2b48c1c58",
-  "source": "Економічна правда",
-  "lang": "uk",
-  "weight": 7,
-  "title": "АРМА знову спробує продати дев’ять суден, знизивши ціну",
-  "teaser": "Агентство з розшуку та менеджменту активів виставило на аукціон девʼять арештованих суден, вдвічі знизивши ціну лоту з попереднього аукціону – до 75,8 мільйона гривень.",
-  "link": "https://epravda.com.ua/biznes/arma-znovu-sprobuye-prodati-dev-yat-suden-znizivshi-cinu-828689/",
-  "published": "2026-12-14T16:40:00+00:00",
-  "seen": "2026-12-15T05:45:31+00:00"
- },
- {
-  "id": "c59decc0d33c",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "European Gas Drops Below €70 for First Time This Heating Season",
-  "teaser": "European natural gas slumped below €70 a megawatt-hour for the first time this heating season, a sharp turnaround for a market that’s been gripped by fears of a fresh energy crisis.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-14/european-gas-drops-below-70-for-first-time-since-september",
-  "published": "2026-12-14T16:34:06+00:00",
-  "seen": "2026-12-14T20:30:01+00:00"
- },
- {
-  "id": "aa76777c2db5",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "A Sense of Unease in the Financial System",
-  "teaser": "Trouble is bubbling in the plumbing.",
-  "link": "https://www.bloomberg.com/news/newsletters/2026-12-14/a-sense-of-unease-in-the-financial-system",
-  "published": "2026-12-14T16:23:47+00:00",
-  "seen": "2026-12-14T16:30:31+00:00"
- },
- {
-  "id": "fc37aae63755",
-  "source": "Економічна правда",
-  "lang": "uk",
-  "weight": 7,
-  "title": "Автогаз пережив найбільше подорожчання за дев'ять років",
-  "teaser": "",
-  "link": "https://epravda.com.ua/energetika/avtogaz-podorozhchav-na-27-za-misyac-828688/",
-  "published": "2026-12-14T16:20:00+00:00",
-  "seen": "2026-12-15T05:45:31+00:00"
- },
- {
-  "id": "76dcf7f0ed50",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Lula’s Budget Fight Is Early Warning for New Finance Chief",
-  "teaser": "The struggle to push Brazil’s latest fiscal package through Congress offers an early warning for incoming Finance Minister Luiz Carlos Trabuco: Winning investors’ confidence may prove easier than persuading President Luiz Inácio Lula da Silva and lawmakers to embrace the…",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-14/lula-s-budget-fight-is-early-warning-for-new-finance-chief",
-  "published": "2026-12-14T16:19:11+00:00",
-  "seen": "2026-12-14T16:30:31+00:00"
- },
- {
-  "id": "23edab58fc48",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "KKR’s McVey Shares Three Structural Investment Drivers for 2027",
-  "teaser": "Henry McVey, head of global macro and asset allocation at KKR, discusses the firm’s outlook for 2027 on \"Bloomberg Open Interest.” (Source: Bloomberg)",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-14/kkr-s-mcvey-3-structural-investment-drivers-for-2027-video",
-  "published": "2026-12-14T16:04:54+00:00",
-  "seen": "2026-12-14T16:30:31+00:00"
- },
- {
-  "id": "a6e4844903a6",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "California Targets Brokers in Fight Against Secret Home Listings",
-  "teaser": "California warned real estate agents that they could lose their licenses if they steer homeowners toward private listings so their brokerages can collect more in commissions.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-14/california-targets-brokers-in-fight-against-secret-home-listings",
-  "published": "2026-12-14T16:00:00+00:00",
-  "seen": "2026-12-14T16:30:31+00:00"
- },
- {
-  "id": "bd7f0fe827f5",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Office Workers’ Brain Data Under Scrutiny in EU Bid to Manage AI",
-  "teaser": "Europe may be far behind the US in advancing artificial intelligence, but Brussels is now moving faster than Washington in trying to protect white-collar workers increasingly in AI’s crosshairs.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-14/office-workers-brain-data-under-scrutiny-in-eu-bid-to-manage-ai",
-  "published": "2026-12-14T16:00:00+00:00",
-  "seen": "2026-12-14T16:30:31+00:00"
  }
 ]
