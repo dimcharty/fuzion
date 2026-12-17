@@ -1,5 +1,36 @@
 [
  {
+  "id": "digest-2026-12-17",
+  "kind": "digest",
+  "category": "digest",
+  "title_uk": "Ранковий дайджест: 17 грудня",
+  "summary_uk": "Три головні події фінансового світу за минулу добу.",
+  "source": "Fuzion Societe",
+  "link": "https://t.me/fuzionsoc",
+  "items": [
+   {
+    "title_uk": "Україна отримає від Світового банку $525 млн на залізницю",
+    "summary_uk": "Мінфін і Світовий банк уклали угоду, кошти за якою підуть на підтримку залізничної галузі країни.",
+    "source": "Економічна правда",
+    "link": "https://epravda.com.ua/finances/finansuvannya-zaliznic-ukrajina-ta-svitoviy-bank-uklali-ugodu-na-525-mln-828768/"
+   },
+   {
+    "title_uk": "Іран частіше атакує танкери біля Ормузької протоки",
+    "summary_uk": "Тиждень став одним із найважчих для суден від початку останньої війни США та Ізраїлю; мета ударів — обмежити торгівлю нафтою.",
+    "source": "Financial Times",
+    "link": "https://www.ft.com/content/4cd7dc53-ae26-4334-bc1f-3c11f7c075c6?syn-25a6b1a6=1"
+   },
+   {
+    "title_uk": "Долар піднявся до найвищого рівня майже за два роки",
+    "summary_uk": "Американську валюту підтримує бум штучного інтелекту, через що її вже жартома називають «чіпдоларом».",
+    "source": "The Wall Street Journal",
+    "link": "https://www.wsj.com/finance/currencies/the-dollar-is-on-an-ai-fueled-bull-run-7cfe7f5b?mod=rss_markets_main"
+   }
+  ],
+  "published": "2026-12-17T05:45:27+00:00",
+  "added": "2026-12-17T05:45:27+00:00"
+ },
+ {
   "id": "4492ac27cb5c",
   "source": "The Wall Street Journal",
   "link": "https://www.wsj.com/business/energy-oil/u-s-crude-oil-stockpiles-post-weekly-decline-e03bec8c?mod=rss_markets_main",
@@ -1250,16 +1281,6 @@
   "summary_uk": "На британському ринку знижки на автомобілі з бензиновими двигунами стали більшими, ніж на електромобілі. За даними FT, цінову війну спричинили наплив доступних китайських моделей і зростання популярності електрокарів.",
   "category": "companies",
   "published": "2026-12-13T05:00:09+00:00",
-  "added": "2026-12-13T16:30:04+00:00"
- },
- {
-  "id": "8ded298bcc33",
-  "source": "The Economist",
-  "link": "https://www.economist.com/finance-and-economics/2026/12/13/european-banks-lack-continental-scale-can-they-bulk-up",
-  "title_uk": "The Economist: європейським банкам бракує масштабу на рівні всього континенту",
-  "summary_uk": "The Economist аналізує, чи здатні банки Європи укрупнитися. За оцінкою видання, консолідація в секторі триває, але переважно в межах окремих країн, а не через транскордонні об'єднання.",
-  "category": "banks",
-  "published": "2026-12-13T11:27:47+00:00",
   "added": "2026-12-13T16:30:04+00:00"
  }
 ]
