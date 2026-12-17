@@ -1,5 +1,71 @@
 [
  {
+  "id": "19321c75f474",
+  "source": "MarketWatch",
+  "lang": "en",
+  "weight": 6,
+  "title": "Why the E.U. just fined TikTok $2 billion for acting like a ‘slot machine’ — and ordered it to kill infinite scroll",
+  "teaser": "The social media platform has been ordered to pay the largest fine given under the European Union’s Digital Services Act.",
+  "link": "https://www.marketwatch.com/story/why-the-e-u-just-fined-tiktok-2-billion-for-acting-like-a-slot-machine-and-ordered-it-to-kill-infinite-scroll-a0166743?mod=mw_rss_topstories",
+  "published": "2026-12-17T13:06:00+00:00",
+  "seen": "2026-12-17T13:11:14+00:00"
+ },
+ {
+  "id": "46d395d3dd7a",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "Inside the Top-Secret Production of Blackstone’s Wacky Holiday Video",
+  "teaser": "At the $1.4 trillion asset manager, nobody says no when President Jon Gray casts them in a sports-themed holiday spectacle.",
+  "link": "https://www.wsj.com/lifestyle/workplace/blackstone-holiday-video-steve-schwarzman-jon-gray-a8c51f85?mod=rss_markets_main",
+  "published": "2026-12-17T13:00:00+00:00",
+  "seen": "2026-12-17T13:11:14+00:00"
+ },
+ {
+  "id": "6c52adca8cf4",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Private Equity’s Slow IPO Year Leaves Hope for 2027 Revival",
+  "teaser": "Private equity-backed IPOs had a disappointing year despite blockbuster fundraising for just about everything else, but bankers see a path to a turnaround in 2027.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-17/private-equity-s-slow-ipo-year-leaves-hope-for-2027-revival",
+  "published": "2026-12-17T13:00:00+00:00",
+  "seen": "2026-12-17T13:11:14+00:00"
+ },
+ {
+  "id": "c7bdebbbe51c",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "Financial Services Roundup: Market Talk",
+  "teaser": "Find insight on Westpac, Lloyds, HSBC and more in the latest Market Talks covering Financial Services.",
+  "link": "https://www.wsj.com/business/financial-services-roundup-market-talk-18973d90?mod=rss_markets_main",
+  "published": "2026-12-17T12:37:00+00:00",
+  "seen": "2026-12-17T13:11:14+00:00"
+ },
+ {
+  "id": "73c9aa0a6c1c",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "Tech, Media & Telecom Roundup: Market Talk",
+  "teaser": "Find insight on Apple, Anthropic, CATL and more in the latest Market Talks covering Technology, Media and Telecom.",
+  "link": "https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-beb50e62?mod=rss_markets_main",
+  "published": "2026-12-17T12:30:00+00:00",
+  "seen": "2026-12-17T13:11:14+00:00"
+ },
+ {
+  "id": "39a6c9e508e7",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "BOE Keeps Rates on Hold in Surprise 5-4 Decision",
+  "teaser": "The Bank of England’s Monetary Policy Committee voted 5-4 to hold interest rates at 4% in its final meeting of the year. Economists surveyed by Bloomberg News expected an increase. Jonathan Ferro and Lisa Abramowicz have the details. (Source: Bloomberg)",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-17/boe-keeps-rates-on-hold-in-surprise-5-4-decision-video",
+  "published": "2026-12-17T12:29:00+00:00",
+  "seen": "2026-12-17T13:11:14+00:00"
+ },
+ {
   "id": "5aa62fc75a43",
   "source": "The Wall Street Journal",
   "lang": "en",
@@ -141,6 +207,17 @@
   "link": "https://www.bloomberg.com/news/videos/2026-12-17/como-o-boticario-virou-um-gigante-global-de-beleza-video",
   "published": "2026-12-17T11:47:36+00:00",
   "seen": "2026-12-17T12:30:11+00:00"
+ },
+ {
+  "id": "fb125b16fea5",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Burnham's 10-Year Vision for UK, Stocks Rally on Wave of AI Deals",
+  "teaser": "Andy Burnham promised billions of pounds of fresh investment in UK house-building, a cap on long-distance train travel and an overhaul of England’s struggling water system as the British prime minister fleshed out plans for a more activist state. Stocks climbed as a flurry of…",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-17/the-opening-trade-12-17-2026-video",
+  "published": "2026-12-17T11:44:56+00:00",
+  "seen": "2026-12-17T13:11:14+00:00"
  },
  {
   "id": "cd974b86f726",
@@ -1131,6 +1208,17 @@
   "link": "https://www.marketwatch.com/story/we-were-basically-flying-blind-schwab-customers-bristle-as-popular-thinkorswim-desktop-platform-hit-with-outage-ee7b726a?mod=mw_rss_topstories",
   "published": "2026-12-16T23:27:00+00:00",
   "seen": "2026-12-17T00:08:27+00:00"
+ },
+ {
+  "id": "eab173999ff3",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "Opinion | Time to Grab Putin’s Assets",
+  "teaser": "Trump officials yukking it up with Lavrov at Mar-a-Lago was a revolting spectacle.",
+  "link": "https://www.wsj.com/opinion/russian-assets-europe-vladimir-putin-g-20-f835fb54?mod=rss_markets_main",
+  "published": "2026-12-16T23:10:00+00:00",
+  "seen": "2026-12-17T13:11:14+00:00"
  },
  {
   "id": "cc95af697ccf",
@@ -2277,6 +2365,17 @@
   "seen": "2026-12-17T04:30:24+00:00"
  },
  {
+  "id": "091ba67e3c19",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "Euro Struggles as Markets Expect Limited ECB Rate Rises",
+  "teaser": "The euro was under pressure versus the dollar due to market expectations for limited European Central Bank interest-rate rises over the coming year, FxPro’s Alex Kuptsikevich said in a note.",
+  "link": "https://www.wsj.com/finance/currencies/yen-consolidates-against-dollar-but-may-strengthen-before-boj-meeting-b2d92e42?mod=rss_markets_main",
+  "published": "2026-12-16T15:15:00+00:00",
+  "seen": "2026-12-17T13:11:14+00:00"
+ },
+ {
   "id": "03582f7b6c88",
   "source": "Bloomberg",
   "lang": "en",
@@ -3198,105 +3297,6 @@
   "teaser": "A Saudi Arabia dynasty that rose to prominence as bankers to the kingdom’s rulers has expanded one of London’s leading family offices for Middle Eastern wealth as part of a global financial overhaul.",
   "link": "https://www.bloomberg.com/news/articles/2026-12-16/saudi-bank-dynasty-expands-london-family-office-in-global-revamp",
   "published": "2026-12-16T05:15:00+00:00",
-  "seen": "2026-12-16T05:45:21+00:00"
- },
- {
-  "id": "2eb662e57221",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Takaichi Gets 90-Second Chat With Xi",
-  "teaser": "Chinese President Xi Jinping and Japanese Prime Minister Sanae Takaichi spoke for about 90 seconds on the sidelines of the G20 summit in Miami, their longest public conversation since bilateral ties deteriorated more than a year ago. China has refused to hold official talks with…",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-16/takaichi-gets-90-second-chat-with-xi-video",
-  "published": "2026-12-16T05:13:49+00:00",
-  "seen": "2026-12-16T05:45:21+00:00"
- },
- {
-  "id": "8ed3e0d27c83",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "India’s Private Sector Activity Hits Seven-Month High, HSBC Says",
-  "teaser": "India’s private-sector activity expanded at the fastest pace in seven months in December, driven by stronger domestic demand for manufactured goods and a pickup in services exports, a flash survey by HSBC Holdings Plc. showed Wednesday.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-16/india-s-private-sector-accelerates-in-december-on-strong-demand",
-  "published": "2026-12-16T05:06:04+00:00",
-  "seen": "2026-12-16T05:45:21+00:00"
- },
- {
-  "id": "fd32bd9de568",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "How should Europe deal with a mercantilist China?",
-  "teaser": "The EU response to the flexing of Chinese economic muscle cannot be purely defensive",
-  "link": "https://www.ft.com/content/03583f89-f8b2-4b82-8fc3-ee14fea4a323?syn-25a6b1a6=1",
-  "published": "2026-12-16T05:00:25+00:00",
-  "seen": "2026-12-16T05:45:21+00:00"
- },
- {
-  "id": "c881c326e05b",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Far-right German regional premier moves to dismantle public broadcasters",
-  "teaser": "AfD leader of Saxony-Anhalt accuses public service media of being ‘woke, anti-German and manipulative’",
-  "link": "https://www.ft.com/content/03b48fc7-873f-4b03-886c-a5555da04d9c?syn-25a6b1a6=1",
-  "published": "2026-12-16T05:00:25+00:00",
-  "seen": "2026-12-16T08:30:10+00:00"
- },
- {
-  "id": "45402057f932",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Investors hunt for bonds poised to benefit from 2027 rate cuts",
-  "teaser": "Australian and Norwegian bonds rally as traders look for economies under strain from this year’s rise in borrowing costs",
-  "link": "https://www.ft.com/content/0f3f155a-5055-476a-a3db-350149d33a6c?syn-25a6b1a6=1",
-  "published": "2026-12-16T05:00:14+00:00",
-  "seen": "2026-12-16T05:45:21+00:00"
- },
- {
-  "id": "2bec5167110b",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "The battle to end Eurostar’s monopoly",
-  "teaser": "New entrants promise more routes and better services. But the incumbent is digging in",
-  "link": "https://www.ft.com/content/513c8b39-6c0e-442c-a5d4-6e01cd4d4078?syn-25a6b1a6=1",
-  "published": "2026-12-16T05:00:06+00:00",
-  "seen": "2026-12-16T05:45:21+00:00"
- },
- {
-  "id": "cfa1b7d066a0",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "What climate change can teach us about AI",
-  "teaser": "Authorities have failed to rein in the threat posed by one human creation and show no signs of changing their stance for the second",
-  "link": "https://www.ft.com/content/165754ca-e984-49ea-9f7e-f99f14c8575c?syn-25a6b1a6=1",
-  "published": "2026-12-16T05:00:06+00:00",
-  "seen": "2026-12-16T05:45:21+00:00"
- },
- {
-  "id": "3a2b41182869",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Bootleggers sell access to Anthropic’s Claude in China",
-  "teaser": "AI group bans the use of its models in the country to prevent exploitation of its capabilities, but a new workaround has been identified",
-  "link": "https://www.ft.com/content/d526e272-17b4-45c4-9ec2-408da36caf53?syn-25a6b1a6=1",
-  "published": "2026-12-16T05:00:06+00:00",
-  "seen": "2026-12-16T05:45:21+00:00"
- },
- {
-  "id": "bf478216bd68",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "AI-Fueled Deals Drive Wall Street to Brink of $5 Trillion Year",
-  "teaser": "Wall Street came to the cusp of a dealmaking record in 2026, after another year of blockbuster M&A tied to the rapid and still largely unchecked rise of artificial intelligence.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-16/ai-fueled-deals-drive-wall-street-to-brink-of-5-trillion-year",
-  "published": "2026-12-16T05:00:00+00:00",
   "seen": "2026-12-16T05:45:21+00:00"
  }
 ]
