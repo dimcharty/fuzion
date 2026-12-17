@@ -3245,6 +3245,17 @@
   "seen": "2026-12-16T00:30:06+00:00"
  },
  {
+  "id": "5451871e3d9a",
+  "source": "CNBC",
+  "lang": "en",
+  "weight": 6,
+  "title": "New York Fed President Williams points to more rate hikes, cites AI's impact",
+  "teaser": "Williams expressed confidence that inflation will continue to drift lower, but sees the central bank needing to continue to hike.",
+  "link": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html",
+  "published": "2026-12-15T20:34:26+00:00",
+  "seen": "2026-12-17T05:56:06+00:00"
+ },
+ {
   "id": "83a9434b54cb",
   "source": "Bloomberg",
   "lang": "en",
@@ -3286,17 +3297,6 @@
   "teaser": "BP CEO Meg O’Neill sat down with Bloomberg’s Romaine Bostick fresh off the company’s Strategy Day to outline the oil company’s plan to deliver more shareholder value. (Source: Bloomberg)",
   "link": "https://www.bloomberg.com/news/videos/2026-12-15/bp-ceo-hard-to-envision-a-world-with-less-volatility-video",
   "published": "2026-12-15T20:11:03+00:00",
-  "seen": "2026-12-15T20:30:21+00:00"
- },
- {
-  "id": "e1d82aef93d7",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "US Bank Regulators ‘Grappling’ With Evolving Threats as AI Booms",
-  "teaser": "Top US regulators are working to ensure banks are resilient to potential cyber attacks, with the head of the Federal Deposit Insurance Corp. saying the transition to a more secure post-quantum system needs to “speed up dramatically.”",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-15/us-bank-regulators-grappling-with-evolving-threats-as-ai-booms",
-  "published": "2026-12-15T20:07:06+00:00",
   "seen": "2026-12-15T20:30:21+00:00"
  }
 ]
