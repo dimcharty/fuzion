@@ -1,5 +1,55 @@
 [
  {
+  "id": "f12a99ce2499",
+  "source": "Financial Times",
+  "link": "https://www.ft.com/content/37b6cf99-d475-418b-acdf-57400f3a30b0?syn-25a6b1a6=1",
+  "title_uk": "Imperial Brands відхилила пропозицію Altria і Japan Tobacco на £28,8 млрд",
+  "summary_uk": "Тютюнова компанія Imperial Brands, акції якої торгуються в Лондоні, відмовилася від пропозиції про купівлю від конкурентів Altria і Japan Tobacco. На її думку, запропонована сума суттєво занижує вартість бізнесу.",
+  "category": "companies",
+  "published": "2026-12-17T08:09:28+00:00",
+  "added": "2026-12-17T12:29:58+00:00"
+ },
+ {
+  "id": "ea15b52fbab5",
+  "source": "The Wall Street Journal",
+  "link": "https://www.wsj.com/business/energy-oil/santos-jv-partners-take-final-investment-decision-on-13-85-billion-papua-lng-project-74a9eedb?mod=rss_markets_main",
+  "title_uk": "Santos, ExxonMobil і TotalEnergies схвалили СПГ-проєкт у Папуа-Новій Гвінеї на $13,85 млрд",
+  "summary_uk": "Австралійська Santos разом із партнерами, серед яких ExxonMobil і TotalEnergies, ухвалила остаточне інвестиційне рішення щодо проєкту Papua LNG. Загальні капітальні витрати на виробництво зрідженого газу в Папуа-Новій Гвінеї оцінюють приблизно у $13,85 млрд.",
+  "category": "energy",
+  "published": "2026-12-17T07:45:00+00:00",
+  "added": "2026-12-17T12:29:58+00:00"
+ },
+ {
+  "id": "3c831c023482",
+  "source": "Bloomberg",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-17/southeast-asia-stocks-set-for-bear-market-on-chip-curbs-dollar",
+  "title_uk": "Акції Південно-Східної Азії на межі «ведмежого» ринку",
+  "summary_uk": "Фондові ринки Південно-Східної Азії наблизилися до «ведмежої» території. На економічні перспективи регіону тиснуть міцний долар і невизначеність довкола обмежень США щодо чипів.",
+  "category": "markets",
+  "published": "2026-12-17T01:08:40+00:00",
+  "added": "2026-12-17T12:29:58+00:00"
+ },
+ {
+  "id": "870652942ecf",
+  "source": "Financial Times",
+  "link": "https://www.ft.com/content/cb076129-462c-45b9-b0a0-23aa34c68b5c?syn-25a6b1a6=1",
+  "title_uk": "Економісти допускають зростання ставки Банку Японії понад 2% наступного року",
+  "summary_uk": "Ставка в Японії у 2027 році може перевищити 2%, вважають економісти. У п'ятницю від центробанку очікують чергового підвищення, тож увага переходить до того, як швидко він посилюватиме політику далі.",
+  "category": "policy",
+  "published": "2026-12-17T03:51:22+00:00",
+  "added": "2026-12-17T12:29:58+00:00"
+ },
+ {
+  "id": "7579c12f2610",
+  "source": "Bloomberg",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-17/australian-unemployment-unexpectedly-falls-even-after-rate-hikes",
+  "title_uk": "Безробіття в Австралії несподівано знизилося попри п'ять підвищень ставки",
+  "summary_uk": "У листопаді рівень безробіття в Австралії неочікувано зменшився. Це може свідчити про стійкість ринку праці, хоча Резервний банк країни цього року вже п'ять разів піднімав ставку.",
+  "category": "economy",
+  "published": "2026-12-17T00:31:51+00:00",
+  "added": "2026-12-17T12:29:58+00:00"
+ },
+ {
   "id": "9a087eb28c12",
   "source": "The Wall Street Journal",
   "link": "https://www.wsj.com/business/google-agrees-to-record-1-billion-settlement-over-ai-for-kids-8d09c46c?mod=rss_markets_main",
@@ -1232,55 +1282,5 @@
   "category": "companies",
   "published": "2026-12-13T18:00:00+00:00",
   "added": "2026-12-14T00:30:07+00:00"
- },
- {
-  "id": "481b9abd2c89",
-  "source": "Bloomberg",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-13/iraq-says-it-will-remain-opec-member-despite-oil-quotas-deadlock",
-  "title_uk": "Ірак не виходитиме з ОПЕК попри безвихідь у суперечці про квоти на видобуток",
-  "summary_uk": "Ірак продовжує переговори з ОПЕК, бо хоче збільшити видобуток нафти й експортні квоти. Багдад наголосив, що затяжна суперечка не стане причиною розриву з картелем.",
-  "category": "energy",
-  "published": "2026-12-13T19:51:12+00:00",
-  "added": "2026-12-14T00:30:07+00:00"
- },
- {
-  "id": "700e7d1c76a1",
-  "source": "Bloomberg",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-13/calls-to-sell-america-give-way-to-global-rush-into-the-dollar",
-  "title_uk": "Через рік після закликів «продавати Америку» інвестори масово скуповують долар",
-  "summary_uk": "Торік угоди в дусі «Sell America» прокотилися світовими ринками й породили прогнози про кінець панування долара. Тепер, за даними Bloomberg, американська валюта стрімко дорожчає наприкінці року. Для України курс долара важливий через імпорт, зовнішній борг і курс гривні.",
-  "category": "markets",
-  "published": "2026-12-13T20:00:00+00:00",
-  "added": "2026-12-14T00:30:07+00:00"
- },
- {
-  "id": "f76bbfa3b29e",
-  "source": "MarketWatch",
-  "link": "https://www.marketwatch.com/story/markets-fear-tighter-fed-policy-will-choke-economic-growth-these-gauges-show-its-already-happening-d8c20cd4?mod=mw_rss_topstories",
-  "title_uk": "Ринки бояться, що жорсткіша політика ФРС задушить економіку США",
-  "summary_uk": "Фінансові ринки подають кілька тривожних сигналів щодо стійкості американської економіки, пише MarketWatch. За оцінкою видання, низка індикаторів свідчить, що жорсткіша монетарна політика ФРС уже стримує зростання.",
-  "category": "economy",
-  "published": "2026-12-13T14:00:00+00:00",
-  "added": "2026-12-13T20:29:49+00:00"
- },
- {
-  "id": "ad574841e2f6",
-  "source": "Financial Times",
-  "link": "https://www.ft.com/content/4c3e92a9-8373-4b33-b30b-1f974cab3d06?syn-25a6b1a6=1",
-  "title_uk": "Діалог США і Китаю щодо ШІ загальмував перед зустріччю Сі та Трампа в Маямі",
-  "summary_uk": "Переговори Вашингтона й Пекіна щодо штучного інтелекту застопорилися напередодні зустрічі лідерів у Маямі, повідомляє Financial Times. Їх ускладнюють американські правила доступу до чипів і скандал довкола Nvidia.",
-  "category": "policy",
-  "published": "2026-12-13T14:00:07+00:00",
-  "added": "2026-12-13T20:29:49+00:00"
- },
- {
-  "id": "eaace80aadd8",
-  "source": "Bloomberg",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-13/emerging-market-rally-has-room-to-run-wall-street-banks-say",
-  "title_uk": "Великі банки Уолл-стріт вважають, що ралі на ринках, що розвиваються, ще не вичерпане",
-  "summary_uk": "Облігації країн, що розвиваються, шостий рік поспіль ідуть до кращого результату, ніж папери розвинених економік. Частина найбільших банків Уолл-стріт прогнозує двозначну дохідність від боргу цих країн у місцевих валютах.",
-  "category": "markets",
-  "published": "2026-12-13T13:00:00+00:00",
-  "added": "2026-12-13T20:29:49+00:00"
  }
 ]
