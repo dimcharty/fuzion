@@ -1,5 +1,60 @@
 [
  {
+  "id": "1f3a8ef67e3e",
+  "source": "MarketWatch",
+  "lang": "en",
+  "weight": 6,
+  "title": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
+  "teaser": "“He currently rents and has $30,000 in debt, which isn’t unusual for someone his age.”",
+  "link": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
+  "published": "2026-12-17T18:15:00+00:00",
+  "seen": "2026-12-17T18:28:05+00:00"
+ },
+ {
+  "id": "0b078c4e5cea",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "Canada’s Bank Regulator Maintains Capital Buffer for Country’s Big Banks",
+  "teaser": "Canada’s banking regulator won’t require the country’s largest banks to set aside more capital, arguing they still maintain ample capacity to absorb losses and to continue lending during times of stress.",
+  "link": "https://www.wsj.com/finance/banking/canadas-bank-regulator-maintains-capital-buffer-for-countrys-big-banks-7804ca48?mod=rss_markets_main",
+  "published": "2026-12-17T16:53:00+00:00",
+  "seen": "2026-12-17T18:28:05+00:00"
+ },
+ {
+  "id": "167da3877d64",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Petroperu Closes Up to $2 Billion Financing Deal Led by JPMorgan, Citi",
+  "teaser": "Peru closed a financing deal worth up to $2 billion with international banks to help ease a liquidity crunch at ailing state-owned oil company Petroperu.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-17/petroperu-closes-up-to-2-billion-financing-deal-led-by-jpmorgan-citi",
+  "published": "2026-12-17T16:42:49+00:00",
+  "seen": "2026-12-17T18:28:05+00:00"
+ },
+ {
+  "id": "9b4d6e2ee316",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "La sequía provocada por El Niño agrava la escasez de gas natural en Colombia",
+  "teaser": "Colombia importa cantidades récord de gas natural mientras El Niño reduce la generación hidroeléctrica. Algunas industrias ya están recortando su producción o recurriendo al carbón. (Source: Bloomberg)",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-17/el-nino-lleva-al-limite-el-sistema-energetico-colombiano-video",
+  "published": "2026-12-17T16:42:27+00:00",
+  "seen": "2026-12-17T18:28:05+00:00"
+ },
+ {
+  "id": "c8c96657a12d",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Looming $7.6 Trillion Options ‘Witching’ Is Largest in History",
+  "teaser": "The largest-ever options expiration is set to take place on Friday, adding another bit of drama to a stock market dealing with a late-year burst of volatility.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-17/looming-7-6-trillion-options-witching-is-largest-in-history",
+  "published": "2026-12-17T16:40:58+00:00",
+  "seen": "2026-12-17T18:28:05+00:00"
+ },
+ {
   "id": "41dcf1aa0827",
   "source": "MarketWatch",
   "lang": "en",
@@ -405,6 +460,17 @@
   "link": "https://www.bloomberg.com/news/articles/2026-12-17/private-equity-s-slow-ipo-year-leaves-hope-for-2027-revival",
   "published": "2026-12-17T13:00:00+00:00",
   "seen": "2026-12-17T13:11:14+00:00"
+ },
+ {
+  "id": "3918891444d8",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "RBC aims to elbow in to Wall Street’s lucrative hedge fund servicing business",
+  "teaser": "Canadian bank is launching a US prime brokerage and has poached senior bankers from rivals",
+  "link": "https://www.ft.com/content/50a3e220-fad2-4be0-b352-70d637bb9e20?syn-25a6b1a6=1",
+  "published": "2026-12-17T13:00:00+00:00",
+  "seen": "2026-12-17T18:28:05+00:00"
  },
  {
   "id": "5fe5cdd1784f",
@@ -2057,6 +2123,17 @@
   "seen": "2026-12-16T20:30:10+00:00"
  },
  {
+  "id": "a54c064c3aad",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "U.S. Stocks Rise as Tech Bounces Back",
+  "teaser": "All three major U.S. stock indexes rose, led by the Nasdaq composite, as tech stocks bounced back.",
+  "link": "https://www.wsj.com/finance/commodities-futures/u-s-futures-rebound-as-investor-sentiment-remains-mixed-ef3e3ec2?mod=rss_markets_main",
+  "published": "2026-12-16T19:19:00+00:00",
+  "seen": "2026-12-17T18:28:05+00:00"
+ },
+ {
   "id": "2716ba8f6c46",
   "source": "Bloomberg",
   "lang": "en",
@@ -3102,6 +3179,17 @@
   "seen": "2026-12-16T12:30:23+00:00"
  },
  {
+  "id": "fc0377a5e3a3",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "Companies Tied to Dodgers Owner Mark Walter Get Reprieve in Federal Criminal Probe",
+  "teaser": "Three insurers and Guggenheim Partners are no longer targets in the investigation, which authorities told the firms is ongoing.",
+  "link": "https://www.wsj.com/finance/regulation/guggenheim-walter-insurers-are-told-they-are-no-longer-target-subject-in-criminal-probe-8ab6a1a2?mod=rss_markets_main",
+  "published": "2026-12-16T11:46:00+00:00",
+  "seen": "2026-12-17T18:28:05+00:00"
+ },
+ {
   "id": "c55ad1236c9d",
   "source": "Bloomberg",
   "lang": "en",
@@ -3209,94 +3297,6 @@
   "teaser": "Plus, the year’s stock gains evaporate",
   "link": "https://www.wsj.com/finance/stocks/trillion-dollar-companies-will-be-mediocre-investments-a6925abd?mod=rss_markets_main",
   "published": "2026-12-16T11:13:00+00:00",
-  "seen": "2026-12-16T12:30:23+00:00"
- },
- {
-  "id": "8e4f72a928b6",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Howard Lutnick: Trump’s hard-charging dealmaker in the hot seat over Nvidia",
-  "teaser": "Commerce secretary to face lawmakers over how he allowed advanced AI chips to reach Chinese buyers",
-  "link": "https://www.ft.com/content/7113f4f7-7e41-493f-be6a-20a53878bc6b?syn-25a6b1a6=1",
-  "published": "2026-12-16T11:02:44+00:00",
-  "seen": "2026-12-16T17:58:50+00:00"
- },
- {
-  "id": "9eb24c99ee11",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Botswana Slashes Deficit to 2.91% 0n Lower Spending, Windfall",
-  "teaser": "Botswana has narrowed its budget deficit to 2.91% of gross domestic product from an earlier estimate of 8.91% after cutting spending in the current fiscal year and receiving a windfall from the sale of some financial assets.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-16/botswana-slashes-deficit-to-2-91-0n-lower-spending-windfall",
-  "published": "2026-12-16T11:01:01+00:00",
-  "seen": "2026-12-16T12:30:23+00:00"
- },
- {
-  "id": "355bc73f5a65",
-  "source": "Економічна правда",
-  "lang": "uk",
-  "weight": 7,
-  "title": "Ціни на нафту відскочили на тлі скорочення запасів у США",
-  "teaser": "У середу ціни на нафту пішли вгору, відскочивши від чотиримісячних мінімумів після того, як дані показали несподіване скорочення запасів нафти у США, а перебої з постачанням із Близького Сходу тривали, хоча побоювання щодо погіршення перспектив попиту стримували зростання.",
-  "link": "https://epravda.com.ua/energetika/cini-na-naftu-pidskochili-828764/",
-  "published": "2026-12-16T11:01:00+00:00",
-  "seen": "2026-12-16T12:30:23+00:00"
- },
- {
-  "id": "488b1e8e2360",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "German Pension Fund May Reach €2.6 Trillion, Bundesbank Says",
-  "teaser": "Germany’s planned state pension fund could grow to €2.6 trillion ($2.8 trillion) in 2070, should it follow a Swedish model of investing, according to the Bundesbank.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-16/german-pension-fund-may-reach-2-6-trillion-bundesbank-says",
-  "published": "2026-12-16T11:00:00+00:00",
-  "seen": "2026-12-16T12:30:23+00:00"
- },
- {
-  "id": "71b84c1ff2a2",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Tech’s $318 Billion US Share Sale Record Sets High Bar for 2027",
-  "teaser": "A record-shattering boom in equity fundraising by public companies this year will be tough to surpass in 2027, even as tech firms race to bankroll their massive artificial intelligence spending plans.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-16/tech-s-318-billion-us-share-sale-record-sets-high-bar-for-2027",
-  "published": "2026-12-16T11:00:00+00:00",
-  "seen": "2026-12-16T12:30:23+00:00"
- },
- {
-  "id": "d2829b6f6db8",
-  "source": "Економічна правда",
-  "lang": "uk",
-  "weight": 7,
-  "title": "Виторг українських компаній із зв’язками з РФ зменшився вдвічі – дослідження",
-  "teaser": "За результатами \"Експрес-аналізу\" YouControl, 5 334 компанії та 619 ФОПів в Україні мають ймовірні зв'язки з російським бізнесом, при чому виторг таких компаній за підсумками 2025 року зменшився більш ніж вдвічі порівняно з 2024-м.",
-  "link": "https://epravda.com.ua/biznes/vitorg-ukrajinskih-kompaniy-iz-zv-yazkami-z-rf-zmenshivsya-vdvichi-doslidzhennya-828763/",
-  "published": "2026-12-16T10:50:00+00:00",
-  "seen": "2026-12-16T12:30:23+00:00"
- },
- {
-  "id": "0793a42be027",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "The scandal that ‘shook Warren to his core’ — and why Buffett passed on Nvidia, according to longtime Berkshire insider Todd Combs",
-  "teaser": "Todd Combs, former one-time Berkshire Hathaway heir appointee, reflects on what he learned from Warren Buffett.",
-  "link": "https://www.marketwatch.com/story/the-scandal-that-shook-warren-to-his-core-and-why-buffett-passed-on-nvidia-according-to-longtime-berkshire-insider-todd-combs-1f5a4012?mod=mw_rss_topstories",
-  "published": "2026-12-16T10:49:00+00:00",
-  "seen": "2026-12-16T12:30:23+00:00"
- },
- {
-  "id": "c0e8dfbd0519",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Rio Tinto Teams Up With Hindalco for India Aluminum Smelter",
-  "teaser": "Rio Tinto Group has signed a preliminary agreement with Hindalco Industries Ltd. to explore the construction of an aluminum smelter in India, in what could be the mining giant’s first major operation in the country.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-16/rio-tinto-teams-up-with-hindalco-for-india-aluminum-smelter",
-  "published": "2026-12-16T10:48:32+00:00",
   "seen": "2026-12-16T12:30:23+00:00"
  }
 ]
