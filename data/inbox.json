@@ -1,5 +1,148 @@
 [
  {
+  "id": "526bd4864c9d",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Drahi gives up control of Optimum in $25bn debt restructuring",
+  "teaser": "French billionaire faces heavy losses as former Altice USA files for bankruptcy",
+  "link": "https://www.ft.com/content/8405a94f-2308-46b1-a83f-68e268962931?syn-25a6b1a6=1",
+  "published": "2026-12-17T05:19:35+00:00",
+  "seen": "2026-12-17T05:45:39+00:00"
+ },
+ {
+  "id": "9f9aaf720f58",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Iran Broadens Tanker Attacks But Oil Flows Holding",
+  "teaser": "Iran has broadened its attacks on merchant shipping in the Middle East, though oil flows from the region remain robust despite increased targeting of vital ship-to-ship transfers. At least four vessels reported attacks earlier this week, the highest daily level since November.…",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-17/iran-broadens-tanker-attacks-but-oil-flows-holding-video",
+  "published": "2026-12-17T05:16:01+00:00",
+  "seen": "2026-12-17T05:45:39+00:00"
+ },
+ {
+  "id": "1be6f7c25c66",
+  "source": "CNBC",
+  "lang": "en",
+  "weight": 6,
+  "title": "Small businesses are betting against their own losses. Here’s how it could pay off",
+  "teaser": "Small businesses are increasingly using prediction markets to hedge operating risks, but low liquidity, wide spreads and basis risk can limit the upsides.",
+  "link": "https://www.cnbc.com/2026/12/17/prediction-market-small-business-hedges-risk-loss.html",
+  "published": "2026-12-17T05:07:40+00:00",
+  "seen": "2026-12-17T05:45:39+00:00"
+ },
+ {
+  "id": "27782b400dd6",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Former NATO Chief on War, Putin and Trump",
+  "teaser": "Former NATO Secretary General Jens Stoltenberg speaks with Francine Lacqua about the war in Ukraine, Vladimir Putin, Donald Trump and what Europe must do to strengthen its defenses. (Source: Bloomberg)",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-17/former-nato-chief-on-war-putin-and-trump-video",
+  "published": "2026-12-17T05:02:02+00:00",
+  "seen": "2026-12-17T05:45:39+00:00"
+ },
+ {
+  "id": "88ccc9ccff85",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Think the unthinkable and nationalise AI",
+  "teaser": "Market forces can’t resolve the financial, ethical and existential risks",
+  "link": "https://www.ft.com/content/caba8381-995f-4172-9af9-b5953913eb25",
+  "published": "2026-12-17T05:00:17+00:00",
+  "seen": "2026-12-17T05:45:39+00:00"
+ },
+ {
+  "id": "432afe3ca267",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Gulf states seek their own paths out of Iran crosshairs",
+  "teaser": "US allies in the region fear any action by Washington could result in attacks on their territory",
+  "link": "https://www.ft.com/content/e58d95df-6c8e-401b-bfba-a960f5e6dcec?syn-25a6b1a6=1",
+  "published": "2026-12-17T05:00:17+00:00",
+  "seen": "2026-12-17T05:45:39+00:00"
+ },
+ {
+  "id": "0f17f3f90e0a",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Trump steps up pressure campaign on Cuba",
+  "teaser": "The US president has suggested there could be military action in Cuba, but there are no signs of a military build-up",
+  "link": "https://www.ft.com/content/33eb6ca4-d230-4c15-bc47-e25d391b43e2?syn-25a6b1a6=1",
+  "published": "2026-12-17T05:00:17+00:00",
+  "seen": "2026-12-17T05:45:39+00:00"
+ },
+ {
+  "id": "edd640b1d1e1",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "US and UK banks enjoy $2.2tn boost from watered-down capital rules",
+  "teaser": "Deregulation drive under Donald Trump follows years of lobbying against financial crisis reforms",
+  "link": "https://www.ft.com/content/ac36022c-be20-4b5e-943e-bae562df7d25?syn-25a6b1a6=1",
+  "published": "2026-12-17T05:00:16+00:00",
+  "seen": "2026-12-17T05:45:39+00:00"
+ },
+ {
+  "id": "4ce24e8fcfe7",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "The ghosts of corrections past",
+  "teaser": "If things get worse for stocks, the Fed won’t be able to save us",
+  "link": "https://www.ft.com/content/4ee03488-a81c-4dad-91e3-bf3e5d8b79a3?syn-25a6b1a6=1",
+  "published": "2026-12-17T05:00:16+00:00",
+  "seen": "2026-12-17T05:45:39+00:00"
+ },
+ {
+  "id": "add47e78ba41",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Tourists Chasing Santa and Northern Lights Push One City to Its Limit",
+  "teaser": "Record crowds are flocking to Finnish Lapland to glimpse Santa Claus and the northern lights — and locals are paying the price. Kirsi Heikel explains how one town is being pushed to its limit by a tourism boom. (Source: Bloomberg)",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-17/tourists-chasing-santa-and-northern-lights-push-one-city-to-its-limit",
+  "published": "2026-12-17T05:00:12+00:00",
+  "seen": "2026-12-17T05:45:39+00:00"
+ },
+ {
+  "id": "b122f9a02e67",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Sergey Brin’s remaking of Google",
+  "teaser": "The co-founder’s emergence as a key figure in the tech giant’s AI strategy has marked a shift away from the pursuit of knowledge and towards commercial goals",
+  "link": "https://www.ft.com/content/7ec715e0-e1f3-42d4-89d1-d5ee9f63baa0?syn-25a6b1a6=1",
+  "published": "2026-12-17T05:00:09+00:00",
+  "seen": "2026-12-17T05:45:39+00:00"
+ },
+ {
+  "id": "564906a3f592",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "South African Stocks Rebound Hinges on Precious-Metals Recovery",
+  "teaser": "A sharp reversal in mining stocks has sent South Africa’s equities benchmark to its biggest annual decline in eight years. Some investors are banking on a rebound in precious-metal prices to turn the tide.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-17/south-african-stocks-rebound-hinges-on-precious-metals-recovery",
+  "published": "2026-12-17T05:00:00+00:00",
+  "seen": "2026-12-17T05:45:39+00:00"
+ },
+ {
+  "id": "027c3b5ec7f6",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "US Equity Futures Extend Gains as AI Deals Boost Sentiment",
+  "teaser": "US equity futures are extending gains for a second session as a string of artificial intelligence deals reignites investor appetite for risk and fuels a rebound in tech shares.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-17/us-equity-futures-extend-gains-as-ai-deals-boost-sentiment",
+  "published": "2026-12-17T04:25:18+00:00",
+  "seen": "2026-12-17T05:45:39+00:00"
+ },
+ {
   "id": "82f128ac950a",
   "source": "Економічна правда",
   "lang": "uk",
@@ -3155,148 +3298,5 @@
   "link": "https://www.bloomberg.com/news/articles/2026-12-15/us-bank-regulators-grappling-with-evolving-threats-as-ai-booms",
   "published": "2026-12-15T20:07:06+00:00",
   "seen": "2026-12-15T20:30:21+00:00"
- },
- {
-  "id": "a6fd109c15a1",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "A blood test that screens for several cancers could soon be covered by Medicare",
-  "teaser": "The Galleri test just received approval from the Food and Drug Administration.",
-  "link": "https://www.marketwatch.com/story/a-blood-test-that-screens-for-several-cancers-could-soon-be-covered-by-medicare-9d07cf44?mod=mw_rss_topstories",
-  "published": "2026-12-15T20:06:00+00:00",
-  "seen": "2026-12-15T20:30:21+00:00"
- },
- {
-  "id": "f348ba1d50ba",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Absci Plunges After Hair-Loss Drug Made with AI Disappoints",
-  "teaser": "Absci shares tumbled after its experimental treatment for hair loss showed mixed results in an early, small trial, leaving investors mostly unimpressed about its progress toward a new cure for baldness. Norah Mulinda has more. (Source: Bloomberg)",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-15/absci-plunges-after-ai-made-hair-loss-drug-disappoints-video",
-  "published": "2026-12-15T19:52:58+00:00",
-  "seen": "2026-12-15T20:30:21+00:00"
- },
- {
-  "id": "fbebf6d65c65",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Trump’s Triumphal Arch is a matter of life or death, administration says",
-  "teaser": "Justice department argues that 250ft-high project is a ‘military and national security emergency’",
-  "link": "https://www.ft.com/content/33689aa8-7853-4079-9ace-96b1da4626ed?syn-25a6b1a6=1",
-  "published": "2026-12-15T19:45:11+00:00",
-  "seen": "2026-12-15T20:30:21+00:00"
- },
- {
-  "id": "5451871e3d9a",
-  "source": "CNBC",
-  "lang": "en",
-  "weight": 6,
-  "title": "New York Fed President Williams points to more rate hikes, cites AI's impact",
-  "teaser": "Williams expressed confidence that inflation will continue to drift lower, but sees the central bank needing to continue to hike.",
-  "link": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html",
-  "published": "2026-12-15T19:39:56+00:00",
-  "seen": "2026-12-15T20:30:21+00:00"
- },
- {
-  "id": "24c8485c894e",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Short-Term Treasuries Advance as S&P 500 Slide Spurs Haven Bids",
-  "teaser": "US Treasuries rallied as a slide in equities revived demand for haven assets, with shorter-dated maturities leading the advance.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-15/short-term-treasuries-advance-as-s-p-500-slide-spurs-haven-bids",
-  "published": "2026-12-15T19:31:05+00:00",
-  "seen": "2026-12-15T20:30:21+00:00"
- },
- {
-  "id": "0f036156899a",
-  "source": "CNBC",
-  "lang": "en",
-  "weight": 6,
-  "title": "Prediction markets see a lower likelihood of the S&P 500 ending the year in positive territory",
-  "teaser": "There is a seven-in-10 chance that the S&P 500 ends the year in the green, but that's down from more than 90% odds earlier this month.",
-  "link": "https://www.cnbc.com/2026/12/15/prediction-markets-sp-500-year-end-performance.html",
-  "published": "2026-12-15T19:25:23+00:00",
-  "seen": "2026-12-15T20:30:21+00:00"
- },
- {
-  "id": "3aeb9143d01a",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "Crypto Crumbles as U.S. Rate-Rise Bets Hit Sentiment",
-  "teaser": "Cryptocurrencies fell as investors rotated out of risk assets while the dollar reached a fresh 21-month high on safe-haven demand and firming bets of more interest-rate hikes by the Federal Reserve.",
-  "link": "https://www.wsj.com/finance/currencies/crypto-crumbles-as-u-s-rate-rise-bets-hit-sentiment-20a86818?mod=rss_markets_main",
-  "published": "2026-12-15T19:25:00+00:00",
-  "seen": "2026-12-17T00:08:27+00:00"
- },
- {
-  "id": "3737d24c9ea4",
-  "source": "The Economist",
-  "lang": "en",
-  "weight": 9,
-  "title": "Europe’s banks measure up to America’s better than you might think",
-  "teaser": "Their Wall St envy is misplaced",
-  "link": "https://www.economist.com/finance-and-economics/2026/12/15/europes-banks-measure-up-to-americas-better-than-you-might-think",
-  "published": "2026-12-15T19:20:17+00:00",
-  "seen": "2026-12-15T20:30:21+00:00"
- },
- {
-  "id": "385380b6c595",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "BlackRock Joins AQR in Offering Hedge Fund With Income-Tax Break",
-  "teaser": "BlackRock Inc. is marketing a hedge fund that can generate ordinary losses to help investors cut their income taxes, a benefit popularized by AQR Capital Management that has drawn US Treasury scrutiny.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-15/blackrock-joins-aqr-in-offering-hedge-fund-with-income-tax-break",
-  "published": "2026-12-15T18:59:11+00:00",
-  "seen": "2026-12-15T20:30:21+00:00"
- },
- {
-  "id": "600bd055d184",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Fed’s Williams Says More Tightening Needed to Curb ‘Too High’ Inflation",
-  "teaser": "Federal Reserve Bank of New York President John Williams said interest rates will need to be raised further by the US central bank to rein in inflation that he called “persistently too high.” Williams spoke Tuesday in an event at Bloomberg. (Source: Bloomberg)",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-15/fed-s-williams-more-tightening-needed-to-curb-inflation-video",
-  "published": "2026-12-15T18:51:03+00:00",
-  "seen": "2026-12-15T20:30:21+00:00"
- },
- {
-  "id": "aeb10929ce9d",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Argentina’s YPF Mulls Restarting Oil Imports After 9-Year Pause",
-  "teaser": "Argentina’s state energy company, YPF SA, is considering resuming imports of crude oil to make up for a drop in the country’s heavy oil production, which recently reached the lowest level in at least 20 years.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-15/argentina-s-ypf-mulls-restarting-oil-imports-after-9-year-pause",
-  "published": "2026-12-15T18:44:45+00:00",
-  "seen": "2026-12-15T20:30:21+00:00"
- },
- {
-  "id": "2c0fd60d988d",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "LA Lakers’ cable-TV brawl mixes sport with high drama",
-  "teaser": "Charter Communications, under pressure from mobile video and streaming services, threatens to pull plug on broadcast deal",
-  "link": "https://www.ft.com/content/d416e7fc-2f2e-4ec0-b7d1-2f726cb066a6?syn-25a6b1a6=1",
-  "published": "2026-12-15T18:39:10+00:00",
-  "seen": "2026-12-15T20:30:21+00:00"
- },
- {
-  "id": "9b0be4830144",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "If the AI boom is going to unravel, now would be a good time",
-  "teaser": "Given the trillions of dollars yet to be spent, an early reckoning is the lesser evil",
-  "link": "https://www.ft.com/content/cbe4e120-977d-48a1-b307-1ff53b30118a?syn-25a6b1a6=1",
-  "published": "2026-12-15T18:05:11+00:00",
-  "seen": "2026-12-16T00:30:06+00:00"
  }
 ]
