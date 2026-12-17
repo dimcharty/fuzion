@@ -1,5 +1,65 @@
 [
  {
+  "id": "4492ac27cb5c",
+  "source": "The Wall Street Journal",
+  "link": "https://www.wsj.com/business/energy-oil/u-s-crude-oil-stockpiles-post-weekly-decline-e03bec8c?mod=rss_markets_main",
+  "title_uk": "Комерційні запаси нафти у США несподівано скоротилися на 2,1 млн барелів",
+  "summary_uk": "Минулого тижня комерційні запаси сирої нафти у США зменшилися на 2,1 млн барелів. Аналітики очікували протилежного: зростання на 1,2 млн барелів.",
+  "category": "energy",
+  "published": "2026-12-16T16:35:00+00:00",
+  "added": "2026-12-17T04:30:03+00:00"
+ },
+ {
+  "id": "f2d0fa691a6f",
+  "source": "MarketWatch",
+  "link": "https://www.marketwatch.com/story/for-the-first-time-since-1941-the-s-p-500-is-on-pace-to-book-losses-in-each-of-the-final-four-months-of-a-year-55e93c38?mod=mw_rss_topstories",
+  "title_uk": "S&P 500 може вперше з 1941 року завершити в мінусі всі чотири останні місяці року",
+  "summary_uk": "Американський індекс S&P 500 із початку грудня втратив близько 5%. Якщо місяць завершиться зниженням, індекс покаже збитки в кожному з чотирьох останніх місяців року, чого не траплялося з 1941 року.",
+  "category": "markets",
+  "published": "2026-12-16T21:41:00+00:00",
+  "added": "2026-12-17T04:30:03+00:00"
+ },
+ {
+  "id": "89f675637159",
+  "source": "The Wall Street Journal",
+  "link": "https://www.wsj.com/finance/regulation/trump-officials-signal-end-to-debanking-probes-into-jpmorgan-other-big-banks-9412f52d?mod=rss_markets_main",
+  "title_uk": "Влада США дала зрозуміти, що завершує перевірки JPMorgan та інших банків щодо «дебанкінгу»",
+  "summary_uk": "Посадовці адміністрації Трампа сигналізують про завершення розслідувань щодо відмов великих банків, зокрема JPMorgan, обслуговувати клієнтів. Водночас у новому звіті прокурорка Джанін Пірро описує випадки, коли банки, як стверджується, розривали відносини з клієнтами з політичних чи релігійних причин.",
+  "category": "banks",
+  "published": "2026-12-16T22:49:00+00:00",
+  "added": "2026-12-17T04:30:03+00:00"
+ },
+ {
+  "id": "13ef4c6c248c",
+  "source": "Financial Times",
+  "link": "https://www.ft.com/content/6fbf3c08-04f2-4a45-9553-7e4ffdb92c02?syn-25a6b1a6=1",
+  "title_uk": "Партнер Anthropic з дата-центрів розмістив борг на $5 млрд під 10,25%",
+  "summary_uk": "Компанія, що співпрацює з Anthropic у сфері дата-центрів, залучила $5 млрд через продаж облігацій із високим купоном 10,25%. Anthropic погодилася покрити підвищені відсоткові витрати додатковими платежами протягом усього строку обігу паперів.",
+  "category": "companies",
+  "published": "2026-12-17T00:14:01+00:00",
+  "added": "2026-12-17T04:30:03+00:00"
+ },
+ {
+  "id": "81485b7e14c4",
+  "source": "Bloomberg",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-16/venezuela-creditors-holding-26-billion-in-bonds-seek-debt-talks",
+  "title_uk": "Кредитори Венесуели з облігаціями на $26 млрд просять почати переговори про борг",
+  "summary_uk": "Група великих приватних кредиторів Венесуели закликала уряд країни розпочати переговори про реструктуризацію облігацій, за якими стався дефолт. Цей процес може стати одним із наймасштабніших переглядів державного боргу в історії.",
+  "category": "world",
+  "published": "2026-12-16T16:49:43+00:00",
+  "added": "2026-12-17T04:30:03+00:00"
+ },
+ {
+  "id": "d72430f8adb3",
+  "source": "Bloomberg",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-16/chinese-bonds-set-to-smash-more-records-in-2027-with-easing-eyed",
+  "title_uk": "Дохідність 10-річних облігацій Китаю вперше впала нижче 1,5%",
+  "summary_uk": "Цього тижня дохідність десятирічних державних паперів Китаю вперше опустилася нижче 1,5%. Ринок підтримало поєднання кількох сприятливих для боргу чинників. За даними Bloomberg, китайські держоблігації входять у новий рік із перспективою нових рекордів.",
+  "category": "markets",
+  "published": "2026-12-16T23:00:00+00:00",
+  "added": "2026-12-17T04:30:03+00:00"
+ },
+ {
   "id": "0ee974312b89",
   "source": "The Wall Street Journal",
   "link": "https://www.wsj.com/finance/stocks/u-s-stocks-rise-after-tech-deals-ease-ai-fears-4cc5aee2?mod=rss_markets_main",
@@ -1201,65 +1261,5 @@
   "category": "banks",
   "published": "2026-12-13T11:27:47+00:00",
   "added": "2026-12-13T16:30:04+00:00"
- },
- {
-  "id": "602cdc5eb210",
-  "source": "Bloomberg",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-13/europe-s-turbulent-week-in-power-markets-is-a-warning-for-winter",
-  "title_uk": "Бурхливий тиждень на енергоринках Європи став попередженням перед зимою",
-  "summary_uk": "Минулого тижня виробництво вітрових і сонячних електростанцій у Європі помітно розійшлося з прогнозами, що збило з пантелику трейдерів на енергоринку. Bloomberg розглядає ці коливання як сигнал про ризики для енергосистеми взимку. Ситуація на європейському ринку електроенергії важлива й для України, яка імпортує струм із ЄС.",
-  "category": "energy",
-  "published": "2026-12-13T08:00:00+00:00",
-  "added": "2026-12-13T16:30:04+00:00"
- },
- {
-  "id": "58aa3a3a9bc1",
-  "source": "Економічна правда",
-  "link": "https://epravda.com.ua/svit/politico-tramp-pidpisav-timchasoviy-byudzhet-shchob-uniknuti-shatdaunu-na-svyata-828641/",
-  "title_uk": "Трамп підписав тимчасовий бюджет і відвернув шатдаун уряду США на свята",
-  "summary_uk": "12 грудня президент США Дональд Трамп підписав законопроєкт про фінансування федерального уряду. Це дозволило уникнути призупинення роботи держустанов на період різдвяних і новорічних свят.",
-  "category": "policy",
-  "published": "2026-12-13T08:00:00+00:00",
-  "added": "2026-12-13T12:29:52+00:00"
- },
- {
-  "id": "29dd587d059c",
-  "source": "The Wall Street Journal",
-  "link": "https://www.wsj.com/finance/currencies/ai-fears-push-bitcoins-rebels-into-an-unlikely-alliance-with-wall-street-ab217947?mod=rss_markets_main",
-  "title_uk": "Страх перед ШІ зближує прихильників біткоїна з Уолл-стріт",
-  "summary_uk": "Великі фондові менеджери долучаються до захисту біткоїна від загроз, які несе штучний інтелект, повідомляє The Wall Street Journal. Водночас пріоритети фінансових компаній і розробників криптовалюти можуть не завжди збігатися.",
-  "category": "crypto",
-  "published": "2026-12-13T01:00:00+00:00",
-  "added": "2026-12-13T12:29:52+00:00"
- },
- {
-  "id": "7cec45c23c24",
-  "source": "Financial Times",
-  "link": "https://www.ft.com/content/f94c9738-82b4-4f29-80db-116f5a722e06?syn-25a6b1a6=1",
-  "title_uk": "Бум штучного інтелекту спричинив рекордне подорожчання комп'ютерів",
-  "summary_uk": "Ціни на комп'ютери у США, єврозоні, Канаді та Великій Британії зростають більш ніж удвічі швидше за загальну інфляцію, пише Financial Times. Видання пов'язує це з бумом штучного інтелекту.",
-  "category": "economy",
-  "published": "2026-12-13T05:00:09+00:00",
-  "added": "2026-12-13T12:29:52+00:00"
- },
- {
-  "id": "c0b51480ab21",
-  "source": "Financial Times",
-  "link": "https://www.ft.com/content/808c78dc-30e4-42fb-932b-45c7bfd6c61a?syn-25a6b1a6=1",
-  "title_uk": "Кількість угод злиття й поглинання в оборонній галузі сягнула рекорду",
-  "summary_uk": "Виробники озброєння та інвестори спрямовують кошти, отримані завдяки переповненим портфелям замовлень, на купівлю інших компаній. Рушієм хвилі угод є змагання за технології для сучасного поля бою, повідомляє Financial Times.",
-  "category": "companies",
-  "published": "2026-12-13T05:00:09+00:00",
-  "added": "2026-12-13T12:29:52+00:00"
- },
- {
-  "id": "fe6eff9b07c7",
-  "source": "Bloomberg",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-13/kingdom-holding-in-pact-to-buy-riyad-bank-stake-from-wealth-fund",
-  "title_uk": "Kingdom Holding принца Аль-Валіда купує частку в Riyad Bank у суверенного фонду Саудівської Аравії",
-  "summary_uk": "Інвесткомпанія саудівського мільярдера принца Аль-Валіда бін Таляля домовилася придбати пакет акцій Riyad Bank, одного з найбільших банків королівства. Продавцем виступає Фонд публічних інвестицій (PIF), сума угоди — 14,3 млрд ріялів, або близько 3,8 млрд доларів.",
-  "category": "banks",
-  "published": "2026-12-13T06:38:15+00:00",
-  "added": "2026-12-13T12:29:52+00:00"
  }
 ]
