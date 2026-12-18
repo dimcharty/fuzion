@@ -1,5 +1,82 @@
 [
  {
+  "id": "b65b52e9ddb9",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Czechs Fear JPMorgan Upgrade Would Backfire and Spur Bond Losses",
+  "teaser": "Long viewed as one the world’s safest emerging markets for bonds, the Czech Republic is bracing for potential outflows if JPMorgan Chase & Co. decides to promote the country to developed market status.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-18/czechs-fear-jpmorgan-upgrade-would-backfire-and-spur-bond-losses",
+  "published": "2026-12-18T05:15:00+00:00",
+  "seen": "2026-12-18T05:45:47+00:00"
+ },
+ {
+  "id": "8e86c1f6f260",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "France set to adopt budget after Lecornu proposes more generous pensions",
+  "teaser": "Premier’s minority government expected to survive a confidence vote in the National Assembly",
+  "link": "https://www.ft.com/content/a27f4008-2ba1-46a5-b9ba-357cf8f35d94?syn-25a6b1a6=1",
+  "published": "2026-12-18T05:00:31+00:00",
+  "seen": "2026-12-18T05:45:47+00:00"
+ },
+ {
+  "id": "c25db6926cfc",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "The fragmenting world order",
+  "teaser": "Global institutions are coming apart in the G2 age",
+  "link": "https://www.ft.com/content/76befb67-a397-42d6-925e-700a8690a5d0?syn-25a6b1a6=1",
+  "published": "2026-12-18T05:00:23+00:00",
+  "seen": "2026-12-18T05:45:47+00:00"
+ },
+ {
+  "id": "b911524ccb41",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Why the world should hope for a ‘Goldilocks’ AI scare",
+  "teaser": "There is an ideological contest over the technology that threatens to hobble international co-operation",
+  "link": "https://www.ft.com/content/77c7bd5a-745a-4287-9e54-62a29fc6422f?syn-25a6b1a6=1",
+  "published": "2026-12-18T05:00:23+00:00",
+  "seen": "2026-12-18T05:45:47+00:00"
+ },
+ {
+  "id": "0113951019cd",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Young people’s mental health is improving — why?",
+  "teaser": "There are many theories but few are a neat fit for the evidence",
+  "link": "https://www.ft.com/content/ad7dc5fd-38ea-4d88-b4f8-d14a4e3a38ac?syn-25a6b1a6=1",
+  "published": "2026-12-18T05:00:22+00:00",
+  "seen": "2026-12-18T05:45:47+00:00"
+ },
+ {
+  "id": "9e24cc8425ed",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Anthropic debates whether AI chatbot might deserve rights",
+  "teaser": "Staff have discussed whether sentient AI might one day be entitled to moral rights and welfare considerations",
+  "link": "https://www.ft.com/content/162b3a6b-db18-4194-8e7f-29e41be50ebd?syn-25a6b1a6=1",
+  "published": "2026-12-18T05:00:04+00:00",
+  "seen": "2026-12-18T05:45:47+00:00"
+ },
+ {
+  "id": "5356a1d59f6d",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Asian stocks post modest gains after big Wall Street jump",
+  "teaser": "Futures point to Nasdaq 100 moderating after best one-day performance in almost a month",
+  "link": "https://www.ft.com/content/ac21d00c-5b60-4c5b-8d37-207ae080376f?syn-25a6b1a6=1",
+  "published": "2026-12-18T04:51:37+00:00",
+  "seen": "2026-12-18T05:45:47+00:00"
+ },
+ {
   "id": "6cc91de4ee49",
   "source": "Bloomberg",
   "lang": "en",
@@ -2728,6 +2805,17 @@
   "seen": "2026-12-17T00:08:27+00:00"
  },
  {
+  "id": "1411a8853389",
+  "source": "CNBC",
+  "lang": "en",
+  "weight": 6,
+  "title": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry",
+  "teaser": "Two bank ETFs fell for 12 straight sessions through Tuesday’s close as investors weighed a flattening Treasury yield curve and cybersecurity risks.",
+  "link": "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html",
+  "published": "2026-12-16T22:44:02+00:00",
+  "seen": "2026-12-18T05:45:47+00:00"
+ },
+ {
   "id": "6129f685493e",
   "source": "The Wall Street Journal",
   "lang": "en",
@@ -3210,93 +3298,5 @@
   "link": "https://www.marketwatch.com/story/is-bitcoins-slump-an-ai-driven-existential-threat-or-just-normal-market-noise-8b9781cf?mod=mw_rss_topstories",
   "published": "2026-12-16T18:30:00+00:00",
   "seen": "2026-12-16T20:30:10+00:00"
- },
- {
-  "id": "10d3d7a075de",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "The Senate is set to hammer Howard Lutnick over Nvidia tomorrow. Here’s the possible danger to markets.",
-  "teaser": "The Commerce Secretary is widely seen as being at risk of getting pushed out of his post.",
-  "link": "https://www.marketwatch.com/story/the-senate-is-set-to-hammer-howard-lutnick-over-nvidia-tomorrow-heres-the-possible-danger-to-markets-01a63056?mod=mw_rss_topstories",
-  "published": "2026-12-16T18:15:00+00:00",
-  "seen": "2026-12-16T20:30:10+00:00"
- },
- {
-  "id": "f02dea7cfad8",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "My best friend paused paying off her $61,000 in student loans for years. Here’s what experts say she should do.",
-  "teaser": "We know it’s scary, but recent changes to federal loans mean now is the time to check on your repayment plan — no matter how long it’s been",
-  "link": "https://www.marketwatch.com/story/my-best-friend-paused-paying-off-her-61-000-in-student-loans-for-years-heres-what-experts-say-she-should-do-86bbb067?mod=mw_rss_topstories",
-  "published": "2026-12-16T18:14:00+00:00",
-  "seen": "2026-12-16T20:30:10+00:00"
- },
- {
-  "id": "e558fdb97830",
-  "source": "Економічна правда",
-  "lang": "uk",
-  "weight": 7,
-  "title": "У четвер світло вимикатимуть і вдень, і вночі у більшості областей",
-  "teaser": "",
-  "link": "https://epravda.com.ua/energetika/vidklyuchennya-svitla-17-grudnya-grafiki-diyatimut-cilodobovo-828789/",
-  "published": "2026-12-16T18:10:00+00:00",
-  "seen": "2026-12-17T04:30:24+00:00"
- },
- {
-  "id": "f49b2b6b19a5",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "How AI helped us plan a trip to Italy on our Social Security budget — and save hundreds of dollars",
-  "teaser": "Using AI to hammer out accommodations, transportation, activities, tours and restaurants.",
-  "link": "https://www.marketwatch.com/story/how-ai-helped-us-plan-a-trip-to-italy-on-our-social-security-budget-and-save-hundreds-of-dollars-e9d73e0d?mod=mw_rss_topstories",
-  "published": "2026-12-16T18:04:00+00:00",
-  "seen": "2026-12-16T20:30:10+00:00"
- },
- {
-  "id": "ffc3bf57b305",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "The Dollar Is On an AI-Fueled Bull Run",
-  "teaser": "The U.S. currency is at its highest level in almost two years. Call it the ‘”chipdollar.”",
-  "link": "https://www.wsj.com/finance/currencies/the-dollar-is-on-an-ai-fueled-bull-run-7cfe7f5b?mod=rss_markets_main",
-  "published": "2026-12-16T17:55:00+00:00",
-  "seen": "2026-12-16T17:58:50+00:00"
- },
- {
-  "id": "6764c377e02b",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Oro argentino enviado a Londres se vuelve un lastre para Milei",
-  "teaser": "Read story in English",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-16/oro-argentino-enviado-a-londres-se-vuelve-un-lastre-para-milei-mxqf94ua",
-  "published": "2026-12-16T17:46:07+00:00",
-  "seen": "2026-12-16T17:58:50+00:00"
- },
- {
-  "id": "62482d615d3d",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Amex’s Exclusive $5,000 Black Card to Get Enhanced Perks in 2027",
-  "teaser": "American Express cardholders can expect even more perks linked to the elite card when the company refreshes that portfolio and its benefits next year. Bloomberg's Ben Elliott breaks down 2027 consumer credit outlook. (Source: Bloomberg)",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-16/amex-s-exclusive-5-000-black-card-to-get-enhanced-perks-video",
-  "published": "2026-12-16T17:43:39+00:00",
-  "seen": "2026-12-16T17:58:50+00:00"
- },
- {
-  "id": "757d29921d85",
-  "source": "Економічна правда",
-  "lang": "uk",
-  "weight": 7,
-  "title": "Кравченко пояснив, хто може бронювати понад 95% працівників",
-  "teaser": "",
-  "link": "https://epravda.com.ua/power/oboronni-kompaniji-bronyuvannya-ponad-95-viyskovozobov-yazanih-pracivnikiv-828787/",
-  "published": "2026-12-16T17:40:00+00:00",
-  "seen": "2026-12-17T04:30:24+00:00"
  }
 ]
