@@ -1,5 +1,55 @@
 [
  {
+  "id": "abc4882a3d9c",
+  "source": "The Wall Street Journal",
+  "link": "https://www.wsj.com/finance/investing/the-year-that-ai-tanked-the-corporate-bond-market-27a56491?mod=rss_markets_main",
+  "title_uk": "WSJ: ШІ-облігації тиснуть на ринок корпоративного боргу",
+  "summary_uk": "Випуск облігацій, пов'язаних зі штучним інтелектом, цього року сильно вдарив по ринку корпоративного боргу, пише The Wall Street Journal. Аналітики очікують, що наступного року обсяг таких паперів перевищить $400 млрд, а це посилить тиск на великі фонди облігацій.",
+  "category": "markets",
+  "published": "2026-12-18T10:30:00+00:00",
+  "added": "2026-12-18T20:30:04+00:00"
+ },
+ {
+  "id": "8b349869d99f",
+  "source": "Bloomberg",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-18/ecb-s-wunsch-says-more-tightening-may-be-needed-to-hit-2-target",
+  "title_uk": "Вунш з ЄЦБ: для повернення інфляції до 2% ставки, ймовірно, доведеться ще підвищити",
+  "summary_uk": "Член Керівної ради Європейського центробанку П'єр Вунш вважає, що подальше підвищення ставок, імовірно, буде потрібним, аби інфляція становила 2% до 2029 року. Напередодні ЄЦБ уже підняв ставку на чверть пункту, до 2,75%.",
+  "category": "policy",
+  "published": "2026-12-18T12:00:00+00:00",
+  "added": "2026-12-18T20:30:04+00:00"
+ },
+ {
+  "id": "114bf88c1672",
+  "source": "Економічна правда",
+  "link": "https://epravda.com.ua/energetika/rosiya-rekordno-zbilshila-subsidiji-dlya-paliva-828859/",
+  "title_uk": "Паливні субсидії в Росії зросли більш ніж удвічі й наближаються до річного рекорду",
+  "summary_uk": "Виплати російського бюджету виробникам пального цього року збільшилися більш ніж у два рази, свідчать розрахунки Reuters за урядовими даними. Сума вже близька до річного рекорду, тож влада РФ розглядає зміну методики, за якою визначають ці субсидії.",
+  "category": "energy",
+  "published": "2026-12-18T10:45:00+00:00",
+  "added": "2026-12-18T20:30:04+00:00"
+ },
+ {
+  "id": "9a24c022b639",
+  "source": "Bloomberg",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-18/hormuz-war-insurance-costs-rise-after-latest-wave-of-attacks",
+  "title_uk": "Страхування танкерів в Ормузькій протоці дорожчає після нових атак Ірану",
+  "summary_uk": "Страхове покриття воєнних ризиків для танкерів, що вивозять нафту з Перської затоки, знову зростає в ціні, хоча й раніше було дорогим. Причина — Іран розширює атаки на судна в регіоні, пише Bloomberg.",
+  "category": "energy",
+  "published": "2026-12-18T14:53:05+00:00",
+  "added": "2026-12-18T20:30:04+00:00"
+ },
+ {
+  "id": "d6d06de5b5b1",
+  "source": "Економічна правда",
+  "link": "https://epravda.com.ua/energetika/rosiya-atakuvala-gazovikiv-u-kramatorsku-ye-zagibliy-i-poraneniy-828876/",
+  "title_uk": "Російська атака на працівників газової галузі Нафтогазу в Краматорську: є загиблі",
+  "summary_uk": "Російські війська завдали удару по газовиках групи «Нафтогаз» у Краматорську, повідомляє «Економічна правда». Унаслідок атаки є загиблі. Подробиці — в оригінальному матеріалі.",
+  "category": "ukraine",
+  "published": "2026-12-18T15:45:00+00:00",
+  "added": "2026-12-18T20:30:04+00:00"
+ },
+ {
   "id": "98ff49013623",
   "source": "The Wall Street Journal",
   "link": "https://www.wsj.com/business/man-truck-bus-eyes-1-1-billion-germany-investment-following-labor-deal-927c5fb0?mod=rss_markets_main",
@@ -1211,55 +1261,5 @@
   "category": "companies",
   "published": "2026-12-15T07:08:05+00:00",
   "added": "2026-12-15T12:29:59+00:00"
- },
- {
-  "id": "f706990b2801",
-  "source": "Bloomberg",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-15/qatari-lng-tanker-damaged-after-attack-in-strait-hormuz",
-  "title_uk": "В Ормузькій протоці пошкоджено другий за місяць катарський СПГ-танкер",
-  "summary_uk": "Судно, що перевозить зріджений газ із Катару, зазнало пошкоджень від невідомого об'єкта під час проходження Ормузької протоки. Це вже другий такий випадок із катарським газовозом у грудні, а напади на кораблі на Близькому Сході частішають.",
-  "category": "energy",
-  "published": "2026-12-15T06:10:54+00:00",
-  "added": "2026-12-15T12:29:59+00:00"
- },
- {
-  "id": "51d4a9521c6d",
-  "source": "MarketWatch",
-  "link": "https://www.marketwatch.com/story/boeings-turnaround-hits-turbulence-as-an-engine-fix-threatens-cash-flow-ramp-30984bb0?mod=mw_rss_topstories",
-  "title_uk": "Boeing зіткнувся з новими виробничими затримками через доопрацювання двигуна",
-  "summary_uk": "Затримки торкнуться нової моделі одного з найвідоміших великих літаків компанії, повідомляє MarketWatch. Необхідність доопрацювати двигун ставить під загрозу заплановане нарощування грошового потоку Boeing та ускладнює відновлення виробника.",
-  "category": "companies",
-  "published": "2026-12-14T21:39:00+00:00",
-  "added": "2026-12-15T08:29:46+00:00"
- },
- {
-  "id": "72488357e3bd",
-  "source": "The Wall Street Journal",
-  "link": "https://www.wsj.com/finance/stocks/asian-stocks-fall-as-fed-rate-hike-concerns-ai-jitters-weigh-5725dd92?mod=rss_markets_main",
-  "title_uk": "Азійські акції падають через ризик нових підвищень ставки ФРС і тривоги щодо ШІ",
-  "summary_uk": "Фондові ринки Азії знижуються: інвесторів непокоять перспективи штучного інтелекту та дорожчі гроші у США. Після засідання минулого тижня представники ФРС у своїх заявах підтвердили, що політика може стати ще жорсткішою.",
-  "category": "markets",
-  "published": "2026-12-15T02:03:00+00:00",
-  "added": "2026-12-15T08:29:46+00:00"
- },
- {
-  "id": "38982cba32df",
-  "source": "Bloomberg",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-15/copper-falls-to-one-year-low-on-ai-spending-doubts-fed-hikes",
-  "title_uk": "Мідь подешевшала до річного мінімуму через сумніви щодо ШІ та політику ФРС",
-  "summary_uk": "Ціна міді продовжила падіння й опустилася до найнижчого рівня за рік. На промислові метали тиснуть побоювання щодо витрат на штучний інтелект і посилення монетарної політики Федеральної резервної системи США.",
-  "category": "markets",
-  "published": "2026-12-15T02:28:03+00:00",
-  "added": "2026-12-15T08:29:46+00:00"
- },
- {
-  "id": "ed901bced6ae",
-  "source": "Financial Times",
-  "link": "https://www.ft.com/content/9ec23ddf-39b0-4ed0-ae4c-31348ee693df?syn-25a6b1a6=1",
-  "title_uk": "Вартість запозичень Китаю впала до рекордного мінімуму: ринок чекає на дефляцію",
-  "summary_uk": "Дохідність десятирічних китайських облігацій опустилася до 1,5%, оскільки інвестори роблять ставку на падіння цін у країні. Китай рухається всупереч світовому тренду: на інших ринках облігації розпродають, пише Financial Times.",
-  "category": "markets",
-  "published": "2026-12-15T05:00:17+00:00",
-  "added": "2026-12-15T08:29:46+00:00"
  }
 ]
