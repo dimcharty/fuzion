@@ -1,5 +1,159 @@
 [
  {
+  "id": "6cc91de4ee49",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "China National Team Changes Stock-Buying Strategy, Citic Says",
+  "teaser": "China’s so-called national team has changed the way it supports the equity market in recent weeks, making smaller, more frequent purchases and buying more small-capitalization stocks, according to Citic Securities.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-18/china-national-team-changes-stock-buying-strategy-citic-says",
+  "published": "2026-12-18T04:23:42+00:00",
+  "seen": "2026-12-18T04:30:07+00:00"
+ },
+ {
+  "id": "d9ec2e0f6abb",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "India’s Modi Meets With Zelenskyy, Discusses Black Sea Security",
+  "teaser": "Indian Prime Minister Narendra Modi held talks with Ukrainian President Volodymyr Zelenskyy on the sidelines of a European Council meeting in Brussels, where the two leaders discussed security issues related to the Black Sea.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-18/india-s-modi-meets-with-zelenskyy-discusses-black-sea-security",
+  "published": "2026-12-18T04:21:25+00:00",
+  "seen": "2026-12-18T04:30:07+00:00"
+ },
+ {
+  "id": "3dd9369eac6c",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Bank of Japan raises rates to 31-year high",
+  "teaser": "Quarter-point rise comes as Japanese inflation accelerates to its quickest pace in a year",
+  "link": "https://www.ft.com/content/d7637fa3-197f-4c83-9b13-5ce3d6488898?syn-25a6b1a6=1",
+  "published": "2026-12-18T04:19:52+00:00",
+  "seen": "2026-12-18T04:30:07+00:00"
+ },
+ {
+  "id": "f416dd87dec9",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Fee Squeeze Leaves Bankers With Little to Cheer India IPO Boom",
+  "teaser": "India’s equity capital market bankers are collecting smaller fees in a year of record share sales, as heavyweight issuers push down underwriting rates.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-18/fee-squeeze-leaves-bankers-with-little-to-cheer-india-ipo-boom",
+  "published": "2026-12-18T04:18:08+00:00",
+  "seen": "2026-12-18T04:30:07+00:00"
+ },
+ {
+  "id": "84c65061635a",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "China Lithium Futures Jump as Falling Stockpiles Improve Outlook",
+  "teaser": "Chinese lithium futures were headed for their biggest weekly gain in four months as a dip in inventories spurred optimism buyers would need to replenish supplies of the battery metal.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-18/china-lithium-futures-jump-as-falling-stockpiles-improve-outlook",
+  "published": "2026-12-18T04:01:59+00:00",
+  "seen": "2026-12-18T04:30:07+00:00"
+ },
+ {
+  "id": "c48618faaa50",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Malaysia’s Exports Grow at Record Pace in November on Tech Boom",
+  "teaser": "Malaysia’s exports grew at the fastest pace on record in November, driven by surging technology shipments.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-18/malaysia-s-exports-grow-at-record-pace-in-november-on-tech-boom",
+  "published": "2026-12-18T04:00:00+00:00",
+  "seen": "2026-12-18T04:30:07+00:00"
+ },
+ {
+  "id": "fa89c3f22d59",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "BOJ Raises Rates, Capping 2026 With Most Hikes Since 1989",
+  "teaser": "The Bank of Japan raised its benchmark interest rate, delivering its third hike of 2026 as it focuses on stabilizing inflation around its target after years of attempting to coax it higher. (Source: Bloomberg)",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-18/boj-raises-rates-ending-2026-with-third-hike-video",
+  "published": "2026-12-18T03:57:30+00:00",
+  "seen": "2026-12-18T04:30:07+00:00"
+ },
+ {
+  "id": "0ebd6c23f321",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Singapore’s Senoko Plans Power Plant Expansion as Demand Grows",
+  "teaser": "Senoko Energy Pte plans to invest as much as S$2.5 billion ($1.9 billion) in new gas-fired power capacity in Singapore to meet rising demand from data centers and advanced manufacturing.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-18/singapore-s-senoko-plans-power-plant-expansion-as-demand-grows",
+  "published": "2026-12-18T03:38:26+00:00",
+  "seen": "2026-12-18T04:30:07+00:00"
+ },
+ {
+  "id": "cfa9148b56d3",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Yen Holds Gains After BOJ Raises Rates With Two Dissents",
+  "teaser": "The yen held gains against the dollar after the Bank of Japan raised interest rates with two board members voting against the hike.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-18/yen-pares-gains-after-boj-raises-rates-with-two-dissents",
+  "published": "2026-12-18T02:57:38+00:00",
+  "seen": "2026-12-18T04:30:07+00:00"
+ },
+ {
+  "id": "6d9ef7eceb0e",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Copper Heads for Weekly Advance as AI Trade Spurs Profit-Taking",
+  "teaser": "Copper was on track for a weekly gain as a revival in the artificial intelligence trade brightened the demand outlook for the industrial metal and offset concerns over more monetary tightening.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-18/copper-heads-for-weekly-advance-as-ai-trade-spurs-profit-taking",
+  "published": "2026-12-18T02:35:08+00:00",
+  "seen": "2026-12-18T04:30:07+00:00"
+ },
+ {
+  "id": "0836631f59df",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Sara Duterte Ousted as Philippines’ VP",
+  "teaser": "Philippine Vice President Sara Duterte has been ousted from office and barred from politics for life, after she was convicted of violating the constitution. The conviction dashes her ambitions to run for president in 2028, a race in which she had long been a frontrunner, and…",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-18/sara-duterte-ousted-as-philippines-vp-video",
+  "published": "2026-12-18T02:32:47+00:00",
+  "seen": "2026-12-18T04:30:07+00:00"
+ },
+ {
+  "id": "068792b9ec92",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "India Pharma Stocks Outshine Market in 2026 on Weight-Loss Drug Boom",
+  "teaser": "The Nifty Pharma Index has emerged as the best-performing sectoral gauge, surging 37% even as the benchmark Nifty 50 has slipped 2%.",
+  "link": "https://www.bloomberg.com/news/newsletters/2026-12-18/india-pharma-stocks-outshine-market-in-2026-on-weight-loss-drug-boom",
+  "published": "2026-12-18T02:30:02+00:00",
+  "seen": "2026-12-18T04:30:07+00:00"
+ },
+ {
+  "id": "4adf1cc5f98b",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "Asian Stocks Rise on Renewed Tech Optimism",
+  "teaser": "Stocks rose in Asia amid rekindled investor appetite for the AI trade.",
+  "link": "https://www.wsj.com/finance/stocks/asian-stocks-rise-on-renewed-tech-optimism-ac9a4e2d?mod=rss_markets_main",
+  "published": "2026-12-18T02:29:00+00:00",
+  "seen": "2026-12-18T04:30:07+00:00"
+ },
+ {
+  "id": "5f843c65e48f",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Hong Kong Finance Elite Snap Up Luxury Homes After Deal Boom",
+  "teaser": "Financial executives in Hong Kong are driving a surge in luxury property purchases after a strong year for equity offerings and trading. Bloomberg's Venus Feng has more. (Source: Bloomberg)",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-18/hong-kong-finance-elite-snap-up-luxury-homes-video",
+  "published": "2026-12-18T02:27:54+00:00",
+  "seen": "2026-12-18T04:30:07+00:00"
+ },
+ {
   "id": "8b355ef596c4",
   "source": "The Wall Street Journal",
   "lang": "en",
@@ -31,6 +185,17 @@
   "link": "https://www.bloomberg.com/news/articles/2026-12-18/hsbc-leaps-15-spots-into-top-five-of-hong-kong-equity-rankings",
   "published": "2026-12-18T01:59:15+00:00",
   "seen": "2026-12-18T02:22:30+00:00"
+ },
+ {
+  "id": "2031527f4f63",
+  "source": "MarketWatch",
+  "lang": "en",
+  "weight": 6,
+  "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
+  "teaser": "“I cannot get my head around spending.”",
+  "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
+  "published": "2026-12-18T01:45:00+00:00",
+  "seen": "2026-12-18T04:30:07+00:00"
  },
  {
   "id": "e7883ad633e2",
@@ -3133,170 +3298,5 @@
   "link": "https://epravda.com.ua/power/oboronni-kompaniji-bronyuvannya-ponad-95-viyskovozobov-yazanih-pracivnikiv-828787/",
   "published": "2026-12-16T17:40:00+00:00",
   "seen": "2026-12-17T04:30:24+00:00"
- },
- {
-  "id": "1411a8853389",
-  "source": "CNBC",
-  "lang": "en",
-  "weight": 6,
-  "title": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry",
-  "teaser": "Two bank ETFs fell for 12 straight sessions through Tuesday’s close as investors weighed a flattening Treasury yield curve and cybersecurity risks.",
-  "link": "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html",
-  "published": "2026-12-16T17:37:36+00:00",
-  "seen": "2026-12-16T17:58:50+00:00"
- },
- {
-  "id": "54f58fd45790",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Soldier’s $400,000 Maduro Bet Profit Dwarfed Others’, US Says",
-  "teaser": "An Army special forces soldier on trial for using classified information to bet on the ouster of Nicolás Maduro conceded under questioning from prosecutors that his $400,000 profit was considerably above what others made in similar trades on Polymarket.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-16/soldier-s-400-000-maduro-bet-profit-dwarfed-others-us-says",
-  "published": "2026-12-16T17:36:37+00:00",
-  "seen": "2026-12-16T17:58:50+00:00"
- },
- {
-  "id": "bc805d6d3025",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Gold Bars Sent to London From Argentina Stir Trouble for Milei",
-  "teaser": "A billion dollars worth of gold bars sent from Buenos Aires to London have become an unlikely political headache for President Javier Milei just as he prepares for a contentious reelection bid next year.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-16/gold-bars-sent-to-london-from-argentina-stir-trouble-for-milei",
-  "published": "2026-12-16T17:36:35+00:00",
-  "seen": "2026-12-16T17:58:50+00:00"
- },
- {
-  "id": "1d56691ec252",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "A $10 Billion Bet on the Shale Boom’s Plumbing Is Paying Off Big Time",
-  "teaser": "Pipemaker Tenaris is raising its wager on the U.S. oil industry and made-in-America metal.",
-  "link": "https://www.wsj.com/business/energy-oil/a-10-billion-bet-on-the-shale-booms-plumbing-is-paying-off-big-time-4e31f531?mod=rss_markets_main",
-  "published": "2026-12-16T17:35:00+00:00",
-  "seen": "2026-12-16T17:58:50+00:00"
- },
- {
-  "id": "c1ec1907178e",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "Software stocks could stage a comeback next year — and these 6 were just named top picks",
-  "teaser": "Oracle, Snowflake and Twilio are among the software companies that don’t get enough credit from investors, according to Mizuho analysts.",
-  "link": "https://www.marketwatch.com/story/software-stocks-could-stage-a-comeback-next-year-and-these-6-were-just-named-top-picks-6aa632b5?mod=mw_rss_topstories",
-  "published": "2026-12-16T17:35:00+00:00",
-  "seen": "2026-12-16T17:58:50+00:00"
- },
- {
-  "id": "d2355538108c",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Imperial Brands receives new £28.5bn takeover offer",
-  "teaser": "Altria and Japan Tobacco submit third bid for London-listed group",
-  "link": "https://www.ft.com/content/2e267d3d-3db7-41cc-80b6-24e12e50a836?syn-25a6b1a6=1",
-  "published": "2026-12-16T17:32:24+00:00",
-  "seen": "2026-12-16T17:58:50+00:00"
- },
- {
-  "id": "ae7a2e517dc7",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Iran Broadens Tanker Attacks But Oil Flows Are Holding Strong",
-  "teaser": "Iran launched a broad attack on merchant shipping in the Middle East, though oil flows from the region remain robust despite increased targeting of vital ship-to-ship transfers.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-16/iran-broadens-tanker-attacks-but-oil-flows-are-holding-strong",
-  "published": "2026-12-16T17:26:50+00:00",
-  "seen": "2026-12-16T17:58:50+00:00"
- },
- {
-  "id": "e80e7a97bc3c",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Nvidia executive takes on duties of employee Huang had affair with",
-  "teaser": "Chip group temporarily shifts responsibilities of Kimberly Powell, with whom the CEO had an affair and who is now on leave",
-  "link": "https://www.ft.com/content/04bf845b-448b-40c5-b052-00b04f9f0436?syn-25a6b1a6=1",
-  "published": "2026-12-16T17:23:10+00:00",
-  "seen": "2026-12-16T17:58:50+00:00"
- },
- {
-  "id": "5618ba463599",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "L’Oreal, EssilorLuxottica Agree to Buy Minority Stakes in Armani",
-  "teaser": "L’Oreal SA and EssilorLuxottica SA agreed to buy a combined 12% stake in Giorgio Armani SpA, deepening their longstanding commercial ties with the Italian fashion company.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-16/l-oreal-essilorluxottica-agree-to-buy-minority-stakes-in-armani",
-  "published": "2026-12-16T17:20:47+00:00",
-  "seen": "2026-12-16T17:58:50+00:00"
- },
- {
-  "id": "151d224b3b25",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Avantor CEO Addresses Investor Concerns",
-  "teaser": "Avantor CEO Emmanuel Ligner joins Bloomberg Open Interest to address investor concerns about the company’s turnaround, rising capital spending and debt reduction. He outlines the strategy behind the revival program, explains why 2027 is a transition year and says the company…",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-16/avantor-ceo-addresses-investor-concerns-video",
-  "published": "2026-12-16T17:15:46+00:00",
-  "seen": "2026-12-16T17:58:50+00:00"
- },
- {
-  "id": "299e5577df19",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Chile Taps Chicago Boy Fontaine for Central Bank Governor",
-  "teaser": "Chile President José Antonio Kast tapped University of Chicago-trained economist Juan Andrés Fontaine as the next central bank governor, Diario Financiero reported, as policymakers grapple with a combination of above-target inflation and a shrinking economy.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-16/chile-s-kast-taps-chicago-boy-fontaine-for-central-bank-governor",
-  "published": "2026-12-16T17:14:07+00:00",
-  "seen": "2026-12-16T17:58:50+00:00"
- },
- {
-  "id": "94f96145b693",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "The Biggest M&A Drivers for 2027",
-  "teaser": "Global M&A reached $5.7 trillion as deal activity climbed for a third straight year. Lazard Global Head of M&A Mark McMaster joins Bloomberg Open Interest to explain what makes a deal succeed, why private equity exits may remain gradual, and why 2027 could bring a window for…",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-16/the-biggest-m-a-drivers-for-2027-video",
-  "published": "2026-12-16T17:12:11+00:00",
-  "seen": "2026-12-16T17:58:50+00:00"
- },
- {
-  "id": "40da9325dc38",
-  "source": "Економічна правда",
-  "lang": "uk",
-  "weight": 7,
-  "title": "Роздутий військовий бюджет РФ вже б’є по регіонах: по яких найсильніше",
-  "teaser": "За роздутий військовий бюджет російським регіонам доведеться розплачуватися скороченням витрат на школи та лікарні, при чому у одних регіонів доходи зростають, а у інших — лише на папері.",
-  "link": "https://epravda.com.ua/biznes/rozdutiy-viyskoviy-byudzhet-rf-vzhe-b-ye-po-regionah-po-yakih-naysilnishe-828788/",
-  "published": "2026-12-16T17:12:00+00:00",
-  "seen": "2026-12-17T04:30:24+00:00"
- },
- {
-  "id": "2f6011dd3aac",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Qatar Seeks Older LNG Ships to Boost Flows Through Hormuz",
-  "teaser": "Qatar is looking to lease older liquefied natural gas tankers in a bid to keep exports flowing through the Strait of Hormuz, even as attacks persist on vessels exiting the Persian Gulf.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-16/qatar-seeks-older-lng-ships-to-boost-flows-through-hormuz",
-  "published": "2026-12-16T17:08:23+00:00",
-  "seen": "2026-12-16T17:58:50+00:00"
- },
- {
-  "id": "7c53dce02906",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Dollar Inches Closer to Erasing Losses From 2025 Trump Tariffs",
-  "teaser": "The dollar rally extended into an eighth week and is on pace to erase all of its losses triggered when President Donald Trump unveiled tariffs on April 2, 2025.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-16/dollar-inches-closer-to-erasing-losses-from-2025-trump-tariffs",
-  "published": "2026-12-16T17:00:12+00:00",
-  "seen": "2026-12-16T17:58:50+00:00"
  }
 ]
