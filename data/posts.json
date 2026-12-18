@@ -1,5 +1,36 @@
 [
  {
+  "id": "digest-2026-12-18",
+  "kind": "digest",
+  "category": "digest",
+  "title_uk": "Ранковий дайджест: 18 грудня",
+  "summary_uk": "Три головні події фінансового світу за минулу добу.",
+  "source": "Fuzion Societe",
+  "link": "https://t.me/fuzionsoc",
+  "items": [
+   {
+    "title_uk": "Голова НБУ залишає посаду, заявивши про політичний тиск",
+    "summary_uk": "За даними Bloomberg, відплив кадрів із Нацбанку посилюється: слідом за очільником регулятора може піти ще один член правління.",
+    "source": "Bloomberg",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-17/outgoing-ukraine-central-banker-says-he-was-pressured-to-quit"
+   },
+   {
+    "title_uk": "Банк Японії підвищив ставку до найвищого рівня за 31 рік",
+    "summary_uk": "Регулятор додав чверть відсоткового пункту на тлі інфляції, яка в Японії прискорилася до річного максимуму.",
+    "source": "Financial Times",
+    "link": "https://www.ft.com/content/d7637fa3-197f-4c83-9b13-5ce3d6488898?syn-25a6b1a6=1"
+   },
+   {
+    "title_uk": "Nasdaq злетів на 4,1% завдяки поверненню інвесторів до ШІ",
+    "summary_uk": "Американський індекс, у якому велику вагу мають технологічні компанії, завершив найкращі для себе два дні торгів від початку року.",
+    "source": "The Wall Street Journal",
+    "link": "https://www.wsj.com/finance/stocks/tech-stocks-soar-as-investors-rush-back-in-to-ai-7e43c5a9?mod=rss_markets_main"
+   }
+  ],
+  "published": "2026-12-18T05:45:27+00:00",
+  "added": "2026-12-18T05:45:27+00:00"
+ },
+ {
   "id": "17cf75fb5146",
   "source": "Financial Times",
   "link": "https://www.ft.com/content/83cd8f09-9775-43af-9fce-d1703a22faf0?syn-25a6b1a6=1",
@@ -1250,16 +1281,6 @@
   "summary_uk": "Саміт «Групи двадцяти» проходить на гольф-курорті президента США в Маямі. У порядку денному — регулювання штучного інтелекту, кібербезпека, торговельні суперечки та війни.",
   "category": "world",
   "published": "2026-12-14T15:34:53+00:00",
-  "added": "2026-12-14T20:29:47+00:00"
- },
- {
-  "id": "8856aa3fd59d",
-  "source": "Bloomberg",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-14/oil-tanker-hit-for-second-time-in-weeks-in-latest-iranian-salvo",
-  "title_uk": "На Близькому Сході вдруге за кілька тижнів атаковано нафтовий танкер",
-  "summary_uk": "Нафтовий танкер у регіоні зазнав удару вже вдруге від початку жовтня. Bloomberg пов'язує це з повторюваними атаками Ірану на судноплавство, що мають на меті порушити постачання енергоносіїв з регіону.",
-  "category": "energy",
-  "published": "2026-12-14T15:20:46+00:00",
   "added": "2026-12-14T20:29:47+00:00"
  }
 ]
