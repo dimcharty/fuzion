@@ -1,5 +1,55 @@
 [
  {
+  "id": "92ab4e3bebac",
+  "source": "MarketWatch",
+  "link": "https://www.marketwatch.com/story/census-data-flashes-a-warning-for-social-security-and-healthcare-ac8d193e?mod=mw_rss_topstories",
+  "title_uk": "Зі США вперше з 1930-х років виїхало більше людей, ніж приїхало",
+  "summary_uk": "Про це свідчать дані Бюро перепису населення США. MarketWatch називає їх тривожним сигналом для країни, що старіє, і розглядає можливі наслідки для системи соціального забезпечення.",
+  "category": "economy",
+  "published": "2026-12-17T22:31:00+00:00",
+  "added": "2026-12-18T08:29:58+00:00"
+ },
+ {
+  "id": "99d104894fa7",
+  "source": "The Wall Street Journal",
+  "link": "https://www.wsj.com/finance/commodities-futures/oil-declines-market-caught-between-geopolitical-risk-rising-supply-503db0a4?mod=rss_markets_main",
+  "title_uk": "Нафта дешевшає на азійських торгах: геополітичні ризики проти зростання пропозиції",
+  "summary_uk": "Ціни на нафту знизилися під час торгів в Азії. За оцінкою Infinox, на ринок одночасно тиснуть два протилежні чинники: геополітична напруга та поліпшення фізичних поставок сировини.",
+  "category": "energy",
+  "published": "2026-12-18T01:29:00+00:00",
+  "added": "2026-12-18T08:29:58+00:00"
+ },
+ {
+  "id": "b65b52e9ddb9",
+  "source": "Bloomberg",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-18/czechs-fear-jpmorgan-upgrade-would-backfire-and-spur-bond-losses",
+  "title_uk": "Чехія побоюється, що статус розвиненого ринку від JPMorgan зашкодить її облігаціям",
+  "summary_uk": "JPMorgan може перевести Чехію до категорії розвинених ринків, і в країні готуються до можливого відпливу коштів з облігацій. Досі чеський борг вважали одним із найнадійніших серед ринків, що розвиваються.",
+  "category": "markets",
+  "published": "2026-12-18T05:15:00+00:00",
+  "added": "2026-12-18T08:29:58+00:00"
+ },
+ {
+  "id": "8e86c1f6f260",
+  "source": "Financial Times",
+  "link": "https://www.ft.com/content/a27f4008-2ba1-46a5-b9ba-357cf8f35d94?syn-25a6b1a6=1",
+  "title_uk": "Франція близька до ухвалення бюджету після поступок Лекорню щодо пенсій",
+  "summary_uk": "Прем'єр-міністр Франції запропонував щедріші пенсії, і це наблизило ухвалення бюджету. Очікується, що його уряд меншості встоїть під час голосування про довіру в Національних зборах.",
+  "category": "policy",
+  "published": "2026-12-18T05:00:31+00:00",
+  "added": "2026-12-18T08:29:58+00:00"
+ },
+ {
+  "id": "d9ec2e0f6abb",
+  "source": "Bloomberg",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-18/india-s-modi-meets-with-zelenskyy-discusses-black-sea-security",
+  "title_uk": "Зеленський і Моді обговорили безпеку в Чорному морі",
+  "summary_uk": "Президент України та прем'єр-міністр Індії зустрілися у Брюсселі на полях засідання Європейської ради. Однією з тем стала безпекова ситуація в Чорному морі, яке для України є ключовим шляхом морського експорту.",
+  "category": "ukraine",
+  "published": "2026-12-18T04:21:25+00:00",
+  "added": "2026-12-18T08:29:58+00:00"
+ },
+ {
   "id": "digest-2026-12-18",
   "kind": "digest",
   "category": "digest",
@@ -1232,55 +1282,5 @@
   "category": "banks",
   "published": "2026-12-14T18:42:00+00:00",
   "added": "2026-12-15T00:30:02+00:00"
- },
- {
-  "id": "29bfc8d9cebb",
-  "source": "Bloomberg",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-14/indian-inflation-record-trade-deficit-keep-rbi-under-pressure",
-  "title_uk": "Інфляція в Індії другий місяць поспіль перевищила 6%, торговий дефіцит — рекордний",
-  "summary_uk": "У листопаді споживча інфляція в Індії знову вийшла за верхню межу допустимого коридору центробанку в 6%. Водночас дефіцит зовнішньої торгівлі країни сягнув історичного максимуму, тож Резервний банк Індії залишається під тиском.",
-  "category": "economy",
-  "published": "2026-12-14T15:25:06+00:00",
-  "added": "2026-12-15T00:30:02+00:00"
- },
- {
-  "id": "d6a96a0e9e3b",
-  "source": "Bloomberg",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-14/treasuries-rise-as-gains-fade-for-us-stocks-and-oil-prices",
-  "title_uk": "Казначейські облігації США подорожчали, акції та нафта втратили ранній ріст",
-  "summary_uk": "Американські акції та нафта не втримали підйому на початку торгів, і інвестори знову звернулися до державних облігацій США як до захисту від ризиків. Казначейські папери за підсумками сесії зросли в ціні.",
-  "category": "markets",
-  "published": "2026-12-14T17:34:31+00:00",
-  "added": "2026-12-15T00:30:02+00:00"
- },
- {
-  "id": "2badab0dfd68",
-  "source": "Financial Times",
-  "link": "https://www.ft.com/content/a9ad3da2-286c-49b8-8b18-df141e93b50c?syn-25a6b1a6=1",
-  "title_uk": "Виступ Путіна на G20 затьмарив саміт Трампа в Маямі",
-  "summary_uk": "Участь президента Росії в саміті «Групи двадцяти», який приймає Дональд Трамп у Флориді, відтягнула на себе увагу від решти порядку денного. Європейські лідери засудили жорсткі заяви Путіна, зроблені під час зустрічі.",
-  "category": "world",
-  "published": "2026-12-14T20:11:51+00:00",
-  "added": "2026-12-15T00:30:02+00:00"
- },
- {
-  "id": "73173dea97af",
-  "source": "MarketWatch",
-  "link": "https://www.marketwatch.com/story/the-stunning-failure-of-a-stroke-prevention-drug-is-rippling-across-several-biopharma-stocks-bf93c94e?mod=mw_rss_topstories",
-  "title_uk": "Провал препарату для профілактики інсульту тисне на акції Bristol-Myers Squibb і J&J",
-  "summary_uk": "Невдача ліків для запобігання інсультам, яку аналітики назвали «приголомшливою», зачепила одразу кілька біофармацевтичних компаній. У понеділок зранку акції Bristol-Myers Squibb і Johnson & Johnson торгувалися в мінусі.",
-  "category": "companies",
-  "published": "2026-12-14T15:00:00+00:00",
-  "added": "2026-12-14T20:29:47+00:00"
- },
- {
-  "id": "0fe4d9b9b8e3",
-  "source": "Financial Times",
-  "link": "https://www.ft.com/content/7d55e808-1d68-4d2e-85e1-c3288b8e4f08?syn-25a6b1a6=1",
-  "title_uk": "Трамп виступив перед світовими лідерами на саміті G20 у Маямі",
-  "summary_uk": "Саміт «Групи двадцяти» проходить на гольф-курорті президента США в Маямі. У порядку денному — регулювання штучного інтелекту, кібербезпека, торговельні суперечки та війни.",
-  "category": "world",
-  "published": "2026-12-14T15:34:53+00:00",
-  "added": "2026-12-14T20:29:47+00:00"
  }
 ]
