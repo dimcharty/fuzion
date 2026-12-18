@@ -1,5 +1,27 @@
 [
  {
+  "id": "baf96ba2a441",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Нацбанк показав, яким буде курс валют після вихідних",
+  "teaser": "",
+  "link": "https://epravda.com.ua/finances/kursi-valyut-oficiyniy-kurs-yevro-i-dolara-do-grivni-na-21-grudnya-828878/",
+  "published": "2026-12-18T16:25:00+00:00",
+  "seen": "2026-12-18T16:30:45+00:00"
+ },
+ {
+  "id": "fe4301d7f247",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "US Stocks Extend Gains as Traders Look Past Micron",
+  "teaser": "US stocks pushed higher for a third day as traders looked past Micron Technology Inc.’s underwhelming outlook and cheered the largely positive updates on artificial intelligence projects they’ve been receiving throughout the week. Aoifinn Devitt, Managing Director: Global Wealth…",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-18/us-stocks-extend-gains-as-traders-look-past-micron-video",
+  "published": "2026-12-18T16:18:10+00:00",
+  "seen": "2026-12-18T16:30:45+00:00"
+ },
+ {
   "id": "9cd5b2eed579",
   "source": "MarketWatch",
   "lang": "en",
@@ -9,6 +31,28 @@
   "link": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories",
   "published": "2026-12-18T16:03:00+00:00",
   "seen": "2026-12-18T16:16:33+00:00"
+ },
+ {
+  "id": "b1436ea6ff7b",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Уряд запускає проєкт з обміну електронними інвойсами",
+  "teaser": "Уряд схвалив дворічний експериментальний проєкт з обміну електронними інвойсами для спрощення ведення бізнесу \"єІнвойс\".",
+  "link": "https://epravda.com.ua/biznes/uryad-zapuskaye-proyekt-z-obminu-elektronnimi-invoysami-828877/",
+  "published": "2026-12-18T16:00:00+00:00",
+  "seen": "2026-12-18T16:30:45+00:00"
+ },
+ {
+  "id": "c1656d97bad4",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Рік нових викликів і визнання: як BuketLand зміцнює позиції на українському квітковому ринку",
+  "teaser": "",
+  "link": "https://epravda.com.ua/biznes/rik-novih-viklikiv-i-viznannya-yak-buketland-zmicnyuye-poziciji-na-ukrajinskomu-kvitkovomu-rinku-828850/",
+  "published": "2026-12-18T16:00:00+00:00",
+  "seen": "2026-12-18T16:30:45+00:00"
  },
  {
   "id": "55fd5676b28d",
@@ -44,6 +88,17 @@
   "seen": "2026-12-18T16:16:33+00:00"
  },
  {
+  "id": "d6d06de5b5b1",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "РФ атакувала газовиків Нафтогазу в Краматорську: є загиблі",
+  "teaser": "",
+  "link": "https://epravda.com.ua/energetika/rosiya-atakuvala-gazovikiv-u-kramatorsku-ye-zagibliy-i-poraneniy-828876/",
+  "published": "2026-12-18T15:45:00+00:00",
+  "seen": "2026-12-18T16:30:45+00:00"
+ },
+ {
   "id": "5c542f6b55bc",
   "source": "Bloomberg",
   "lang": "en",
@@ -53,6 +108,17 @@
   "link": "https://www.bloomberg.com/news/articles/2026-12-18/goldman-s-kaplan-says-fed-must-face-inflation-before-ai-pays-off",
   "published": "2026-12-18T15:32:29+00:00",
   "seen": "2026-12-18T16:16:33+00:00"
+ },
+ {
+  "id": "eeca2c6f13da",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Visa розширює програму, яка допомагає тестувати роботу з ШІ-агентами",
+  "teaser": "Visa розширює програму Visa Agentic Ready, яка допомагає підготуватися до транзакцій, ініційованих ШІ-агентами: до неї долучилися українські компанії COMFY, Епіцентр, EVA, NovaPay, OKKO та інші.",
+  "link": "https://epravda.com.ua/biznes/visa-rozshiryuye-programu-yaka-dopomagaye-testuvati-robotu-z-shi-agentami-828875/",
+  "published": "2026-12-18T15:24:00+00:00",
+  "seen": "2026-12-18T16:30:45+00:00"
  },
  {
   "id": "3f52678ee10d",
@@ -75,6 +141,17 @@
   "link": "https://www.bloomberg.com/news/videos/2026-12-18/the-opening-trade-12-18-2026-video",
   "published": "2026-12-18T15:06:55+00:00",
   "seen": "2026-12-18T16:16:33+00:00"
+ },
+ {
+  "id": "d62ab01f3717",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Аналітики підрахували, що буде з найбільшим російським СПГ-проєктом після ембарго ЄС",
+  "teaser": "За базовим сценарієм, російський газовий проєкт \"Ямал СПГ\" у 2027 році може експортувати 14,4 млн тонн скрапленого природного газу (СПГ), що на 27% нижче за орієнтир річного виробництва – 19,8 млн тонн.",
+  "link": "https://epravda.com.ua/svit/eksport-yamal-spg-u-2027-roci-mozhe-vpasti-na-27-vidsotkiv-828873/",
+  "published": "2026-12-18T15:05:00+00:00",
+  "seen": "2026-12-18T16:30:45+00:00"
  },
  {
   "id": "21b5efdd5290",
@@ -132,6 +209,17 @@
   "seen": "2026-12-18T16:16:33+00:00"
  },
  {
+  "id": "389116580e93",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Десятки мільйонів на неіснуючі шини: директору львівського підприємства вручили підозру",
+  "teaser": "Директору підприємства на Львівщині повідомили про підозру в умисному ухиленні від сплати понад 5,2 мільйона гривень ПДВ.",
+  "link": "https://epravda.com.ua/biznes/desyatki-milyoniv-na-neisnuyuchi-shini-direktoru-lvivskogo-pidpriyemstva-vruchili-pidozru-828874/",
+  "published": "2026-12-18T14:50:00+00:00",
+  "seen": "2026-12-18T16:30:45+00:00"
+ },
+ {
   "id": "04b07362e56e",
   "source": "CNBC",
   "lang": "en",
@@ -165,6 +253,28 @@
   "seen": "2026-12-18T16:16:33+00:00"
  },
  {
+  "id": "5ee027cbbc20",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "ЄС взяв на абордаж танкер \"тіньового флоту\" РФ біля берегів Оману",
+  "teaser": "Військово-морські сили Євросоюзу (EUNAVFOR) обшукали нафтовий танкер в Аденській затоці, який, за підозрами блоку, пов'язаний із \"тіньовим флотом\" Росії.",
+  "link": "https://epravda.com.ua/svit/yes-uzyav-na-abordazh-tanker-tinovogo-flotu-rf-bilya-omanu-828871/",
+  "published": "2026-12-18T14:20:00+00:00",
+  "seen": "2026-12-18T16:30:45+00:00"
+ },
+ {
+  "id": "4b0b484686f3",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Закон про інвестфонди закриває ринок малим гравцям",
+  "teaser": "До другого читання законопроєкт про інвестфонди ставить високу планку для фондів нерухомості: 1000 учасників, 15 млн євро активів і щонайменше три об'єкти. Такі вимоги можуть закрити ринок для невеликих і регіональних фондів ще до того, як він встигне вирости.",
+  "link": "https://epravda.com.ua/power/investiciyni-fondi-ta-rinok-reit-novi-pravila-dlya-kapitalu-ukrajinciv-828857/",
+  "published": "2026-12-18T14:20:00+00:00",
+  "seen": "2026-12-18T16:30:45+00:00"
+ },
+ {
   "id": "b5613691af47",
   "source": "MarketWatch",
   "lang": "en",
@@ -185,6 +295,17 @@
   "link": "https://www.ft.com/content/35a65714-950c-422a-9a33-9f1aad8889c9?syn-25a6b1a6=1",
   "published": "2026-12-18T14:03:57+00:00",
   "seen": "2026-12-18T16:16:33+00:00"
+ },
+ {
+  "id": "05ceda0a871b",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Президент доручив вирішити питання із безоплатним проїздом у приватних маршрутках у Києві",
+  "teaser": "Президент України доручив премʼєр-міністру Сергію Корецькому допомогти Києву вирішити питання із долученням до \"Державних маршрутів підтримки\" приватних перевізників.",
+  "link": "https://epravda.com.ua/biznes/prezident-doruchiv-virishiti-pitannya-iz-bezoplatnim-projizdom-u-privatnih-marshrutkah-u-kiyevi-828872/",
+  "published": "2026-12-18T14:02:00+00:00",
+  "seen": "2026-12-18T16:30:45+00:00"
  },
  {
   "id": "bd5d4493a578",
@@ -264,6 +385,17 @@
   "seen": "2026-12-18T16:16:33+00:00"
  },
  {
+  "id": "7320100265f9",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Конгрес США вирішив заборонити китайські авто на 15 років",
+  "teaser": "Палата представників США ухвалила законопроєкт, який забороняє ввезення китайських автомобілів щонайменше до 2042 року з міркувань національної безпеки та збереження робочих місць.",
+  "link": "https://epravda.com.ua/svit/kongres-ssha-virishiv-zaboroniti-kitayski-avto-do-2042-roku-828870/",
+  "published": "2026-12-18T13:40:00+00:00",
+  "seen": "2026-12-18T16:30:45+00:00"
+ },
+ {
   "id": "06e97dcb27e4",
   "source": "Bloomberg",
   "lang": "en",
@@ -286,6 +418,17 @@
   "seen": "2026-12-18T16:16:33+00:00"
  },
  {
+  "id": "d90b9e395902",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Укрзалізниця оновила портал постачальника: що змінилося",
+  "teaser": "Укрзалізниця повністю оновила портал постачальника, щоб компаніям було простіше знаходити закупівлі, дізнаватися про потреби залізниці та напряму спілкуватися із замовниками.",
+  "link": "https://epravda.com.ua/biznes/ukrzaliznicya-onovila-portal-postachalnika-shcho-zminilosya-828869/",
+  "published": "2026-12-18T13:17:00+00:00",
+  "seen": "2026-12-18T16:30:45+00:00"
+ },
+ {
   "id": "029680800c53",
   "source": "Bloomberg",
   "lang": "en",
@@ -297,6 +440,17 @@
   "seen": "2026-12-18T16:16:33+00:00"
  },
  {
+  "id": "518106a90332",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Ajax Systems стала генеральним партнером нової вистави Уривського \"Войцек.json\"",
+  "teaser": "",
+  "link": "https://epravda.com.ua/biznes/ajax-systems-stala-generalnim-partnerom-novoji-vistavi-urivskogo-voycek-json-828858/",
+  "published": "2026-12-18T13:02:00+00:00",
+  "seen": "2026-12-18T16:30:45+00:00"
+ },
+ {
   "id": "c0a31fc197da",
   "source": "Financial Times",
   "lang": "en",
@@ -306,6 +460,17 @@
   "link": "https://www.ft.com/content/879ec638-f7ff-43f3-9409-ca734c639a0a?syn-25a6b1a6=1",
   "published": "2026-12-18T13:00:10+00:00",
   "seen": "2026-12-18T16:16:33+00:00"
+ },
+ {
+  "id": "956602459910",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "У Дніпрі звільнили директора Міськзеленбуду, підлеглі якого \"косили сніг\"",
+  "teaser": "У місті Дніпро звільнили директора КП \"Міськзеленбуд\" і його бригадирів через \"роботи з косіння снігу\".",
+  "link": "https://epravda.com.ua/biznes/u-dnipri-zvilnili-direktora-miskzelenbudu-pidlegli-yakogo-kosili-snig-828868/",
+  "published": "2026-12-18T12:54:00+00:00",
+  "seen": "2026-12-18T16:30:45+00:00"
  },
  {
   "id": "fd8d7c9f8931",
@@ -1615,6 +1780,17 @@
   "link": "https://www.wsj.com/finance/stocks/nikkei-rises-1-4-tracking-wall-streets-rally-3673a73c?mod=rss_markets_main",
   "published": "2026-12-18T01:05:00+00:00",
   "seen": "2026-12-18T02:22:30+00:00"
+ },
+ {
+  "id": "ea15b52fbab5",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "ExxonMobil, Partners Reach Final Investment Decision on $13.85 Billion Papua LNG Project",
+  "teaser": "Called Papua LNG, the development is operated by ExxonMobil’s local affiliate and is expected to deliver about 6 million tons of LNG a year.",
+  "link": "https://www.wsj.com/business/energy-oil/santos-jv-partners-take-final-investment-decision-on-13-85-billion-papua-lng-project-74a9eedb?mod=rss_markets_main",
+  "published": "2026-12-18T00:51:00+00:00",
+  "seen": "2026-12-18T16:30:45+00:00"
  },
  {
   "id": "7316232ba71c",
@@ -3121,182 +3297,6 @@
   "teaser": "En uno de los mayores ciclos de inversión de la historia de EE.UU., la insaciable demanda de capital de las empresas tecnológicas está dando paso a una nueva era de volatilidad en Wall Street.",
   "link": "https://www.bloomberg.com/news/features/2026-12-17/inteligencia-artificial-gigantes-tecnologicos-sacuden-wall-street",
   "published": "2026-12-17T11:00:27+00:00",
-  "seen": "2026-12-17T12:30:11+00:00"
- },
- {
-  "id": "d6a4746d5443",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "EU fines TikTok almost €2bn for being too addictive",
-  "teaser": "Brussels levies highest digital penalty yet and orders changes to app’s infinite scroll and autoplay functions",
-  "link": "https://www.ft.com/content/cdc92a44-2db5-48e3-963c-b3421eb0bb69?syn-25a6b1a6=1",
-  "published": "2026-12-17T11:00:07+00:00",
-  "seen": "2026-12-17T12:30:11+00:00"
- },
- {
-  "id": "f11ac855f5a6",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "EU’s Kubilius Says Budget Delay Could Hamper Support for Ukraine",
-  "teaser": "European Union Defense Commissioner Andrius Kubilius warns that delays in agreeing the European Union budget could impact the bloc’s defense capabilities and its support for Ukraine. He speaks to Bloomberg’s Francine Lacqua. (Source: Bloomberg)",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-17/eu-s-kubilius-budget-delay-could-hamper-ukraine-support-video",
-  "published": "2026-12-17T10:59:01+00:00",
-  "seen": "2026-12-17T12:30:11+00:00"
- },
- {
-  "id": "f32cc63b104a",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "The Perils of Pressuring the Fed",
-  "teaser": "Plus, America’s falling birthrate, Epstein in the boardroom, and how higher energy costs raise non-energy prices.",
-  "link": "https://www.wsj.com/economy/the-perils-of-pressuring-the-fed-38e06178?mod=rss_markets_main",
-  "published": "2026-12-17T10:59:00+00:00",
-  "seen": "2026-12-17T12:30:11+00:00"
- },
- {
-  "id": "4e163c33e273",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "The Bond Market’s Long Winter May Be Ending",
-  "teaser": "Money managers are wagering that a brutal run for US bonds may be inching toward an end.",
-  "link": "https://www.bloomberg.com/news/newsletters/2026-12-17/the-bond-market-s-long-winter-may-be-ending",
-  "published": "2026-12-17T10:44:49+00:00",
-  "seen": "2026-12-17T12:30:11+00:00"
- },
- {
-  "id": "1fa8ec4b66e8",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Temasek-Backed UST Global Said to Weigh $1 Billion IPO in India",
-  "teaser": "UST Global Inc., a technology services provider backed by Temasek Holdings Pte., is exploring an initial public offering in India to raise as much as $1 billion, according to people familiar with the matter.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-17/temasek-backed-ust-global-said-to-weigh-1-billion-ipo-in-india",
-  "published": "2026-12-17T10:34:02+00:00",
-  "seen": "2026-12-17T12:30:11+00:00"
- },
- {
-  "id": "b8e82ccdda3c",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "The Search for Value in the Stock Market Has Become Really Weird",
-  "teaser": "This is one of those moments that makes Wall Street pay attention: It is only the second time that value has been recorded as more expensive than growth.",
-  "link": "https://www.wsj.com/finance/stocks/the-search-for-value-in-the-stock-market-has-become-really-weird-2cae9248?mod=rss_markets_main",
-  "published": "2026-12-17T10:30:00+00:00",
-  "seen": "2026-12-17T12:30:11+00:00"
- },
- {
-  "id": "ab1ab9f0108e",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "The Investment Bargain for Those Who Think the Fed Will Fail on Inflation",
-  "teaser": "Inflation-protected securities are assuming prices come back in line with the Fed’s target.",
-  "link": "https://www.wsj.com/finance/investing/the-investment-bargain-for-those-who-think-the-fed-will-fail-on-inflation-cc363e22?mod=rss_markets_main",
-  "published": "2026-12-17T10:30:00+00:00",
-  "seen": "2026-12-17T12:30:11+00:00"
- },
- {
-  "id": "b5f035851609",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "Gold Is Headed for Its Weakest Year Since 2013. Here’s What Could Turn It Around",
-  "teaser": "Gold prices are on course for their worst year in more than a decade, but some of the forces behind their spectacular reversal from January records could lay the groundwork for a recovery in 2027.",
-  "link": "https://www.wsj.com/finance/commodities-futures/gold-is-headed-for-its-weakest-year-since-2013-heres-what-could-turn-it-around-fd4f9e9d?mod=rss_markets_main",
-  "published": "2026-12-17T10:30:00+00:00",
-  "seen": "2026-12-17T12:30:11+00:00"
- },
- {
-  "id": "7ad7200e172f",
-  "source": "The Economist",
-  "lang": "en",
-  "weight": 9,
-  "title": "AI will redraw the boundaries of companies",
-  "teaser": "But how, exactly?",
-  "link": "https://www.economist.com/finance-and-economics/2026/12/17/ai-will-redraw-the-boundaries-of-companies",
-  "published": "2026-12-17T10:26:02+00:00",
-  "seen": "2026-12-17T12:30:11+00:00"
- },
- {
-  "id": "269e150ef0f8",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "China Fines Kuaishou $62 Million for Food Safety Violations",
-  "teaser": "China’s market regulator fined Kuaishou Technology 417 million yuan ($62.2 million) for failing to vet food delivery merchants on its online platform, as authorities intensify a crackdown on food safety violations.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-17/china-fines-kuaishou-417-million-yuan-for-food-safety-violations",
-  "published": "2026-12-17T10:17:39+00:00",
-  "seen": "2026-12-17T12:30:11+00:00"
- },
- {
-  "id": "018842a54501",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "‘I can afford it’: My brother asked me for $2,000 to buy his children Christmas gifts. Do I say yes?",
-  "teaser": "“My wife thinks I would be foolish to give him the money.”",
-  "link": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
-  "published": "2026-12-17T10:15:00+00:00",
-  "seen": "2026-12-17T12:30:11+00:00"
- },
- {
-  "id": "92b13113e627",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "South Africa to Impose Import Control on Steel Products",
-  "teaser": "South Africa will require import permits for a wide range of steel products in a bid to curb customs fraud, tariff circumvention and support its struggling domestic steel value chain.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-17/south-africa-to-impose-import-control-on-steel-products",
-  "published": "2026-12-17T10:12:26+00:00",
-  "seen": "2026-12-17T12:30:11+00:00"
- },
- {
-  "id": "dcc8e425aaf1",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Buyout Bankers Limp Toward 2027 With Forecasts Fading for LBOs",
-  "teaser": "It’s something of a holiday season tradition. Every December Wall Street bankers swear that next year, for sure, M&A activity will come roaring back. This year, however, they’re notably downbeat.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-17/buyout-bankers-limp-toward-2027-with-forecasts-fading-for-lbos",
-  "published": "2026-12-17T10:10:44+00:00",
-  "seen": "2026-12-17T12:30:11+00:00"
- },
- {
-  "id": "1dd89d2cbb27",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "The stock market is pricing in almost double the recession risk that Wall Street economists see",
-  "teaser": "JPMorgan strategists led by Nikolaos Panigirtzoglou say the decline in bank and other cyclical stocks have raised questions about how much recession risk markets are currently pricing in.",
-  "link": "https://www.marketwatch.com/story/the-stock-market-is-pricing-in-almost-double-the-recession-risk-that-wall-street-economists-see-f448220a?mod=mw_rss_topstories",
-  "published": "2026-12-17T09:51:00+00:00",
-  "seen": "2026-12-17T12:30:11+00:00"
- },
- {
-  "id": "21b3cbf38bcd",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "Stock Market Today: Nasdaq Futures Jump on Tech Optimism",
-  "teaser": "Dow, S&P 500 and Nasdaq-100 futures rise after a flurry of chip deals restore some optimism in the tech sector",
-  "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-17-2026?mod=rss_markets_main",
-  "published": "2026-12-17T09:48:10+00:00",
-  "seen": "2026-12-17T12:30:11+00:00"
- },
- {
-  "id": "b507166ac6a2",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Democrats probe Trump DoJ’s ‘failure’ to investigate Jensen Huang case",
-  "teaser": "Jamie Raskin, who is set to lead the House judiciary committee, demands interviews with FBI and justice department officials",
-  "link": "https://www.ft.com/content/b236bcdf-80b3-4f05-9e0c-9e54a0e0f125?syn-25a6b1a6=1",
-  "published": "2026-12-17T09:45:06+00:00",
   "seen": "2026-12-17T12:30:11+00:00"
  }
 ]
