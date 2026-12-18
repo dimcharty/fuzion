@@ -1,5 +1,65 @@
 [
  {
+  "id": "3fa0e04fe24a",
+  "source": "Bloomberg",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-18/turkey-eases-some-consumer-credit-rules-as-bad-loans-mount",
+  "title_uk": "Туреччина пом'якшила правила споживчих кредитів через зростання проблемних боргів",
+  "summary_uk": "Турецькі домогосподарства отримають більше часу на погашення боргів: влада послабила частину правил споживчого кредитування. Причина — збільшення обсягу проблемних позик після тривалого періоду високих ставок.",
+  "category": "banks",
+  "published": "2026-12-18T09:12:07+00:00",
+  "added": "2026-12-18T12:29:57+00:00"
+ },
+ {
+  "id": "7709cb6ddbcf",
+  "source": "Financial Times",
+  "link": "https://www.ft.com/content/8989a867-f6e7-4f23-bc87-8c1588f3ee94?syn-25a6b1a6=1",
+  "title_uk": "Кіберстрахування у США: вимоги про виплати сягнули рекорду",
+  "summary_uk": "Американські компанії дедалі частіше звертаються по виплати за кіберстраховками після сплеску атак із використанням штучного інтелекту. Страховики ледве справляються з потоком заяв, пише Financial Times.",
+  "category": "companies",
+  "published": "2026-12-18T05:00:22+00:00",
+  "added": "2026-12-18T12:29:57+00:00"
+ },
+ {
+  "id": "0cab2a485ffe",
+  "source": "MarketWatch",
+  "link": "https://www.marketwatch.com/story/why-microns-stock-is-dropping-after-earnings-and-weighing-down-the-broader-ai-trade-02995046?mod=mw_rss_topstories",
+  "title_uk": "Акції Micron дешевшають після звіту й тиснуть на ШІ-сектор",
+  "summary_uk": "Квартальний звіт виробника чипів пам'яті Micron не розвіяв побоювань інвесторів, що бум у цьому сегменті наближається до піка. Падіння акцій компанії позначається і на інших паперах, пов'язаних зі штучним інтелектом.",
+  "category": "markets",
+  "published": "2026-12-18T09:07:00+00:00",
+  "added": "2026-12-18T12:29:57+00:00"
+ },
+ {
+  "id": "12b7db2f7913",
+  "source": "Економічна правда",
+  "link": "https://epravda.com.ua/svit/u-polshchi-shche-odna-kiberataka-na-energetichnu-kompaniyu-828851/",
+  "title_uk": "Кібератака на Orlen зачепила НПЗ у Плоцьку та торгівлю газом",
+  "summary_uk": "Польський енергетичний концерн Orlen у четвер став ціллю кібератаки. Завод у Плоцьку довелося від'єднати від ІТ-систем, також постраждала торгівля газом. Ймовірно, атака надійшла «зі сходу».",
+  "category": "companies",
+  "published": "2026-12-18T09:21:00+00:00",
+  "added": "2026-12-18T12:29:57+00:00"
+ },
+ {
+  "id": "90f108df1543",
+  "source": "Економічна правда",
+  "link": "https://epravda.com.ua/svit/pererobka-nafti-v-rosiji-u-grudni-vpala-do-rekordno-nizkogo-rivnya-828846/",
+  "title_uk": "Reuters: нафтопереробка в Росії у грудні найнижча за пострадянський період",
+  "summary_uk": "Російські НПЗ у грудні працюють приблизно на половину номінальної потужності, повідомляє Reuters. Таких низьких обсягів переробки нафти в країні не було від часу розпаду СРСР.",
+  "category": "energy",
+  "published": "2026-12-18T08:01:00+00:00",
+  "added": "2026-12-18T12:29:57+00:00"
+ },
+ {
+  "id": "9d27464305e8",
+  "source": "Bloomberg",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-18/europe-set-to-cut-off-russian-lng-supplies-on-jan-1-video",
+  "title_uk": "ЄС з 1 січня припиняє імпорт російського СПГ",
+  "summary_uk": "Європа готується відмовитися від другого за обсягом джерела скрапленого газу: заборона має запрацювати 1 січня. Момент непростий: запаси газу в сховищах низькі, рахунки за енергію мають зрости, а найхолодніші місяці зими ще попереду.",
+  "category": "energy",
+  "published": "2026-12-18T09:30:30+00:00",
+  "added": "2026-12-18T12:29:57+00:00"
+ },
+ {
   "id": "92ab4e3bebac",
   "source": "MarketWatch",
   "link": "https://www.marketwatch.com/story/census-data-flashes-a-warning-for-social-security-and-healthcare-ac8d193e?mod=mw_rss_topstories",
@@ -1222,65 +1282,5 @@
   "category": "banks",
   "published": "2026-12-14T22:54:08+00:00",
   "added": "2026-12-15T04:29:52+00:00"
- },
- {
-  "id": "3641cffb6fd0",
-  "source": "The Wall Street Journal",
-  "link": "https://www.wsj.com/finance/stocks/u-s-stocks-fall-as-tech-fears-fed-outlook-cast-long-shadow-343d9dfa?mod=rss_markets_main",
-  "title_uk": "Фондовий ринок США закрився зниженням через побоювання щодо ШІ та політики ФРС",
-  "summary_uk": "Американські акції в понеділок подешевшали широким фронтом. На настрої інвесторів тиснули сумніви навколо буму штучного інтелекту та жорсткіша риторика представників Федеральної резервної системи.",
-  "category": "markets",
-  "published": "2026-12-14T21:39:00+00:00",
-  "added": "2026-12-15T04:29:52+00:00"
- },
- {
-  "id": "e8af16f678e6",
-  "source": "Financial Times",
-  "link": "https://www.ft.com/content/83ff11d8-be45-4821-b7db-2ee32900dd04?syn-25a6b1a6=1",
-  "title_uk": "Трамп: США ведуть переговори про продаж Туреччині винищувачів F-35",
-  "summary_uk": "Президент США після зустрічі з Реджепом Таїпом Ердоганом на саміті G20 заявив, що Вашингтон обговорює постачання Анкарі літаків F-35. За словами Трампа, Туреччина відмовиться від російських ракетних комплексів С-400.",
-  "category": "world",
-  "published": "2026-12-14T23:13:48+00:00",
-  "added": "2026-12-15T04:29:52+00:00"
- },
- {
-  "id": "fa3447f0f1e2",
-  "source": "Bloomberg",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-14/mexico-probes-suspected-deceptive-recruitment-for-ukraine-war",
-  "title_uk": "Мексика розслідує ймовірне вербування громадян на війну в Україні обманом",
-  "summary_uk": "Влада Мексики активізувала пошук громадян, завербованих для участі у війні в Україні, і з'ясовує, чи не ввели їх в оману. Раніше родини цих людей звернулися по допомогу до президентки Клаудії Шейнбаум.",
-  "category": "ukraine",
-  "published": "2026-12-14T17:39:03+00:00",
-  "added": "2026-12-15T04:29:52+00:00"
- },
- {
-  "id": "75833632eead",
-  "source": "Financial Times",
-  "link": "https://www.ft.com/content/a8e673c4-2763-442a-8576-5835e762ce70?syn-25a6b1a6=1",
-  "title_uk": "Затверджено злиття Trump Media з компанією з розробки термоядерного синтезу",
-  "summary_uk": "Власник соцмережі Truth Social отримав схвалення на об'єднання з компанією, що прагне комерціалізувати термоядерний синтез. Обидві компанії збиткові, а угода стала черговою зміною напряму діяльності для Trump Media.",
-  "category": "companies",
-  "published": "2026-12-14T17:52:19+00:00",
-  "added": "2026-12-15T00:30:02+00:00"
- },
- {
-  "id": "7f12bfc78912",
-  "source": "MarketWatch",
-  "link": "https://www.marketwatch.com/story/senators-push-for-an-immediate-halt-of-nvidia-ai-chip-sales-to-china-and-southeast-asia-66c2ec36?mod=mw_rss_topstories",
-  "title_uk": "Сенатори США вимагають негайно зупинити продаж ШІ-чипів Nvidia до Китаю",
-  "summary_uk": "Четверо сенаторів від обох партій закликали скасувати частину експортних ліцензій, що дозволяють Nvidia постачати чипи та серверні системи для штучного інтелекту до Китаю і Південно-Східної Азії.",
-  "category": "policy",
-  "published": "2026-12-14T19:37:00+00:00",
-  "added": "2026-12-15T00:30:02+00:00"
- },
- {
-  "id": "228d57002064",
-  "source": "The Wall Street Journal",
-  "link": "https://www.wsj.com/business/deals/goldman-sachs-record-deal-fee-ea4a71f9?mod=rss_markets_main",
-  "title_uk": "Goldman Sachs отримає рекордну комісію $134 млн за угоду Sanofi та Insmed",
-  "summary_uk": "Goldman Sachs консультував біотехнологічну компанію Insmed під час її продажу французькій Sanofi за $41 млрд. Винагорода банку може стати найбільшою публічно розкритою комісією, яку один банк отримав за одну угоду злиття чи поглинання.",
-  "category": "banks",
-  "published": "2026-12-14T18:42:00+00:00",
-  "added": "2026-12-15T00:30:02+00:00"
  }
 ]
