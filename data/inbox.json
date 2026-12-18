@@ -1,5 +1,159 @@
 [
  {
+  "id": "8b355ef596c4",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "How Cantor Fitzgerald Went From Midmarket Bond Shop to Trump 2.0 Power Broker",
+  "teaser": "Howard Lutnick’s former firm has transformed itself and boosted its revenue, but now faces congressional scrutiny.",
+  "link": "https://www.wsj.com/finance/how-cantor-fitzgerald-went-from-midmarket-bond-shop-to-trump-2-0-power-broker-3c0363ef?mod=rss_markets_main",
+  "published": "2026-12-18T02:08:00+00:00",
+  "seen": "2026-12-18T02:22:30+00:00"
+ },
+ {
+  "id": "e7fbd3a93fd9",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "The Bond Girl, the Missing Millions and the Secrets of a Swiss Financier",
+  "teaser": "Ursula Andress’s $21 million fortune disappeared into a web of Swiss bank accounts, fine art and obscure African ventures.",
+  "link": "https://www.wsj.com/finance/ursuala-andress-bond-girl-hermes-eric-freymond-094fbe79?mod=rss_markets_main",
+  "published": "2026-12-18T02:00:00+00:00",
+  "seen": "2026-12-18T02:22:30+00:00"
+ },
+ {
+  "id": "f7ecb3ac7bd4",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "HSBC Leaps 15 Spots Into Top Five of Hong Kong Equity Rankings",
+  "teaser": "HSBC Holdings Plc is on track to finish 2026 as one of Hong Kong’s top equity dealmakers, vaulting 15 places as it sealed lead roles on share sales while also undergoing a restructuring.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-18/hsbc-leaps-15-spots-into-top-five-of-hong-kong-equity-rankings",
+  "published": "2026-12-18T01:59:15+00:00",
+  "seen": "2026-12-18T02:22:30+00:00"
+ },
+ {
+  "id": "e7883ad633e2",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Trump’s allies turn on each other as president’s grip on Washington slips",
+  "teaser": "Howard Lutnick lashes out at Scott Bessent as Republicans join effort to overturn president’s veto of Epstein bill",
+  "link": "https://www.ft.com/content/21a741bb-3548-47b0-8753-bcb5710b305b?syn-25a6b1a6=1",
+  "published": "2026-12-18T01:30:36+00:00",
+  "seen": "2026-12-18T02:22:30+00:00"
+ },
+ {
+  "id": "5aef0c4ee939",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Fitch Downgrades EquiTrust, the Insurer Sold by Magic Johnson",
+  "teaser": "Amistad Financial Group’s EquiTrust Life Insurance Co. — a business previously controlled by basketball star Earvin “Magic” Johnson and billionaire Mark Walter — was downgraded by Fitch Ratings over concerns about transparency, leverage and exposure to certain assets.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-18/fitch-downgrades-equitrust-the-insurer-sold-by-magic-johnson",
+  "published": "2026-12-18T01:29:05+00:00",
+  "seen": "2026-12-18T02:22:30+00:00"
+ },
+ {
+  "id": "99d104894fa7",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "Oil Declines; Market Caught Between Geopolitical Risk, Rising Supply",
+  "teaser": "Oil fell in Asian trade. The oil market is likely to remain caught between geopolitical risks and improving physical supply, said Infinox.",
+  "link": "https://www.wsj.com/finance/commodities-futures/oil-declines-market-caught-between-geopolitical-risk-rising-supply-503db0a4?mod=rss_markets_main",
+  "published": "2026-12-18T01:29:00+00:00",
+  "seen": "2026-12-18T02:22:30+00:00"
+ },
+ {
+  "id": "9682534ffc52",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "Gold Wavers as Markets Weigh Central Bank Decisions",
+  "teaser": "Gold wavered at the start of the Asia session, attempting to hold on to the gains made overnight despite higher yields.",
+  "link": "https://www.wsj.com/finance/commodities-futures/gold-wavers-as-markets-weigh-central-bank-decisions-126126a9?mod=rss_markets_main",
+  "published": "2026-12-18T01:17:00+00:00",
+  "seen": "2026-12-18T02:22:30+00:00"
+ },
+ {
+  "id": "f332a62b8373",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "Yen Consolidates Ahead of BOJ’s Rate Decision",
+  "teaser": "The yen consolidated against other currencies ahead of the Bank of Japan’s rate decision due today.",
+  "link": "https://www.wsj.com/finance/currencies/yen-consolidates-ahead-of-bojs-rate-decision-5fe5dadf?mod=rss_markets_main",
+  "published": "2026-12-18T01:16:00+00:00",
+  "seen": "2026-12-18T02:22:30+00:00"
+ },
+ {
+  "id": "292c04c96395",
+  "source": "MarketWatch",
+  "lang": "en",
+  "weight": 6,
+  "title": "Micron’s days of blowout earnings forecasts may be in the past, and its stock is feeling the pressure",
+  "teaser": "Micron’s outlook topped expectations by a narrow margin on Thursday, and this chart shows how the element of surprise has faded for the memory-chip-giant.",
+  "link": "https://www.marketwatch.com/story/microns-days-of-blowout-earnings-forecasts-may-be-in-the-past-and-its-stock-is-feeling-the-pressure-b0bd523f?mod=mw_rss_topstories",
+  "published": "2026-12-18T01:07:00+00:00",
+  "seen": "2026-12-18T02:22:30+00:00"
+ },
+ {
+  "id": "c5e5c3a88442",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "Nikkei Rises 1.4%, Tracking Wall Street’s Rally",
+  "teaser": "The Nikkei Stock Average was up 1.4%. Risk appetite was strong with the AI trade leading the move, NAB said.",
+  "link": "https://www.wsj.com/finance/stocks/nikkei-rises-1-4-tracking-wall-streets-rally-3673a73c?mod=rss_markets_main",
+  "published": "2026-12-18T01:05:00+00:00",
+  "seen": "2026-12-18T02:22:30+00:00"
+ },
+ {
+  "id": "7316232ba71c",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Bondi Terror Attack Report Urges Push to Tackle Antisemitism",
+  "teaser": "Australia needs to do more to combat antisemitism and promote social cohesion, according to the final report of a commission of inquiry into the deadly terrorist attack on a Jewish gathering at Sydney’s Bondi Beach 12 months ago.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-18/bondi-terror-attack-report-urges-new-push-to-tackle-antisemitism",
+  "published": "2026-12-18T00:45:22+00:00",
+  "seen": "2026-12-18T02:22:30+00:00"
+ },
+ {
+  "id": "89cb62f1ef03",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Toyota Looks to China Rivals to Revamp Production",
+  "teaser": "Global carmakers have studied Toyota to master efficient auto production for decades. Now, Toyota is investing $2 billion in a new Lexus plant in Shanghai, taking lessons from Chinese rivals on building cars. Bloomberg’s Reed Stevenson has more. (Source: Bloomberg)",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-18/toyota-looks-to-china-rivals-to-revamp-production-video",
+  "published": "2026-12-18T00:37:51+00:00",
+  "seen": "2026-12-18T02:22:30+00:00"
+ },
+ {
+  "id": "7290d36f7aed",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "Rep. Ilhan Omar’s Husband Explains Overstated Wealth in Ethics Probe Interview",
+  "teaser": "Tim Mynett told officials he gave what turned out to be incorrect information supplied by an accountant.",
+  "link": "https://www.wsj.com/politics/policy/rep-ilhan-omars-husband-explains-overstated-wealth-in-ethics-probe-interview-519bb656?mod=rss_markets_main",
+  "published": "2026-12-18T00:35:00+00:00",
+  "seen": "2026-12-18T02:22:30+00:00"
+ },
+ {
+  "id": "c0b8ed8d153f",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "US Curbs on Chip Access Put Banner Year for Thai Stocks at Risk",
+  "teaser": "Thai stocks risk surrendering more gains after outperforming Southeast Asian peers by the most in over two decades, as tighter US chip export controls and a sluggish tourism recovery cloud the earnings outlook.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-18/us-curbs-on-chip-access-put-banner-year-for-thai-stocks-at-risk",
+  "published": "2026-12-18T00:30:00+00:00",
+  "seen": "2026-12-18T02:22:30+00:00"
+ },
+ {
   "id": "3eb233d08c39",
   "source": "The Wall Street Journal",
   "lang": "en",
@@ -64,6 +218,17 @@
   "link": "https://www.bloomberg.com/news/articles/2026-12-17/japan-s-inflation-picks-up-on-electricity-costs-ahead-of-boj",
   "published": "2026-12-17T23:33:05+00:00",
   "seen": "2026-12-18T00:30:12+00:00"
+ },
+ {
+  "id": "76aedf45c5ea",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Novo Nordisk obesity jab wins US approval as it battles to catch Eli Lilly",
+  "teaser": "Danish drugmaker’s latest treatment delivered less weight loss than that of its rival in a head-to-head trial",
+  "link": "https://www.ft.com/content/32172922-e667-4fcc-ba46-e50267fcc7f7?syn-25a6b1a6=1",
+  "published": "2026-12-17T23:19:44+00:00",
+  "seen": "2026-12-18T02:22:30+00:00"
  },
  {
   "id": "0e01969ae076",
@@ -396,6 +561,17 @@
   "seen": "2026-12-17T20:30:01+00:00"
  },
  {
+  "id": "a2f6bd1ca852",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "НБУ заперечив чутки про відставку ще двох заступників Пишного. Що відомо?",
+  "teaser": "У Національному банку України заявили, що конфігурацію його правління після кадрових змін визначать після засідання Ради НБУ, яке відбудеться 21 грудня. Водночас там заперечили інформацію про те, що ще двоє членів правління йдуть у відставку.",
+  "link": "https://epravda.com.ua/power/kadrovi-zmini-v-nbu-hto-shche-podav-u-vidstavku-828839/",
+  "published": "2026-12-17T19:44:00+00:00",
+  "seen": "2026-12-18T02:22:30+00:00"
+ },
+ {
   "id": "dd93ccc068bd",
   "source": "Bloomberg",
   "lang": "en",
@@ -418,6 +594,28 @@
   "seen": "2026-12-17T20:30:01+00:00"
  },
  {
+  "id": "a773b7280262",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Недобудована поліклініка в Маріуполі: львівська фірма відсудила у Росії 33 мільйони",
+  "teaser": "Господарський суд Донецької області вирішив стягнути з Російської Федерації 32,91 млн грн збитків через втрачену нерухомість у Маріуполі.",
+  "link": "https://epravda.com.ua/biznes/sudovi-zbitki-rf-zobov-yazali-viplatiti-ekosat-32-91-mln-grn-828840/",
+  "published": "2026-12-17T19:35:00+00:00",
+  "seen": "2026-12-18T02:22:30+00:00"
+ },
+ {
+  "id": "5cc27b25fd80",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "РФ має виплатити \"Форі Рітейл\" 62 мільйони за пошкоджені магазини й ТРЦ на Київщині",
+  "teaser": "Господарський суд Київської області вирішив стягнути з Російської Федерації 62,16 млн грн збитків, завданих магазинам та ТРЦ на Київщині.",
+  "link": "https://epravda.com.ua/biznes/zbitki-fora-riteyl-sud-styagnuv-z-rf-62-16-mln-grn-kompensaciji-828838/",
+  "published": "2026-12-17T19:28:00+00:00",
+  "seen": "2026-12-18T02:22:30+00:00"
+ },
+ {
   "id": "6daf1eb103ed",
   "source": "MarketWatch",
   "lang": "en",
@@ -427,6 +625,17 @@
   "link": "https://www.marketwatch.com/story/cybersecurity-stocks-could-see-another-huge-year-in-2027-and-these-three-are-favored-picks-3626acb9?mod=mw_rss_topstories",
   "published": "2026-12-17T19:15:00+00:00",
   "seen": "2026-12-17T20:30:01+00:00"
+ },
+ {
+  "id": "10aac0815dba",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Новини 17 грудня: урізання бронювання",
+  "teaser": "Про що всі говорили сьогодні?",
+  "link": "https://epravda.com.ua/power/novini-17-grudnya-urizannya-bronyuvannya-828836/",
+  "published": "2026-12-17T19:00:00+00:00",
+  "seen": "2026-12-18T02:22:30+00:00"
  },
  {
   "id": "448a2ac8f26b",
@@ -451,6 +660,28 @@
   "seen": "2026-12-17T20:30:01+00:00"
  },
  {
+  "id": "7637f86d3443",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Уряд змінив умови бронювання для IT-компаній",
+  "teaser": "Уряд оновив правила бронювання в тому числі для IT-компаній, у Міністерстві цифрової трансформації повідомили, які зміни на них чекають.",
+  "link": "https://epravda.com.ua/biznes/yak-zminyatsya-pravila-bronyuvannya-dlya-it-kompaniy-828837/",
+  "published": "2026-12-17T18:43:00+00:00",
+  "seen": "2026-12-18T02:22:30+00:00"
+ },
+ {
+  "id": "83c8591ebd26",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Нью-Йорк схвалить законопроєкт проти Amazon, що регулює доставку посилок",
+  "teaser": "Очікується, що у четвер законодавці міста Нью-Йорка схвалять нові правила ліцензування, спрямовані проти компанії Amazon.com щодо використання водіїв-підрядників, стверджуючи, що відпрацьована система доставки компанії ставить швидкість та скорочення витрат вище за безпеку…",
+  "link": "https://epravda.com.ua/svit/nyu-york-shvalit-zakonoproyekt-proti-amazon-828834/",
+  "published": "2026-12-17T18:39:00+00:00",
+  "seen": "2026-12-18T02:22:30+00:00"
+ },
+ {
   "id": "0cc0c6058002",
   "source": "Financial Times",
   "lang": "en",
@@ -473,6 +704,50 @@
   "seen": "2026-12-17T18:28:05+00:00"
  },
  {
+  "id": "bfae8ce77575",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "У Польщі зафіксували кібератаку на енергетичний холдинг Tauron",
+  "teaser": "Польський енергетичний холдинг Tauron, який займається генерацією та продажем електроенергії у четвер, 17 грудня, заявив про можливий інцидент у сфері кібербезпеки.",
+  "link": "https://epravda.com.ua/svit/u-polshchi-zafiksuvali-kiberataku-na-energetichniy-holding-tauron-828835/",
+  "published": "2026-12-17T18:12:00+00:00",
+  "seen": "2026-12-18T02:22:30+00:00"
+ },
+ {
+  "id": "ab8078a979d2",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "У 2026 році обсяг крадіжок криптовалюти подвоїться після рекордного пограбування Binance",
+  "teaser": "Вартість криптовалютних токенів, викрадених у результаті хакерських атак, цього року досягла рекордних 10 мільярдів доларів, що пов'язано з жовтневим пограбуванням Binance, — йдеться у звіті, опублікованому в четвер компанією Chainalysis, що спеціалізується на дослідженнях у…",
+  "link": "https://epravda.com.ua/svit/u-2026-roci-obsyag-kradizhok-kriptovalyuti-podvojitsya-pislya-rekordnogo-pograbuvannya-binance-828832/",
+  "published": "2026-12-17T17:45:00+00:00",
+  "seen": "2026-12-18T02:22:30+00:00"
+ },
+ {
+  "id": "cddcf908b10e",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "\"Автострада\" стала єдиним учасником нового київського тендера на 1,14 мільярда",
+  "teaser": "Група компаній \"Автострада\" отримала підряд на додаткові роботи під час капітального ремонту Харківського шосе – однієї з основних вулиць на лівому березі Києва.",
+  "link": "https://epravda.com.ua/infrastruktura/avtostrada-shkilya-otrimala-noviy-pidryad-na-remont-harkivskogo-shose-828833/",
+  "published": "2026-12-17T17:11:00+00:00",
+  "seen": "2026-12-18T02:22:30+00:00"
+ },
+ {
+  "id": "71a8326a69a0",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "AI’s next frontier is the factory floor",
+  "teaser": "Intelligent robots could boost manufacturing, alleviate labour shortages and strengthen economic security",
+  "link": "https://www.ft.com/content/f52c7fca-9a64-40e5-a237-71c60d5e36ba?syn-25a6b1a6=1",
+  "published": "2026-12-17T17:00:20+00:00",
+  "seen": "2026-12-18T02:22:30+00:00"
+ },
+ {
   "id": "0b078c4e5cea",
   "source": "The Wall Street Journal",
   "lang": "en",
@@ -482,6 +757,17 @@
   "link": "https://www.wsj.com/finance/banking/canadas-bank-regulator-maintains-capital-buffer-for-countrys-big-banks-7804ca48?mod=rss_markets_main",
   "published": "2026-12-17T16:53:00+00:00",
   "seen": "2026-12-17T18:28:05+00:00"
+ },
+ {
+  "id": "ce9192946167",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Кожен другий українець збільшив кількість офлайн-покупок — дослідження",
+  "teaser": "Для більшості українців основним каналом купівлі товарів повсякденного вжитку залишається офлайн, при цьому 68% надають перевагу магазинам, які продовжують працювати під час повітряних тривог.",
+  "link": "https://epravda.com.ua/biznes/kozhen-drugiy-ukrajinec-zbilshiv-kilkist-oflayn-pokupok-doslidzhennya-828830/",
+  "published": "2026-12-17T16:43:00+00:00",
+  "seen": "2026-12-18T02:22:30+00:00"
  },
  {
   "id": "167da3877d64",
@@ -528,6 +814,17 @@
   "seen": "2026-12-17T16:30:13+00:00"
  },
  {
+  "id": "8d587053a7e6",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Україна планує отримати $50 мільярдів за підсумками року – Марченко",
+  "teaser": "Після виконання обовʼязків з реформування, Україна планує отримати близько 50 мільярдів доларів зовнішнього фінансування.",
+  "link": "https://epravda.com.ua/finances/ukrajina-mozhe-otrimati-50-milyardiv-dolariv-do-kincya-roku-828831/",
+  "published": "2026-12-17T16:28:00+00:00",
+  "seen": "2026-12-18T02:22:30+00:00"
+ },
+ {
   "id": "20f7552e71c2",
   "source": "CNBC",
   "lang": "en",
@@ -548,6 +845,17 @@
   "link": "https://www.bloomberg.com/news/articles/2026-12-17/world-imported-record-crude-last-month-as-gulf-oil-gushed",
   "published": "2026-12-17T16:22:12+00:00",
   "seen": "2026-12-17T20:30:01+00:00"
+ },
+ {
+  "id": "003a4ea19a9b",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "ВАКС зменшив заставу ексзаступнику міністра енергетики Хейлу",
+  "teaser": "Вищий антикорупціний суд частково задовольнив клопотання захисту колишнього заступника міністра енергетики Олександра Хейла та зменшив розмір застави з 5,3 млн грн до 4,6 млн грн.",
+  "link": "https://epravda.com.ua/biznes/vaks-zmenshiv-zastavu-ekszastupniku-ministra-energetiki-heylu-828829/",
+  "published": "2026-12-17T16:14:00+00:00",
+  "seen": "2026-12-18T02:22:30+00:00"
  },
  {
   "id": "db9303afdb3d",
@@ -658,6 +966,28 @@
   "link": "https://www.marketwatch.com/story/nvidias-stock-is-on-track-for-its-biggest-gain-since-the-day-of-jensen-huangs-return-759828c6?mod=mw_rss_topstories",
   "published": "2026-12-17T15:35:00+00:00",
   "seen": "2026-12-17T16:30:13+00:00"
+ },
+ {
+  "id": "5e8d7a4299b1",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Із 21 грудня проїзд у Києві буде безкоштовним – Київрада ухвалила рішення",
+  "teaser": "Київрада ухвалила рішення про безоплатний проїзд комунальному громадському транспорті столиці.",
+  "link": "https://epravda.com.ua/biznes/iz-21-grudnya-projizd-u-kiyevi-bude-bezkoshtovnim-kijivrada-uhvalila-rishennya-828828/",
+  "published": "2026-12-17T15:34:00+00:00",
+  "seen": "2026-12-18T02:22:30+00:00"
+ },
+ {
+  "id": "663fc72d5586",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Швейцарія звинувачує двох росіян у кібератаках на компанії",
+  "teaser": "Швейцарська федеральна прокуратура висунула звинувачення двом росіянам у зв'язку з кібератаками, які завдали швейцарським компаніям збитків на суму кілька сотень тисяч швейцарських франків, повідомила прокуратура країни.",
+  "link": "https://epravda.com.ua/svit/shveycariya-zvinuvatila-rosiyan-u-kiberatakah-828827/",
+  "published": "2026-12-17T15:31:00+00:00",
+  "seen": "2026-12-18T02:22:30+00:00"
  },
  {
   "id": "39f58ec79ff0",
@@ -2968,335 +3298,5 @@
   "link": "https://www.bloomberg.com/news/articles/2026-12-16/dollar-inches-closer-to-erasing-losses-from-2025-trump-tariffs",
   "published": "2026-12-16T17:00:12+00:00",
   "seen": "2026-12-16T17:58:50+00:00"
- },
- {
-  "id": "d49a00a82c4e",
-  "source": "Економічна правда",
-  "lang": "uk",
-  "weight": 7,
-  "title": "Тому, хто має очолити НБУ після Пишного, вже шукають заміну – Bloomberg",
-  "teaser": "",
-  "link": "https://epravda.com.ua/power/pershomu-zastupniku-golovi-nbu-nikolaychuku-shukayut-zaminu-828785/",
-  "published": "2026-12-16T16:55:00+00:00",
-  "seen": "2026-12-17T04:30:24+00:00"
- },
- {
-  "id": "8f268bd6e998",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Raizen Launches $1.7 Billion Local Bond Sale in Debt Overhaul",
-  "teaser": "Raizen SA is offering as much as 10 billion reais ($1.7 billion) in local bonds as the Brazilian sugar and fuels giant moves ahead with its out-of-court debt restructuring.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-16/raizen-launches-1-7-billion-local-bond-sale-in-debt-overhaul",
-  "published": "2026-12-16T16:53:38+00:00",
-  "seen": "2026-12-16T17:58:50+00:00"
- },
- {
-  "id": "81485b7e14c4",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Venezuela Creditors Holding $26 Billion in Bonds Seek Debt Talks",
-  "teaser": "A group representing some of Venezuela’s largest private creditors called for the government to begin talks on restructuring the country’s defaulted bonds, a process that could become one of the largest sovereign debt overhauls in history.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-16/venezuela-creditors-holding-26-billion-in-bonds-seek-debt-talks",
-  "published": "2026-12-16T16:49:43+00:00",
-  "seen": "2026-12-16T17:58:50+00:00"
- },
- {
-  "id": "4900b46c967b",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "1-2 Hikes Not Enough to Stop 'Steamroller of an Economy,' Says Win Thin",
-  "teaser": "Fed officials voted unanimously to raise interest rates by a quarter percentage point last week in the second such move this year as they try to dent inflation that’s been above their 2% target for nearly six years. Win Thin, Chief Economist at the Bank of Nassau, discusses the…",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-16/one-to-two-hikes-not-enough-says-win-thin-video",
-  "published": "2026-12-16T16:46:20+00:00",
-  "seen": "2026-12-16T17:58:50+00:00"
- },
- {
-  "id": "39dc888e09c7",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "iHeartMedia Taps Restructuring Advisers as Its Debt Prices Plunge",
-  "teaser": "The radio and podcast broadcaster is weighing options two years after a liability management transaction cut its debt and extended maturities.",
-  "link": "https://www.wsj.com/pro/bankruptcy/iheartmedia-taps-restructuring-advisers-as-its-debt-prices-plunge-d87d4add?mod=rss_markets_main",
-  "published": "2026-12-16T16:46:00+00:00",
-  "seen": "2026-12-17T00:08:27+00:00"
- },
- {
-  "id": "2031527f4f63",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "‘I cannot get my head around spending’: I retired at 45 with $5 million and no kids — yet I only splurge on business-class flights",
-  "teaser": "It’s not cheap to live without a care in the world.",
-  "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
-  "published": "2026-12-16T16:45:00+00:00",
-  "seen": "2026-12-16T17:58:50+00:00"
- },
- {
-  "id": "7ae183a431dc",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "OPEC Chief Rejects Widespread Forecasts for Global Oil Surplus",
-  "teaser": "OPEC’s top official said the group is “absolutely not” expecting a global oil surplus despite widespread forecasts that markets will be oversupplied.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-16/opec-chief-rejects-widespread-forecasts-for-global-oil-surplus",
-  "published": "2026-12-16T16:44:53+00:00",
-  "seen": "2026-12-16T17:58:50+00:00"
- },
- {
-  "id": "36de70605835",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "Fed rate hikes may not quickly bring down inflation — and could damage the economy instead",
-  "teaser": "The policy cannot act on the supply factors — military conflicts, trade wars, resource shortages — behind inflationary pressures.",
-  "link": "https://www.marketwatch.com/story/fed-rate-hikes-may-not-quickly-bring-down-inflation-and-could-damage-the-economy-instead-6c5a892a?mod=mw_rss_topstories",
-  "published": "2026-12-16T16:42:00+00:00",
-  "seen": "2026-12-16T17:58:50+00:00"
- },
- {
-  "id": "6fc83b6d8cbf",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Businessweek In January: The Year Ahead",
-  "teaser": "What’s next for Nvidia CEO Jensen Huang? The tech giant was on top of the world before revelations of an affair with an alleged Chinese spy rocked the company. In Businessweek’s The Year Ahead issue, reporters dive into the future of Nvidia and Huang, and what comes next for…",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-16/businessweek-in-january-the-year-ahead",
-  "published": "2026-12-16T16:41:51+00:00",
-  "seen": "2026-12-16T17:58:50+00:00"
- },
- {
-  "id": "c5af6ba6d6ea",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "Salesforce’s stock could trail its rivals as AI worries turn into financial reality, analyst warns",
-  "teaser": "An analyst worries that IT teams could shift budget dollars away from Salesforce as they look to fund AI investments and meet growing cybersecurity needs.",
-  "link": "https://www.marketwatch.com/story/salesforces-stock-could-trail-its-rivals-as-ai-worries-turn-into-financial-reality-analyst-warns-f7a1cb55?mod=mw_rss_topstories",
-  "published": "2026-12-16T16:41:00+00:00",
-  "seen": "2026-12-16T17:58:50+00:00"
- },
- {
-  "id": "2d6012f0217e",
-  "source": "Економічна правда",
-  "lang": "uk",
-  "weight": 7,
-  "title": "Росіяни завдали удару по енергоінфраструктурі на Хмельниччині",
-  "teaser": "Російський БпЛА атакував об'єкт енергетичної інфраструктури у Хмельницькій області, через що сталося аварійне відключення електроенергії у населених пунктах.",
-  "link": "https://epravda.com.ua/biznes/rosiyani-zavdali-udaru-po-energoinfrastrukturi-na-hmelnichchini-828786/",
-  "published": "2026-12-16T16:40:00+00:00",
-  "seen": "2026-12-17T04:30:24+00:00"
- },
- {
-  "id": "9e06f39c3450",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Iran steps up attacks on tankers around Strait of Hormuz to squeeze oil trade",
-  "teaser": "Ships suffer one of the heaviest weeks of attacks since US and Israel launched the latest war",
-  "link": "https://www.ft.com/content/4cd7dc53-ae26-4334-bc1f-3c11f7c075c6?syn-25a6b1a6=1",
-  "published": "2026-12-16T16:36:33+00:00",
-  "seen": "2026-12-16T17:58:50+00:00"
- },
- {
-  "id": "4492ac27cb5c",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "U.S. Crude Oil Stockpiles Post Weekly Decline",
-  "teaser": "Commercial crude oil stocks fell by 2.1 million barrels last week. Analysts had expected crude stocks to rise by 1.2 million barrels.",
-  "link": "https://www.wsj.com/business/energy-oil/u-s-crude-oil-stockpiles-post-weekly-decline-e03bec8c?mod=rss_markets_main",
-  "published": "2026-12-16T16:35:00+00:00",
-  "seen": "2026-12-16T17:58:50+00:00"
- },
- {
-  "id": "97ceca6842a7",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Top Fed official warns of threat to financial stability from AI boom",
-  "teaser": "Michelle Bowman, vice-chair for supervision, warns equities could tumble if returns on tech investments fall short",
-  "link": "https://www.ft.com/content/23ab4256-96d2-4321-b0ef-de661412e14e?syn-25a6b1a6=1",
-  "published": "2026-12-16T16:29:09+00:00",
-  "seen": "2026-12-16T17:58:50+00:00"
- },
- {
-  "id": "e68bdd725de9",
-  "source": "Економічна правда",
-  "lang": "uk",
-  "weight": 7,
-  "title": "Держава уклала з Fire Point довгострокові контракти на трильйон – ЦПК",
-  "teaser": "Минулого року Агенція оборонних закупівель уклала з ТОВ \"Файєр Поінт\" (Fire Point) шість державних контрактів на понад два роки на загальну суму 1,02 трлн гривень.",
-  "link": "https://epravda.com.ua/biznes/derzhava-uklala-z-fire-point-dovgostrokovi-kontrakti-na-trilyon-cpk-828784/",
-  "published": "2026-12-16T16:28:00+00:00",
-  "seen": "2026-12-17T04:30:24+00:00"
- },
- {
-  "id": "b4b583aa2d0f",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "Your doctor is probably distracted. How to make them listen to you anyway.",
-  "teaser": "I’m an ER doctor. When I needed care, I felt gaslit in the exam room.",
-  "link": "https://www.marketwatch.com/story/your-doctor-is-probably-distracted-how-to-make-them-listen-to-you-anyway-2aa24a24?mod=mw_rss_topstories",
-  "published": "2026-12-16T16:23:00+00:00",
-  "seen": "2026-12-16T16:30:17+00:00"
- },
- {
-  "id": "7aba2b56b427",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "DOJ Ends Probe of Guggenheim, Mark Walter's Insurers",
-  "teaser": "US prosecutors have alerted Guggenheim Partners and insurance companies controlled by sports mogul Mark Walter that they’re no longer facing investigations after months probing failures to disclose billions of dollars of affiliated loans. Alex Rajbhandari reports on \"Bloomberg…",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-16/doj-ends-probe-of-guggenheim-mark-walter-s-insurers-video",
-  "published": "2026-12-16T16:20:39+00:00",
-  "seen": "2026-12-16T16:30:17+00:00"
- },
- {
-  "id": "5ed5485c2e18",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Altria, Japan Tobacco Sweeten Imperial Bid to £28.5 Billion",
-  "teaser": "Altria Group Inc. and Japan Tobacco Inc. have submitted a sweetened offer worth £28.5 billion ($36.3 billion) for Imperial Brands Plc after the maker of Winston and Kool cigarettes rejected two earlier bids.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-16/altria-japan-tobacco-offer-28-5-billion-for-imperial-brands",
-  "published": "2026-12-16T16:17:50+00:00",
-  "seen": "2026-12-16T17:58:50+00:00"
- },
- {
-  "id": "02758247ae6f",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Bond Traders Bet on December Rally Slashing 10-Year Yields",
-  "teaser": "Traders are ramping up bets that a year-end bond rally will take yields on 10-year Treasuries to levels last seen this summer, before they shot up above 5% on mounting inflation fears. A $16 million wager on Monday extended a surge of Treasury options buying over the past couple…",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-16/bond-traders-bet-on-dec-rally-slashing-10-year-yields-video",
-  "published": "2026-12-16T16:17:44+00:00",
-  "seen": "2026-12-16T16:30:17+00:00"
- },
- {
-  "id": "48e5afac1cbf",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "Mark Walter and TWG Global Are in Talks to Resolve Criminal Probe",
-  "teaser": "U.S. prosecutors, and the SEC have been investigating whether Walter and his businesses committed fraud by concealing connections while borrowing billions from insurers he controls.",
-  "link": "https://www.wsj.com/finance/regulation/mark-walter-and-twg-global-are-in-talks-to-resolve-criminal-probe-66619a74?mod=rss_markets_main",
-  "published": "2026-12-16T16:16:00+00:00",
-  "seen": "2026-12-16T16:30:17+00:00"
- },
- {
-  "id": "0357c7554d4d",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Texas Approves Chevron Power Plant for Microsoft Data Center",
-  "teaser": "Chevron Corp. and joint-venture partner Joulent LLC won approval from Texas regulators for a massive power plant in the Permian Basin, the latest step toward building a large Microsoft Corp. data center in America’s most prolific oil and gas field.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-16/texas-approves-chevron-power-plant-for-microsoft-data-center",
-  "published": "2026-12-16T16:05:49+00:00",
-  "seen": "2026-12-16T16:30:17+00:00"
- },
- {
-  "id": "55b7a750944c",
-  "source": "Економічна правда",
-  "lang": "uk",
-  "weight": 7,
-  "title": "Дрони атакували три нафтові танкери біля берегів Іраку",
-  "teaser": "",
-  "link": "https://epravda.com.ua/svit/droni-atakuvali-tri-naftovi-tankeri-bilya-iraku-odne-sudno-zagorilosya-828783/",
-  "published": "2026-12-16T16:05:00+00:00",
-  "seen": "2026-12-17T04:30:24+00:00"
- },
- {
-  "id": "b6eb51e7d26d",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "Google unveils new AI cybersecurity model that it says is so powerful you aren’t allowed to use it",
-  "teaser": "Google’s latest cybersecurity model is capable of finding software vulnerabilities much faster than its other Gemini offerings, the company says.",
-  "link": "https://www.marketwatch.com/story/google-unveils-new-ai-cybersecurity-model-that-it-says-is-so-powerful-you-arent-allowed-to-use-it-614789e0?mod=mw_rss_topstories",
-  "published": "2026-12-16T16:04:00+00:00",
-  "seen": "2026-12-16T16:30:17+00:00"
- },
- {
-  "id": "8a1657844286",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Lutnick ‘LFG’ Hearing to Amplify Calls for Tougher US Chip Curbs",
-  "teaser": "Commerce Secretary Howard Lutnick lashed out at critics and defended his actions ahead of a congressional hearing Thursday where he’s expected to face tough bipartisan questioning about how Nvidia Corp.’s advanced microchips reached China on his watch.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-16/lutnick-lfg-hearing-to-amplify-calls-for-tougher-us-chip-curbs",
-  "published": "2026-12-16T16:00:00+00:00",
-  "seen": "2026-12-16T16:30:17+00:00"
- },
- {
-  "id": "b39d04a4937d",
-  "source": "The Economist",
-  "lang": "en",
-  "weight": 9,
-  "title": "How the Grinch stole China’s consumer spending",
-  "teaser": "A crackdown on fun is hurting the economy",
-  "link": "https://www.economist.com/finance-and-economics/2026/12/16/how-the-grinch-stole-chinas-consumer-spending",
-  "published": "2026-12-16T15:57:25+00:00",
-  "seen": "2026-12-16T17:58:50+00:00"
- },
- {
-  "id": "4b5bd53c9e57",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "Nvidia’s stock rallies, but the company’s challenges are mounting",
-  "teaser": "Reports of a new investigation by the New York attorney general and of additional extramarital relationships involving Jensen Huang add to an “already heavy” backdrop for Nvidia investors.",
-  "link": "https://www.marketwatch.com/story/nvidias-stock-rallies-but-the-companys-challenges-are-mounting-872c87f7?mod=mw_rss_topstories",
-  "published": "2026-12-16T15:55:00+00:00",
-  "seen": "2026-12-16T16:30:17+00:00"
- },
- {
-  "id": "67b8c2ee4de0",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "Global central banks are poised for a rare wave of synchronized rate hikes. Here is what markets expect.",
-  "teaser": "The European Central Bank, Bank of England and Bank of Japan are all expected to raise interest rates this week.",
-  "link": "https://www.marketwatch.com/story/global-central-banks-are-poised-for-a-rare-wave-of-synchronized-rate-hikes-here-is-what-markets-expect-7bd13d3b?mod=mw_rss_topstories",
-  "published": "2026-12-16T15:41:00+00:00",
-  "seen": "2026-12-16T16:30:17+00:00"
- },
- {
-  "id": "8c334b29fa33",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "S&P 500 Will Fall Short of Reclaiming Its Record High in 2027: Markets Pulse",
-  "teaser": "The S&P 500 will gain about 9% next year, although it will fail to recapture 2026’s record high, and US Treasury yields will end 2027 nearly unchanged from current levels, according to the median estimates from the Markets Pulse survey’s year-ahead outlook.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-16/s-p-500-will-fall-short-of-reclaiming-its-record-high-in-2027-markets-pulse",
-  "published": "2026-12-16T15:40:00+00:00",
-  "seen": "2026-12-16T16:30:17+00:00"
- },
- {
-  "id": "2bb9e908db8a",
-  "source": "Економічна правда",
-  "lang": "uk",
-  "weight": 7,
-  "title": "\"Золоті яйця\" Міноборони: суд ухвалив рішення продовжити розгляд справи заочно",
-  "teaser": "Суд постановив здійснювати спеціальне судове провадження стосовно ексвласниці компаній-постачальниць продуктів для Міністерства оборони України.",
-  "link": "https://epravda.com.ua/biznes/zoloti-yaycya-minoboroni-sud-uhvaliv-rishennya-prodovzhiti-rozglyad-spravi-zaochno-828782/",
-  "published": "2026-12-16T15:32:00+00:00",
-  "seen": "2026-12-17T04:30:24+00:00"
- },
- {
-  "id": "0ccd03449535",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "Not-so-merry Christmas? U.S. economy appears to stumble at the end of the year.",
-  "teaser": "Did the U.S. economy just suffer a big hiccup in the final month of 2026? A pair of new surveys of top business executives found a glum mood at the end of the year.",
-  "link": "https://www.marketwatch.com/story/not-so-merry-christmas-u-s-economy-appears-to-stumble-at-the-end-of-the-year-db55f113?mod=mw_rss_topstories",
-  "published": "2026-12-16T15:28:00+00:00",
-  "seen": "2026-12-16T16:30:17+00:00"
  }
 ]
