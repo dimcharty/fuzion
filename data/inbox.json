@@ -2387,6 +2387,17 @@
   "seen": "2026-12-18T00:30:12+00:00"
  },
  {
+  "id": "5aa62fc75a43",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "Basic Materials Roundup: Market Talk",
+  "teaser": "Find insight on gold futures, Rio Tinto, Posco Holdings and more in the latest Market Talks covering Basic Materials.",
+  "link": "https://www.wsj.com/business/basic-materials-roundup-market-talk-311b6827?mod=rss_markets_main",
+  "published": "2026-12-17T22:49:00+00:00",
+  "seen": "2026-12-18T20:37:36+00:00"
+ },
+ {
   "id": "92ab4e3bebac",
   "source": "MarketWatch",
   "lang": "en",
@@ -3256,6 +3267,17 @@
   "seen": "2026-12-17T16:30:13+00:00"
  },
  {
+  "id": "da3c8056a7cf",
+  "source": "CNBC",
+  "lang": "en",
+  "weight": 6,
+  "title": "Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why",
+  "teaser": "Smaller firms are developing solutions to prevent breaches that target business software instead of just infrastructure, says Threat Point's Zulfikar Ramzan.",
+  "link": "https://www.cnbc.com/2026/12/17/ai-cyberattacks-up-and-coming-cybersecurity-firms-may-help-win-fight.html",
+  "published": "2026-12-17T13:51:23+00:00",
+  "seen": "2026-12-18T20:37:36+00:00"
+ },
+ {
   "id": "72e49d1eb7e0",
   "source": "Financial Times",
   "lang": "en",
@@ -3275,28 +3297,6 @@
   "teaser": "Highland Spring Ltd., the bottled-water company controlled by the Emirati Al Tajir family, has turned to a bridge lender to help refinance its bank debt as some of the dynasty’s prized London properties come under pressure.",
   "link": "https://www.bloomberg.com/news/articles/2026-12-17/highland-spring-taps-bridge-lender-as-owner-s-debt-sours",
   "published": "2026-12-17T13:46:59+00:00",
-  "seen": "2026-12-17T16:30:13+00:00"
- },
- {
-  "id": "35bdd332ade6",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Lutnick says Megaspeed’s Alice Huang to be indicted ‘very soon’",
-  "teaser": "Official is testifying before Congress over how sophisticated AI chips fell into hands of Chinese companies",
-  "link": "https://www.ft.com/content/4a7b60ce-8637-4c85-abb7-44bde0c1fb9f?syn-25a6b1a6=1",
-  "published": "2026-12-17T13:42:07+00:00",
-  "seen": "2026-12-17T16:30:13+00:00"
- },
- {
-  "id": "ffffd5334dbb",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Congo Tells Ivanhoe, Zijin Copper Mine to Cancel Open Pit Tender",
-  "teaser": "The Democratic Republic of Congo has intervened to block one of the world’s largest copper operations from hiring mining subcontractors for an expansion project, potentially delaying a ramp-up in output at the mine.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-17/congo-tells-ivanhoe-zijin-copper-mine-to-cancel-open-pit-tender",
-  "published": "2026-12-17T13:16:04+00:00",
   "seen": "2026-12-17T16:30:13+00:00"
  }
 ]
