@@ -1,5 +1,148 @@
 [
  {
+  "id": "3eb233d08c39",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "Banks Facing AI-Fueled Cyberattacks Suspected From China, State Actors",
+  "teaser": "Attackers appeared to largely be seeking intelligence on the U.S. financial system, people familiar with the matter said.",
+  "link": "https://www.wsj.com/finance/banking/banks-facing-ai-fueled-cyberattacks-suspected-from-china-state-actors-043d9930?mod=rss_markets_main",
+  "published": "2026-12-18T00:16:00+00:00",
+  "seen": "2026-12-18T00:30:12+00:00"
+ },
+ {
+  "id": "cc5874050290",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "SMBC Nikko Set to Regain Top Yen Bond Ranking After Six Years",
+  "teaser": "Sumitomo Mitsui Financial Group Inc.’s brokerage arm is set to top yen bond rankings for the first time since 2020, tapping demand from retail investors and overseas borrowers. Mizuho Securities Co., the leader for the past three years, is poised to slip to fourth.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-18/smbc-nikko-set-to-regain-top-yen-bond-ranking-after-six-years",
+  "published": "2026-12-18T00:09:03+00:00",
+  "seen": "2026-12-18T00:30:12+00:00"
+ },
+ {
+  "id": "37292276ebea",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Philippine Short-End Bonds Set for Catch-Up Rally as Oil Falls",
+  "teaser": "Shorter-dated Philippine government bonds are primed to catch up with a rally in longer maturities in 2027 as cooling inflation sets the stage for interest-rate cuts, analysts say.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-18/philippine-short-end-bonds-set-for-catch-up-rally-as-oil-falls",
+  "published": "2026-12-18T00:00:59+00:00",
+  "seen": "2026-12-18T00:30:12+00:00"
+ },
+ {
+  "id": "54c191843263",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Gold Holds Gain as Dollar Softens and Risk Appetite Returns",
+  "teaser": "Gold held a gain, as a rally in the US dollar stalled and a surge in technology stocks helped to revive investor confidence across financial markets.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-18/gold-holds-gain-as-dollar-softens-and-risk-appetite-returns",
+  "published": "2026-12-18T00:00:50+00:00",
+  "seen": "2026-12-18T00:30:12+00:00"
+ },
+ {
+  "id": "df0fe074385b",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Prime Tokyo Condo Prices Fall as BOJ Rate Hike Outlook Weighs",
+  "teaser": "Condominium prices in central Tokyo’s most expensive neighborhoods are dropping, breaking a boom that started in 2024, as the likelihood of more interest rate hikes by the Bank of Japan weighs on the real estate market.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-17/prime-tokyo-condo-prices-fall-as-boj-rate-hike-outlook-weighs",
+  "published": "2026-12-17T23:47:15+00:00",
+  "seen": "2026-12-18T00:30:12+00:00"
+ },
+ {
+  "id": "f08b6348f821",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Japan’s Inflation Picks Up on Electricity Costs Ahead of BOJ",
+  "teaser": "Japan’s consumer inflation accelerated to the fastest pace in a year due to a jump in electricity costs, further backing the case for the Bank of Japan to raise its benchmark interest rate later in the day.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-17/japan-s-inflation-picks-up-on-electricity-costs-ahead-of-boj",
+  "published": "2026-12-17T23:33:05+00:00",
+  "seen": "2026-12-18T00:30:12+00:00"
+ },
+ {
+  "id": "0e01969ae076",
+  "source": "MarketWatch",
+  "lang": "en",
+  "weight": 6,
+  "title": "Chip stocks just entered a new bull market. Here’s what history says could happen next.",
+  "teaser": "A major semiconductor index has seen muted performance, on average, in the weeks and months after exiting a bear market, while averaging more notable gains within a year.",
+  "link": "https://www.marketwatch.com/story/chip-stocks-just-entered-a-new-bull-market-heres-what-history-says-could-happen-next-b4544248?mod=mw_rss_topstories",
+  "published": "2026-12-17T23:11:00+00:00",
+  "seen": "2026-12-18T00:30:12+00:00"
+ },
+ {
+  "id": "e2205f9acb96",
+  "source": "MarketWatch",
+  "lang": "en",
+  "weight": 6,
+  "title": "Move over, Wegovy. Americans will have a new weight-loss shot to choose from.",
+  "teaser": "Glemway, Novo’s newest weight-loss drug, targets GLP-1 as well as another peptide called amylin.",
+  "link": "https://www.marketwatch.com/story/move-over-wegovy-americans-will-have-a-new-weight-loss-shot-to-choose-from-c2146931?mod=mw_rss_topstories",
+  "published": "2026-12-17T23:07:00+00:00",
+  "seen": "2026-12-18T00:30:12+00:00"
+ },
+ {
+  "id": "c86693b9fe6d",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Investors Look Beyond BOJ Hike for Ueda’s Signals on Next Moves",
+  "teaser": "Investors are confident they know what Bank of Japan Governor Kazuo Ueda will do. It’s what he says that will determine whether they rethink their positions across assets.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-17/investors-look-beyond-boj-hike-for-ueda-s-signals-on-next-moves",
+  "published": "2026-12-17T23:04:06+00:00",
+  "seen": "2026-12-18T00:30:12+00:00"
+ },
+ {
+  "id": "339bb232df34",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Latest Oil Market News and Analysis for Dec. 18",
+  "teaser": "Oil held its biggest two-day gain in more than three months, as attacks in the Middle East threaten flows out of the region.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-17/latest-oil-market-news-and-analysis-for-dec-18",
+  "published": "2026-12-17T23:01:58+00:00",
+  "seen": "2026-12-18T00:30:12+00:00"
+ },
+ {
+  "id": "206a289ba8ea",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Hong Kong Finance Elite Snap Up Luxury Homes After Deal Boom",
+  "teaser": "Financial executives in Hong Kong are driving a surge in luxury property purchases after a blockbuster year for equity offerings and trading set the stage for bumper bonuses.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-17/hong-kong-finance-elite-snap-up-luxury-homes-after-deal-boom",
+  "published": "2026-12-17T23:00:00+00:00",
+  "seen": "2026-12-18T00:30:12+00:00"
+ },
+ {
+  "id": "a6c17435437b",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "HKMA’s New Yuan Liquidity Facility Faces Cost, Setup Hurdles",
+  "teaser": "Hong Kong’s new offshore yuan liquidity tool may see muted demand at launch next week, as relatively high borrowing costs and a lengthy setup process keep banks on the sidelines, market participants say.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-17/hkma-s-new-yuan-liquidity-facility-faces-cost-setup-hurdles",
+  "published": "2026-12-17T23:00:00+00:00",
+  "seen": "2026-12-18T00:30:12+00:00"
+ },
+ {
+  "id": "f902fdf8aeb9",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Japan’s Listed Company Count Set for Biggest Drop Since 2013",
+  "teaser": "Japan is set to lose listed companies for a third straight year as a wave of buyouts fueled by shareholder activism and pressure to improve capital efficiency reshapes the nation’s equity market.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-17/japan-s-listed-companies-set-for-biggest-decline-since-2013",
+  "published": "2026-12-17T22:50:26+00:00",
+  "seen": "2026-12-18T00:30:12+00:00"
+ },
+ {
   "id": "92ab4e3bebac",
   "source": "MarketWatch",
   "lang": "en",
@@ -3154,149 +3297,6 @@
   "teaser": "Did the U.S. economy just suffer a big hiccup in the final month of 2026? A pair of new surveys of top business executives found a glum mood at the end of the year.",
   "link": "https://www.marketwatch.com/story/not-so-merry-christmas-u-s-economy-appears-to-stumble-at-the-end-of-the-year-db55f113?mod=mw_rss_topstories",
   "published": "2026-12-16T15:28:00+00:00",
-  "seen": "2026-12-16T16:30:17+00:00"
- },
- {
-  "id": "795b40665bb5",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Oaktree-Backed 17Capital Seeks $6.5 Billion for NAV Finance Fund",
-  "teaser": "17Capital LLP is in talks with investors to raise about $6.5 billion for its newest fund lending to private equity firms, as buyout managers borrow against the value of their portfolios in a difficult market.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-16/oaktree-backed-17capital-seeks-6-5-billion-for-nav-finance-fund",
-  "published": "2026-12-16T15:24:03+00:00",
-  "seen": "2026-12-16T16:30:17+00:00"
- },
- {
-  "id": "89dd2834fcf6",
-  "source": "Економічна правда",
-  "lang": "uk",
-  "weight": 7,
-  "title": "Курс євро опуститься до найнижчого рівня за рік",
-  "teaser": "",
-  "link": "https://epravda.com.ua/finances/kursi-valyut-yevro-i-dolar-do-grivni-za-danimi-nbu-na-17-grudnya-2026-828779/",
-  "published": "2026-12-16T15:20:00+00:00",
-  "seen": "2026-12-17T04:30:24+00:00"
- },
- {
-  "id": "091ba67e3c19",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "Euro Struggles as Markets Expect Limited ECB Rate Rises",
-  "teaser": "The euro was under pressure versus the dollar due to market expectations for limited European Central Bank interest-rate rises over the coming year, FxPro’s Alex Kuptsikevich said in a note.",
-  "link": "https://www.wsj.com/finance/currencies/yen-consolidates-against-dollar-but-may-strengthen-before-boj-meeting-b2d92e42?mod=rss_markets_main",
-  "published": "2026-12-16T15:15:00+00:00",
-  "seen": "2026-12-17T13:11:14+00:00"
- },
- {
-  "id": "03582f7b6c88",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Saudi Oil Loadings Rise Despite Ship-Attack Surge, Images Show",
-  "teaser": "Saudi Arabia’s oil loadings in the Persian Gulf appeared to reach the highest in three weeks, a demonstration of resilience in regional flows despite a surge of Iranian attacks on tankers.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-16/saudi-oil-loadings-rise-despite-ship-attack-surge-images-show",
-  "published": "2026-12-16T15:13:48+00:00",
-  "seen": "2026-12-16T16:30:17+00:00"
- },
- {
-  "id": "ff660a4f6ae5",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Apple, Micron Sign $8.5 Billion Deal to Develop Memory in US",
-  "teaser": "Bloomberg Intelligence senior technology analyst Anurag Rana said that a new $8.5 billion partnership is part of a commitment to investing in technological advancement in the United States. Rana said that Apple's decision to partner with Micron is to make sure that they have…",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-16/micon-apple-enter-8-5b-memory-product-partnership-video",
-  "published": "2026-12-16T15:10:51+00:00",
-  "seen": "2026-12-16T16:30:17+00:00"
- },
- {
-  "id": "190dd0dfccdf",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "JPMorgan Widens Lead for 2026 US High-Grade Bond Sales Crown",
-  "teaser": "JPMorgan Chase & Co. decisively took the top spot on the US investment-grade corporate bond league table, excluding self-led deals, in 2026, ranking No. 1 in US high-grade primary market syndication for a second straight year. After a closely contested 2025, JPMorgan established…",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-16/jpmorgan-widens-lead-for-2026-us-high-grade-bond-sales-crown",
-  "published": "2026-12-16T15:10:47+00:00",
-  "seen": "2026-12-16T16:30:17+00:00"
- },
- {
-  "id": "130925640550",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "US Homebuilders Sentiment Falls to Match Lowest in 15 Years",
-  "teaser": "Sentiment among US homebuilders dropped to a 15-year low, as the mix of high mortgage rates and materials costs looks set to continue into 2027.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-16/us-homebuilders-sentiment-falls-to-match-lowest-in-15-years",
-  "published": "2026-12-16T15:00:00+00:00",
-  "seen": "2026-12-16T16:30:17+00:00"
- },
- {
-  "id": "e071a8950bb3",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "Two battered silver miners are joining forces in a $2.6 billion deal. Here’s what it means for the beaten-down metal.",
-  "teaser": "One of the world’s largest silver miners set plans to combine with another top-ten producer in a deal worth around $2.6 billion, after a year in which the stock prices of both have tumbled.",
-  "link": "https://www.marketwatch.com/story/two-battered-silver-miners-are-joining-forces-in-a-2-6-billion-deal-heres-what-it-means-for-the-beaten-down-metal-ab6c102d?mod=mw_rss_topstories",
-  "published": "2026-12-16T14:59:00+00:00",
-  "seen": "2026-12-16T16:30:17+00:00"
- },
- {
-  "id": "8d713cfec707",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Alleged conman inserted himself into US-Iran talks",
-  "teaser": "Discredited FBI informant Gaurav Srivastava has used US Treasury contacts to present himself as a channel between Washington and Tehran",
-  "link": "https://www.ft.com/content/219b5814-aafc-4874-9586-4adc6dd5df82?syn-25a6b1a6=1",
-  "published": "2026-12-16T14:58:55+00:00",
-  "seen": "2026-12-16T16:30:17+00:00"
- },
- {
-  "id": "8718fc5867c8",
-  "source": "Економічна правда",
-  "lang": "uk",
-  "weight": 7,
-  "title": "Збагачення на мільйони: завершено розслідування щодо заступника голови Житомира",
-  "teaser": "Прокурори завершили досудове розслідування щодо заступника міського голови Житомира, якого підозрюють у незаконному збагаченні та недостовірному декларуванні.",
-  "link": "https://epravda.com.ua/biznes/zbagachennya-na-milyoni-zaversheno-rozsliduvannya-shchodo-zastupnika-golovi-zhitomira-828778/",
-  "published": "2026-12-16T14:50:00+00:00",
-  "seen": "2026-12-17T04:30:24+00:00"
- },
- {
-  "id": "7adfc5dbf872",
-  "source": "Економічна правда",
-  "lang": "uk",
-  "weight": 7,
-  "title": "АРМА вперше в історії України продало арештовану криптовалюту",
-  "teaser": "Агентство з розшуку та менеджменту активів (АРМА) спільно з Державним бюро розслідувань та Офісом генпрокурора вперше в Україні реалізувала арештовані віртуальні активи (криптовалюту).",
-  "link": "https://epravda.com.ua/finances/arma-vpershe-prodala-areshtovanu-kriptovalyutu-na-7-3-mln-yevro-828777/",
-  "published": "2026-12-16T14:45:00+00:00",
-  "seen": "2026-12-17T04:30:24+00:00"
- },
- {
-  "id": "9a703a8bd340",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "Micron’s stock zooms as the company reveals an $8.5 billion chip deal with Apple",
-  "teaser": "The iPhone maker has said that rising memory-chip costs have weighed on profitability.",
-  "link": "https://www.marketwatch.com/story/microns-stock-zooms-higher-as-the-company-reveals-an-8-5-billion-chip-deal-with-apple-1fe7bc7a?mod=mw_rss_topstories",
-  "published": "2026-12-16T14:43:00+00:00",
-  "seen": "2026-12-16T16:30:17+00:00"
- },
- {
-  "id": "6442ecdbd886",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "Microsoft, Apple and Alphabet need new dividend playbooks for the AI age, analyst says",
-  "teaser": "“The world has changed, and Big Tech dividend policy should change with it,” notes an analyst at DataTrek.",
-  "link": "https://www.marketwatch.com/story/microsoft-apple-and-alphabet-need-new-dividend-playbooks-for-the-ai-age-analyst-says-932ab67c?mod=mw_rss_topstories",
-  "published": "2026-12-16T14:32:00+00:00",
   "seen": "2026-12-16T16:30:17+00:00"
  }
 ]
