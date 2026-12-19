@@ -1,5 +1,49 @@
 [
  {
+  "id": "ed6f4959c449",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Burnham’s UK Plan Left Out a Key Postcode: The City of London",
+  "teaser": "In the 206 pages of Andy Burnham’s 10-year plan for fixing Britain and bringing growth to every postcode in the land, there was a stark omission: London’s centuries old stock market.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-19/burnham-s-uk-plan-left-out-a-key-postcode-the-city-of-london",
+  "published": "2026-12-19T08:00:00+00:00",
+  "seen": "2026-12-19T08:30:23+00:00"
+ },
+ {
+  "id": "0ac5bf93cc99",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "China’s November Power Use Rises at Second Half’s Fastest Pace",
+  "teaser": "China’s electricity consumption rose 4.3% in November from a year earlier to 872 billion kilowatt-hours, the fastest monthly growth in the second half of the year, according to the National Energy Administration.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-19/china-s-november-power-use-rises-at-second-half-s-fastest-pace",
+  "published": "2026-12-19T07:40:51+00:00",
+  "seen": "2026-12-19T08:30:23+00:00"
+ },
+ {
+  "id": "e0a7c622bcb6",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "China Summons Harbin Leadership Over Sick-Pig Meat Scandal",
+  "teaser": "Chinese authorities summoned the top leadership of northeastern Harbin’s municipal government over the alleged illegal slaughter and sale of sick and dying pigs, according to a regulator’s statement.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-19/china-summons-harbin-leadership-over-sick-pig-meat-scandal",
+  "published": "2026-12-19T06:20:39+00:00",
+  "seen": "2026-12-19T08:30:23+00:00"
+ },
+ {
+  "id": "0e5308be2cc4",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Guangdong Authorities Say Huafa Payment Plan Shows Commitment",
+  "teaser": "China’s Guangdong provincial financial authorities cited Zhuhai Huafa Group Co.’s bond payment arrangements as evidence of the company’s efforts to honor debt obligations amid concerns over its liquidity.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-19/guangdong-authorities-say-huafa-payment-plan-shows-commitment",
+  "published": "2026-12-19T06:17:45+00:00",
+  "seen": "2026-12-19T08:30:23+00:00"
+ },
+ {
   "id": "45fae64d3456",
   "source": "Financial Times",
   "lang": "en",
@@ -9,6 +53,17 @@
   "link": "https://www.ft.com/content/7b1ee53f-9ab6-4ac1-a88d-46a024da71a3?syn-25a6b1a6=1",
   "published": "2026-12-19T05:00:41+00:00",
   "seen": "2026-12-19T05:45:30+00:00"
+ },
+ {
+  "id": "892a3447ec4d",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Macquarie hands KCom to lenders after £500mn writedown",
+  "teaser": "Move by Australian financial services group comes as UK broadband sector battles fierce competition and rising borrowing costs",
+  "link": "https://www.ft.com/content/7fa8c515-d920-45e4-8193-ab18a03a0abd",
+  "published": "2026-12-19T05:00:40+00:00",
+  "seen": "2026-12-19T08:30:23+00:00"
  },
  {
   "id": "13d54a5c7664",
@@ -669,6 +724,17 @@
   "link": "https://www.bloomberg.com/news/videos/2026-12-18/where-real-estate-investors-see-opportunity-video",
   "published": "2026-12-18T18:12:05+00:00",
   "seen": "2026-12-18T20:30:33+00:00"
+ },
+ {
+  "id": "ec47a3d373c7",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "It is back to basics for investors",
+  "teaser": "2026 shows debt matters, sober corporate governance matters, voters matter and exuberance has its limits",
+  "link": "https://www.ft.com/content/78e73d8c-1ef8-4301-9bc1-616503642dfa?syn-25a6b1a6=1",
+  "published": "2026-12-18T18:00:10+00:00",
+  "seen": "2026-12-19T08:30:23+00:00"
  },
  {
   "id": "3fa356f68f49",
@@ -3232,71 +3298,5 @@
   "link": "https://www.bloomberg.com/news/videos/2026-12-17/momentum-trade-is-over-be-tactical-on-equities-caron-video",
   "published": "2026-12-17T18:45:28+00:00",
   "seen": "2026-12-17T20:30:01+00:00"
- },
- {
-  "id": "7637f86d3443",
-  "source": "Економічна правда",
-  "lang": "uk",
-  "weight": 7,
-  "title": "Уряд змінив умови бронювання для IT-компаній",
-  "teaser": "Уряд оновив правила бронювання в тому числі для IT-компаній, у Міністерстві цифрової трансформації повідомили, які зміни на них чекають.",
-  "link": "https://epravda.com.ua/biznes/yak-zminyatsya-pravila-bronyuvannya-dlya-it-kompaniy-828837/",
-  "published": "2026-12-17T18:43:00+00:00",
-  "seen": "2026-12-18T02:22:30+00:00"
- },
- {
-  "id": "83c8591ebd26",
-  "source": "Економічна правда",
-  "lang": "uk",
-  "weight": 7,
-  "title": "Нью-Йорк схвалить законопроєкт проти Amazon, що регулює доставку посилок",
-  "teaser": "Очікується, що у четвер законодавці міста Нью-Йорка схвалять нові правила ліцензування, спрямовані проти компанії Amazon.com щодо використання водіїв-підрядників, стверджуючи, що відпрацьована система доставки компанії ставить швидкість та скорочення витрат вище за безпеку…",
-  "link": "https://epravda.com.ua/svit/nyu-york-shvalit-zakonoproyekt-proti-amazon-828834/",
-  "published": "2026-12-17T18:39:00+00:00",
-  "seen": "2026-12-18T02:22:30+00:00"
- },
- {
-  "id": "0cc0c6058002",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Lutnick blames Bessent and other Trump officials over Nvidia scandal",
-  "teaser": "US attorney-general casts doubt on commerce secretary’s claim that the suspected spy Alice Huang will soon be indicted",
-  "link": "https://www.ft.com/content/76c7daff-165c-48a3-9091-5a840f5c0579?syn-25a6b1a6=1",
-  "published": "2026-12-17T18:19:59+00:00",
-  "seen": "2026-12-17T20:30:01+00:00"
- },
- {
-  "id": "1f3a8ef67e3e",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
-  "teaser": "“He currently rents and has $30,000 in debt, which isn’t unusual for someone his age.”",
-  "link": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
-  "published": "2026-12-17T18:15:00+00:00",
-  "seen": "2026-12-17T18:28:05+00:00"
- },
- {
-  "id": "bfae8ce77575",
-  "source": "Економічна правда",
-  "lang": "uk",
-  "weight": 7,
-  "title": "У Польщі зафіксували кібератаку на енергетичний холдинг Tauron",
-  "teaser": "Польський енергетичний холдинг Tauron, який займається генерацією та продажем електроенергії у четвер, 17 грудня, заявив про можливий інцидент у сфері кібербезпеки.",
-  "link": "https://epravda.com.ua/svit/u-polshchi-zafiksuvali-kiberataku-na-energetichniy-holding-tauron-828835/",
-  "published": "2026-12-17T18:12:00+00:00",
-  "seen": "2026-12-18T02:22:30+00:00"
- },
- {
-  "id": "ab8078a979d2",
-  "source": "Економічна правда",
-  "lang": "uk",
-  "weight": 7,
-  "title": "У 2026 році обсяг крадіжок криптовалюти подвоїться після рекордного пограбування Binance",
-  "teaser": "Вартість криптовалютних токенів, викрадених у результаті хакерських атак, цього року досягла рекордних 10 мільярдів доларів, що пов'язано з жовтневим пограбуванням Binance, — йдеться у звіті, опублікованому в четвер компанією Chainalysis, що спеціалізується на дослідженнях у…",
-  "link": "https://epravda.com.ua/svit/u-2026-roci-obsyag-kradizhok-kriptovalyuti-podvojitsya-pislya-rekordnogo-pograbuvannya-binance-828832/",
-  "published": "2026-12-17T17:45:00+00:00",
-  "seen": "2026-12-18T02:22:30+00:00"
  }
 ]
