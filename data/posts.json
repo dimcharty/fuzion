@@ -1,5 +1,36 @@
 [
  {
+  "id": "digest-2026-12-19",
+  "kind": "digest",
+  "category": "digest",
+  "title_uk": "Ранковий дайджест: 19 грудня",
+  "summary_uk": "Три головні події фінансового світу за минулу добу.",
+  "source": "Fuzion Societe",
+  "link": "https://t.me/fuzionsoc",
+  "items": [
+   {
+    "title_uk": "Банк Японії підвищив ставку до 1,5%, максимуму за 30 років",
+    "summary_uk": "Рішення ухвалили сімома голосами проти двох; уперше за 37 років регулятор підняв ставку тричі протягом одного року.",
+    "source": "Bloomberg",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-18/ishihara-japan-firms-can-absorb-further-rate-hikes-video"
+   },
+   {
+    "title_uk": "Європа з 1 січня припиняє імпорт російського скрапленого газу",
+    "summary_uk": "Заборона відріже ЄС від другого за обсягом джерела СПГ посеред зими, коли запаси газу низькі, а рахунки за енергію мають зрости.",
+    "source": "Bloomberg",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-18/europe-set-to-cut-off-russian-lng-supplies-on-jan-1-video"
+   },
+   {
+    "title_uk": "Американські акції завершили тиждень зростанням",
+    "summary_uk": "Ринок підтримали кращі споживчі настрої у США та новий оптимізм інвесторів щодо штучного інтелекту.",
+    "source": "The Wall Street Journal",
+    "link": "https://www.wsj.com/finance/stocks/u-s-stocks-extend-rally-amid-improving-consumer-and-ai-sentiment-930a981b?mod=rss_markets_main"
+   }
+  ],
+  "published": "2026-12-19T05:45:16+00:00",
+  "added": "2026-12-19T05:45:16+00:00"
+ },
+ {
   "id": "e8b8b23effb5",
   "source": "Bloomberg",
   "link": "https://www.bloomberg.com/news/articles/2026-12-18/mark-walter-s-insurers-get-credit-ratings-downgraded-by-am-best",
@@ -1250,16 +1281,6 @@
   "summary_uk": "Стратеги JPMorgan різко погіршили прогноз для американських акцій до кінця 2027 року. Тепер він найнижчий серед великих фірм Волл-стріт. Банк пояснює це жорсткішими фінансовими умовами та ризиками для циклу штучного інтелекту.",
   "category": "markets",
   "published": "2026-12-15T16:18:47+00:00",
-  "added": "2026-12-15T20:30:02+00:00"
- },
- {
-  "id": "4aaf9327f688",
-  "source": "MarketWatch",
-  "link": "https://www.marketwatch.com/story/wholesale-prices-fall-in-november-due-to-cheaper-oil-but-inflation-isnt-getting-any-better-4d0807d8?mod=mw_rss_topstories",
-  "title_uk": "Оптові ціни у США знизилися в листопаді, але базовий тиск зберігається",
-  "summary_uk": "Гуртові ціни у США в листопаді впали завдяки дешевшій нафті. Водночас глибинні показники звіту вказують на стійку підвищену інфляцію, особливо в обладнанні, пов'язаному зі штучним інтелектом.",
-  "category": "economy",
-  "published": "2026-12-15T14:48:00+00:00",
   "added": "2026-12-15T20:30:02+00:00"
  }
 ]
