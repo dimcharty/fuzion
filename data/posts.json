@@ -1,5 +1,65 @@
 [
  {
+  "id": "bcc4beff8947",
+  "source": "Financial Times",
+  "link": "https://www.ft.com/content/202cfe5f-3def-45c1-9deb-e1f3fe1e5642?syn-25a6b1a6=1",
+  "title_uk": "Кандидат у президенти Франції Атталь виступає за обмеження пенсійних видатків",
+  "summary_uk": "Колишній прем'єр Франції Габріель Атталь, який бореться за президентську посаду, зробив пенсійні витрати однією з тем кампанії. Він попереджає, що без їх обмеження країна ризикує стати «геронтократією», пише Financial Times.",
+  "category": "economy",
+  "published": "2026-12-19T05:00:30+00:00",
+  "added": "2026-12-19T08:30:06+00:00"
+ },
+ {
+  "id": "8541baff4767",
+  "source": "Bloomberg",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-19/vietjet-to-take-delivery-of-14-new-aircraft-after-legal-dispute",
+  "title_uk": "VietJet отримає 14 нових літаків після тривалої суперечки щодо лізингу",
+  "summary_uk": "В'єтнамська авіакомпанія VietJet має прийняти 14 нових літаків упродовж найближчих двох тижнів. Вона прагне залишити позаду затяжний лізинговий спір, який кидав тінь на її масштабні плани розширення, повідомляє Bloomberg.",
+  "category": "companies",
+  "published": "2026-12-19T02:11:55+00:00",
+  "added": "2026-12-19T08:30:06+00:00"
+ },
+ {
+  "id": "e956ef539705",
+  "source": "Bloomberg",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-19/blackstone-mortgage-trust-foreclosing-on-debt-of-nyc-s-terminal-warehouse",
+  "title_uk": "Blackstone Mortgage Trust стягує заставу за кредитом на $244 млн у Нью-Йорку",
+  "summary_uk": "Фонд розпочав звернення стягнення за позикою на реконструкцію комплексу Terminal Warehouse поблизу мангеттенського району Гудзон-Ярдс. Власники, серед яких структура, пов'язана з Pimco, вклали в проєкт близько $2 млрд, пише Bloomberg.",
+  "category": "companies",
+  "published": "2026-12-19T01:42:53+00:00",
+  "added": "2026-12-19T08:30:06+00:00"
+ },
+ {
+  "id": "273d7f54ed19",
+  "source": "MarketWatch",
+  "link": "https://www.marketwatch.com/story/marijuana-stocks-plunge-after-judge-recommends-against-rescheduling-for-recreational-weed-4737e6f1?mod=mw_rss_topstories",
+  "title_uk": "Акції канабісних компаній обвалилися після рекомендації судді DEA",
+  "summary_uk": "Суддя Управління з боротьби з наркотиками США (DEA) порадив не змінювати правову категорію рекреаційного канабісу. На цьому тлі папери галузі в п'ятницю подешевшали, а один із профільних біржових фондів втратив 25%, повідомляє MarketWatch.",
+  "category": "markets",
+  "published": "2026-12-18T21:37:00+00:00",
+  "added": "2026-12-19T08:30:06+00:00"
+ },
+ {
+  "id": "95d6ed5f79ad",
+  "source": "MarketWatch",
+  "link": "https://www.marketwatch.com/story/how-nvidias-stock-faded-from-the-markets-hottest-ai-trade-to-one-of-its-biggest-laggards-120e2d34?mod=mw_rss_topstories",
+  "title_uk": "Nvidia стала однією з найслабших акцій у чиповому індексі за підсумками року",
+  "summary_uk": "Папери Nvidia, які раніше були головною ставкою ринку на штучний інтелект, тепер серед найбільших аутсайдерів. За динамікою від початку року вони посідають передостаннє місце в одному з ключових індексів виробників чипів, пише MarketWatch.",
+  "category": "markets",
+  "published": "2026-12-18T21:47:00+00:00",
+  "added": "2026-12-19T08:30:06+00:00"
+ },
+ {
+  "id": "665406e2b177",
+  "source": "Financial Times",
+  "link": "https://www.ft.com/content/e7b56fbc-fd69-45ad-8f92-1772ee2c8e9b?syn-25a6b1a6=1",
+  "title_uk": "FT: Трамп зустрівся з міністрами Лютником і Бессентом на тлі їхнього конфлікту",
+  "summary_uk": "Президент США провів зустріч із міністром торгівлі Говардом Лютником і міністром фінансів Скоттом Бессентом, які ворогують між собою. За даними Financial Times, напруга між ними стала публічною через скандал навколо Nvidia.",
+  "category": "policy",
+  "published": "2026-12-18T23:46:30+00:00",
+  "added": "2026-12-19T08:30:06+00:00"
+ },
+ {
   "id": "digest-2026-12-19",
   "kind": "digest",
   "category": "digest",
@@ -1222,65 +1282,5 @@
   "category": "markets",
   "published": "2026-12-15T20:23:00+00:00",
   "added": "2026-12-16T00:29:52+00:00"
- },
- {
-  "id": "4c9b96dae9ef",
-  "source": "Bloomberg",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-15/imperial-rejects-initial-bid-from-altria-japan-tobacco-ft",
-  "title_uk": "Imperial Brands відхилила пропозицію про поглинання від Altria і Japan Tobacco",
-  "summary_uk": "Тютюнова компанія Imperial Brands відмовилася від першої пропозиції про купівлю, яку зробили її конкуренти Altria Group і Japan Tobacco. Про це повідомляє Bloomberg із посиланням на Financial Times, яка спирається на обізнані джерела.",
-  "category": "companies",
-  "published": "2026-12-15T17:24:13+00:00",
-  "added": "2026-12-16T00:29:52+00:00"
- },
- {
-  "id": "600bd055d184",
-  "source": "Bloomberg",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-15/fed-s-williams-more-tightening-needed-to-curb-inflation-video",
-  "title_uk": "Глава ФРБ Нью-Йорка Вільямс: ставки у США доведеться підвищувати й надалі",
-  "summary_uk": "Президент Федерального резервного банку Нью-Йорка Джон Вільямс вважає, що ФРС має продовжити посилення монетарної політики. Інфляцію у США він назвав стійкою та надто високою. Про це Вільямс сказав у вівторок на заході Bloomberg.",
-  "category": "policy",
-  "published": "2026-12-15T18:51:03+00:00",
-  "added": "2026-12-16T00:29:52+00:00"
- },
- {
-  "id": "fe15a31ef7b6",
-  "source": "Financial Times",
-  "link": "https://www.ft.com/content/37fa2e9c-9074-439f-bc87-785448890f1d?syn-25a6b1a6=1",
-  "title_uk": "BP скорочує видобуток нафти в межах перегляду стратегії",
-  "summary_uk": "Британська BP зменшує видобуток нафти відповідно до оновленої стратегії гендиректорки Мег О'Ніл. Керівниця представила план, що має забезпечити тривале поліпшення результатів, на дні ринків капіталу в Нью-Йорку.",
-  "category": "companies",
-  "published": "2026-12-15T13:38:04+00:00",
-  "added": "2026-12-15T20:30:02+00:00"
- },
- {
-  "id": "03c2b08df031",
-  "source": "Financial Times",
-  "link": "https://www.ft.com/content/9aa76620-9cfd-4af2-bebd-14f9ebaa8c3e?syn-25a6b1a6=1",
-  "title_uk": "Акції банків США втратили 22% від серпневого піка",
-  "summary_uk": "Банківський індекс KBW опустився на 22% від максимуму, досягнутого в серпні, і період зростання акцій американських банків згасає. Інвестори побоюються, що прибуткам кредиторів зашкодять вищі процентні ставки та кіберризики.",
-  "category": "banks",
-  "published": "2026-12-15T11:00:07+00:00",
-  "added": "2026-12-15T20:30:02+00:00"
- },
- {
-  "id": "b32f8e95cc4d",
-  "source": "The Wall Street Journal",
-  "link": "https://www.wsj.com/finance/commodities-futures/lme-tightens-aluminum-trading-restrictions-to-ease-squeeze-9f07dffc?mod=rss_markets_main",
-  "title_uk": "Лондонська біржа металів посилила обмеження на торгівлю алюмінієм",
-  "summary_uk": "Лондонська біржа металів (LME) запровадила жорсткіші правила торгівлі алюмінієм. Так вона намагається послабити історичний дефіцит пропозиції та зберегти впорядковані торги. LME є найстарішим і найбільшим у світі майданчиком для промислових металів.",
-  "category": "markets",
-  "published": "2026-12-15T13:04:00+00:00",
-  "added": "2026-12-15T20:30:02+00:00"
- },
- {
-  "id": "f4d0d65bfa51",
-  "source": "Bloomberg",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-15/jpmorgan-slashes-s-p-500-target-to-street-low-7-700-for-2027",
-  "title_uk": "JPMorgan знизив прогноз для S&P 500 на 2027 рік до 7700 пунктів",
-  "summary_uk": "Стратеги JPMorgan різко погіршили прогноз для американських акцій до кінця 2027 року. Тепер він найнижчий серед великих фірм Волл-стріт. Банк пояснює це жорсткішими фінансовими умовами та ризиками для циклу штучного інтелекту.",
-  "category": "markets",
-  "published": "2026-12-15T16:18:47+00:00",
-  "added": "2026-12-15T20:30:02+00:00"
  }
 ]
