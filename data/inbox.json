@@ -1,5 +1,27 @@
 [
  {
+  "id": "730b1416173d",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Esiri Brothers Bring Virginia Woolf to Nigeria",
+  "teaser": "Nigerian filmmakers and twin brothers Arie and Chuko Esiri join Bloomberg This Weekend to discuss Clarissa, their adaptation of Virginia Woolf’s Mrs. Dalloway set in modern-day Lagos and featuring Sophie Okonedo and Ayo Edebiri. Speaking with hosts David Gura and Christina…",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-19/esiri-brothers-bring-virginia-woolf-to-nigeria-video",
+  "published": "2026-12-19T17:13:35+00:00",
+  "seen": "2026-12-19T17:39:27+00:00"
+ },
+ {
+  "id": "6fd149de342e",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "By The Way: Headlines You May Have Missed",
+  "teaser": "“Cash maxxing”, “vibe schooling”, New York's Plaza Hotel closing and mounting pressure on mothers during the holidays. Join Christina Ruffini, David Gura and Lisa Mateo for a roundup of headlines you may have missed, but gotta see. (Source: Bloomberg)",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-19/by-the-way-headlines-you-may-have-missed",
+  "published": "2026-12-19T16:58:10+00:00",
+  "seen": "2026-12-19T17:39:27+00:00"
+ },
+ {
   "id": "9c5c3004d22d",
   "source": "MarketWatch",
   "lang": "en",
@@ -3275,28 +3297,6 @@
   "teaser": "If investing is irrational, then emotional drivers such as music, the lack of sleep and the amount of available sunlight may influence the market.",
   "link": "https://www.wsj.com/finance/investing/the-madness-of-markets-review-the-psychology-of-investors-5294923b?mod=rss_markets_main",
   "published": "2026-12-17T21:33:00+00:00",
-  "seen": "2026-12-17T22:49:47+00:00"
- },
- {
-  "id": "a591343dcc66",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Micron Slides Despite Record Earnings as Chip Stocks Stage Historic Rally | Closing Bell",
-  "teaser": "Comprehensive cross-platform coverage of the U.S. market close on Bloomberg Television, Bloomberg Radio, and YouTube with Romaine Bostick, Carol Massar and Tim Stenovec. (Source: Bloomberg)",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-17/micron-slides-despite-record-earnings-closing-bell-video",
-  "published": "2026-12-17T21:29:10+00:00",
-  "seen": "2026-12-17T22:49:47+00:00"
- },
- {
-  "id": "17cf75fb5146",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "New York passes bill targeting Amazon delivery model",
-  "teaser": "Legislation backed by mayor Zohran Mamdani will make it mandatory for delivery operators to be licensed",
-  "link": "https://www.ft.com/content/83cd8f09-9775-43af-9fce-d1703a22faf0?syn-25a6b1a6=1",
-  "published": "2026-12-17T21:25:11+00:00",
   "seen": "2026-12-17T22:49:47+00:00"
  }
 ]
