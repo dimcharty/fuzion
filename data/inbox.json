@@ -1,5 +1,49 @@
 [
  {
+  "id": "80f51eeca93b",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "First Brands’ Trustee Objects to Weil’s $165 Million Case Fees",
+  "teaser": "First Brands Group’s Chapter 7 trustee has objected to the $165 million in fees and expenses law firm Weil, Gotshal & Manges is seeking for its work in the bankruptcy of the defunct auto-parts supplier.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-19/first-brands-trustee-objects-to-weil-s-165-million-case-fees",
+  "published": "2026-12-19T03:45:46+00:00",
+  "seen": "2026-12-19T04:30:16+00:00"
+ },
+ {
+  "id": "8541baff4767",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "VietJet to Take Delivery of 14 New Aircraft After Legal Dispute",
+  "teaser": "VietJet Aviation JSC is set to take delivery of 14 new aircraft over the next two weeks as it seeks to put a long-running leasing dispute that has overshadowed its ambitious expansion plans behind it.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-19/vietjet-to-take-delivery-of-14-new-aircraft-after-legal-dispute",
+  "published": "2026-12-19T02:11:55+00:00",
+  "seen": "2026-12-19T04:30:16+00:00"
+ },
+ {
+  "id": "e956ef539705",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Blackstone Mortgage Trust Foreclosing on Debt of NYC’s Terminal Warehouse",
+  "teaser": "Blackstone Mortgage Trust Inc. is foreclosing on a $244 million loan on a redevelopment project near Manhattan’s Hudson Yards where an ownership group including an affiliate of Pacific Investment Management Co. has invested roughly $2 billion.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-19/blackstone-mortgage-trust-foreclosing-on-debt-of-nyc-s-terminal-warehouse",
+  "published": "2026-12-19T01:42:53+00:00",
+  "seen": "2026-12-19T04:30:16+00:00"
+ },
+ {
+  "id": "23ad2bb8e21c",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Wall Street Week | Making Cities Investable, Milk Tea Goes Global, AI’s Year in Review",
+  "teaser": "This week, after the G20 Summit, questions about America’s reliability are getting harder to ignore. And, Tulsa’s economic comeback shows why rebuilding struggling cities takes more than capital alone. Plus, what does America’s milk tea boom tell us about China’s consumer…",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-19/wall-street-week-investable-cities-ai-year-in-review-video",
+  "published": "2026-12-19T00:12:55+00:00",
+  "seen": "2026-12-19T04:30:16+00:00"
+ },
+ {
   "id": "5472e5ac625d",
   "source": "The Wall Street Journal",
   "lang": "en",
@@ -3253,50 +3297,6 @@
   "teaser": "Canada’s banking regulator won’t require the country’s largest banks to set aside more capital, arguing they still maintain ample capacity to absorb losses and to continue lending during times of stress.",
   "link": "https://www.wsj.com/finance/banking/canadas-bank-regulator-maintains-capital-buffer-for-countrys-big-banks-7804ca48?mod=rss_markets_main",
   "published": "2026-12-17T16:53:00+00:00",
-  "seen": "2026-12-17T18:28:05+00:00"
- },
- {
-  "id": "ce9192946167",
-  "source": "Економічна правда",
-  "lang": "uk",
-  "weight": 7,
-  "title": "Кожен другий українець збільшив кількість офлайн-покупок — дослідження",
-  "teaser": "Для більшості українців основним каналом купівлі товарів повсякденного вжитку залишається офлайн, при цьому 68% надають перевагу магазинам, які продовжують працювати під час повітряних тривог.",
-  "link": "https://epravda.com.ua/biznes/kozhen-drugiy-ukrajinec-zbilshiv-kilkist-oflayn-pokupok-doslidzhennya-828830/",
-  "published": "2026-12-17T16:43:00+00:00",
-  "seen": "2026-12-18T02:22:30+00:00"
- },
- {
-  "id": "167da3877d64",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Petroperu Closes Up to $2 Billion Financing Deal Led by JPMorgan, Citi",
-  "teaser": "Peru closed a financing deal worth up to $2 billion with international banks to help ease a liquidity crunch at ailing state-owned oil company Petroperu.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-17/petroperu-closes-up-to-2-billion-financing-deal-led-by-jpmorgan-citi",
-  "published": "2026-12-17T16:42:49+00:00",
-  "seen": "2026-12-17T18:28:05+00:00"
- },
- {
-  "id": "9b4d6e2ee316",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "La sequía provocada por El Niño agrava la escasez de gas natural en Colombia",
-  "teaser": "Colombia importa cantidades récord de gas natural mientras El Niño reduce la generación hidroeléctrica. Algunas industrias ya están recortando su producción o recurriendo al carbón. (Source: Bloomberg)",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-17/el-nino-lleva-al-limite-el-sistema-energetico-colombiano-video",
-  "published": "2026-12-17T16:42:27+00:00",
-  "seen": "2026-12-17T18:28:05+00:00"
- },
- {
-  "id": "c8c96657a12d",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Looming $7.6 Trillion Options ‘Witching’ Is Largest in History",
-  "teaser": "The largest-ever options expiration is set to take place on Friday, adding another bit of drama to a stock market dealing with a late-year burst of volatility.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-17/looming-7-6-trillion-options-witching-is-largest-in-history",
-  "published": "2026-12-17T16:40:58+00:00",
   "seen": "2026-12-17T18:28:05+00:00"
  }
 ]
