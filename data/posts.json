@@ -1,5 +1,25 @@
 [
  {
+  "id": "daf0b81d259f",
+  "source": "Bloomberg",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-19/anglo-faces-copper-mine-shutdown-after-fresh-spill-in-chile",
+  "title_uk": "Anglo American зобов'язали на 10 днів зупинити мідний рудник у Чилі після нового витоку",
+  "summary_uk": "Мідний рудник Los Bronces компанії Anglo American у Чилі має призупинити роботу на 10 днів. Підставою стала низка витоків, через які забруднилася питна вода в столиці країни Сантьяго.",
+  "category": "companies",
+  "published": "2026-12-19T14:01:45+00:00",
+  "added": "2026-12-19T20:29:42+00:00"
+ },
+ {
+  "id": "771926697b86",
+  "source": "Bloomberg",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-19/iraq-lures-exxon-chevron-with-oil-riches-as-opec-relations-sour",
+  "title_uk": "Ірак пропонує Exxon і Chevron вигідні нафтові контракти на тлі напруги з ОПЕК",
+  "summary_uk": "Ірак намагається повернути американські нафтові компанії на свої великі родовища за допомогою нових вигідних контрактів. За словами керівництва країни, це збільшить доходи й допоможе профінансувати трубопроводи в обхід Ормузької протоки. Водночас такий крок може загострити відносини з ОПЕК.",
+  "category": "energy",
+  "published": "2026-12-19T14:56:56+00:00",
+  "added": "2026-12-19T20:29:42+00:00"
+ },
+ {
   "id": "060a70256f1d",
   "source": "Bloomberg",
   "link": "https://www.bloomberg.com/news/articles/2026-12-19/zimbabwe-s-cbz-says-it-voluntarily-pulled-s-africa-bank-license",
@@ -1262,25 +1282,5 @@
   ],
   "published": "2026-12-16T05:45:08+00:00",
   "added": "2026-12-16T05:45:08+00:00"
- },
- {
-  "id": "3a4f2f9b482f",
-  "source": "Bloomberg",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-15/icahn-enterprises-downgraded-by-moody-s-on-key-person-risk",
-  "title_uk": "Moody's знизило рейтинг Icahn Enterprises на два щаблі",
-  "summary_uk": "Агентство Moody's погіршило кредитний рейтинг холдингу Icahn Enterprises одразу на два щаблі та встановило негативний прогноз. Причиною названо ризики, пов'язані із залежністю публічної компанії від її голови та контрольного акціонера Карла Айкана.",
-  "category": "companies",
-  "published": "2026-12-15T17:06:16+00:00",
-  "added": "2026-12-16T04:29:51+00:00"
- },
- {
-  "id": "44c8e26a17d2",
-  "source": "Bloomberg",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-15/foreign-holdings-of-us-treasuries-climb-to-highest-since-june",
-  "title_uk": "Іноземні вкладення в держоблігації США зросли до максимуму з червня",
-  "summary_uk": "У жовтні обсяг казначейських облігацій США у власності іноземних інвесторів відновився до найвищого рівня з червня. Найбільше до цього долучилися Франція та Японія, які наростили свої портфелі.",
-  "category": "economy",
-  "published": "2026-12-15T21:32:22+00:00",
-  "added": "2026-12-16T04:29:51+00:00"
  }
 ]
