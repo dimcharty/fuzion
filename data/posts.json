@@ -1,5 +1,35 @@
 [
  {
+  "id": "0e5308be2cc4",
+  "source": "Bloomberg",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-19/guangdong-authorities-say-huafa-payment-plan-shows-commitment",
+  "title_uk": "Влада Гуандуну: план виплат Huafa за облігаціями свідчить про готовність платити борги",
+  "summary_uk": "Фінансове відомство китайської провінції Гуандун прокоментувало ситуацію навколо Zhuhai Huafa Group, ліквідність якої викликає занепокоєння. На думку чиновників, запропонований порядок виплат за облігаціями показує, що компанія намагається виконувати боргові зобов'язання.",
+  "category": "markets",
+  "published": "2026-12-19T06:17:45+00:00",
+  "added": "2026-12-19T12:29:51+00:00"
+ },
+ {
+  "id": "892a3447ec4d",
+  "source": "Financial Times",
+  "link": "https://www.ft.com/content/7fa8c515-d920-45e4-8193-ab18a03a0abd",
+  "title_uk": "FT: Macquarie передає британського провайдера KCom кредиторам після списання £500 млн",
+  "summary_uk": "Австралійська фінансова група Macquarie віддає британську телеком-компанію KCom її кредиторам, списавши перед цим £500 млн. Це відбувається на тлі жорсткої конкуренції та подорожчання запозичень на ринку широкосмугового інтернету Великої Британії.",
+  "category": "companies",
+  "published": "2026-12-19T05:00:40+00:00",
+  "added": "2026-12-19T12:29:51+00:00"
+ },
+ {
+  "id": "0ac5bf93cc99",
+  "source": "Bloomberg",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-19/china-s-november-power-use-rises-at-second-half-s-fastest-pace",
+  "title_uk": "Споживання електроенергії в Китаї зросло на 4,3% у листопаді",
+  "summary_uk": "У листопаді Китай спожив 872 млрд кВт·год електроенергії, що на 4,3% більше, ніж роком раніше. За даними Національного енергетичного управління країни, це найвищий місячний темп зростання з початку другого півріччя.",
+  "category": "energy",
+  "published": "2026-12-19T07:40:51+00:00",
+  "added": "2026-12-19T12:29:51+00:00"
+ },
+ {
   "id": "bcc4beff8947",
   "source": "Financial Times",
   "link": "https://www.ft.com/content/202cfe5f-3def-45c1-9deb-e1f3fe1e5642?syn-25a6b1a6=1",
@@ -1252,35 +1282,5 @@
   "category": "markets",
   "published": "2026-12-15T21:47:00+00:00",
   "added": "2026-12-16T04:29:51+00:00"
- },
- {
-  "id": "648bc9e12471",
-  "source": "MarketWatch",
-  "link": "https://www.marketwatch.com/story/principal-financials-401-k-plans-are-back-online-following-cybersecurity-outage-e7fa4735?mod=mw_rss_topstories",
-  "title_uk": "Principal Financial відновила доступ до пенсійних рахунків після кіберінциденту",
-  "summary_uk": "Клієнти американської Principal Financial знову можуть проводити операції в пенсійних планах 401(k). Раніше через інцидент із кібербезпекою тисячі людей втратили доступ до своїх рахунків, повідомляє MarketWatch.",
-  "category": "companies",
-  "published": "2026-12-15T15:47:00+00:00",
-  "added": "2026-12-16T00:29:52+00:00"
- },
- {
-  "id": "21dc767d7744",
-  "source": "Financial Times",
-  "link": "https://www.ft.com/content/f704b453-3781-4075-9f4a-dc639f801972?syn-25a6b1a6=1",
-  "title_uk": "FT: за теплими зустрічами Трампа і Сі приховується глибока напруга між США та Китаєм",
-  "summary_uk": "Лідери США та Китаю провели чотири зустрічі за 12 місяців, що Financial Times називає історичним показником. Водночас, за оцінкою видання, урочистостей на них було багато, а змістовних результатів — мало. Глибокі суперечності між двома країнами зберігаються.",
-  "category": "world",
-  "published": "2026-12-15T16:04:23+00:00",
-  "added": "2026-12-16T00:29:52+00:00"
- },
- {
-  "id": "b0c52a9ebd88",
-  "source": "MarketWatch",
-  "link": "https://www.marketwatch.com/story/nasdaq-100-forms-death-cross-in-worrying-sign-for-tech-stocks-7309ae68?mod=mw_rss_topstories",
-  "title_uk": "Nasdaq-100 сформував «хрест смерті» вперше з квітня 2025 року",
-  "summary_uk": "На графіку технологічного індексу Nasdaq-100 з'явився «хрест смерті» — сигнал технічного аналізу, який вважають тривожним для ринку. Востаннє таке траплялося під час тарифних потрясінь у квітні 2025 року. Розпродаж американських акцій тим часом посилюється, зазначає MarketWatch.",
-  "category": "markets",
-  "published": "2026-12-15T20:23:00+00:00",
-  "added": "2026-12-16T00:29:52+00:00"
  }
 ]
