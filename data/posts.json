@@ -1,5 +1,65 @@
 [
  {
+  "id": "fe4301d7f247",
+  "source": "Bloomberg",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-18/us-stocks-extend-gains-as-traders-look-past-micron-video",
+  "title_uk": "Акції у США дорожчали третій день поспіль попри слабкий прогноз Micron",
+  "summary_uk": "Американський фондовий ринок у п'ятницю зростав третю сесію поспіль. Інвестори не надали великої ваги невиразному прогнозу виробника чипів Micron і позитивно сприйняли новини тижня про проєкти у сфері штучного інтелекту, повідомляє Bloomberg.",
+  "category": "markets",
+  "published": "2026-12-18T16:18:10+00:00",
+  "added": "2026-12-19T00:30:14+00:00"
+ },
+ {
+  "id": "7320100265f9",
+  "source": "Економічна правда",
+  "link": "https://epravda.com.ua/svit/kongres-ssha-virishiv-zaboroniti-kitayski-avto-do-2042-roku-828870/",
+  "title_uk": "Палата представників США підтримала заборону на ввезення китайських авто до 2042 року",
+  "summary_uk": "Нижня палата Конгресу США проголосувала за законопроєкт, який закриває американський ринок для автомобілів із Китаю щонайменше до 2042 року. Обмеження пояснюють міркуваннями національної безпеки та захистом робочих місць.",
+  "category": "policy",
+  "published": "2026-12-18T13:40:00+00:00",
+  "added": "2026-12-19T00:30:14+00:00"
+ },
+ {
+  "id": "f7275f171e3a",
+  "source": "Bloomberg",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-18/us-senate-passes-long-delayed-farm-bill-in-win-for-biofuels",
+  "title_uk": "Сенат США схвалив аграрний закон, що розширює продаж бензину з етанолом",
+  "summary_uk": "Сенат США ухвалив аграрний законопроєкт, на який галузь довго чекала. Він дозволяє цілорічно продавати по всій країні бензин із підвищеним вмістом етанолу. Аграрні групи розраховують, що це збільшить попит на кукурудзу, запаси якої зростають.",
+  "category": "policy",
+  "published": "2026-12-18T15:50:10+00:00",
+  "added": "2026-12-19T00:30:14+00:00"
+ },
+ {
+  "id": "ffc7d9d4ad13",
+  "source": "The Wall Street Journal",
+  "link": "https://www.wsj.com/economy/u-s-growth-forecast-looks-rosier-cbo-says-e910a847?mod=rss_markets_main",
+  "title_uk": "Бюджетне управління Конгресу США покращило прогноз зростання економіки",
+  "summary_uk": "Бюджетне управління Конгресу (CBO) тепер оптимістичніше оцінює перспективи американської економіки. Серед рушіїв зростання воно називає споживчі витрати та розбудову інфраструктури для штучного інтелекту, пише The Wall Street Journal.",
+  "category": "economy",
+  "published": "2026-12-18T17:49:00+00:00",
+  "added": "2026-12-19T00:30:14+00:00"
+ },
+ {
+  "id": "f4760ef6aeda",
+  "source": "Економічна правда",
+  "link": "https://epravda.com.ua/infrastruktura/ukrajina-gotuyetsya-do-zakupivli-derzhavnogo-flotu-dlya-eksportu-zerna-828879/",
+  "title_uk": "Україна планує придбати власний флот для вивезення зерна",
+  "summary_uk": "Україна збирається закупити флот, який перевозитиме зерно на експорт, повідомляє «Економічна правда». Подробиці плану — в оригінальній публікації.",
+  "category": "ukraine",
+  "published": "2026-12-18T16:55:00+00:00",
+  "added": "2026-12-19T00:30:14+00:00"
+ },
+ {
+  "id": "4308eeb40d96",
+  "source": "Financial Times",
+  "link": "https://www.ft.com/content/2c74d4a4-008d-412b-96cf-ba8b365b8aaa?syn-25a6b1a6=1",
+  "title_uk": "США: працівники Citi провели клієнта, таємно пов'язаного з підсанкційним ВЕБ",
+  "summary_uk": "За версією американської влади, співробітники ввели Citi в оману, щоб банк узяв на обслуговування чеську металургійну компанію. Її прихованим власником був російський державний банк ВЕБ, який перебуває під санкціями. Компанію схвалили як позичальника попри застереження щодо комплаєнсу, пише Financial Times.",
+  "category": "banks",
+  "published": "2026-12-18T20:10:32+00:00",
+  "added": "2026-12-19T00:30:14+00:00"
+ },
+ {
   "id": "abc4882a3d9c",
   "source": "The Wall Street Journal",
   "link": "https://www.wsj.com/finance/investing/the-year-that-ai-tanked-the-corporate-bond-market-27a56491?mod=rss_markets_main",
@@ -1201,65 +1261,5 @@
   "category": "energy",
   "published": "2026-12-15T10:54:02+00:00",
   "added": "2026-12-15T16:30:08+00:00"
- },
- {
-  "id": "88ded9761ca1",
-  "source": "Financial Times",
-  "link": "https://www.ft.com/content/b421feec-566b-4545-9dbc-60070c3d5aaf?syn-25a6b1a6=1",
-  "title_uk": "Прем'єр Британії Бернем заперечив послаблення підтримки України",
-  "summary_uk": "Прем'єр-міністр Великої Британії Енді Бернем підтвердив, що країна й надалі підтримуватиме Київ. Так він відреагував на слова Бориса Джонсона, який назвав зміну британської політики щодо України «катастрофічною».",
-  "category": "ukraine",
-  "published": "2026-12-15T10:37:24+00:00",
-  "added": "2026-12-15T16:30:08+00:00"
- },
- {
-  "id": "da0de5025fdc",
-  "source": "Financial Times",
-  "link": "https://www.ft.com/content/3282de62-6bba-4295-81b0-ea9ff4e54ca6?syn-25a6b1a6=1",
-  "title_uk": "МВФ готується схвалити нове фінансування для України на $1,6 млрд",
-  "summary_uk": "Міжнародний валютний фонд має намір погодити для України нові кредити на $1,6 млрд, повідомляє Financial Times. Рухатися далі фонд може тому, що зібрав достатньо зобов'язань від міжнародних партнерів Києва.",
-  "category": "ukraine",
-  "published": "2026-12-15T11:49:03+00:00",
-  "added": "2026-12-15T16:30:08+00:00"
- },
- {
-  "id": "dc3c9c6f4d67",
-  "source": "The Wall Street Journal",
-  "link": "https://www.wsj.com/finance/stocks/la-times-owners-fintech-firm-gets-nod-for-first-blockchain-venue-for-u-s-stocks-bb096e22?mod=rss_markets_main",
-  "title_uk": "У США схвалили перший майданчик для торгівлі акціями NYSE і Nasdaq на блокчейні",
-  "summary_uk": "Регулятор Finra дав дозвіл платформі NantX, що належить фінтех-компанії власника газети LA Times. На ній торгуватимуть справжніми акціями з лістингом на NYSE та Nasdaq у блокчейні, але за звичайними правилами американського ринку.",
-  "category": "markets",
-  "published": "2026-12-15T06:28:00+00:00",
-  "added": "2026-12-15T12:29:59+00:00"
- },
- {
-  "id": "58d60d74c540",
-  "source": "Financial Times",
-  "link": "https://www.ft.com/content/304ef6b2-c945-471b-87a0-f7ad7a916e64?syn-25a6b1a6=1",
-  "title_uk": "State Street вивчає можливість купівлі окремих бізнесів UBS",
-  "summary_uk": "Американська фінансова група розглядає, чи звертатися до UBS із пропозицією, пише Financial Times. Швейцарський банк тим часом оцінює варіанти, які зменшили б для нього вплив жорсткіших вимог до капіталу.",
-  "category": "banks",
-  "published": "2026-12-15T05:00:18+00:00",
-  "added": "2026-12-15T12:29:59+00:00"
- },
- {
-  "id": "c36edd6a11f2",
-  "source": "Financial Times",
-  "link": "https://www.ft.com/content/a825f06a-ebb9-42d8-9cae-433dc71b181d?syn-25a6b1a6=1",
-  "title_uk": "Nvidia дозволила Amazon відкласти оплату чипів на строк до року",
-  "summary_uk": "Виробник чипів пом'якшив умови розрахунків для найбільших покупців, повідомляє Financial Times. Amazon може відтермінувати платежі максимум на рік, вигідні умови отримала і Meta. Так Nvidia прагне зберегти прихильність ключових клієнтів.",
-  "category": "companies",
-  "published": "2026-12-15T05:00:17+00:00",
-  "added": "2026-12-15T12:29:59+00:00"
- },
- {
-  "id": "8e46b9457087",
-  "source": "Bloomberg",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-15/astrazeneca-to-buy-us-biotech-rhythm-for-up-to-11-2-billion",
-  "title_uk": "AstraZeneca купує американську біотех-компанію Rhythm за суму до $11,2 млрд",
-  "summary_uk": "Фармгрупа AstraZeneca домовилася про придбання Rhythm Pharmaceuticals зі США. Угода вартістю до 11,2 млрд доларів дасть їй експериментальні препарати від рідкісних хвороб, зокрема від нетипової форми ожиріння.",
-  "category": "companies",
-  "published": "2026-12-15T07:08:05+00:00",
-  "added": "2026-12-15T12:29:59+00:00"
  }
 ]
