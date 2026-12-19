@@ -1,5 +1,35 @@
 [
  {
+  "id": "060a70256f1d",
+  "source": "Bloomberg",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-19/zimbabwe-s-cbz-says-it-voluntarily-pulled-s-africa-bank-license",
+  "title_uk": "Найбільший банк Зімбабве CBZ заявив, що сам відмовився від ліцензії у ПАР",
+  "summary_uk": "CBZ Holdings повідомила, що добровільно повернула свою південноафриканську ліцензію. За словами компанії, цей дозвіл не давав їй права вести комерційну банківську діяльність у сусідній країні.",
+  "category": "banks",
+  "published": "2026-12-19T09:53:24+00:00",
+  "added": "2026-12-19T16:29:54+00:00"
+ },
+ {
+  "id": "9347278333f1",
+  "source": "Financial Times",
+  "link": "https://www.ft.com/content/b008e5bd-df29-46ec-962d-5b5c22b5ca2b?syn-25a6b1a6=1",
+  "title_uk": "FT: суперечка щодо Ірану загрожує зірвати ухвалення оборонного законопроєкту США",
+  "summary_uk": "Конгрес США зайшов у глухий кут через вимогу демократів обмежити військові дії Дональда Трампа проти Ірану. Як пише Financial Times, щорічний оборонний законопроєкт може не пройти вперше за 65 років.",
+  "category": "policy",
+  "published": "2026-12-19T11:00:00+00:00",
+  "added": "2026-12-19T16:29:54+00:00"
+ },
+ {
+  "id": "98020ec90293",
+  "source": "Bloomberg",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-19/imf-boosts-congo-loan-programs-by-530-million-to-fight-ebola",
+  "title_uk": "МВФ збільшив кредитні програми для ДР Конго приблизно на $530 млн",
+  "summary_uk": "Міжнародний валютний фонд розширив фінансування Демократичної Республіки Конго, яка бореться зі спалахом Еболи та збройним конфліктом на багатому на корисні копалини сході. Загальний обсяг двох програм тепер перевищує $3 млрд. МВФ є також одним із ключових кредиторів України.",
+  "category": "economy",
+  "published": "2026-12-19T10:57:43+00:00",
+  "added": "2026-12-19T16:29:54+00:00"
+ },
+ {
   "id": "0e5308be2cc4",
   "source": "Bloomberg",
   "link": "https://www.bloomberg.com/news/articles/2026-12-19/guangdong-authorities-say-huafa-payment-plan-shows-commitment",
@@ -1251,36 +1281,6 @@
   "summary_uk": "У жовтні обсяг казначейських облігацій США у власності іноземних інвесторів відновився до найвищого рівня з червня. Найбільше до цього долучилися Франція та Японія, які наростили свої портфелі.",
   "category": "economy",
   "published": "2026-12-15T21:32:22+00:00",
-  "added": "2026-12-16T04:29:51+00:00"
- },
- {
-  "id": "8cebed90606e",
-  "source": "The Wall Street Journal",
-  "link": "https://www.wsj.com/finance/stocks/nikkei-falls-2-4-tracking-wall-street-losses-fa12c4b1?mod=rss_markets_main",
-  "title_uk": "Японський Nikkei впав на 2,4% слідом за Волл-стрит",
-  "summary_uk": "Індекс Nikkei у середу знизився на 2,4%, до 56 814,47 пункту. Токійський ринок повторив динаміку американських бірж, які напередодні закрилися в мінусі.",
-  "category": "markets",
-  "published": "2026-12-16T00:28:00+00:00",
-  "added": "2026-12-16T04:29:51+00:00"
- },
- {
-  "id": "11cb9947be53",
-  "source": "MarketWatch",
-  "link": "https://www.marketwatch.com/story/nvidias-stock-has-officially-shed-50-in-less-than-50-trading-days-we-think-it-will-be-hard-for-a-while-781ee437?mod=mw_rss_topstories",
-  "title_uk": "Акції Nvidia подешевшали вдвічі менш ніж за 50 торгових днів",
-  "summary_uk": "Папери виробника чипів втратили 50% вартості менш ніж за 50 торгових сесій. Аналітики закликають до терпіння: на котирування одночасно впливають ризики та фундаментальні показники бізнесу, і складний період, за однією з оцінок, може тривати ще певний час.",
-  "category": "companies",
-  "published": "2026-12-15T23:07:00+00:00",
-  "added": "2026-12-16T04:29:51+00:00"
- },
- {
-  "id": "8f94d3c5af8c",
-  "source": "The Wall Street Journal",
-  "link": "https://www.wsj.com/finance/stocks/dow-and-nasdaq-lose-2026-gains-amid-tech-inflation-fears-a0a638a8?mod=rss_markets_main",
-  "title_uk": "Dow Jones і Nasdaq втратили весь приріст 2026 року",
-  "summary_uk": "Американські фондові індекси завершили торги вівторка зниженням, і Dow Jones та Nasdaq розгубили все, що здобули від початку року. Наприкінці року інвесторів непокоять перспективи штучного інтелекту та інфляція.",
-  "category": "markets",
-  "published": "2026-12-15T21:47:00+00:00",
   "added": "2026-12-16T04:29:51+00:00"
  }
 ]
