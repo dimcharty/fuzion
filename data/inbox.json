@@ -1,5 +1,49 @@
 [
  {
+  "id": "bc9e60bda5ad",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "China pulls first screenings of ‘Dune: Part Three’",
+  "teaser": "Cancellations linked to interview with costume designer who said outfits in the film were inspired by the Dalai Lama’s robes",
+  "link": "https://www.ft.com/content/7ca004e1-27a5-4798-b96a-f49deaa33f8d?syn-25a6b1a6=1",
+  "published": "2026-12-19T11:39:02+00:00",
+  "seen": "2026-12-19T12:30:05+00:00"
+ },
+ {
+  "id": "9347278333f1",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Iran stand-off threatens to derail US defence bill for first time in 65 years",
+  "teaser": "Lawmakers are deadlocked over Democrats’ push to curtail Donald Trump’s military action against the Islamic republic",
+  "link": "https://www.ft.com/content/b008e5bd-df29-46ec-962d-5b5c22b5ca2b?syn-25a6b1a6=1",
+  "published": "2026-12-19T11:00:00+00:00",
+  "seen": "2026-12-19T12:30:05+00:00"
+ },
+ {
+  "id": "98020ec90293",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "IMF Boosts Congo Loan Programs by $530 Million to Fight Ebola",
+  "teaser": "The International Monetary Fund increased funding available to the Democratic Republic of Congo by around $530 million, bringing its two lending programs to more than $3 billion as the nation battles an Ebola outbreak and an armed conflict in its mineral-rich east.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-19/imf-boosts-congo-loan-programs-by-530-million-to-fight-ebola",
+  "published": "2026-12-19T10:57:43+00:00",
+  "seen": "2026-12-19T12:30:05+00:00"
+ },
+ {
+  "id": "060a70256f1d",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Zimbabwe’s CBZ Says It Voluntarily Pulled S. Africa Bank License",
+  "teaser": "Zimbabwe’s CBZ Holdings Ltd., the country’s largest lender, said it had voluntarily given up its South African license, which didn’t allow CBZ to conduct commercial banking activities in the neighboring country.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-19/zimbabwe-s-cbz-says-it-voluntarily-pulled-s-africa-bank-license",
+  "published": "2026-12-19T09:53:24+00:00",
+  "seen": "2026-12-19T12:30:05+00:00"
+ },
+ {
   "id": "ed6f4959c449",
   "source": "Bloomberg",
   "lang": "en",
@@ -471,6 +515,17 @@
   "link": "https://www.bloomberg.com/news/videos/2026-12-18/what-it-takes-to-mint-millionaire-entrepreneurs-video",
   "published": "2026-12-18T21:19:08+00:00",
   "seen": "2026-12-19T00:30:31+00:00"
+ },
+ {
+  "id": "cf9bcbae3ad2",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "How cyber hackers stole Australia’s Christmas",
+  "teaser": "Farmers dump produce and shoppers face gaps on shelves as supermarket Woolworths grapples with IT chaos",
+  "link": "https://www.ft.com/content/b48ce165-7fc3-4e72-97a3-64a7bbca7535",
+  "published": "2026-12-18T21:00:09+00:00",
+  "seen": "2026-12-19T12:30:05+00:00"
  },
  {
   "id": "b2c71e1346b8",
@@ -3243,60 +3298,5 @@
   "link": "https://epravda.com.ua/biznes/zbitki-fora-riteyl-sud-styagnuv-z-rf-62-16-mln-grn-kompensaciji-828838/",
   "published": "2026-12-17T19:28:00+00:00",
   "seen": "2026-12-18T02:22:30+00:00"
- },
- {
-  "id": "6daf1eb103ed",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "Cybersecurity stocks could see another huge year in 2027 — and these three are favored picks",
-  "teaser": "Companies will have to beef up their defenses against cybersecurity attacks, favoring big names in the space.",
-  "link": "https://www.marketwatch.com/story/cybersecurity-stocks-could-see-another-huge-year-in-2027-and-these-three-are-favored-picks-3626acb9?mod=mw_rss_topstories",
-  "published": "2026-12-17T19:15:00+00:00",
-  "seen": "2026-12-17T20:30:01+00:00"
- },
- {
-  "id": "10aac0815dba",
-  "source": "Економічна правда",
-  "lang": "uk",
-  "weight": 7,
-  "title": "Новини 17 грудня: урізання бронювання",
-  "teaser": "Про що всі говорили сьогодні?",
-  "link": "https://epravda.com.ua/power/novini-17-grudnya-urizannya-bronyuvannya-828836/",
-  "published": "2026-12-17T19:00:00+00:00",
-  "seen": "2026-12-18T02:22:30+00:00"
- },
- {
-  "id": "e4149bcc99a2",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "Gold Futures Bounce Back As U.S. Dollar Relents",
-  "teaser": "Gold futures recovered from the previous session’s losses, looking past higher yields as the U.S. dollar eased.",
-  "link": "https://www.wsj.com/finance/commodities-futures/gold-rises-in-likely-technical-rebound-d041ae7a?mod=rss_markets_main",
-  "published": "2026-12-17T19:00:00+00:00",
-  "seen": "2026-12-18T16:16:33+00:00"
- },
- {
-  "id": "448a2ac8f26b",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Heritage Pitches Plan to Win Back Voters, Floats Project 2029",
-  "teaser": "The Heritage Foundation is already developing the next installment in its decades-long series of recommendations to the next administration, which its president, Kevin Roberts, mused could be called Project 2029.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-17/heritage-pitches-plan-to-win-back-voters-floats-project-2029",
-  "published": "2026-12-17T18:55:24+00:00",
-  "seen": "2026-12-17T20:30:01+00:00"
- },
- {
-  "id": "3e318d2949ae",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Momentum Trade Is Over, Be Tactical on Equities, Says Morgan Stanley’s Caron",
-  "teaser": "Jim Caron, CIO of portfolio solutions at Morgan Stanley Investment Management, says equities are in a secular bull market as he offers his outlook for 2027. (Source: Bloomberg)",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-17/momentum-trade-is-over-be-tactical-on-equities-caron-video",
-  "published": "2026-12-17T18:45:28+00:00",
-  "seen": "2026-12-17T20:30:01+00:00"
  }
 ]
