@@ -1001,6 +1001,17 @@
   "seen": "2026-12-18T16:30:45+00:00"
  },
  {
+  "id": "cbb47ad7196a",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "11 of the Best Financial Advisor Companies: Well-Known Fiduciary Investment Firms to Consider",
+  "teaser": "We analyzed everything from advisor credentials to fees to portfolio options at some of the larger and more well-known registered investment advisor firms, to help you select a firm that could best connect you with a fiduciary financial advisor.",
+  "link": "https://www.wsj.com/buyside/personal-finance/financial-advisors/best-financial-advisors?mod=rss_markets_main",
+  "published": "2026-12-18T14:09:00+00:00",
+  "seen": "2026-12-19T00:32:31+00:00"
+ },
+ {
   "id": "b5613691af47",
   "source": "MarketWatch",
   "lang": "en",
@@ -3047,6 +3058,17 @@
   "seen": "2026-12-17T20:30:01+00:00"
  },
  {
+  "id": "20f7552e71c2",
+  "source": "CNBC",
+  "lang": "en",
+  "weight": 6,
+  "title": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
+  "teaser": "The policymaker noted there are growing signs that price increases from energy and tariffs are beginning to wane.",
+  "link": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
+  "published": "2026-12-17T19:40:59+00:00",
+  "seen": "2026-12-19T00:32:31+00:00"
+ },
+ {
   "id": "a773b7280262",
   "source": "Економічна правда",
   "lang": "uk",
@@ -3276,27 +3298,5 @@
   "link": "https://www.bloomberg.com/news/articles/2026-12-17/looming-7-6-trillion-options-witching-is-largest-in-history",
   "published": "2026-12-17T16:40:58+00:00",
   "seen": "2026-12-17T18:28:05+00:00"
- },
- {
-  "id": "41dcf1aa0827",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "Why AMD and Broadcom are among Wells Fargo’s top chip stocks for next year — but Micron isn’t",
-  "teaser": "Broadcom has an opportunity to reverse its severe underperformance, according to an analyst.",
-  "link": "https://www.marketwatch.com/story/why-amd-and-broadcom-are-among-wells-fargos-top-chip-stocks-for-next-year-but-micron-isnt-d9cadfe7?mod=mw_rss_topstories",
-  "published": "2026-12-17T16:28:00+00:00",
-  "seen": "2026-12-17T16:30:13+00:00"
- },
- {
-  "id": "8d587053a7e6",
-  "source": "Економічна правда",
-  "lang": "uk",
-  "weight": 7,
-  "title": "Україна планує отримати $50 мільярдів за підсумками року – Марченко",
-  "teaser": "Після виконання обовʼязків з реформування, Україна планує отримати близько 50 мільярдів доларів зовнішнього фінансування.",
-  "link": "https://epravda.com.ua/finances/ukrajina-mozhe-otrimati-50-milyardiv-dolariv-do-kincya-roku-828831/",
-  "published": "2026-12-17T16:28:00+00:00",
-  "seen": "2026-12-18T02:22:30+00:00"
  }
 ]
