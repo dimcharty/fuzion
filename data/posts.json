@@ -1,5 +1,55 @@
 [
  {
+  "id": "e8b8b23effb5",
+  "source": "Bloomberg",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-18/mark-walter-s-insurers-get-credit-ratings-downgraded-by-am-best",
+  "title_uk": "AM Best знизило рейтинги страховиків Марка Волтера",
+  "summary_uk": "Рейтингове агентство AM Best погіршило кредитні оцінки компаній зі страхування життя, що належать американському бізнесмену Марку Волтеру. Аналітиків занепокоїло, якими темпами він згортає позики на мільярди доларів, які ці страховики надали іншим його бізнесам.",
+  "category": "companies",
+  "published": "2026-12-18T22:19:41+00:00",
+  "added": "2026-12-19T04:29:55+00:00"
+ },
+ {
+  "id": "28946a176168",
+  "source": "Financial Times",
+  "link": "https://www.ft.com/content/3178036f-87d0-46f1-a764-baf274cf7a27?syn-25a6b1a6=1",
+  "title_uk": "Військового США визнали винним у справі про ставки на Polymarket щодо Мадуро",
+  "summary_uk": "Військовослужбовця сил спецоперацій США визнали винним у справі про ставки на захоплення Ніколаса Мадуро. За даними Financial Times, на угодах на ринку прогнозів, пов'язаних з операцією у Венесуелі, він заробив понад $400 тис.",
+  "category": "world",
+  "published": "2026-12-18T23:30:31+00:00",
+  "added": "2026-12-19T04:29:55+00:00"
+ },
+ {
+  "id": "ccaa3e9d554f",
+  "source": "MarketWatch",
+  "link": "https://www.marketwatch.com/story/anthropic-is-now-in-rarefied-air-as-stock-surge-pushes-valuation-above-2-trillion-1bdc0dda?mod=mw_rss_topstories",
+  "title_uk": "Ринкова вартість Anthropic перевищила $2 трлн",
+  "summary_uk": "Стрибок акцій підняв капіталізацію розробника штучного інтелекту Anthropic вище $2 трлн, пише MarketWatch. Раніше цю позначку долали лише сім інших американських компаній.",
+  "category": "companies",
+  "published": "2026-12-18T23:12:00+00:00",
+  "added": "2026-12-19T04:29:55+00:00"
+ },
+ {
+  "id": "7a117932c0d1",
+  "source": "Bloomberg",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-18/wall-street-regulator-scraps-equities-trade-through-rule",
+  "title_uk": "SEC скасувала багаторічне правило про найкращу ціну угод з акціями",
+  "summary_uk": "Комісія з цінних паперів і бірж США у п'ятницю остаточно затвердила відмову від правила trade-through. Ця норма діяла десятиліттями й мала гарантувати інвесторам виконання угод за найвигіднішою доступною ціною.",
+  "category": "policy",
+  "published": "2026-12-18T23:14:46+00:00",
+  "added": "2026-12-19T04:29:55+00:00"
+ },
+ {
+  "id": "9ddff74fff51",
+  "source": "Financial Times",
+  "link": "https://www.ft.com/content/6b29389c-6b87-438e-8912-27717c443319?syn-25a6b1a6=1",
+  "title_uk": "FT: посол України у Великій Британії йде з посади",
+  "summary_uk": "Посол України в Лондоні, колишній головнокомандувач часів війни, залишає посаду, повідомляє Financial Times. Видання називає це рішення несподіваним і зазначає, що воно знову привернуло увагу до його стосунків із президентом Володимиром Зеленським.",
+  "category": "ukraine",
+  "published": "2026-12-18T19:36:08+00:00",
+  "added": "2026-12-19T04:29:55+00:00"
+ },
+ {
   "id": "fe4301d7f247",
   "source": "Bloomberg",
   "link": "https://www.bloomberg.com/news/videos/2026-12-18/us-stocks-extend-gains-as-traders-look-past-micron-video",
@@ -1211,55 +1261,5 @@
   "category": "economy",
   "published": "2026-12-15T14:48:00+00:00",
   "added": "2026-12-15T20:30:02+00:00"
- },
- {
-  "id": "a3e5f9d66d58",
-  "source": "Bloomberg",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-15/europe-headed-for-record-monthly-lng-imports-as-demand-surges",
-  "title_uk": "Європа прямує до рекордного місячного імпорту скрапленого газу",
-  "summary_uk": "Імпорт скрапленого природного газу (СПГ) до Європи в грудні може стати найбільшим за всю історію спостережень. Попит різко зріс, і до регіону прямує велика кількість танкерів. Для України це важливо, адже вона купує газ на європейському ринку.",
-  "category": "energy",
-  "published": "2026-12-15T13:40:36+00:00",
-  "added": "2026-12-15T20:30:02+00:00"
- },
- {
-  "id": "d9e30dc5e9d8",
-  "source": "MarketWatch",
-  "link": "https://www.marketwatch.com/story/europe-just-cleared-teslas-assisted-driving-software-with-a-few-notable-catches-f5d00c78?mod=mw_rss_topstories",
-  "title_uk": "ЄС дозволив систему допомоги водієві Tesla, але із застереженнями",
-  "summary_uk": "У Євросоюзі проголосували за допуск програмного забезпечення Tesla для асистованого водіння, пише MarketWatch. Дозвіл супроводжується кількома суттєвими обмеженнями. Акції компанії у вівторок зростали на премаркеті.",
-  "category": "companies",
-  "published": "2026-12-15T11:17:00+00:00",
-  "added": "2026-12-15T16:30:08+00:00"
- },
- {
-  "id": "3aeb9143d01a",
-  "source": "The Wall Street Journal",
-  "link": "https://www.wsj.com/finance/currencies/crypto-crumbles-as-u-s-rate-rise-bets-hit-sentiment-20a86818?mod=rss_markets_main",
-  "title_uk": "Криптовалюти знову дешевшають на тлі очікувань підвищення ставок у США",
-  "summary_uk": "У вівторок криптовалюти знову опустилися нижче рівнів підтримки, повідомляє The Wall Street Journal. Інвестори виходять із ризикових активів, а на настрої тиснуть очікування щодо підвищення відсоткових ставок у США.",
-  "category": "crypto",
-  "published": "2026-12-15T09:29:00+00:00",
-  "added": "2026-12-15T16:30:08+00:00"
- },
- {
-  "id": "dca409998c9b",
-  "source": "Bloomberg",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-15/korea-stocks-sink-as-global-rate-hike-fears-hit-banks-and-tech",
-  "title_uk": "Південнокорейські акції та вона різко впали через побоювання щодо підвищення ставок",
-  "summary_uk": "У вівторок фондовий ринок Південної Кореї та національна валюта зазнали відчутних втрат. Іноземні інвестори скорочували вкладення у виробників чипів і банки, побоюючись подальшого посилення монетарної політики у світі.",
-  "category": "markets",
-  "published": "2026-12-15T06:44:43+00:00",
-  "added": "2026-12-15T16:30:08+00:00"
- },
- {
-  "id": "250274163d69",
-  "source": "Bloomberg",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-15/russia-resumes-crude-shipments-to-syria-after-halting-in-summer",
-  "title_uk": "Росія відновила постачання нафти до Сирії після літньої паузи",
-  "summary_uk": "Російська нафта знову надходить до Сирії, пише Bloomberg. Це перші поставки відтоді, як США переконали Дамаск різко скоротити її імпорт. Для України ця тема важлива, адже експорт нафти є одним із ключових джерел доходів Росії.",
-  "category": "energy",
-  "published": "2026-12-15T10:54:02+00:00",
-  "added": "2026-12-15T16:30:08+00:00"
  }
 ]
