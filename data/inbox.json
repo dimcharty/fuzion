@@ -1,5 +1,16 @@
 [
  {
+  "id": "af07aa37365d",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Понад 200 дронів та ракет атакували Кримський міст – окупанти",
+  "teaser": "Російська окупаційна влада Криму заявила, що Кримський міст атакували понад 200 безпілотників та ракет, рух транспорту переправою призупинено. Крім того, під удар могла потрапити нафтобаза в Керчі.",
+  "link": "https://epravda.com.ua/infrastruktura/ponad-200-droniv-ta-raket-atakuvali-krimskiy-mist-okupanti-828894/",
+  "published": "2026-12-20T08:00:00+00:00",
+  "seen": "2026-12-20T08:30:10+00:00"
+ },
+ {
   "id": "802cde53bfe9",
   "source": "Bloomberg",
   "lang": "en",
@@ -64,6 +75,28 @@
   "link": "https://www.ft.com/content/79613771-f00b-4610-b659-63df6dae857a?syn-25a6b1a6=1",
   "published": "2026-12-20T05:00:02+00:00",
   "seen": "2026-12-20T05:45:40+00:00"
+ },
+ {
+  "id": "64a72c364f5b",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Europe warned of threat to tax revenues from AI revolution",
+  "teaser": "Governments must ‘urgently’ game-plan how they would replace income from labour if more jobs are automated, experts warn",
+  "link": "https://www.ft.com/content/7be3e3f9-4015-4adf-b2e2-fb513081e4b8?syn-25a6b1a6=1",
+  "published": "2026-12-20T05:00:02+00:00",
+  "seen": "2026-12-20T08:30:10+00:00"
+ },
+ {
+  "id": "32884a503a02",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Sovereign wealth funds review UK property investments ahead of new tax",
+  "teaser": "Major investors in real estate such as Norway’s Norges Investment Bank and Singapore’s GIC consider impact on future projects",
+  "link": "https://www.ft.com/content/2ba074c7-1482-4c4f-a9a8-9b54684b099a?syn-25a6b1a6=1",
+  "published": "2026-12-20T05:00:02+00:00",
+  "seen": "2026-12-20T08:30:10+00:00"
  },
  {
   "id": "bbabd7c0f2f6",
@@ -3265,38 +3298,5 @@
   "link": "https://www.wsj.com/politics/policy/rep-ilhan-omars-husband-explains-overstated-wealth-in-ethics-probe-interview-519bb656?mod=rss_markets_main",
   "published": "2026-12-18T00:35:00+00:00",
   "seen": "2026-12-18T02:22:30+00:00"
- },
- {
-  "id": "c0b8ed8d153f",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "US Curbs on Chip Access Put Banner Year for Thai Stocks at Risk",
-  "teaser": "Thai stocks risk surrendering more gains after outperforming Southeast Asian peers by the most in over two decades, as tighter US chip export controls and a sluggish tourism recovery cloud the earnings outlook.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-18/us-curbs-on-chip-access-put-banner-year-for-thai-stocks-at-risk",
-  "published": "2026-12-18T00:30:00+00:00",
-  "seen": "2026-12-18T02:22:30+00:00"
- },
- {
-  "id": "3eb233d08c39",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "Banks Facing AI-Fueled Cyberattacks Suspected From China, State Actors",
-  "teaser": "Attackers appeared to largely be seeking intelligence on the U.S. financial system, people familiar with the matter said.",
-  "link": "https://www.wsj.com/finance/banking/banks-facing-ai-fueled-cyberattacks-suspected-from-china-state-actors-043d9930?mod=rss_markets_main",
-  "published": "2026-12-18T00:16:00+00:00",
-  "seen": "2026-12-18T00:30:12+00:00"
- },
- {
-  "id": "cc5874050290",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "SMBC Nikko Set to Regain Top Yen Bond Ranking After Six Years",
-  "teaser": "Sumitomo Mitsui Financial Group Inc.’s brokerage arm is set to top yen bond rankings for the first time since 2020, tapping demand from retail investors and overseas borrowers. Mizuho Securities Co., the leader for the past three years, is poised to slip to fourth.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-18/smbc-nikko-set-to-regain-top-yen-bond-ranking-after-six-years",
-  "published": "2026-12-18T00:09:03+00:00",
-  "seen": "2026-12-18T00:30:12+00:00"
  }
 ]
