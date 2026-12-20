@@ -1,5 +1,45 @@
 [
  {
+  "id": "cefc1a22a5f3",
+  "source": "The Wall Street Journal",
+  "link": "https://www.wsj.com/business/retail/nikes-comeback-remains-a-shot-in-the-dark-a8204beb?mod=rss_markets_main",
+  "title_uk": "WSJ: план відновлення Nike залишається нечітким",
+  "summary_uk": "Виробник спортивного одягу та взуття Nike розраховує зрештою виправити становище в бізнесі, але майже не розкриває, як саме це зробить. Тому успіх розвороту поки що під питанням, зазначає The Wall Street Journal.",
+  "category": "companies",
+  "published": "2026-12-20T10:30:00+00:00",
+  "added": "2026-12-20T16:29:57+00:00"
+ },
+ {
+  "id": "aea53889ebaa",
+  "source": "Bloomberg",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-20/how-china-s-milk-tea-wars-sparked-an-export-boom",
+  "title_uk": "Китайські мережі чаю з молоком ідуть у США через перенасичення ринку вдома",
+  "summary_uk": "Китайські бренди чаю з молоком швидко розширюються в Сполучених Штатах, бо внутрішній ринок уже насичений, пише Bloomberg. Мережа HeyTea, яка вийшла на американський ринок наприкінці 2023 року, має там понад 50 закладів, тоді як у Китаї її розвиток сповільнився.",
+  "category": "companies",
+  "published": "2026-12-20T13:03:43+00:00",
+  "added": "2026-12-20T16:29:57+00:00"
+ },
+ {
+  "id": "d5361e4f9fa1",
+  "source": "Financial Times",
+  "link": "https://www.ft.com/content/ca2618e0-3e14-4aa2-b29b-42dc787a4a4f?syn-25a6b1a6=1",
+  "title_uk": "FT: кредитори висувають OpenAI жорсткіші умови через зростання збитків",
+  "summary_uk": "Розробнику ChatGPT пропонують позики на суворіших умовах, ніж раніше, повідомляє Financial Times. Кредиторів турбують стрімке збільшення збитків і витрат компанії, а сумніви щодо її майбутнього посилюються.",
+  "category": "companies",
+  "published": "2026-12-20T11:00:01+00:00",
+  "added": "2026-12-20T16:29:57+00:00"
+ },
+ {
+  "id": "636f35149b49",
+  "source": "Financial Times",
+  "link": "https://www.ft.com/content/62bc5695-3346-4886-86ac-966604afb562?syn-25a6b1a6=1",
+  "title_uk": "FT: розвідка США вбачає російський слід у смертельному вибуху в Сербії",
+  "summary_uk": "Дані американської розвідки вказують на причетність Росії до вибуху в Сербії, який забрав життя 16 людей, пише Financial Times. Белград не поспішає звинувачувати Москву, свого давнього союзника. Країна готується до президентських виборів.",
+  "category": "world",
+  "published": "2026-12-20T12:38:04+00:00",
+  "added": "2026-12-20T16:29:57+00:00"
+ },
+ {
   "id": "64a72c364f5b",
   "source": "Financial Times",
   "link": "https://www.ft.com/content/7be3e3f9-4015-4adf-b2e2-fb513081e4b8?syn-25a6b1a6=1",
@@ -1242,45 +1282,5 @@
   "category": "companies",
   "published": "2026-12-16T08:16:48+00:00",
   "added": "2026-12-16T16:29:58+00:00"
- },
- {
-  "id": "cf1261584593",
-  "source": "Bloomberg",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-16/excess-liquidity-falls-below-2-trillion-first-time-since-2020",
-  "title_uk": "Надлишкова ліквідність у єврозоні вперше з 2020 року впала нижче €2 трлн",
-  "summary_uk": "Обсяг вільних коштів у економіці єврозони скоротився до рівня, меншого за €2 трлн (близько $2,1 трлн). Востаннє такий показник фіксували у 2020 році, повідомляє Bloomberg.",
-  "category": "banks",
-  "published": "2026-12-16T10:43:45+00:00",
-  "added": "2026-12-16T16:29:58+00:00"
- },
- {
-  "id": "a34a16c66d9c",
-  "source": "Економічна правда",
-  "link": "https://epravda.com.ua/biznes/rosiyani-vdarili-po-infrastrukturi-naftogazu-na-sumshchini-828759/",
-  "title_uk": "Росія атакувала видобувний об'єкт Нафтогазу на Сумщині",
-  "summary_uk": "Унаслідок російського удару на Сумщині виникла пожежа на об'єкті Нафтогазу. Ідеться про інфраструктуру, що використовується для видобутку.",
-  "category": "energy",
-  "published": "2026-12-16T09:57:00+00:00",
-  "added": "2026-12-16T16:29:58+00:00"
- },
- {
-  "id": "c86f044c53e1",
-  "source": "Економічна правда",
-  "link": "https://epravda.com.ua/finances/finansuvannya-zaliznic-ukrajina-ta-svitoviy-bank-uklali-ugodu-na-525-mln-828768/",
-  "title_uk": "Світовий банк виділяє $525 млн на підтримку української залізниці",
-  "summary_uk": "Мінфін України уклав зі Світовим банком угоду на $525 млн. Кошти призначені для залізничної галузі країни.",
-  "category": "ukraine",
-  "published": "2026-12-16T12:05:00+00:00",
-  "added": "2026-12-16T16:29:58+00:00"
- },
- {
-  "id": "9e1b4340107d",
-  "source": "The Wall Street Journal",
-  "link": "https://www.wsj.com/finance/commodities-futures/gold-falls-as-data-firms-fed-rate-hike-case-79c62cb2?mod=rss_markets_main",
-  "title_uk": "Золото дешевшає на тлі очікувань підвищення ставки ФРС",
-  "summary_uk": "Під час ранкових торгів в Азії ціна золота знизилася. Дані про ціни виробників у США та нові заяви представників Федрезерву зміцнили очікування, що американський регулятор підвищить ставку, повідомляє The Wall Street Journal.",
-  "category": "markets",
-  "published": "2026-12-16T00:37:00+00:00",
-  "added": "2026-12-16T12:30:00+00:00"
  }
 ]
