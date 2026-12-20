@@ -1,5 +1,16 @@
 [
  {
+  "id": "bbabd7c0f2f6",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Hong Kong’s IPO Boom Loses Steam With 600 Deals in Waiting",
+  "teaser": "Hong Kong’s biggest fundraising boom in years is losing steam, raising questions over whether the city can sustain its revival as a global listing hub as the artificial intelligence trade falters and regulatory scrutiny intensifies.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-20/hong-kong-s-ipo-boom-loses-steam-with-600-deals-in-waiting",
+  "published": "2026-12-20T01:00:00+00:00",
+  "seen": "2026-12-20T04:30:07+00:00"
+ },
+ {
   "id": "8d9d675acd7e",
   "source": "The Wall Street Journal",
   "lang": "en",
@@ -3287,16 +3298,5 @@
   "link": "https://www.ft.com/content/32172922-e667-4fcc-ba46-e50267fcc7f7?syn-25a6b1a6=1",
   "published": "2026-12-17T23:19:44+00:00",
   "seen": "2026-12-18T02:22:30+00:00"
- },
- {
-  "id": "0e01969ae076",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "Chip stocks just entered a new bull market. Here’s what history says could happen next.",
-  "teaser": "A major semiconductor index has seen muted performance, on average, in the weeks and months after exiting a bear market, while averaging more notable gains within a year.",
-  "link": "https://www.marketwatch.com/story/chip-stocks-just-entered-a-new-bull-market-heres-what-history-says-could-happen-next-b4544248?mod=mw_rss_topstories",
-  "published": "2026-12-17T23:11:00+00:00",
-  "seen": "2026-12-18T00:30:12+00:00"
  }
 ]
