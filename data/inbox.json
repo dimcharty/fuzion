@@ -1,5 +1,38 @@
 [
  {
+  "id": "8d9d675acd7e",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "I Let AI Agents Manage My Portfolio. Here’s How They Did.",
+  "teaser": "An artificial-intelligence team managed my portfolio for weeks. Many of the trades were busts.",
+  "link": "https://www.wsj.com/articles/i-let-ai-agents-manage-my-portfolio-heres-how-they-did-8429b1dd?mod=rss_markets_main",
+  "published": "2026-12-20T00:00:00+00:00",
+  "seen": "2026-12-20T00:30:03+00:00"
+ },
+ {
+  "id": "c108bbdcf4f8",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Japan Lays Groundwork for Revival of Its Tiny Options Market",
+  "teaser": "Efforts to boost Japan’s tiny listed options market could finally start paying off.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-20/japan-lays-groundwork-for-revival-of-its-tiny-options-market",
+  "published": "2026-12-20T00:00:00+00:00",
+  "seen": "2026-12-20T00:30:03+00:00"
+ },
+ {
+  "id": "1f3a8ef67e3e",
+  "source": "MarketWatch",
+  "lang": "en",
+  "weight": 6,
+  "title": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
+  "teaser": "“He currently rents and has $30,000 in debt, which isn’t unusual for someone his age.”",
+  "link": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
+  "published": "2026-12-19T23:00:00+00:00",
+  "seen": "2026-12-20T00:30:03+00:00"
+ },
+ {
   "id": "281f52873136",
   "source": "Bloomberg",
   "lang": "en",
@@ -3264,39 +3297,6 @@
   "teaser": "Revenue drops again, with particular weakness in Greater China.",
   "link": "https://www.marketwatch.com/story/nikes-earnings-test-wall-streets-patience-with-a-turnaround-thats-taking-years-to-manifest-3f13347a?mod=mw_rss_topstories",
   "published": "2026-12-17T22:27:00+00:00",
-  "seen": "2026-12-17T22:49:47+00:00"
- },
- {
-  "id": "c6cfcf08f7cd",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Asian Stocks Set to Rise on AI Revival, Bonds Drop: Markets Wrap",
-  "teaser": "Asian stocks were poised to climb after a blistering rally in US technology shares pointed to a resurgence in the artificial intelligence trade that has dominated the global markets for much of the year. Bonds declined.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-17/stock-market-today-dow-s-p-live-updates",
-  "published": "2026-12-17T22:19:55+00:00",
-  "seen": "2026-12-17T22:49:47+00:00"
- },
- {
-  "id": "eb03e6cec78c",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Cash App owner Block pays nearly $1bn to settle US money laundering probe",
-  "teaser": "Company admits criminal conduct over failures to prevent transactions financing offences including child exploitation",
-  "link": "https://www.ft.com/content/74f7270a-95e7-4d3d-ab95-21d0ec741f4c?syn-25a6b1a6=1",
-  "published": "2026-12-17T22:18:24+00:00",
-  "seen": "2026-12-17T22:49:47+00:00"
- },
- {
-  "id": "f6f756dea57d",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "See How Much Nvidia Stock Is Held by Members of Congress",
-  "teaser": "House and Senate lawmakers, including those on committees investigating the chip maker, disclosed at least $14 million in stockholdings.",
-  "link": "https://www.wsj.com/politics/policy/see-how-much-nvidia-stock-is-held-by-members-of-congress-fadcd9e0?mod=rss_markets_main",
-  "published": "2026-12-17T22:17:00+00:00",
   "seen": "2026-12-17T22:49:47+00:00"
  }
 ]
