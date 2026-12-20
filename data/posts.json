@@ -1,5 +1,15 @@
 [
  {
+  "id": "c108bbdcf4f8",
+  "source": "Bloomberg",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-20/japan-lays-groundwork-for-revival-of-its-tiny-options-market",
+  "title_uk": "Японія готує ґрунт для відродження свого невеликого ринку опціонів",
+  "summary_uk": "Японія намагається пожвавити торгівлю біржовими опціонами, ринок яких у країні досі залишається дуже малим. За даними Bloomberg, ці зусилля нарешті можуть почати давати результат. Подробиці - в оригінальному матеріалі.",
+  "category": "markets",
+  "published": "2026-12-20T00:00:00+00:00",
+  "added": "2026-12-20T04:29:51+00:00"
+ },
+ {
   "id": "4b91197efa3c",
   "source": "MarketWatch",
   "link": "https://www.marketwatch.com/story/the-economy-is-beset-by-high-inflation-and-an-ai-backlash-will-the-new-year-be-better-43672276?mod=mw_rss_topstories",
@@ -1250,16 +1260,6 @@
   "summary_uk": "Слідство з'ясовує, що рада директорів і керівництво Nvidia знали про стосунки гендиректора Дженсена Хуанга з колишньою топменеджеркою Megaspeed та про ділові операції з її компанією. Про розслідування повідомляє The Wall Street Journal.",
   "category": "companies",
   "published": "2026-12-16T03:53:00+00:00",
-  "added": "2026-12-16T08:29:58+00:00"
- },
- {
-  "id": "e7f92eca31ff",
-  "source": "Financial Times",
-  "link": "https://www.ft.com/content/00e1b0e3-8b59-4d4b-8d4c-5c09c3a7ee01?syn-25a6b1a6=1",
-  "title_uk": "Oracle поверне клієнтам $13,3 млрд після посилення експортних правил США щодо ШІ-чипів",
-  "summary_uk": "Oracle відшкодує замовникам частину раніше отриманих авансів на загальну суму 13,3 млрд доларів. Компанія відмовилася від низки угод після того, як США зробили суворішими правила експорту чипів для штучного інтелекту, пише Financial Times.",
-  "category": "companies",
-  "published": "2026-12-16T01:34:12+00:00",
   "added": "2026-12-16T08:29:58+00:00"
  }
 ]
