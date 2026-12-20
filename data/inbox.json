@@ -1,5 +1,60 @@
 [
  {
+  "id": "9dbbbf01457f",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Stocks in Asia May Slip on US Chip Export Curbs: Markets Wrap",
+  "teaser": "Asian stocks faced renewed headwinds as US legislation aimed at curbing China’s access to AI technology threatened to stall a tech rally heading into a holiday-shortened week.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-20/stock-market-today-dow-s-p-live-updates",
+  "published": "2026-12-20T22:04:44+00:00",
+  "seen": "2026-12-20T22:26:38+00:00"
+ },
+ {
+  "id": "01c81d643aec",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "Opinion | A Federal Reserve for Main Street",
+  "teaser": "Kevin Warsh is unmoved by Wall Street’s pleas for a ‘Fed put.’ Good.",
+  "link": "https://www.wsj.com/opinion/kevin-warsh-federal-reserve-fed-put-main-street-d613296d?mod=rss_markets_main",
+  "published": "2026-12-20T21:44:00+00:00",
+  "seen": "2026-12-20T22:26:38+00:00"
+ },
+ {
+  "id": "02fb90291559",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Two Tankers Hit Off Iraq as Attacks on Mideast Ships Intensify",
+  "teaser": "Two tankers were struck in a drone attack in Iraq’s territorial waters on Sunday, the latest incident targeting merchant shipping near OPEC’s second-largest producer.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-20/two-tankers-hit-off-iraq-as-attacks-on-mideast-ships-intensify",
+  "published": "2026-12-20T20:36:26+00:00",
+  "seen": "2026-12-20T22:26:38+00:00"
+ },
+ {
+  "id": "5b4a24e34aae",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Is ‘Doomsday’ a big enough hit to save Disney’s ageing Avengers?",
+  "teaser": "Questions remain over whether the Hollywood studio can continue to rely on revenue from the superhero franchise",
+  "link": "https://www.ft.com/content/a9297b37-50b7-476b-9e6e-a853bba8138c?syn-25a6b1a6=1",
+  "published": "2026-12-20T20:30:37+00:00",
+  "seen": "2026-12-20T22:26:38+00:00"
+ },
+ {
+  "id": "d76091e4dbbf",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Israel Gives Hamas Three Months to Disarm or Face Action",
+  "teaser": "Israeli Defense Minister Avigdor Liberman gave Hamas three months to disarm itself or face potential military action.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-20/israel-gives-hamas-three-months-to-disarm-or-face-action",
+  "published": "2026-12-20T20:23:06+00:00",
+  "seen": "2026-12-20T22:26:38+00:00"
+ },
+ {
   "id": "fa3265edd55c",
   "source": "Bloomberg",
   "lang": "en",
@@ -3242,61 +3297,6 @@
   "teaser": "Дешеві кредити, слабша гривня і вільний валютний ринок здаються простими рецептами економічного зростання. Насправді кожен із них може обернутися інфляцією і втратою довіри до національної валюти. Що Україні потрібно замість цих ілюзій?",
   "link": "https://epravda.com.ua/finances/ekonomichna-politika-ukrajini-valyutniy-kurs-kredituvannya-investiciji-828844/",
   "published": "2026-12-18T07:20:00+00:00",
-  "seen": "2026-12-18T08:30:36+00:00"
- },
- {
-  "id": "44aee78f83e6",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Luxury’s Rough Year Leaves Stock Investors Few Places to Hide",
-  "teaser": "Europe’s luxury-goods makers taught investors one lesson this year: Even when the worst appears over, there’s still room to fall.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-18/luxury-s-rough-year-leaves-stock-investors-few-places-to-hide",
-  "published": "2026-12-18T07:15:00+00:00",
-  "seen": "2026-12-18T08:30:36+00:00"
- },
- {
-  "id": "d893be1fca8b",
-  "source": "Економічна правда",
-  "lang": "uk",
-  "weight": 7,
-  "title": "Рух поїздів по Кримському мосту призупинили після атаки",
-  "teaser": "На тлі атаки на Кримський міст призупинили рух приміських поїздів між тимчасово окупованою Керчю та Краснодарським краєм РФ.",
-  "link": "https://epravda.com.ua/oborona/zaliznichne-spoluchennya-kerch-krasnodarskiy-kray-prizupineno-828845/",
-  "published": "2026-12-18T07:15:00+00:00",
-  "seen": "2026-12-18T08:30:36+00:00"
- },
- {
-  "id": "6b40d7e18fba",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "China Investigates Sale of Sick-Pig Meat in Food Safety Probe",
-  "teaser": "China is investigating the alleged sale of meat from sick and dying pigs, with the food safety scare hitting the country’s struggling pork industry during a period of peak demand.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-18/china-investigates-sale-of-sick-pig-meat-in-food-safety-probe",
-  "published": "2026-12-18T07:06:43+00:00",
-  "seen": "2026-12-18T08:30:36+00:00"
- },
- {
-  "id": "ae44548ec6a3",
-  "source": "Економічна правда",
-  "lang": "uk",
-  "weight": 7,
-  "title": "У Миколаєві через ворожу атаку без тепла залишились частина будинків",
-  "teaser": "Внаслідок атак російських безпілотників 17 та 18 грудня у Миколаєві частково відсутнє теплопостачання.",
-  "link": "https://epravda.com.ua/power/energetika-mikolayeva-chastkove-vidklyuchennya-teplopostachannya-pislya-atak-828842/",
-  "published": "2026-12-18T07:00:00+00:00",
-  "seen": "2026-12-18T08:30:36+00:00"
- },
- {
-  "id": "256548bccf91",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "More BOJ Rate Increases Expected: Advisory CEO",
-  "teaser": "The Bank of Japan raised its benchmark interest rate, delivering its third hike of 2026. The move, widely expected by economists and investors, marked the first time in 37 years that the BOJ raised rates three times in a single year. Ed Rogers, CEO and CIO at Rogers Investment…",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-18/more-boj-rate-increases-expected-advisory-ceo-video",
-  "published": "2026-12-18T06:56:20+00:00",
   "seen": "2026-12-18T08:30:36+00:00"
  }
 ]
