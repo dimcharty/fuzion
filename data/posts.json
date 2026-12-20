@@ -1,5 +1,36 @@
 [
  {
+  "id": "digest-2026-12-20",
+  "kind": "digest",
+  "category": "digest",
+  "title_uk": "Ранковий дайджест: 20 грудня",
+  "summary_uk": "Три головні події фінансового світу за минулу добу.",
+  "source": "Fuzion Societe",
+  "link": "https://t.me/fuzionsoc",
+  "items": [
+   {
+    "title_uk": "Румунія звинуватила Росію в атаці на торгові судна в Чорному морі",
+    "summary_uk": "Президент Нікушор Дан не сумнівається, що саме Росія вдарила дронами по трьох суднах у територіальних водах Румунії або поруч із ними.",
+    "source": "Економічна правда",
+    "link": "https://epravda.com.ua/svit/prezident-rumuniji-zvinuvachuye-rosiyu-v-udarah-u-chornomu-mori-828892/"
+   },
+   {
+    "title_uk": "Ірак заманює Exxon і Chevron вигідними нафтовими контрактами",
+    "summary_uk": "Багдад розраховує збільшити доходи й профінансувати трубопроводи в обхід Ормузької протоки, але ризикує загострити відносини з ОПЕК.",
+    "source": "Bloomberg",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-19/iraq-lures-exxon-chevron-with-oil-riches-as-opec-relations-sour"
+   },
+   {
+    "title_uk": "Хедж-фонди скуповують дедалі більше корпоративного боргу на тлі буму ШІ",
+    "summary_uk": "Волл-стрит усе частіше спирається на таких покупців, щоб розмістити рекордну хвилю облігацій, пов'язаних зі штучним інтелектом.",
+    "source": "Bloomberg",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-19/in-an-ai-debt-deluge-hedge-funds-gain-more-sway-credit-weekly"
+   }
+  ],
+  "published": "2026-12-20T05:45:23+00:00",
+  "added": "2026-12-20T05:45:23+00:00"
+ },
+ {
   "id": "c108bbdcf4f8",
   "source": "Bloomberg",
   "link": "https://www.bloomberg.com/news/articles/2026-12-20/japan-lays-groundwork-for-revival-of-its-tiny-options-market",
@@ -1250,16 +1281,6 @@
   "summary_uk": "Ціни на нафту майже не змінюються після попереднього зниження. Ринок сподівається на поступову нормалізацію постачання, і це врівноважує вплив бойових дій на Близькому Сході, що тривають. Для України нафтові ціни важливі, зокрема, через доходи Росії від експорту.",
   "category": "energy",
   "published": "2026-12-16T01:18:00+00:00",
-  "added": "2026-12-16T08:29:58+00:00"
- },
- {
-  "id": "5379907697ea",
-  "source": "The Wall Street Journal",
-  "link": "https://www.wsj.com/tech/new-york-attorney-general-probes-nvidia-over-huangs-affairs-megaspeed-dealings-ca6b499e?mod=rss_markets_main",
-  "title_uk": "Генпрокуратура штату Нью-Йорк розслідує зв'язки Nvidia з компанією Megaspeed",
-  "summary_uk": "Слідство з'ясовує, що рада директорів і керівництво Nvidia знали про стосунки гендиректора Дженсена Хуанга з колишньою топменеджеркою Megaspeed та про ділові операції з її компанією. Про розслідування повідомляє The Wall Street Journal.",
-  "category": "companies",
-  "published": "2026-12-16T03:53:00+00:00",
   "added": "2026-12-16T08:29:58+00:00"
  }
 ]
