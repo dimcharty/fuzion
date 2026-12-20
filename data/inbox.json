@@ -1,5 +1,71 @@
 [
  {
+  "id": "802cde53bfe9",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Essar Ports Wins Bid for $867-Million India Logistics Hub",
+  "teaser": "Essar Ports Ltd. won the contract to build an integrated infrastructure hub at Dadri in northern India with an investment of about 80 billion rupees ($867 million), expanding operations beyond seaports into inland freight and logistics.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-20/essar-ports-wins-bid-for-867-million-india-logistics-hub",
+  "published": "2026-12-20T05:20:28+00:00",
+  "seen": "2026-12-20T05:45:40+00:00"
+ },
+ {
+  "id": "5ffc457ef5ba",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Gratitude doesn’t have to be a platitude",
+  "teaser": "This is a good time of year for remembering that your ability to make the most of your life is partly in your own hands",
+  "link": "https://www.ft.com/content/c6c96241-599a-4dd7-ac33-cf2b481f24d3?syn-25a6b1a6=1",
+  "published": "2026-12-20T05:00:11+00:00",
+  "seen": "2026-12-20T05:45:40+00:00"
+ },
+ {
+  "id": "05026a6c4c57",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Foie gras, turkey and politics: France gears up for divisive Christmas",
+  "teaser": "Presidential candidates arm supporters for festive dinner table debates ahead of wide-open 2027 presidential election",
+  "link": "https://www.ft.com/content/25f78881-262a-4393-836e-08d777bb4e1b?syn-25a6b1a6=1",
+  "published": "2026-12-20T05:00:11+00:00",
+  "seen": "2026-12-20T05:45:40+00:00"
+ },
+ {
+  "id": "8308cbab24af",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Shipowners look to Indian ports for safety as Iran steps up attacks",
+  "teaser": "Rise in strikes off Emirati coast has increased demand for more distant locations to transfer Middle East cargoes",
+  "link": "https://www.ft.com/content/07ab6838-53b8-4cab-9712-bc8368fa07ff?syn-25a6b1a6=1",
+  "published": "2026-12-20T05:00:11+00:00",
+  "seen": "2026-12-20T05:45:40+00:00"
+ },
+ {
+  "id": "5bf28c1aba83",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "How Iran fought back",
+  "teaser": "The US and Israeli assaults have left Tehran badly damaged. But these are the reasons it is still fighting",
+  "link": "https://ig.ft.com/iran-fightback?syn-25a6b1a6=1",
+  "published": "2026-12-20T05:00:02+00:00",
+  "seen": "2026-12-20T05:45:40+00:00"
+ },
+ {
+  "id": "f55af3f9b4e9",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Year in a word: P(doom)",
+  "teaser": "Quasi-statistical attempt to rate humanity’s chances of surviving an AI apocalypse",
+  "link": "https://www.ft.com/content/79613771-f00b-4610-b659-63df6dae857a?syn-25a6b1a6=1",
+  "published": "2026-12-20T05:00:02+00:00",
+  "seen": "2026-12-20T05:45:40+00:00"
+ },
+ {
   "id": "bbabd7c0f2f6",
   "source": "Bloomberg",
   "lang": "en",
@@ -3232,71 +3298,5 @@
   "link": "https://www.bloomberg.com/news/articles/2026-12-18/smbc-nikko-set-to-regain-top-yen-bond-ranking-after-six-years",
   "published": "2026-12-18T00:09:03+00:00",
   "seen": "2026-12-18T00:30:12+00:00"
- },
- {
-  "id": "37292276ebea",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Philippine Short-End Bonds Set for Catch-Up Rally as Oil Falls",
-  "teaser": "Shorter-dated Philippine government bonds are primed to catch up with a rally in longer maturities in 2027 as cooling inflation sets the stage for interest-rate cuts, analysts say.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-18/philippine-short-end-bonds-set-for-catch-up-rally-as-oil-falls",
-  "published": "2026-12-18T00:00:59+00:00",
-  "seen": "2026-12-18T00:30:12+00:00"
- },
- {
-  "id": "54c191843263",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Gold Holds Gain as Dollar Softens and Risk Appetite Returns",
-  "teaser": "Gold held a gain, as a rally in the US dollar stalled and a surge in technology stocks helped to revive investor confidence across financial markets.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-18/gold-holds-gain-as-dollar-softens-and-risk-appetite-returns",
-  "published": "2026-12-18T00:00:50+00:00",
-  "seen": "2026-12-18T00:30:12+00:00"
- },
- {
-  "id": "df0fe074385b",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Prime Tokyo Condo Prices Fall as BOJ Rate Hike Outlook Weighs",
-  "teaser": "Condominium prices in central Tokyo’s most expensive neighborhoods are dropping, breaking a boom that started in 2024, as the likelihood of more interest rate hikes by the Bank of Japan weighs on the real estate market.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-17/prime-tokyo-condo-prices-fall-as-boj-rate-hike-outlook-weighs",
-  "published": "2026-12-17T23:47:15+00:00",
-  "seen": "2026-12-18T00:30:12+00:00"
- },
- {
-  "id": "52ae28c26b7f",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "JPMorgan’s Contentious Optimum Debt Deal Pays Off in Bankruptcy",
-  "teaser": "The Wall Street giant stands to recover 100% of its more than $3 billion position, while rival creditors are likely to recoup half of their claims’ face value.",
-  "link": "https://www.wsj.com/pro/bankruptcy/jpmorgans-contentious-optimum-debt-deal-pays-off-in-bankruptcy-6cea5a0c?mod=rss_markets_main",
-  "published": "2026-12-17T23:44:00+00:00",
-  "seen": "2026-12-19T00:30:31+00:00"
- },
- {
-  "id": "f08b6348f821",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Japan’s Inflation Picks Up on Electricity Costs Ahead of BOJ",
-  "teaser": "Japan’s consumer inflation accelerated to the fastest pace in a year due to a jump in electricity costs, further backing the case for the Bank of Japan to raise its benchmark interest rate later in the day.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-17/japan-s-inflation-picks-up-on-electricity-costs-ahead-of-boj",
-  "published": "2026-12-17T23:33:05+00:00",
-  "seen": "2026-12-18T00:30:12+00:00"
- },
- {
-  "id": "76aedf45c5ea",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Novo Nordisk obesity jab wins US approval as it battles to catch Eli Lilly",
-  "teaser": "Danish drugmaker’s latest treatment delivered less weight loss than that of its rival in a head-to-head trial",
-  "link": "https://www.ft.com/content/32172922-e667-4fcc-ba46-e50267fcc7f7?syn-25a6b1a6=1",
-  "published": "2026-12-17T23:19:44+00:00",
-  "seen": "2026-12-18T02:22:30+00:00"
  }
 ]
