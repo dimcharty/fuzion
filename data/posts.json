@@ -1,5 +1,35 @@
 [
  {
+  "id": "4b91197efa3c",
+  "source": "MarketWatch",
+  "link": "https://www.marketwatch.com/story/the-economy-is-beset-by-high-inflation-and-an-ai-backlash-will-the-new-year-be-better-43672276?mod=mw_rss_topstories",
+  "title_uk": "MarketWatch: інфляція, зростання ставок і тривога щодо ШІ заважають зростанню економіки",
+  "summary_uk": "Економіка підходить до нового року з високою інфляцією та негативною реакцією на штучний інтелект, пише MarketWatch. Серед перешкод для зростання видання називає також підвищення відсоткових ставок.",
+  "category": "economy",
+  "published": "2026-12-19T14:00:00+00:00",
+  "added": "2026-12-20T00:29:48+00:00"
+ },
+ {
+  "id": "b2539541754a",
+  "source": "Bloomberg",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-19/crypto-stocks-cap-brutal-year-of-hacks-ai-fears-and-politics",
+  "title_uk": "Акції криптокомпаній на початку грудня впали до багаторічного мінімуму",
+  "summary_uk": "Криптосектор завершує важкий рік, позначений зламами, побоюваннями щодо ШІ та політикою, повідомляє Bloomberg. На початку грудня акції галузі опустилися до найнижчого рівня за кілька років, а біткоїн втратив увесь приріст, здобутий після виборів у США 2024 року.",
+  "category": "crypto",
+  "published": "2026-12-19T15:00:00+00:00",
+  "added": "2026-12-20T00:29:48+00:00"
+ },
+ {
+  "id": "281f52873136",
+  "source": "Bloomberg",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-19/in-an-ai-debt-deluge-hedge-funds-gain-more-sway-credit-weekly",
+  "title_uk": "Хедж-фонди нарощують вплив на ринку корпоративних облігацій через хвилю боргу під ШІ",
+  "summary_uk": "Хедж-фонди відіграють дедалі помітнішу роль у купівлі корпоративних облігацій високої якості, пише Bloomberg. Волл-стрит частіше покладається на таких швидких покупців, щоб розмістити безпрецедентний обсяг боргу, пов'язаного зі штучним інтелектом.",
+  "category": "markets",
+  "published": "2026-12-19T20:00:00+00:00",
+  "added": "2026-12-20T00:29:48+00:00"
+ },
+ {
   "id": "daf0b81d259f",
   "source": "Bloomberg",
   "link": "https://www.bloomberg.com/news/articles/2026-12-19/anglo-faces-copper-mine-shutdown-after-fresh-spill-in-chile",
@@ -1231,56 +1261,5 @@
   "category": "companies",
   "published": "2026-12-16T01:34:12+00:00",
   "added": "2026-12-16T08:29:58+00:00"
- },
- {
-  "id": "c1e8d14acb66",
-  "source": "Bloomberg",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-16/putin-sees-donbas-capture-by-june-sources-say-video",
-  "title_uk": "Bloomberg: Путін запевняє радників, що Росія захопить решту Донбасу до червня",
-  "summary_uk": "Російський президент висловив наближеним упевненість, що його війська візьмуть під контроль решту Донбасу до червня. Про це Bloomberg повідомляє з посиланням на людей, обізнаних із його міркуваннями. Ідеться про оцінку самого Путіна, а не про незалежний прогноз.",
-  "category": "ukraine",
-  "published": "2026-12-16T05:54:39+00:00",
-  "added": "2026-12-16T08:29:58+00:00"
- },
- {
-  "id": "348842332b96",
-  "source": "Financial Times",
-  "link": "https://www.ft.com/content/a48e3ec1-2ed8-470f-9516-ae628b0fdf6c?syn-25a6b1a6=1",
-  "title_uk": "FT: на саміті G20 США не підтримали Україну, а Трамп розкритикував Зеленського",
-  "summary_uk": "Саміт «Великої двадцятки» минув у суперечках, пише Financial Times. Президент США Дональд Трамп виступив із нападками на Володимира Зеленського, а американські посадовці привітно прийняли главу МЗС Росії. Союзників Вашингтона це обурило.",
-  "category": "ukraine",
-  "published": "2026-12-16T03:31:32+00:00",
-  "added": "2026-12-16T08:29:58+00:00"
- },
- {
-  "id": "digest-2026-12-16",
-  "kind": "digest",
-  "category": "digest",
-  "title_uk": "Ранковий дайджест: 16 грудня",
-  "summary_uk": "Три головні події фінансового світу за минулу добу.",
-  "source": "Fuzion Societe",
-  "link": "https://t.me/fuzionsoc",
-  "items": [
-   {
-    "title_uk": "МВФ готується схвалити нове фінансування для України",
-    "summary_uk": "Фонд заручився достатніми обіцянками міжнародних партнерів Києва, щоб перейти до надання нових кредитів на $1,6 млрд.",
-    "source": "Financial Times",
-    "link": "https://www.ft.com/content/3282de62-6bba-4295-81b0-ea9ff4e54ca6?syn-25a6b1a6=1"
-   },
-   {
-    "title_uk": "Dow і Nasdaq втратили весь приріст 2026 року",
-    "summary_uk": "Американські акції закрили торги зниженням: наприкінці року інвесторів тривожать інфляція та перспективи штучного інтелекту.",
-    "source": "The Wall Street Journal",
-    "link": "https://www.wsj.com/finance/stocks/dow-and-nasdaq-lose-2026-gains-amid-tech-inflation-fears-a0a638a8?mod=rss_markets_main"
-   },
-   {
-    "title_uk": "Вільямс із ФРС: ставки у США доведеться підвищувати й далі",
-    "summary_uk": "Голова ФРБ Нью-Йорка вважає інфляцію стійко зависокою, тож для її стримування, за його словами, потрібне подальше посилення політики.",
-    "source": "Bloomberg",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-15/fed-s-williams-more-tightening-needed-to-curb-inflation-video"
-   }
-  ],
-  "published": "2026-12-16T05:45:08+00:00",
-  "added": "2026-12-16T05:45:08+00:00"
  }
 ]
