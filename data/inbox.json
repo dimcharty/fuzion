@@ -1,5 +1,60 @@
 [
  {
+  "id": "32c9e281efef",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "Trump’s Peace Gambit Raises Fears of a New Russian Sphere of Influence",
+  "teaser": "Plus, our reporter let AI agents manage her investment portfolio, and see why meatpackers are missing out on America’s protein boom.",
+  "link": "https://www.wsj.com/finance/investing/trumps-peace-gambit-raises-fears-of-a-new-russian-sphere-of-influence-c97bc4e4?mod=rss_markets_main",
+  "published": "2026-12-20T12:02:00+00:00",
+  "seen": "2026-12-20T12:30:10+00:00"
+ },
+ {
+  "id": "ed257b9c3208",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "The economics of Manchester United’s decline",
+  "teaser": "The fall of a footballing giant reveals the costs of a broken production function",
+  "link": "https://www.ft.com/content/b63daae0-adcd-47b0-85c7-ae3bd61925f7?syn-25a6b1a6=1",
+  "published": "2026-12-20T12:00:01+00:00",
+  "seen": "2026-12-20T12:30:10+00:00"
+ },
+ {
+  "id": "d5361e4f9fa1",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "OpenAI faces harsher demands from lenders as doubts about its future grow",
+  "teaser": "ChatGPT maker is being offered stricter terms because of ballooning losses and spending",
+  "link": "https://www.ft.com/content/ca2618e0-3e14-4aa2-b29b-42dc787a4a4f?syn-25a6b1a6=1",
+  "published": "2026-12-20T11:00:01+00:00",
+  "seen": "2026-12-20T12:30:10+00:00"
+ },
+ {
+  "id": "cefc1a22a5f3",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "Nike’s Comeback Remains a Shot in the Dark",
+  "teaser": "The sportswear company has its sights set on an eventual turnaround, but its plans are light on details.",
+  "link": "https://www.wsj.com/business/retail/nikes-comeback-remains-a-shot-in-the-dark-a8204beb?mod=rss_markets_main",
+  "published": "2026-12-20T10:30:00+00:00",
+  "seen": "2026-12-20T12:30:10+00:00"
+ },
+ {
+  "id": "4201145817af",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Dozens injured in Israel as anti-government protests turn violent",
+  "teaser": "Supporters of Benjamin Netanyahu clash with police, block major highway and start fires",
+  "link": "https://www.ft.com/content/19c4617a-9541-4b41-8fb8-5fffbc22fd95?syn-25a6b1a6=1",
+  "published": "2026-12-20T08:41:59+00:00",
+  "seen": "2026-12-20T12:30:10+00:00"
+ },
+ {
   "id": "af07aa37365d",
   "source": "Економічна правда",
   "lang": "uk",
@@ -3242,61 +3297,6 @@
   "teaser": "Micron’s outlook topped expectations by a narrow margin on Thursday, and this chart shows how the element of surprise has faded for the memory-chip-giant.",
   "link": "https://www.marketwatch.com/story/microns-days-of-blowout-earnings-forecasts-may-be-in-the-past-and-its-stock-is-feeling-the-pressure-b0bd523f?mod=mw_rss_topstories",
   "published": "2026-12-18T01:07:00+00:00",
-  "seen": "2026-12-18T02:22:30+00:00"
- },
- {
-  "id": "c5e5c3a88442",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "Nikkei Rises 1.4%, Tracking Wall Street’s Rally",
-  "teaser": "The Nikkei Stock Average was up 1.4%. Risk appetite was strong with the AI trade leading the move, NAB said.",
-  "link": "https://www.wsj.com/finance/stocks/nikkei-rises-1-4-tracking-wall-streets-rally-3673a73c?mod=rss_markets_main",
-  "published": "2026-12-18T01:05:00+00:00",
-  "seen": "2026-12-18T02:22:30+00:00"
- },
- {
-  "id": "ea15b52fbab5",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "ExxonMobil, Partners Reach Final Investment Decision on $13.85 Billion Papua LNG Project",
-  "teaser": "Called Papua LNG, the development is operated by ExxonMobil’s local affiliate and is expected to deliver about 6 million tons of LNG a year.",
-  "link": "https://www.wsj.com/business/energy-oil/santos-jv-partners-take-final-investment-decision-on-13-85-billion-papua-lng-project-74a9eedb?mod=rss_markets_main",
-  "published": "2026-12-18T00:51:00+00:00",
-  "seen": "2026-12-18T16:30:45+00:00"
- },
- {
-  "id": "7316232ba71c",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Bondi Terror Attack Report Urges Push to Tackle Antisemitism",
-  "teaser": "Australia needs to do more to combat antisemitism and promote social cohesion, according to the final report of a commission of inquiry into the deadly terrorist attack on a Jewish gathering at Sydney’s Bondi Beach 12 months ago.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-18/bondi-terror-attack-report-urges-new-push-to-tackle-antisemitism",
-  "published": "2026-12-18T00:45:22+00:00",
-  "seen": "2026-12-18T02:22:30+00:00"
- },
- {
-  "id": "89cb62f1ef03",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Toyota Looks to China Rivals to Revamp Production",
-  "teaser": "Global carmakers have studied Toyota to master efficient auto production for decades. Now, Toyota is investing $2 billion in a new Lexus plant in Shanghai, taking lessons from Chinese rivals on building cars. Bloomberg’s Reed Stevenson has more. (Source: Bloomberg)",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-18/toyota-looks-to-china-rivals-to-revamp-production-video",
-  "published": "2026-12-18T00:37:51+00:00",
-  "seen": "2026-12-18T02:22:30+00:00"
- },
- {
-  "id": "7290d36f7aed",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "Rep. Ilhan Omar’s Husband Explains Overstated Wealth in Ethics Probe Interview",
-  "teaser": "Tim Mynett told officials he gave what turned out to be incorrect information supplied by an accountant.",
-  "link": "https://www.wsj.com/politics/policy/rep-ilhan-omars-husband-explains-overstated-wealth-in-ethics-probe-interview-519bb656?mod=rss_markets_main",
-  "published": "2026-12-18T00:35:00+00:00",
   "seen": "2026-12-18T02:22:30+00:00"
  }
 ]
