@@ -1,5 +1,38 @@
 [
  {
+  "id": "fa3265edd55c",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Bond Traders Look to January Data With 2027 Fed Bets at Stake",
+  "teaser": "The US Treasuries market is looking past the year-end holidays to fresh inflation and jobs data next month to determine whether 10-year yields remain anchored around 5%, not far below multidecade highs.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-20/bond-traders-look-to-january-data-with-2027-fed-bets-at-stake",
+  "published": "2026-12-20T20:00:00+00:00",
+  "seen": "2026-12-20T20:30:26+00:00"
+ },
+ {
+  "id": "1e13d27bade1",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Hizbollah supporters mobilise in central Beirut, deepening government stand-off",
+  "teaser": "One man was killed after a gunman opened fire on the Iran-backed militant group’s followers",
+  "link": "https://www.ft.com/content/bda7bfbd-bb32-4816-ab83-0f5774e9f28a?syn-25a6b1a6=1",
+  "published": "2026-12-20T19:36:20+00:00",
+  "seen": "2026-12-20T20:30:26+00:00"
+ },
+ {
+  "id": "e36d14ac1a25",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Record numbers of people fly home for Christmas",
+  "teaser": "Global travellers are undeterred by airlines’ higher prices, but travel through Gulf hubs is likely to remain subdued",
+  "link": "https://www.ft.com/content/3c4f9218-718b-4077-9f1a-16b3df7413c0?syn-25a6b1a6=1",
+  "published": "2026-12-20T18:00:01+00:00",
+  "seen": "2026-12-20T20:30:26+00:00"
+ },
+ {
   "id": "e16566f5b92e",
   "source": "Bloomberg",
   "lang": "en",
@@ -64,6 +97,17 @@
   "link": "https://www.bloomberg.com/news/videos/2026-12-20/what-it-takes-to-rebuild-black-wall-street-video",
   "published": "2026-12-20T16:02:45+00:00",
   "seen": "2026-12-20T16:30:18+00:00"
+ },
+ {
+  "id": "7487ac1cac15",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Нацбанк за тиждень продав півтора мільярда доларів валюти",
+  "teaser": "За тиждень з 14 по 18 грудня Національний банк України продав на міжбанку 1,59 млрд дол, при цьому купив 800 тисяч дол.",
+  "link": "https://epravda.com.ua/finances/nacbank-znovu-prodav-ponad-milyard-dolariv-na-mizhbanku-828902/",
+  "published": "2026-12-20T16:00:00+00:00",
+  "seen": "2026-12-20T20:30:26+00:00"
  },
  {
   "id": "7042f3e2f2ec",
@@ -132,6 +176,17 @@
   "seen": "2026-12-20T16:30:18+00:00"
  },
  {
+  "id": "f158ac1e834b",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "OpenAI стикається з жорсткими вимогами кредиторів",
+  "teaser": "Кредитори OpenAI встановлюють для компанії більш суворі критерії на тлі зростаючих побоювань щодо кредитоспроможності розробника ChatGPT.",
+  "link": "https://epravda.com.ua/biznes/openai-stikayetsya-z-vimogami-kreditoriv-828901/",
+  "published": "2026-12-20T14:50:00+00:00",
+  "seen": "2026-12-20T20:30:26+00:00"
+ },
+ {
   "id": "d490b30d74e0",
   "source": "Bloomberg",
   "lang": "en",
@@ -185,6 +240,17 @@
   "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
   "published": "2026-12-20T14:00:00+00:00",
   "seen": "2026-12-20T18:26:24+00:00"
+ },
+ {
+  "id": "66b7c7637cb0",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Уряд виділив додаткові 10 мільярдів на критичну інфраструктуру у регіонах",
+  "teaser": "Кабінет міністрів спрямував додаткові 10 мільярдів гривень із резервного фонду на критичну інфраструктуру та проходження опалювального сезону.",
+  "link": "https://epravda.com.ua/power/uryad-spryamovuye-dodatkovi-10-milyardiv-na-zahist-infrastrukturi-828900/",
+  "published": "2026-12-20T13:47:00+00:00",
+  "seen": "2026-12-20T20:30:26+00:00"
  },
  {
   "id": "81fed12bf2bd",
@@ -275,6 +341,17 @@
   "seen": "2026-12-20T13:23:10+00:00"
  },
  {
+  "id": "db4d270cb092",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "З 21 грудня безоплатний проїзд у Києві не поширять на маршрутки та електричку",
+  "teaser": "Безоплатний проїзд за державною програмою у Києві не поширюється на маршрутні таксі та міську кільцеву електричку.",
+  "link": "https://epravda.com.ua/infrastruktura/z-ponedilka-marshrutki-u-kiyevi-prodovzhat-buti-platnimi-828899/",
+  "published": "2026-12-20T12:54:00+00:00",
+  "seen": "2026-12-20T20:30:26+00:00"
+ },
+ {
   "id": "636f35149b49",
   "source": "Financial Times",
   "lang": "en",
@@ -284,6 +361,17 @@
   "link": "https://www.ft.com/content/62bc5695-3346-4886-86ac-966604afb562?syn-25a6b1a6=1",
   "published": "2026-12-20T12:38:04+00:00",
   "seen": "2026-12-20T13:23:10+00:00"
+ },
+ {
+  "id": "6394ec6c6aad",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "В Одесі заживили ще 30 тисяч родин після аварії на енергообʼєкті",
+  "teaser": "За минулу добу (19-20 грудня) енергетики повернули світло для майже 30 тис. родин в Київському районі Одеси після аварії на обладнанні.",
+  "link": "https://epravda.com.ua/energetika/skilki-rodin-v-odesi-zalishayutsya-bez-svitla-828898/",
+  "published": "2026-12-20T12:07:00+00:00",
+  "seen": "2026-12-20T20:30:26+00:00"
  },
  {
   "id": "32c9e281efef",
@@ -319,6 +407,17 @@
   "seen": "2026-12-20T13:23:10+00:00"
  },
  {
+  "id": "03ed045d934d",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Китай збільшив поставки міді з РФ, попри загальне скорочення імпорту",
+  "teaser": "Імпорт мідного концентрату з Росії до Китаю з початку року зріс на 75,6 %, частково завдяки низьким цінам, однак загальний обсяг імпорту зазнав рідкісного падіння, оскільки мідні заводи по всьому світу ведуть запеклу конкурентну боротьбу за дефіцитний концентрат.",
+  "link": "https://epravda.com.ua/svit/kitay-zbilshiv-postavki-midi-z-rf-828897/",
+  "published": "2026-12-20T11:19:00+00:00",
+  "seen": "2026-12-20T20:30:26+00:00"
+ },
+ {
   "id": "d5361e4f9fa1",
   "source": "Financial Times",
   "lang": "en",
@@ -339,6 +438,28 @@
   "link": "https://www.wsj.com/business/retail/nikes-comeback-remains-a-shot-in-the-dark-a8204beb?mod=rss_markets_main",
   "published": "2026-12-20T10:30:00+00:00",
   "seen": "2026-12-20T12:30:10+00:00"
+ },
+ {
+  "id": "e70941c09264",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Фінмоніторинг: У \"Київводоканалі\" вкрали 640 мільйонів",
+  "teaser": "Понад 640 млн грн бюджетних коштів, що мали піти на реконструкцію системи водопостачання та водовідведення в Києві осіли у руках організаторів схеми з привласнення цих коштів.",
+  "link": "https://epravda.com.ua/infrastruktura/derzhfinmon-vikriv-vivedennya-soten-milyoniv-priznachenih-na-remont-trub-u-kiyevi-828896/",
+  "published": "2026-12-20T10:01:00+00:00",
+  "seen": "2026-12-20T20:30:26+00:00"
+ },
+ {
+  "id": "df64c4b0dda1",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Росіяни били по звʼязку та енергетиці – Зеленський",
+  "teaser": "Президент Володимир Зеленський заявив, що ворог бив по енергетиці та звʼязку у різних регіонах України.",
+  "link": "https://epravda.com.ua/energetika/zelenskiy-rozpoviv-pro-ostanni-ataki-rosiyan-828895/",
+  "published": "2026-12-20T08:58:00+00:00",
+  "seen": "2026-12-20T20:30:26+00:00"
  },
  {
   "id": "4201145817af",
@@ -3177,126 +3298,5 @@
   "link": "https://www.bloomberg.com/news/videos/2026-12-18/more-boj-rate-increases-expected-advisory-ceo-video",
   "published": "2026-12-18T06:56:20+00:00",
   "seen": "2026-12-18T08:30:36+00:00"
- },
- {
-  "id": "a0730924987c",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "FTSE 100 to Extend Gain While AI Resurgence Cools Off",
-  "teaser": "",
-  "link": "https://www.bloomberg.com/news/live-blog/2026-12-18/ftse-100-live-pound-bonds-burnham-boe-ai-stocks-micron-what-s-moving-uk-markets-right-now-markets-today",
-  "published": "2026-12-18T06:51:49+00:00",
-  "seen": "2026-12-18T08:30:36+00:00"
- },
- {
-  "id": "97d0c9483124",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Citi and HSBC See Record Winning Streak for European Stocks",
-  "teaser": "European stocks will extend their winning streak to a record fifth year, handing investors gains of more than 10% in 2027, according to a Bloomberg survey of strategists.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-18/citi-and-hsbc-see-record-winning-streak-for-european-stocks",
-  "published": "2026-12-18T06:45:01+00:00",
-  "seen": "2026-12-18T08:30:36+00:00"
- },
- {
-  "id": "1050ad5a866d",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Lutnick Hearing Exposes Cabinet Rifts on China Chip Curbs",
-  "teaser": "\"Bloomberg: The China Show is your definitive source for news and analysis on the world's second-biggest economy. From politics and policy to tech and trends, Yvonne Man gives global investors unique insight, delivering in-depth discussions with the newsmakers who matter.\"…",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-18/the-china-show-12-18-2026-video",
-  "published": "2026-12-18T06:40:55+00:00",
-  "seen": "2026-12-18T08:30:36+00:00"
- },
- {
-  "id": "833f44754ca0",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Momentum vs volatility vs fundamentals",
-  "teaser": "Plus, the BoE’s real inflation target",
-  "link": "https://www.ft.com/content/ce85d2ed-2e51-4f15-acfc-b39474a0832a?syn-25a6b1a6=1",
-  "published": "2026-12-18T06:30:02+00:00",
-  "seen": "2026-12-18T09:40:53+00:00"
- },
- {
-  "id": "210572dde76d",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Sara Duterte Ouster Blows Philippine 2028 Presidential Race Wide Open",
-  "teaser": "Former Philippine Vice President Sara Duterte’s ban from politics throws the nation’s 2028 presidential election wide open now she’s no longer the expected favorite.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-18/sara-duterte-ouster-marcos-philippine-2028-presidential-race",
-  "published": "2026-12-18T06:21:31+00:00",
-  "seen": "2026-12-18T08:30:36+00:00"
- },
- {
-  "id": "47d91b070000",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Emerging Market Stocks Rise, Boosting Hopes for Year-End Rally",
-  "teaser": "Emerging-market stocks extended gains for a third consecutive day, buoyed by an overnight rally on Wall Street as investors looked past a disappointing revenue outlook from Micron Technology Inc.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-18/emerging-market-stocks-rise-boosting-hopes-for-year-end-rally",
-  "published": "2026-12-18T06:07:35+00:00",
-  "seen": "2026-12-18T08:30:36+00:00"
- },
- {
-  "id": "ddea7ed6ea88",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "USD/THB: Thai Baht Falls to 20-Month Low on Stock Outflows, Tourism Risks",
-  "teaser": "The Thai baht dropped to its lowest level in 20 months as foreign outflows from stocks and a slowdown in tourism weighed on the currency.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-18/usdd-thb-thai-baht-falls-to-20-month-low-on-stock-outflows-tourism-risks",
-  "published": "2026-12-18T05:27:46+00:00",
-  "seen": "2026-12-18T08:30:36+00:00"
- },
- {
-  "id": "b65b52e9ddb9",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Czechs Fear JPMorgan Upgrade Would Backfire and Spur Bond Losses",
-  "teaser": "Long viewed as one the world’s safest emerging markets for bonds, the Czech Republic is bracing for potential outflows if JPMorgan Chase & Co. decides to promote the country to developed market status.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-18/czechs-fear-jpmorgan-upgrade-would-backfire-and-spur-bond-losses",
-  "published": "2026-12-18T05:15:00+00:00",
-  "seen": "2026-12-18T05:45:47+00:00"
- },
- {
-  "id": "8e86c1f6f260",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "France set to adopt budget after Lecornu proposes more generous pensions",
-  "teaser": "Premier’s minority government expected to survive a confidence vote in the National Assembly",
-  "link": "https://www.ft.com/content/a27f4008-2ba1-46a5-b9ba-357cf8f35d94?syn-25a6b1a6=1",
-  "published": "2026-12-18T05:00:31+00:00",
-  "seen": "2026-12-18T05:45:47+00:00"
- },
- {
-  "id": "c25db6926cfc",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "The fragmenting world order",
-  "teaser": "Global institutions are coming apart in the G2 age",
-  "link": "https://www.ft.com/content/76befb67-a397-42d6-925e-700a8690a5d0?syn-25a6b1a6=1",
-  "published": "2026-12-18T05:00:23+00:00",
-  "seen": "2026-12-18T05:45:47+00:00"
- },
- {
-  "id": "b911524ccb41",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Why the world should hope for a ‘Goldilocks’ AI scare",
-  "teaser": "There is an ideological contest over the technology that threatens to hobble international co-operation",
-  "link": "https://www.ft.com/content/77c7bd5a-745a-4287-9e54-62a29fc6422f?syn-25a6b1a6=1",
-  "published": "2026-12-18T05:00:23+00:00",
-  "seen": "2026-12-18T05:45:47+00:00"
  }
 ]
