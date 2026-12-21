@@ -1,5 +1,55 @@
 [
  {
+  "id": "443e209588d1",
+  "source": "CNBC",
+  "link": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
+  "title_uk": "Capital One купує автомобільний маркетплейс Cars.com приблизно за $993 млн",
+  "summary_uk": "Американський банк Capital One домовився про придбання Cars.com. Угода має розширити автомобільний напрям банку, Capital One Auto, за межі його нинішніх сервісів Auto Navigator і Dealer Navigator.",
+  "category": "banks",
+  "published": "2026-12-21T14:43:00+00:00",
+  "added": "2026-12-21T20:29:58+00:00"
+ },
+ {
+  "id": "0916ab2fbd26",
+  "source": "Bloomberg",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-21/anthropic-eyes-worst-drop-since-ipo-snaps-six-day-win-streak",
+  "title_uk": "Акції Anthropic падають у перший день у складі Nasdaq 100",
+  "summary_uk": "Папери ШІ-компанії Anthropic у понеділок різко знизилися і, за даними Bloomberg, ішли до найгіршого дня з моменту IPO. Падіння перервало шестиденне зростання і припало на першу сесію компанії в індексі Nasdaq 100.",
+  "category": "companies",
+  "published": "2026-12-21T15:30:52+00:00",
+  "added": "2026-12-21T20:29:58+00:00"
+ },
+ {
+  "id": "149946986b0a",
+  "source": "Bloomberg",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-21/us-stock-futures-rise-as-megacap-tech-fuels-year-end-rally-hopes",
+  "title_uk": "S&P 500 зростає четверту сесію поспіль завдяки технологічним гігантам",
+  "summary_uk": "У понеділок індекс S&P 500 повільно рухався вгору на тлі тонких торгів на початку скороченого через свята тижня. Підтримку забезпечили акції найбільших технологічних компаній, що зберігає надії на зростання ринку наприкінці року.",
+  "category": "markets",
+  "published": "2026-12-21T13:48:08+00:00",
+  "added": "2026-12-21T20:29:58+00:00"
+ },
+ {
+  "id": "575326f97192",
+  "source": "Економічна правда",
+  "link": "https://epravda.com.ua/biznes/u-semi-oblastyah-ukrajini-novi-znestrumlennya-828917/",
+  "title_uk": "Через російські обстріли знеструмлено споживачів у семи областях України",
+  "summary_uk": "Унаслідок ударів по енергетичній інфраструктурі та бойових дій частина споживачів залишилася без світла в Дніпропетровській, Донецькій, Полтавській, Запорізькій, Тернопільській, Сумській і Харківській областях.",
+  "category": "ukraine",
+  "published": "2026-12-21T09:23:00+00:00",
+  "added": "2026-12-21T20:29:58+00:00"
+ },
+ {
+  "id": "5a6b9bf23b82",
+  "source": "Financial Times",
+  "link": "https://www.ft.com/content/95b375bd-b6f1-4fcb-be4f-50483e6d0e2f?syn-25a6b1a6=1",
+  "title_uk": "Ціни на газ у Європі різко впали завдяки теплій погоді",
+  "summary_uk": "Ф'ючерси на природний газ у Європі подешевшали приблизно на третину з кінця жовтня. За даними FT, м'яка погода послабила побоювання щодо дефіциту постачання взимку. Для України, яка закуповує газ на європейському ринку, ціни там мають пряме значення.",
+  "category": "energy",
+  "published": "2026-12-21T13:38:00+00:00",
+  "added": "2026-12-21T20:29:58+00:00"
+ },
+ {
   "id": "12bf282be8e8",
   "source": "Financial Times",
   "link": "https://www.ft.com/content/b4bc66cf-669d-433a-b773-5342d13069bf?syn-25a6b1a6=1",
@@ -1232,55 +1282,5 @@
   "category": "markets",
   "published": "2026-12-17T10:30:00+00:00",
   "added": "2026-12-17T16:29:54+00:00"
- },
- {
-  "id": "4e068aa53d11",
-  "source": "Bloomberg",
-  "link": "https://www.bloomberg.com/news/newsletters/2026-12-17/china-s-cold-winter-tests-the-limits-of-global-coal-supplies",
-  "title_uk": "Вугілля подорожчало до трирічного максимуму на тлі холодної зими в Китаї",
-  "summary_uk": "Ціни на вугілля піднялися до найвищого рівня за три роки, тоді як нафта і газ дешевшають. Холодна зима в Китаї стає випробуванням для світових поставок цього палива.",
-  "category": "energy",
-  "published": "2026-12-17T12:11:40+00:00",
-  "added": "2026-12-17T16:29:54+00:00"
- },
- {
-  "id": "d6a4746d5443",
-  "source": "Financial Times",
-  "link": "https://www.ft.com/content/cdc92a44-2db5-48e3-963c-b3421eb0bb69?syn-25a6b1a6=1",
-  "title_uk": "ЄС оштрафував TikTok майже на €2 млрд через функції, що викликають залежність",
-  "summary_uk": "Це найбільший цифровий штраф, який Брюссель призначав досі. Від TikTok також вимагають змінити нескінченну стрічку та автоматичне відтворення відео.",
-  "category": "companies",
-  "published": "2026-12-17T11:00:07+00:00",
-  "added": "2026-12-17T16:29:54+00:00"
- },
- {
-  "id": "bbb1a16d8b1a",
-  "source": "Financial Times",
-  "link": "https://www.ft.com/content/dfed6b96-75fa-4269-a9f5-87b4fc890cfb?syn-25a6b1a6=1",
-  "title_uk": "Банк Англії зберіг ставку на рівні 4% з перевагою в один голос",
-  "summary_uk": "Комітет з монетарної політики Банку Англії п'ятьма голосами проти чотирьох вирішив не змінювати вартість запозичень. Рішення ухвалено після недавнього здешевлення нафти.",
-  "category": "policy",
-  "published": "2026-12-17T12:15:41+00:00",
-  "added": "2026-12-17T16:29:54+00:00"
- },
- {
-  "id": "f11ac855f5a6",
-  "source": "Bloomberg",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-17/eu-s-kubilius-budget-delay-could-hamper-ukraine-support-video",
-  "title_uk": "Єврокомісар Кубілюс: затримка з бюджетом ЄС може ускладнити підтримку України",
-  "summary_uk": "Єврокомісар з питань оборони Андрюс Кубілюс застеріг, що зволікання з погодженням бюджету Євросоюзу може позначитися на обороноздатності блоку та його допомозі Україні. Про це він сказав в інтерв'ю Bloomberg.",
-  "category": "ukraine",
-  "published": "2026-12-17T10:59:01+00:00",
-  "added": "2026-12-17T16:29:54+00:00"
- },
- {
-  "id": "f12a99ce2499",
-  "source": "Financial Times",
-  "link": "https://www.ft.com/content/37b6cf99-d475-418b-acdf-57400f3a30b0?syn-25a6b1a6=1",
-  "title_uk": "Imperial Brands відхилила пропозицію Altria і Japan Tobacco на £28,8 млрд",
-  "summary_uk": "Тютюнова компанія Imperial Brands, акції якої торгуються в Лондоні, відмовилася від пропозиції про купівлю від конкурентів Altria і Japan Tobacco. На її думку, запропонована сума суттєво занижує вартість бізнесу.",
-  "category": "companies",
-  "published": "2026-12-17T08:09:28+00:00",
-  "added": "2026-12-17T12:29:58+00:00"
  }
 ]
