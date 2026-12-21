@@ -1,5 +1,45 @@
 [
  {
+  "id": "0a8eb1ba9ed6",
+  "source": "Financial Times",
+  "link": "https://www.ft.com/content/ac56e6f7-6a0a-4a51-a34d-f51168271509?syn-25a6b1a6=1",
+  "title_uk": "FT: на будівництві дата-центру Nscale для Anthropic вартістю $45 млрд стався частковий обвал",
+  "summary_uk": "За даними Financial Times, об'єкт у Західній Вірджинії частково обвалився за кілька днів до зупинки робіт. Проєкт дата-центру для Anthropic уже затримувався через проблеми з фінансуванням і екологічні питання.",
+  "category": "companies",
+  "published": "2026-12-21T05:00:04+00:00",
+  "added": "2026-12-21T12:29:51+00:00"
+ },
+ {
+  "id": "0e799543646d",
+  "source": "Bloomberg",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-21/kering-takes-1-2-billion-impairment-on-its-30-valentino-stake",
+  "title_uk": "Kering списує €1,2 млрд вартості своєї частки у Valentino",
+  "summary_uk": "Французька люксова група Kering визнає знецінення на €1,2 млрд (близько $1,3 млрд) щодо своїх 30% в італійському модному домі Valentino. Причина — погіршення фінансових показників Valentino.",
+  "category": "companies",
+  "published": "2026-12-21T07:02:14+00:00",
+  "added": "2026-12-21T12:29:51+00:00"
+ },
+ {
+  "id": "c2e4eb0044c6",
+  "source": "Bloomberg",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-21/rice-futures-surge-to-highest-since-2008-in-fresh-inflation-risk",
+  "title_uk": "Ф'ючерси на рис у США піднялися до максимуму з 2008 року",
+  "summary_uk": "Ціна ф'ючерсів на рис у США досягла найвищого рівня за 18 років, оскільки пропозиція скорочується в ключових країнах-виробниках. Це посилює побоювання, що подорожчання одного з базових продуктів харчування підживить продовольчу інфляцію у світі.",
+  "category": "markets",
+  "published": "2026-12-21T07:32:07+00:00",
+  "added": "2026-12-21T12:29:51+00:00"
+ },
+ {
+  "id": "3fb953311d74",
+  "source": "Financial Times",
+  "link": "https://www.ft.com/content/b9e19205-455f-46e2-9b2f-cba288cb5e85?syn-25a6b1a6=1",
+  "title_uk": "Altria та Japan Tobacco вчетверте підвищили пропозицію щодо купівлі Imperial Brands",
+  "summary_uk": "Altria і Japan Tobacco надіслали британському тютюновому виробнику Imperial Brands уже четверту пропозицію про поглинання. Тепер вони пропонують £38,50 за акцію готівкою проти £38 минулого тижня.",
+  "category": "companies",
+  "published": "2026-12-21T07:49:29+00:00",
+  "added": "2026-12-21T12:29:51+00:00"
+ },
+ {
   "id": "3e76df016e7c",
   "source": "The Wall Street Journal",
   "link": "https://www.wsj.com/finance/currencies/asian-currencies-consolidate-but-may-be-weighed-by-fed-rate-hike-expectations-1df970ca?mod=rss_markets_main",
@@ -1242,66 +1282,5 @@
   "category": "policy",
   "published": "2026-12-17T02:04:44+00:00",
   "added": "2026-12-17T08:29:53+00:00"
- },
- {
-  "id": "1f4c5a6e0d79",
-  "source": "Bloomberg",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-17/hedge-funds-boost-yen-shorts-as-intervention-risks-mount",
-  "title_uk": "Хедж-фонди нарощують ставки проти єни, курс перевищив 162 за долар",
-  "summary_uk": "Хедж-фонди активніше грають на послаблення японської валюти, яка подешевшала до понад 162 єн за долар. Курс наближається до рівнів, за яких влада Японії цього року вже проводила рекордну валютну інтервенцію.",
-  "category": "markets",
-  "published": "2026-12-17T02:14:07+00:00",
-  "added": "2026-12-17T08:29:53+00:00"
- },
- {
-  "id": "526bd4864c9d",
-  "source": "Financial Times",
-  "link": "https://www.ft.com/content/8405a94f-2308-46b1-a83f-68e268962931?syn-25a6b1a6=1",
-  "title_uk": "Патрік Драї втрачає контроль над Optimum через реструктуризацію боргу на $25 млрд",
-  "summary_uk": "Французький мільярдер Патрік Драї (Patrick Drahi) поступається контролем над компанією Optimum, яка раніше називалася Altice USA. Вона подала заяву про банкрутство в межах реструктуризації боргу на $25 млрд, а сам бізнесмен зазнає значних збитків.",
-  "category": "companies",
-  "published": "2026-12-17T05:19:35+00:00",
-  "added": "2026-12-17T08:29:53+00:00"
- },
- {
-  "id": "edd640b1d1e1",
-  "source": "Financial Times",
-  "link": "https://www.ft.com/content/ac36022c-be20-4b5e-943e-bae562df7d25?syn-25a6b1a6=1",
-  "title_uk": "Пом'якшення правил щодо капіталу дало банкам США і Британії виграш у $2,2 трлн",
-  "summary_uk": "Банки США та Великої Британії отримали вигоду на $2,2 трлн від послаблення вимог до капіталу, пише Financial Times. Дерегуляція за президентства Дональда Трампа стала підсумком багаторічного лобіювання проти реформ, ухвалених після фінансової кризи.",
-  "category": "banks",
-  "published": "2026-12-17T05:00:16+00:00",
-  "added": "2026-12-17T08:29:53+00:00"
- },
- {
-  "id": "digest-2026-12-17",
-  "kind": "digest",
-  "category": "digest",
-  "title_uk": "Ранковий дайджест: 17 грудня",
-  "summary_uk": "Три головні події фінансового світу за минулу добу.",
-  "source": "Fuzion Societe",
-  "link": "https://t.me/fuzionsoc",
-  "items": [
-   {
-    "title_uk": "Україна отримає від Світового банку $525 млн на залізницю",
-    "summary_uk": "Мінфін і Світовий банк уклали угоду, кошти за якою підуть на підтримку залізничної галузі країни.",
-    "source": "Економічна правда",
-    "link": "https://epravda.com.ua/finances/finansuvannya-zaliznic-ukrajina-ta-svitoviy-bank-uklali-ugodu-na-525-mln-828768/"
-   },
-   {
-    "title_uk": "Іран частіше атакує танкери біля Ормузької протоки",
-    "summary_uk": "Тиждень став одним із найважчих для суден від початку останньої війни США та Ізраїлю; мета ударів — обмежити торгівлю нафтою.",
-    "source": "Financial Times",
-    "link": "https://www.ft.com/content/4cd7dc53-ae26-4334-bc1f-3c11f7c075c6?syn-25a6b1a6=1"
-   },
-   {
-    "title_uk": "Долар піднявся до найвищого рівня майже за два роки",
-    "summary_uk": "Американську валюту підтримує бум штучного інтелекту, через що її вже жартома називають «чіпдоларом».",
-    "source": "The Wall Street Journal",
-    "link": "https://www.wsj.com/finance/currencies/the-dollar-is-on-an-ai-fueled-bull-run-7cfe7f5b?mod=rss_markets_main"
-   }
-  ],
-  "published": "2026-12-17T05:45:27+00:00",
-  "added": "2026-12-17T05:45:27+00:00"
  }
 ]
