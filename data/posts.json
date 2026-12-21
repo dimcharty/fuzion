@@ -1,5 +1,36 @@
 [
  {
+  "id": "digest-2026-12-21",
+  "kind": "digest",
+  "category": "digest",
+  "title_uk": "Ранковий дайджест: 21 грудня",
+  "summary_uk": "Три головні події фінансового світу за минулу добу.",
+  "source": "Fuzion Societe",
+  "link": "https://t.me/fuzionsoc",
+  "items": [
+   {
+    "title_uk": "Нафта дорожчає через ризики перебоїв постачання на Близькому Сході",
+    "summary_uk": "На ранніх азійських торгах ціни на нафту пішли вгору: інвестори побоюються збоїв у постачанні з Близькосхідного регіону.",
+    "source": "The Wall Street Journal",
+    "link": "https://www.wsj.com/finance/commodities-futures/oil-rises-amid-concerns-over-supply-disruptions-in-middle-east-1890561c?mod=rss_markets_main"
+   },
+   {
+    "title_uk": "Японські виробники обладнання для чипів дешевшають через нові обмеження США",
+    "summary_uk": "Сенат США ухвалив закон про експортний контроль ШІ-чипів і обладнання, тож ринок чекає тиску на японські компанії щодо поставок у Китай.",
+    "source": "Bloomberg",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-21/japan-chip-gear-stocks-fall-on-concern-over-us-export-controls"
+   },
+   {
+    "title_uk": "НБУ за тиждень продав на міжбанку майже 1,6 млрд доларів",
+    "summary_uk": "З 14 по 18 грудня Нацбанк продав на міжбанківському ринку 1,59 млрд дол., а купив лише 0,8 млн дол.",
+    "source": "Економічна правда",
+    "link": "https://epravda.com.ua/finances/nacbank-znovu-prodav-ponad-milyard-dolariv-na-mizhbanku-828902/"
+   }
+  ],
+  "published": "2026-12-21T05:45:34+00:00",
+  "added": "2026-12-21T05:45:34+00:00"
+ },
+ {
   "id": "87e341c22661",
   "source": "Financial Times",
   "link": "https://www.ft.com/content/24659e1c-618d-406c-94f8-df24e8de44bd?syn-25a6b1a6=1",
@@ -1271,16 +1302,6 @@
   "summary_uk": "Група великих приватних кредиторів Венесуели закликала уряд країни розпочати переговори про реструктуризацію облігацій, за якими стався дефолт. Цей процес може стати одним із наймасштабніших переглядів державного боргу в історії.",
   "category": "world",
   "published": "2026-12-16T16:49:43+00:00",
-  "added": "2026-12-17T04:30:03+00:00"
- },
- {
-  "id": "d72430f8adb3",
-  "source": "Bloomberg",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-16/chinese-bonds-set-to-smash-more-records-in-2027-with-easing-eyed",
-  "title_uk": "Дохідність 10-річних облігацій Китаю вперше впала нижче 1,5%",
-  "summary_uk": "Цього тижня дохідність десятирічних державних паперів Китаю вперше опустилася нижче 1,5%. Ринок підтримало поєднання кількох сприятливих для боргу чинників. За даними Bloomberg, китайські держоблігації входять у новий рік із перспективою нових рекордів.",
-  "category": "markets",
-  "published": "2026-12-16T23:00:00+00:00",
   "added": "2026-12-17T04:30:03+00:00"
  }
 ]
