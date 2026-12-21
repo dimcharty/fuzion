@@ -1,5 +1,55 @@
 [
  {
+  "id": "fa3265edd55c",
+  "source": "Bloomberg",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-20/bond-traders-look-to-january-data-with-2027-fed-bets-at-stake",
+  "title_uk": "Ринок облігацій США чекає січневих даних, від яких залежать ставки на ФРС у 2027 році",
+  "summary_uk": "Учасники ринку казначейських облігацій зосередилися на січневій статистиці інфляції та зайнятості. Від неї залежить, чи втримається дохідність 10-річних паперів близько 5% — недалеко від багаторічних максимумів.",
+  "category": "markets",
+  "published": "2026-12-20T20:00:00+00:00",
+  "added": "2026-12-21T00:29:56+00:00"
+ },
+ {
+  "id": "02fb90291559",
+  "source": "Bloomberg",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-20/two-tankers-hit-off-iraq-as-attacks-on-mideast-ships-intensify",
+  "title_uk": "Біля берегів Іраку дрони атакували два танкери",
+  "summary_uk": "У неділю два танкери зазнали удару дронів у територіальних водах Іраку — другого за видобутком виробника нафти в ОПЕК. Інцидент став черговим у серії нападів на торговельні судна на Близькому Сході.",
+  "category": "energy",
+  "published": "2026-12-20T20:36:26+00:00",
+  "added": "2026-12-21T00:29:56+00:00"
+ },
+ {
+  "id": "9dbbbf01457f",
+  "source": "Bloomberg",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-20/stock-market-today-dow-s-p-live-updates",
+  "title_uk": "Азійські ринки можуть знизитися через законопроєкт США щодо експорту чипів",
+  "summary_uk": "Акції в Азії опинилися під тиском після того, як у США просунулося законодавство, що має обмежити доступ Китаю до технологій штучного інтелекту. Це загрожує зупинити зростання технологічного сектору напередодні короткого святкового тижня.",
+  "category": "markets",
+  "published": "2026-12-20T22:04:44+00:00",
+  "added": "2026-12-21T00:29:56+00:00"
+ },
+ {
+  "id": "66b7c7637cb0",
+  "source": "Економічна правда",
+  "link": "https://epravda.com.ua/power/uryad-spryamovuye-dodatkovi-10-milyardiv-na-zahist-infrastrukturi-828900/",
+  "title_uk": "Уряд спрямував ще 10 млрд грн на критичну інфраструктуру регіонів",
+  "summary_uk": "Кабмін виділив із резервного фонду додаткові 10 мільярдів гривень. Кошти підуть на критичну інфраструктуру в регіонах і на проходження опалювального сезону.",
+  "category": "ukraine",
+  "published": "2026-12-20T13:47:00+00:00",
+  "added": "2026-12-21T00:29:56+00:00"
+ },
+ {
+  "id": "7487ac1cac15",
+  "source": "Економічна правда",
+  "link": "https://epravda.com.ua/finances/nacbank-znovu-prodav-ponad-milyard-dolariv-na-mizhbanku-828902/",
+  "title_uk": "НБУ за тиждень продав на міжбанку майже $1,6 млрд",
+  "summary_uk": "У період з 14 по 18 грудня Національний банк продав на міжбанківському ринку 1,59 млрд доларів, а купив лише 800 тисяч. Обсяг інтервенцій показує, наскільки активно регулятор підтримує баланс на валютному ринку наприкінці року.",
+  "category": "ukraine",
+  "published": "2026-12-20T16:00:00+00:00",
+  "added": "2026-12-21T00:29:56+00:00"
+ },
+ {
   "id": "c6550a3729ec",
   "source": "MarketWatch",
   "link": "https://www.marketwatch.com/story/how-micron-morphed-into-one-of-americas-biggest-moneymakers-in-three-charts-6a10ffa7?mod=mw_rss_topstories",
@@ -1232,55 +1282,5 @@
   "category": "companies",
   "published": "2026-12-16T19:06:40+00:00",
   "added": "2026-12-17T00:30:09+00:00"
- },
- {
-  "id": "5ed5485c2e18",
-  "source": "Bloomberg",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-16/altria-japan-tobacco-offer-28-5-billion-for-imperial-brands",
-  "title_uk": "Altria і Japan Tobacco підвищили пропозицію за Imperial Brands до £28,5 млрд",
-  "summary_uk": "Тютюнові компанії Altria та Japan Tobacco подали нову, вищу пропозицію про купівлю британської Imperial Brands — близько $36,3 млрд. Дві попередні спроби Imperial Brands відхилила.",
-  "category": "companies",
-  "published": "2026-12-16T16:17:50+00:00",
-  "added": "2026-12-16T20:29:53+00:00"
- },
- {
-  "id": "ffc3bf57b305",
-  "source": "The Wall Street Journal",
-  "link": "https://www.wsj.com/finance/currencies/the-dollar-is-on-an-ai-fueled-bull-run-7cfe7f5b?mod=rss_markets_main",
-  "title_uk": "Долар зміцнився до максимуму майже за два роки на хвилі ШІ",
-  "summary_uk": "Американська валюта досягла найвищого рівня майже за два роки. The Wall Street Journal пов'язує це зростання з бумом штучного інтелекту й навіть пропонує для нього окрему назву — «чіподолар».",
-  "category": "markets",
-  "published": "2026-12-16T17:55:00+00:00",
-  "added": "2026-12-16T20:29:53+00:00"
- },
- {
-  "id": "97ceca6842a7",
-  "source": "Financial Times",
-  "link": "https://www.ft.com/content/23ab4256-96d2-4321-b0ef-de661412e14e?syn-25a6b1a6=1",
-  "title_uk": "У ФРС попередили про загрозу фінансовій стабільності через бум ШІ",
-  "summary_uk": "Заступниця голови ФРС з банківського нагляду Мішель Боумен вказала на ризики, пов'язані з ажіотажем навколо штучного інтелекту. За її словами, акції можуть різко подешевшати, якщо віддача від вкладень у технології не виправдає сподівань.",
-  "category": "markets",
-  "published": "2026-12-16T16:29:09+00:00",
-  "added": "2026-12-16T20:29:53+00:00"
- },
- {
-  "id": "7ae183a431dc",
-  "source": "Bloomberg",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-16/opec-chief-rejects-widespread-forecasts-for-global-oil-surplus",
-  "title_uk": "Очільник ОПЕК відкинув прогнози надлишку нафти у світі",
-  "summary_uk": "Найвищий посадовець ОПЕК заявив, що організація зовсім не очікує глобального профіциту нафти. Його позиція розходиться з поширеними прогнозами, за якими пропозиція на ринку перевищить попит.",
-  "category": "energy",
-  "published": "2026-12-16T16:44:53+00:00",
-  "added": "2026-12-16T20:29:53+00:00"
- },
- {
-  "id": "9e06f39c3450",
-  "source": "Financial Times",
-  "link": "https://www.ft.com/content/4cd7dc53-ae26-4334-bc1f-3c11f7c075c6?syn-25a6b1a6=1",
-  "title_uk": "Іран посилив атаки на танкери біля Ормузької протоки",
-  "summary_uk": "Тиждень став для суден одним із найважчих за кількістю нападів від початку останньої війни США та Ізраїлю проти Ірану. За даними Financial Times, у такий спосіб Тегеран намагається тиснути на торгівлю нафтою.",
-  "category": "energy",
-  "published": "2026-12-16T16:36:33+00:00",
-  "added": "2026-12-16T20:29:53+00:00"
  }
 ]
