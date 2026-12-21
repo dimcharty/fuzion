@@ -1,5 +1,27 @@
 [
  {
+  "id": "3b4d35a54abe",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Former Serbian PM Vucevic Arrested in Crackdown on Former Regime",
+  "teaser": "Milos Vucevic, a top ally of Serbia’s former strongman Aleksandar Vucic, has been arrested on suspicion of abuse of office, tax evasion and money laundering. He is the highest-ranking official of the former administration to be targeted by corruption investigators following a…",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-21/former-serbian-pm-vucevic-arrested-in-crackdown-on-former-regime",
+  "published": "2026-12-21T08:37:44+00:00",
+  "seen": "2026-12-21T08:58:43+00:00"
+ },
+ {
+  "id": "9a08b556da0a",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Anthropic Holds Key to How Far AI Rebound Runs: Market Analysis",
+  "teaser": "Anna Edwards, Tom Mackenzie and David Savage break down today's key themes for analysts and investors on \"Bloomberg: The Opening Trade.\" (Source: Bloomberg)",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-21/anthropic-holds-key-to-how-far-ai-rebound-runs-mliv-video",
+  "published": "2026-12-21T08:37:17+00:00",
+  "seen": "2026-12-21T08:58:43+00:00"
+ },
+ {
   "id": "a97c4cba9bef",
   "source": "Financial Times",
   "lang": "en",
@@ -3275,28 +3297,6 @@
   "teaser": "Jim Chanos said the funding of artificial intelligence is currently mirroring dot-com era financing.",
   "link": "https://www.marketwatch.com/story/ai-profits-are-on-steroids-and-its-going-to-be-bad-news-if-theres-a-decline-in-spending-says-famed-short-seller-5629fcd6?mod=mw_rss_topstories",
   "published": "2026-12-18T11:40:00+00:00",
-  "seen": "2026-12-18T12:30:36+00:00"
- },
- {
-  "id": "a7c5f345f5dc",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Chile’s Kast Taps Seasoned Politicians to Help Ease Jobs Crisis",
-  "teaser": "Chile’s President José Antonio Kast appointed seasoned center-right politicians in his latest cabinet reshuffle as he looks to resuscitate the ailing economy and tackle rising unemployment.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-18/chile-s-kast-taps-seasoned-politicians-to-help-ease-jobs-crisis",
-  "published": "2026-12-18T11:36:14+00:00",
-  "seen": "2026-12-18T12:30:36+00:00"
- },
- {
-  "id": "e7420d45a1c3",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Kering boss de Meo turns on Gucci staff in blistering town hall",
-  "teaser": "De Meo blamed Gucci’s woes on the brand’s ‘depressed’ employees failing to take a constructive approach to its turnaround",
-  "link": "https://www.ft.com/content/a76046bd-fc1e-48d1-8959-b754f6ae3f48?syn-25a6b1a6=1",
-  "published": "2026-12-18T11:33:11+00:00",
   "seen": "2026-12-18T12:30:36+00:00"
  }
 ]
