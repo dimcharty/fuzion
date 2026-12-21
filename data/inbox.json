@@ -1,5 +1,93 @@
 [
  {
+  "id": "822bd8c1ce57",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Historian Adam Tooze: Are We on the Brink of Another World War?",
+  "teaser": "In the past years, we’ve seen the rise of authoritarianism, an unraveling of financial and social systems and consolidation of control over resources — are these events echoing those of pre-war 1930s? Legendary historian and author Adam Tooze joins Joe Weisenthal and Tracy…",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-21/historian-adam-tooze-are-we-on-the-brink-of-another-world-war",
+  "published": "2026-12-21T20:28:45+00:00",
+  "seen": "2026-12-21T20:30:17+00:00"
+ },
+ {
+  "id": "33fa2bed941a",
+  "source": "CNBC",
+  "lang": "en",
+  "weight": 6,
+  "title": "Christmas tree indicator points to cautious consumer spending",
+  "teaser": "A late burst of tree-buying helped rescue a slow start, but signs of a cautious shopper are emerging as the year winds down.",
+  "link": "https://www.cnbc.com/2026/12/21/christmas-tree-sales-holiday-spending-2026.html",
+  "published": "2026-12-21T20:02:08+00:00",
+  "seen": "2026-12-21T20:30:17+00:00"
+ },
+ {
+  "id": "c1d3fe73ab87",
+  "source": "MarketWatch",
+  "lang": "en",
+  "weight": 6,
+  "title": "I used air miles to purchase flights for my partner and me. He insists that’s free money. Who’s right?",
+  "teaser": "“Since I didn’t spend any real money on the flights, he said I should split the rest of the trip’s costs with him 50/50.”",
+  "link": "https://www.marketwatch.com/story/i-used-air-miles-to-purchase-flights-for-my-partner-and-me-he-insists-thats-free-money-whos-right-63d753d0?mod=mw_rss_topstories",
+  "published": "2026-12-21T20:00:00+00:00",
+  "seen": "2026-12-21T20:30:17+00:00"
+ },
+ {
+  "id": "b5613691af47",
+  "source": "MarketWatch",
+  "lang": "en",
+  "weight": 6,
+  "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+  "teaser": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
+  "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+  "published": "2026-12-21T20:00:00+00:00",
+  "seen": "2026-12-21T20:30:17+00:00"
+ },
+ {
+  "id": "7a5d5bcf6a9b",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "SpaceX Starts Trump Account Gift That May Top $20 Billion",
+  "teaser": "Elon Musk and SpaceX have begun distributing shares to US children through Trump Accounts, fulfilling a pledge that could amount to more than $20 billion.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-21/musk-spacex-begin-trump-account-gift-that-could-top-20-billion",
+  "published": "2026-12-21T19:58:44+00:00",
+  "seen": "2026-12-21T20:30:17+00:00"
+ },
+ {
+  "id": "6a766535cb74",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "China in Talks to Help $20 Billion Financing for Argentina LNG",
+  "teaser": "China Export & Credit Insurance Corp. is in talks to help fund a proposed liquefied natural gas export facility off the coast of Argentina that would be one of the largest floating fuel terminals in the world.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-21/china-in-talks-to-help-20-billion-financing-for-argentina-lng",
+  "published": "2026-12-21T19:35:08+00:00",
+  "seen": "2026-12-21T20:30:17+00:00"
+ },
+ {
+  "id": "4ca5360eedbe",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Morgan Stanley’s Wilson Says Path Clear for Robust S&P 500 Rally",
+  "teaser": "Morgan Stanley’s Mike Wilson says he’s very bullish on US stocks with the recent slump clearing the path for a robust rally into 2027.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-21/morgan-stanley-s-wilson-says-path-clear-for-robust-s-p-500-rally",
+  "published": "2026-12-21T19:22:13+00:00",
+  "seen": "2026-12-21T20:30:17+00:00"
+ },
+ {
+  "id": "08a02b8bd985",
+  "source": "MarketWatch",
+  "lang": "en",
+  "weight": 6,
+  "title": "Medicare Advantage to cut back on drugstore freebies, from bandages to vitamins — what’s next?",
+  "teaser": "Coverage for first aid and safety supplies dropped the most, followed by eyewear",
+  "link": "https://www.marketwatch.com/story/medicare-advantage-to-cut-back-on-drugstore-freebies-from-bandages-to-vitamins-whats-next-3e0ce678?mod=mw_rss_topstories",
+  "published": "2026-12-21T19:08:00+00:00",
+  "seen": "2026-12-21T20:30:17+00:00"
+ },
+ {
   "id": "d03fdc5c998c",
   "source": "MarketWatch",
   "lang": "en",
@@ -3210,93 +3298,5 @@
   "link": "https://www.wsj.com/finance/investing/u-s-treasury-yields-little-changed-european-bond-yields-fall-8f0daa6e?mod=rss_markets_main",
   "published": "2026-12-18T21:34:00+00:00",
   "seen": "2026-12-21T08:30:20+00:00"
- },
- {
-  "id": "745c434d8266",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "How Two Citigroup Employees Pushed the Bank Into a $1 Billion Russian Scheme",
-  "teaser": "Citi’s staffers led it to lend to a Czech steel mill secretly controlled by a Russian state lender, prosecutors say.",
-  "link": "https://www.wsj.com/finance/banking/how-two-citigroup-employees-pushed-the-bank-into-a-1-billion-russian-scheme-46e0bb5b?mod=rss_markets_main",
-  "published": "2026-12-18T21:32:00+00:00",
-  "seen": "2026-12-19T00:30:31+00:00"
- },
- {
-  "id": "f5d28b729c02",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "Stocks Gain To Close out the Week",
-  "teaser": "Plus, Micron dips and consumer confidence improves",
-  "link": "https://www.wsj.com/finance/stocks/stocks-gain-to-close-out-the-week-88337bc6?mod=rss_markets_main",
-  "published": "2026-12-18T21:31:00+00:00",
-  "seen": "2026-12-19T00:30:31+00:00"
- },
- {
-  "id": "9a849a633a98",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Goldman’s Chief Economist on Navigating Volatility",
-  "teaser": "On this episode of the Odd Lots podcast, Goldman Sachs Chief Economist Jan Hatzius and Chief US Equity Strategist Ben Snider join Joe Weisenthal and Tracy Alloway to unpack how they make market predictions in an age of uncertainty. (Source: Bloomberg)",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-18/goldman-s-chief-economist-on-navigating-volatility-video",
-  "published": "2026-12-18T21:29:36+00:00",
-  "seen": "2026-12-19T00:30:31+00:00"
- },
- {
-  "id": "4db9fb01b389",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Wall Street Playbooks Unravel in Year of Reversals, Rotations",
-  "teaser": "Wall Street is ending another nerve-racking week on a high, with a powerful rebound in stocks doing little to dispel the uncertainty over how to make money in markets heading into 2027.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-18/wall-street-playbooks-unravel-in-year-of-reversals-rotations",
-  "published": "2026-12-18T21:23:53+00:00",
-  "seen": "2026-12-19T00:30:31+00:00"
- },
- {
-  "id": "8ccb82e96087",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "What It Takes to Mint Millionaire Entrepreneurs",
-  "teaser": "Bloomberg’s Ben Steverman joins Scarlet Fu and Tom Keene on “Bloomberg Money.” Fewer than 4% of Americans take a chance on starting a company, according to research from prominent economists. (Source: Bloomberg)",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-18/what-it-takes-to-mint-millionaire-entrepreneurs-video",
-  "published": "2026-12-18T21:19:08+00:00",
-  "seen": "2026-12-19T00:30:31+00:00"
- },
- {
-  "id": "cf9bcbae3ad2",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "How cyber hackers stole Australia’s Christmas",
-  "teaser": "Farmers dump produce and shoppers face gaps on shelves as supermarket Woolworths grapples with IT chaos",
-  "link": "https://www.ft.com/content/b48ce165-7fc3-4e72-97a3-64a7bbca7535",
-  "published": "2026-12-18T21:00:09+00:00",
-  "seen": "2026-12-19T12:30:05+00:00"
- },
- {
-  "id": "99d104894fa7",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "Oil Futures End Week Higher on Stepped-Up Middle East Tensions",
-  "teaser": "Crude futures ended Friday’s session mixed but posted gains for the week after increased attacks on shipping in the Middle East.",
-  "link": "https://www.wsj.com/finance/commodities-futures/oil-declines-market-caught-between-geopolitical-risk-rising-supply-503db0a4?mod=rss_markets_main",
-  "published": "2026-12-18T20:52:00+00:00",
-  "seen": "2026-12-20T16:30:18+00:00"
- },
- {
-  "id": "b2c71e1346b8",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "Perella Weinberg’s stock plunge exposes Wall Street’s increasing run-on-the-rainmaker risk",
-  "teaser": "You’ve heard of a run on a bank. But one of the biggest threats to Wall Street firms in 2026 has been a run on the rainmaker.",
-  "link": "https://www.marketwatch.com/story/perella-weinbergs-stock-plunge-exposes-wall-streets-increasing-run-on-the-rainmaker-risk-60603b74?mod=mw_rss_topstories",
-  "published": "2026-12-18T20:47:00+00:00",
-  "seen": "2026-12-19T00:30:31+00:00"
  }
 ]
