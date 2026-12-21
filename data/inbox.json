@@ -1,5 +1,71 @@
 [
  {
+  "id": "677f283710a8",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Act now to avoid an AI sudden stop to the economy",
+  "teaser": "There are as yet no credible ‘circuit breakers’ ready to deploy if crisis management becomes necessary",
+  "link": "https://www.ft.com/content/9a13f226-2d90-4e5c-88bf-c7ed5d59f8e9?syn-25a6b1a6=1",
+  "published": "2026-12-21T05:00:13+00:00",
+  "seen": "2026-12-21T05:45:57+00:00"
+ },
+ {
+  "id": "3b334cee5382",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "EU to review free trade agreements to root out hidden barriers",
+  "teaser": "Maroš Šefčovič tells FT that Brussels wants to avoid a repeat of its €1bn-a-day deficit with China with other countries",
+  "link": "https://www.ft.com/content/ee7e6b66-1ce8-4332-a127-f5903b5d11e0?syn-25a6b1a6=1",
+  "published": "2026-12-21T05:00:13+00:00",
+  "seen": "2026-12-21T05:45:57+00:00"
+ },
+ {
+  "id": "712e41211b4e",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Abramovich helped Kremlin build sanctions-busting network, say insiders",
+  "teaser": "Oligarch and former owner of Chelsea FC played crucial role in rise of A7, a money-laundering enterprise that is Russia’s main foreign payments channel",
+  "link": "https://www.ft.com/content/81145e9f-60c9-48e9-9015-5d350969cbbc?syn-25a6b1a6=1",
+  "published": "2026-12-21T05:00:04+00:00",
+  "seen": "2026-12-21T05:45:57+00:00"
+ },
+ {
+  "id": "0a8eb1ba9ed6",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Nscale’s $45bn data centre suffered partial collapse days before work halt",
+  "teaser": "Development for Anthropic in West Virginia has been held up amid financing and environmental troubles",
+  "link": "https://www.ft.com/content/ac56e6f7-6a0a-4a51-a34d-f51168271509?syn-25a6b1a6=1",
+  "published": "2026-12-21T05:00:04+00:00",
+  "seen": "2026-12-21T05:45:57+00:00"
+ },
+ {
+  "id": "fd530bfaed3a",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "The new age of every nation for itself",
+  "teaser": "Force, not argument, counts in today’s opaque G2 world",
+  "link": "https://www.ft.com/content/89f2b611-a420-43ae-9972-32396f5e834e?syn-25a6b1a6=1",
+  "published": "2026-12-21T05:00:03+00:00",
+  "seen": "2026-12-21T05:45:57+00:00"
+ },
+ {
+  "id": "d2a109aee882",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Huafa Offshore Bonds Jump as Guangdong Authorities Calm Fears",
+  "teaser": "Distressed Chinese conglomerate Zhuhai Huafa Group Co.’s dim sum notes hit a 10-day high on Monday, after Guangdong authorities said that the company’s bond repayment plans show its commitment to honor its debt obligations.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-21/huafa-offshore-bonds-jump-as-guangdong-authorities-calm-fears",
+  "published": "2026-12-21T04:27:36+00:00",
+  "seen": "2026-12-21T05:45:57+00:00"
+ },
+ {
   "id": "5a06be37b111",
   "source": "Bloomberg",
   "lang": "en",
@@ -3231,72 +3297,6 @@
   "teaser": "Subtle accounting tweaks over the past two years have made the difference between beats and misses.",
   "link": "https://www.wsj.com/finance/investing/nvidias-smooth-profit-margins-deserve-more-scrutiny-3e3d8138?mod=rss_markets_main",
   "published": "2026-12-18T10:30:00+00:00",
-  "seen": "2026-12-18T12:30:36+00:00"
- },
- {
-  "id": "a009176ef1fe",
-  "source": "Економічна правда",
-  "lang": "uk",
-  "weight": 7,
-  "title": "Гроші за пропискою. Як влада \"перетрусила\" населення і відібрала в місцевих бюджетів 3 мільярди",
-  "teaser": "",
-  "link": "https://epravda.com.ua/weeklycharts/derzhavniy-byudzhet-2027-rozpodil-transfertiv-i-vpliv-na-miscevi-byudzheti-828853/",
-  "published": "2026-12-18T10:30:00+00:00",
-  "seen": "2026-12-18T12:30:36+00:00"
- },
- {
-  "id": "287afded2fe2",
-  "source": "Економічна правда",
-  "lang": "uk",
-  "weight": 7,
-  "title": "Фермери просять кредитування під заставу зерна",
-  "teaser": "Всеукраїнська аграрна рада пропонує для стабілізації аграрного ринку створити стабілізаційний фонд, кредитувати аграріїв під заставу зерна за участю міжнародних фінансових інституцій і скоротити посівні площі.",
-  "link": "https://epravda.com.ua/biznes/fermeri-prosyat-kredituvannya-pid-zastavu-zerna-828856/",
-  "published": "2026-12-18T10:12:00+00:00",
-  "seen": "2026-12-18T12:30:36+00:00"
- },
- {
-  "id": "3b2e7a3cdab5",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "ECB Isn’t Necessarily Finished With Rate Hikes, Kazimir Says",
-  "teaser": "The European Central Bank may have to continue raising interest rates next year but options are open to react to incoming data, according to Governing Council member Peter Kazimir.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-18/ecb-isn-t-necessarily-finished-with-rate-hikes-kazimir-says",
-  "published": "2026-12-18T10:00:00+00:00",
-  "seen": "2026-12-18T12:30:36+00:00"
- },
- {
-  "id": "3877b3203947",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Colombia Faces Tough Rate Call as Growth Stalls: Decision Guide",
-  "teaser": "Colombia’s central bank faces a difficult choice as accelerating inflation makes the case for another interest rate hike just as the economy shows increasing signs of weakness.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-18/colombia-faces-tough-rate-call-as-growth-stalls-decision-guide",
-  "published": "2026-12-18T10:00:00+00:00",
-  "seen": "2026-12-18T12:30:36+00:00"
- },
- {
-  "id": "77b328becb64",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "U.S. Treasury Yields Little Changed, European Bond Yields Fall",
-  "teaser": "Treasury yields were little changed on Friday following Thursday’s increases as investors anticipated calmer trade around the holidays, while eurozone and U.K. government bond yields edged lower.",
-  "link": "https://www.wsj.com/finance/investing/u-s-treasury-yields-little-changed-european-bond-yields-fall-8f0daa6e?mod=rss_markets_main",
-  "published": "2026-12-18T09:59:00+00:00",
-  "seen": "2026-12-18T12:30:36+00:00"
- },
- {
-  "id": "70c6a4dd5ccb",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Zambia’s Currency Gives Up 27% Gain in Topsy-Turvy Year",
-  "teaser": "Zambia’s currency has erased a gain which made it the world’s best-performing currency as recently as August.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-18/zambia-s-currency-gives-up-27-gain-in-topsy-turvy-year",
-  "published": "2026-12-18T09:56:15+00:00",
   "seen": "2026-12-18T12:30:36+00:00"
  }
 ]
