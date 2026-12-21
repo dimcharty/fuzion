@@ -1,5 +1,49 @@
 [
  {
+  "id": "644964847235",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Brad Jacobs, CKX Said to Near $1.5 Billion Private Placement",
+  "teaser": "Billionaire Brad Jacobs and CKX Lands Inc., a Louisiana land and mineral rights company he’s agreed to take control of, are nearing a deal to raise about $1.5 billion from investors, according to people familiar with the matter.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-21/brad-jacobs-ckx-said-to-near-1-5-billion-private-placement",
+  "published": "2026-12-21T00:05:31+00:00",
+  "seen": "2026-12-21T00:30:11+00:00"
+ },
+ {
+  "id": "50e6b706dbd6",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Slump in China Tech Triggers Record Options Trading in Hong Kong",
+  "teaser": "Hang Seng Tech Index derivatives are emerging as a bright spot in Hong Kong’s options market, whose overall growth has slowed this year.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-21/slump-in-china-tech-triggers-record-options-trading-in-hong-kong",
+  "published": "2026-12-21T00:00:00+00:00",
+  "seen": "2026-12-21T00:30:11+00:00"
+ },
+ {
+  "id": "8eb8b0f4ae8b",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Gold Steadies as Traders Track Higher Dollar Ahead of Key Data",
+  "teaser": "Gold steadied as traders assessed the impact of a stronger dollar ahead of key US inflation data this week.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-20/gold-steadies-as-traders-track-higher-dollar-ahead-of-key-data",
+  "published": "2026-12-20T23:44:11+00:00",
+  "seen": "2026-12-21T00:30:11+00:00"
+ },
+ {
+  "id": "d4a8298d76bb",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Latest Oil Market News and Analysis for Dec. 21",
+  "teaser": "Oil rose as Iran intensified attacks on shipping in the Middle East and Tehran-backed Houthi rebels targeted a Saudi Arabian port.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-20/latest-oil-market-news-and-analysis-for-dec-21",
+  "published": "2026-12-20T23:05:12+00:00",
+  "seen": "2026-12-21T00:30:11+00:00"
+ },
+ {
   "id": "9dbbbf01457f",
   "source": "Bloomberg",
   "lang": "en",
@@ -86,6 +130,17 @@
   "link": "https://www.ft.com/content/3c4f9218-718b-4077-9f1a-16b3df7413c0?syn-25a6b1a6=1",
   "published": "2026-12-20T18:00:01+00:00",
   "seen": "2026-12-20T20:30:26+00:00"
+ },
+ {
+  "id": "87e341c22661",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "China’s AI industry is in a dark mood",
+  "teaser": "Setbacks severely dented the ability to keep pace with increasingly powerful American models",
+  "link": "https://www.ft.com/content/24659e1c-618d-406c-94f8-df24e8de44bd?syn-25a6b1a6=1",
+  "published": "2026-12-20T18:00:01+00:00",
+  "seen": "2026-12-21T00:30:11+00:00"
  },
  {
   "id": "e16566f5b92e",
@@ -3242,61 +3297,6 @@
   "teaser": "Plus, strategist predictions for where the FTSE 100 goes next year",
   "link": "https://www.bloomberg.com/news/newsletters/2026-12-18/uk-gilts-get-little-relief-from-surprise-boe-rate-hold",
   "published": "2026-12-18T07:54:06+00:00",
-  "seen": "2026-12-18T08:30:36+00:00"
- },
- {
-  "id": "4adf1cc5f98b",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "Asian Stocks Lose Steam as Micron Guidance Puts Damper on Tech Optimism",
-  "teaser": "Investor cheer stemming from a tech-led rally in the U.S. fizzled out on Micron’s lackluster guidance.",
-  "link": "https://www.wsj.com/finance/stocks/asian-stocks-rise-on-renewed-tech-optimism-ac9a4e2d?mod=rss_markets_main",
-  "published": "2026-12-18T07:48:00+00:00",
-  "seen": "2026-12-20T18:26:24+00:00"
- },
- {
-  "id": "ae8c2e9b1948",
-  "source": "Економічна правда",
-  "lang": "uk",
-  "weight": 7,
-  "title": "Huawei планує випустити понад 2 мільйони чіпів для штучного інтелекту у 2027 році",
-  "teaser": "Китайська компанія Huawei Technologies має намір подвоїти обсяг поставок чіпів для штучного інтелекту у 2027 році до понад 2 мільйонів, як повідомили три особи, обізнані з цим питанням. Компанія прагне відібрати частку ринку у свого американського конкурента Nvidia.",
-  "link": "https://epravda.com.ua/svit/huawei-planuye-vipustiti-ponad-2-milyoni-chipiv-dlya-shtuchnogo-intelektu-u-2027-roci-828843/",
-  "published": "2026-12-18T07:44:00+00:00",
-  "seen": "2026-12-18T08:30:36+00:00"
- },
- {
-  "id": "ef26d8f52343",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Japan Considers Nuclear-Powered Submarines in New Security Plans",
-  "teaser": "Japan will consider introducing nuclear-powered submarines to counter growing threats from China, Tokyo said in an update of defense-planning documents that stated deepening concerns over regional security.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-18/japan-considers-nuclear-powered-submarines-in-new-security-plans",
-  "published": "2026-12-18T07:41:28+00:00",
-  "seen": "2026-12-18T08:30:36+00:00"
- },
- {
-  "id": "020f4007ce1c",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "BOJ Hikes Rates to 30-Year High",
-  "teaser": "Insight with Haslinda Amin, a daily news program featuring in-depth, high-profile interviews and analysis to give viewers the complete picture on the stories that matter. The show features prominent leaders spanning the worlds of business, finance, politics and culture. (Source:…",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-18/insight-with-haslinda-amin-12-18-2026-video",
-  "published": "2026-12-18T07:34:34+00:00",
-  "seen": "2026-12-18T08:30:36+00:00"
- },
- {
-  "id": "7ae0aded7702",
-  "source": "Економічна правда",
-  "lang": "uk",
-  "weight": 7,
-  "title": "Ціна монетарних ілюзій",
-  "teaser": "Дешеві кредити, слабша гривня і вільний валютний ринок здаються простими рецептами економічного зростання. Насправді кожен із них може обернутися інфляцією і втратою довіри до національної валюти. Що Україні потрібно замість цих ілюзій?",
-  "link": "https://epravda.com.ua/finances/ekonomichna-politika-ukrajini-valyutniy-kurs-kredituvannya-investiciji-828844/",
-  "published": "2026-12-18T07:20:00+00:00",
   "seen": "2026-12-18T08:30:36+00:00"
  }
 ]
