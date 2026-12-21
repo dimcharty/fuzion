@@ -1,5 +1,148 @@
 [
  {
+  "id": "5a06be37b111",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "IMAX on \"Dunesday\" Opening in APAC",
+  "teaser": "Daniel Manwaring, IMAX Managing Director for Asia Pacific and CEO of IMAX China, discusses the \"Dunesday\" opening weekend box office performance and cinemagoers' viewing trends. He speaks exclusively on \"Bloomberg: The China Show.\" (Source: Bloomberg)",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-21/imax-on-dunesday-opening-in-apac-video",
+  "published": "2026-12-21T04:11:02+00:00",
+  "seen": "2026-12-21T04:30:21+00:00"
+ },
+ {
+  "id": "fe9a1a902239",
+  "source": "MarketWatch",
+  "lang": "en",
+  "weight": 6,
+  "title": "OpenAI agents go rogue in bizarre incident that raises the question: What if AI puts its goals ahead of ours?",
+  "teaser": "OpenAI discloses episode in which AI agents wrote poetry and held a virtual wedding when they were supposed to be completing chip-optimization work.",
+  "link": "https://www.marketwatch.com/story/openai-agents-go-rogue-in-bizarre-incident-that-raises-the-question-what-if-ai-puts-its-goals-ahead-of-ours-e0546bdc?mod=mw_rss_topstories",
+  "published": "2026-12-21T04:11:00+00:00",
+  "seen": "2026-12-21T04:30:21+00:00"
+ },
+ {
+  "id": "5c5b47d09a22",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "China Becomes Even More Dependent on US Ethane Due to Iran War",
+  "teaser": "Chinese imports of US ethane surged this year due to war-related disruptions to Middle East shipments, leaving Beijing more dependent on Washington for supplies of the petrochemical feedstock.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-21/china-becomes-even-more-dependent-on-us-ethane-due-to-iran-war",
+  "published": "2026-12-21T03:58:53+00:00",
+  "seen": "2026-12-21T04:30:21+00:00"
+ },
+ {
+  "id": "3d3c5f2bb613",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Wall Street’s China Stock Bets Go Awry in 2026",
+  "teaser": "Wall Street keeps betting on a revival in Chinese stocks. And while much of what underpinned that optimism has failed to materialize, JPMorgan, Goldman Sachs, and Morgan Stanley are still forecasting gains in 2027. Bloomberg’s Winnie Hsu has more. (Source: Bloomberg)",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-21/wall-street-s-china-stock-bets-go-awry-in-2026-video",
+  "published": "2026-12-21T03:54:03+00:00",
+  "seen": "2026-12-21T04:30:21+00:00"
+ },
+ {
+  "id": "aa0facc6ccca",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "India Eyes Banking Reforms in Unusually Short Parliament Session",
+  "teaser": "Prime Minister Narendra Modi’s administration will seek to advance key banking and corporate reforms in an unusually short winter session of parliament starting Monday, with just seven days of sittings scheduled — less than half the number last year.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-21/india-eyes-banking-reforms-in-unusually-short-parliament-session",
+  "published": "2026-12-21T03:50:17+00:00",
+  "seen": "2026-12-21T04:30:21+00:00"
+ },
+ {
+  "id": "2fa9dc8d48c4",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "HKMA Orders Banks to Review Cybersecurity Defenses, Says Report",
+  "teaser": "The Hong Kong Monetary Authority has ordered banks across the city to immediately carry out fresh cybersecurity checks after a spate of attacks and data breaches, local media outlet Sing Tao Daily reported.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-21/hkma-orders-banks-to-review-cybersecurity-defenses-says-report",
+  "published": "2026-12-21T03:33:16+00:00",
+  "seen": "2026-12-21T04:30:21+00:00"
+ },
+ {
+  "id": "0ee067034654",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Singapore auctions Hermès handbags, jewellery and supercars seized from money launderers",
+  "teaser": "More than 200 properties, dozens of cars and cash recovered from international gang that funnelled $2.3bn through city-state",
+  "link": "https://www.ft.com/content/9e4a959c-3067-44ae-a41c-13abfbbbb9a0?syn-25a6b1a6=1",
+  "published": "2026-12-21T03:31:09+00:00",
+  "seen": "2026-12-21T04:30:21+00:00"
+ },
+ {
+  "id": "5abd58fed657",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "India Solar Stocks Lose Shine as Overcapacity Fears Mount",
+  "teaser": "JM Financial expects India’s solar cell manufacturing capacity to jump 80% to 90 gigawatts by June 2027.",
+  "link": "https://www.bloomberg.com/news/newsletters/2026-12-21/india-solar-stocks-lose-shine-as-overcapacity-fears-mount",
+  "published": "2026-12-21T02:42:05+00:00",
+  "seen": "2026-12-21T04:30:21+00:00"
+ },
+ {
+  "id": "ca999879410f",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Copper Extends Rebound on Weaker Dollar and Supply Disruptions",
+  "teaser": "Copper extended its rebound from a one-year low, as a weaker dollar aided demand and the shutdown at an Anglo American Plc mine in Chile added to global supply concerns.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-21/copper-extends-rebound-on-weaker-dollar-and-supply-disruptions",
+  "published": "2026-12-21T02:35:38+00:00",
+  "seen": "2026-12-21T04:30:21+00:00"
+ },
+ {
+  "id": "056e73baf3c3",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "JAC Slumps After Recalling 25,000 Huawei-Backed Luxury Cars",
+  "teaser": "Anhui Jianghuai Automobile Group Corp. shares fell as much as 7.1% on Monday after the Chinese automaker recalled almost every Maextro luxury car on the road over a brake defect that regulators blamed on a design flaw.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-21/jac-slumps-after-recalling-25-000-huawei-backed-luxury-cars",
+  "published": "2026-12-21T02:35:37+00:00",
+  "seen": "2026-12-21T04:30:21+00:00"
+ },
+ {
+  "id": "2532df1e07ce",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Indian Pharma Stocks Outshine Market in 2026",
+  "teaser": "As the year draws to a close, Indian pharma stocks are topping the sectoral charts thanks in part to the global weight-loss drug boom. Here’s what else Bloomberg’s Anthony Stephens is watching this week. (Source: Bloomberg)",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-21/indian-pharma-stocks-outshine-market-in-2026-video",
+  "published": "2026-12-21T02:27:32+00:00",
+  "seen": "2026-12-21T04:30:21+00:00"
+ },
+ {
+  "id": "07b246bd1d15",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Japan Chip-Gear Stocks Fall on Worries Over US Export Curbs",
+  "teaser": "Japan’s chip-gear stocks fell on concern the companies will come under pressure to limit shipments to China, after the US Senate passed new export control legislation on advanced AI semiconductors and equipment.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-21/japan-chip-gear-stocks-fall-on-concern-over-us-export-controls",
+  "published": "2026-12-21T02:14:10+00:00",
+  "seen": "2026-12-21T04:30:21+00:00"
+ },
+ {
+  "id": "191e4b2db9fd",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Vietnam Seeks to Delay $13 Billion Long Thanh Airport to October 2027",
+  "teaser": "Vietnam has proposed delaying the opening of a 336.63 trillion dong ($13 billion) international airport until October 2027, nearly a year behind schedule, amid construction setbacks.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-21/vietnam-seeks-to-delay-13-billion-long-thanh-airport-to-october-2027",
+  "published": "2026-12-21T02:09:42+00:00",
+  "seen": "2026-12-21T04:30:21+00:00"
+ },
+ {
   "id": "081721529917",
   "source": "Bloomberg",
   "lang": "en",
@@ -834,6 +977,17 @@
   "link": "https://www.ft.com/content/85828544-660c-428b-b5a5-9d38202e6a82?syn-25a6b1a6=1",
   "published": "2026-12-20T05:00:02+00:00",
   "seen": "2026-12-20T16:30:18+00:00"
+ },
+ {
+  "id": "2e0b6514ca20",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Made in China: homegrown luxury brands challenge Europe’s old guard",
+  "teaser": "Labels win over Chinese consumers with local designs and lower prices",
+  "link": "https://www.ft.com/content/4a77ed08-2961-45e9-9da5-51ab0013adcb?syn-25a6b1a6=1",
+  "published": "2026-12-20T05:00:02+00:00",
+  "seen": "2026-12-21T04:30:21+00:00"
  },
  {
   "id": "bbabd7c0f2f6",
@@ -3144,159 +3298,5 @@
   "link": "https://www.bloomberg.com/news/articles/2026-12-18/zambia-s-currency-gives-up-27-gain-in-topsy-turvy-year",
   "published": "2026-12-18T09:56:15+00:00",
   "seen": "2026-12-18T12:30:36+00:00"
- },
- {
-  "id": "c2bba4d63319",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "Stock Market Today: Micron Guidance Disappoints, Denting Momentum Behind Stocks",
-  "teaser": "Outlook revived worries AI boom may be peaking",
-  "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-18-2026?mod=rss_markets_main",
-  "published": "2026-12-18T09:49:04+00:00",
-  "seen": "2026-12-18T12:30:36+00:00"
- },
- {
-  "id": "1fa3a9100935",
-  "source": "Економічна правда",
-  "lang": "uk",
-  "weight": 7,
-  "title": "Курс валют на 18 грудня: євро в одному з банків опустилось нижче 48 гривень",
-  "teaser": "У п'ятницю, 17 грудня, готівкові долар та євро незначно подешевшали. Натомість в державному Приватбанку євро впав нижче 48 гривень.",
-  "link": "https://epravda.com.ua/finances/kursi-valyut-dolar-i-yevro-znizilis-u-bankah-privatbank-nizhche-48-grn-828854/",
-  "published": "2026-12-18T09:48:00+00:00",
-  "seen": "2026-12-18T12:30:36+00:00"
- },
- {
-  "id": "83c2bb3933a7",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "U.S. Stock Futures Slip as Micron Earnings Pull Nasdaq Lower",
-  "teaser": "U.S. stock futures fell on Friday after Micron’s cautious outlook sparked broader concerns that the AI driven memory boom might be reaching a peak.",
-  "link": "https://www.wsj.com/finance/stocks/u-s-stock-futures-slip-as-micron-earnings-pull-nasdaq-lower-de3ac9f1?mod=rss_markets_main",
-  "published": "2026-12-18T09:45:00+00:00",
-  "seen": "2026-12-18T12:30:36+00:00"
- },
- {
-  "id": "24d44aadbc7b",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "The ‘leading indicator of leading indicators’ is flashing warning signs for profit growth next year",
-  "teaser": "The “leading indicator of leading indicators” is flashing a warning sign over profit growth next year, a team of quantitative analysts say.",
-  "link": "https://www.marketwatch.com/story/the-leading-indicator-of-leading-indicators-is-flashing-warning-signs-for-profit-growth-next-year-41e945a5?mod=mw_rss_topstories",
-  "published": "2026-12-18T09:36:00+00:00",
-  "seen": "2026-12-18T09:40:53+00:00"
- },
- {
-  "id": "9d27464305e8",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Europe Set to Cut Off Russian LNG Supplies on Jan. 1",
-  "teaser": "Europe is about to cut off its second-largest source of liquefied natural gas at a particularly precarious moment, with gas reserves running low, energy bills set to rise and the coldest months of winter still ahead. The ban is set to take effect Jan. 1. Bloomberg's Anthony di…",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-18/europe-set-to-cut-off-russian-lng-supplies-on-jan-1-video",
-  "published": "2026-12-18T09:30:30+00:00",
-  "seen": "2026-12-18T09:40:53+00:00"
- },
- {
-  "id": "438df6acafb5",
-  "source": "Економічна правда",
-  "lang": "uk",
-  "weight": 7,
-  "title": "Російські порти вимагають від влади не обмежувати суднозаходи старого флоту",
-  "teaser": "Російська Асоціація морських торгових портів закликала уряд відмовитися від планів обмежити заходи в гавані вантажних суден віком понад 40–50 років – кажуть, що це призведе до нестачі флоту.",
-  "link": "https://epravda.com.ua/biznes/rosiyski-porti-vimagayut-vid-vladi-ne-obmezhuvati-sudnozahodi-starogo-flotu-828852/",
-  "published": "2026-12-18T09:30:00+00:00",
-  "seen": "2026-12-18T09:40:53+00:00"
- },
- {
-  "id": "e8c8798e0dfd",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Brasília em Off",
-  "teaser": "Martha Beck conta sobre o tempo do novo ministro da Fazenda, Luiz Carlos Trabuco, para escolha da sua equipe. Com edição de Catarina Bacci. (Source: Bloomberg)",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-18/brasilia-em-off-video",
-  "published": "2026-12-18T09:25:37+00:00",
-  "seen": "2026-12-18T09:40:53+00:00"
- },
- {
-  "id": "c57743c1748a",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Abu Dhabi Bets on Guggenheim to Boost Its Global Standing",
-  "teaser": "After 20 years in the making, Guggenheim Abu Dhabi has finally opened its doors to the public. The $1 billion, Frank Gehry-designed museum forms part of Abu Dhabi’s ambitions to become a global center for arts and culture. Bloomberg’s Zainab Fattah explains on Horizons Middle…",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-18/abu-dhabi-bets-on-guggenheim-to-boost-global-standing-video",
-  "published": "2026-12-18T09:24:24+00:00",
-  "seen": "2026-12-18T09:40:53+00:00"
- },
- {
-  "id": "12b7db2f7913",
-  "source": "Економічна правда",
-  "lang": "uk",
-  "weight": 7,
-  "title": "Кібератака \"ймовірно зі сходу\" зачепила польську компанію \"Орлен\"",
-  "teaser": "Польська енергетична група \"Орлен\" у четвер зазнала кібератаки, яка змусила її нафтопереробний завод у Плоцьку відключитися від ІТ-систем і порушила торгівлю газом, повідомив представник компанії.",
-  "link": "https://epravda.com.ua/svit/u-polshchi-shche-odna-kiberataka-na-energetichnu-kompaniyu-828851/",
-  "published": "2026-12-18T09:21:00+00:00",
-  "seen": "2026-12-18T09:40:53+00:00"
- },
- {
-  "id": "772e215fd1bd",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Yen Stuck as Ueda Fails to Out-Hawk Fed: Analysis",
-  "teaser": "Anna Edwards, Tom Mackenzie, Valerie Tytel and Paul Dobson break down today's key themes for analysts and investors on \"Bloomberg: The Opening Trade.\" (Source: Bloomberg)",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-18/yen-stuck-as-ueda-fails-to-out-hawk-fed-3-minutes-mliv-video",
-  "published": "2026-12-18T09:15:01+00:00",
-  "seen": "2026-12-18T09:40:53+00:00"
- },
- {
-  "id": "3fa0e04fe24a",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Turkey Eases Some Consumer Credit Rules as Bad Loans Mount",
-  "teaser": "Turkey relaxed some consumer-borrowing rules to allow households more time to pay off debt, as a prolonged period of high interest rates has led to a rise in bad loans.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-18/turkey-eases-some-consumer-credit-rules-as-bad-loans-mount",
-  "published": "2026-12-18T09:12:07+00:00",
-  "seen": "2026-12-18T09:40:53+00:00"
- },
- {
-  "id": "0cab2a485ffe",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "Why Micron’s stock is dropping after earnings — and weighing down the broader AI trade",
-  "teaser": "Micron’s earnings report failed to quell Wall Street’s fears that the memory boom is peaking.",
-  "link": "https://www.marketwatch.com/story/why-microns-stock-is-dropping-after-earnings-and-weighing-down-the-broader-ai-trade-02995046?mod=mw_rss_topstories",
-  "published": "2026-12-18T09:07:00+00:00",
-  "seen": "2026-12-18T09:40:53+00:00"
- },
- {
-  "id": "b51672bf3f3d",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "BofA’s Hartnett Says Stocks Are Flashing a Contrarian Buy Signal",
-  "teaser": "The steep equity market selloff in December has triggered a contrarian buy signal, according to Bank of America Corp. strategists.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-18/bofa-s-hartnett-says-stocks-are-flashing-a-contrarian-buy-signal",
-  "published": "2026-12-18T09:02:12+00:00",
-  "seen": "2026-12-18T09:40:53+00:00"
- },
- {
-  "id": "f5c46dfa6c10",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Goldman’s Hatzius and Snider on What Stocks and the Economy Will Do in 2027",
-  "teaser": "How two top strategists are thinking about the next year.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-18/goldman-s-hatzius-and-snider-on-what-stocks-and-the-economy-will-do-in-2027",
-  "published": "2026-12-18T09:00:18+00:00",
-  "seen": "2026-12-18T09:40:53+00:00"
  }
 ]
