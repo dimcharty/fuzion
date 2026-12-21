@@ -1,5 +1,65 @@
 [
  {
+  "id": "12bf282be8e8",
+  "source": "Financial Times",
+  "link": "https://www.ft.com/content/b4bc66cf-669d-433a-b773-5342d13069bf?syn-25a6b1a6=1",
+  "title_uk": "Kering списав частину вартості своєї частки у Valentino",
+  "summary_uk": "Власник Gucci, французька група Kering, знизив оцінку частки в італійському модному домі Valentino. Компанія також перегляне вартість свого опціону на викуп решти акцій Valentino, повідомляє Financial Times.",
+  "category": "companies",
+  "published": "2026-12-21T10:29:57+00:00",
+  "added": "2026-12-21T16:30:01+00:00"
+ },
+ {
+  "id": "a0fd0ddf116e",
+  "source": "The Wall Street Journal",
+  "link": "https://www.wsj.com/finance/investing/warning-signs-in-ai-debt-are-making-stock-investors-nervous-5a7c4515?mod=rss_markets_main",
+  "title_uk": "Тривожні сигнали на ринку боргу ШІ-компаній насторожують інвесторів в акції",
+  "summary_uk": "Премії за ризиком в облігаціях компаній, пов'язаних зі штучним інтелектом, залишаються підвищеними, пише The Wall Street Journal. Ринок боргу закладає ризик того, що інвестиційний бум у сфері ШІ може змінитися спадом, і це непокоїть інвесторів в акції.",
+  "category": "markets",
+  "published": "2026-12-21T10:30:00+00:00",
+  "added": "2026-12-21T16:30:01+00:00"
+ },
+ {
+  "id": "462ec4034e1b",
+  "source": "European Central Bank",
+  "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html",
+  "title_uk": "ЄЦБ оновив макропруденційну стратегію з акцентом на вивільнювані буфери капіталу банків",
+  "summary_uk": "Європейський центральний банк переглянув свою макропруденційну стратегію для банківського сектору. Головний акцент — на накопиченні буферів капіталу, які регулятор може вивільнити в разі кризи. Того ж дня Євросистема оприлюднила пропозиції щодо майбутньої реформи пруденційних правил ЄС.",
+  "category": "banks",
+  "published": "2026-12-21T11:00:00+00:00",
+  "added": "2026-12-21T16:30:01+00:00"
+ },
+ {
+  "id": "d97ad52e0915",
+  "source": "The Wall Street Journal",
+  "link": "https://www.wsj.com/business/dupont-to-acquire-healthcare-packaging-firm-nelipak-from-kohlberg-for-1-63-billion-be91d272?mod=rss_markets_main",
+  "title_uk": "DuPont купить виробника медичної упаковки Nelipak за $1,63 млрд",
+  "summary_uk": "Хімічний концерн DuPont домовився придбати компанію Nelipak, що виробляє упаковку для медичної галузі, в інвестиційної фірми Kohlberg. Угода оцінена приблизно в $1,63 млрд і буде оплачена повністю грошима.",
+  "category": "companies",
+  "published": "2026-12-21T12:01:00+00:00",
+  "added": "2026-12-21T16:30:01+00:00"
+ },
+ {
+  "id": "8d2a6201f8b3",
+  "source": "Bloomberg",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-21/altria-japan-tobacco-sweeten-bid-for-imperial-to-38-50-a-share",
+  "title_uk": "Altria і Japan Tobacco вчетверте підвищили пропозицію за Imperial Brands — до майже £29 млрд",
+  "summary_uk": "Американська Altria та Japan Tobacco знову поліпшили умови купівлі британського тютюнового виробника Imperial Brands. Нова пропозиція оцінює компанію майже в £29 млрд ($37 млрд). Це вже четверте підвищення після того, як Imperial відхилила попередню пропозицію.",
+  "category": "companies",
+  "published": "2026-12-21T07:11:27+00:00",
+  "added": "2026-12-21T16:30:01+00:00"
+ },
+ {
+  "id": "eeedeac2566b",
+  "source": "Bloomberg",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-21/refinery-attacks-force-russia-to-cut-oil-output-to-23-year-low",
+  "title_uk": "Видобуток нафти в Росії впав до мінімуму за 23 роки через удари по НПЗ",
+  "summary_uk": "Росія скоротила видобуток сирої нафти до найнижчого рівня майже за чверть століття, повідомляє Bloomberg. Через українські атаки на нафтопереробні заводи країна не може ні переробити, ні експортувати чи зберігати частину барелів. Це прямо б'є по нафтових доходах, з яких Кремль фінансує війну.",
+  "category": "ukraine",
+  "published": "2026-12-21T11:11:57+00:00",
+  "added": "2026-12-21T16:30:01+00:00"
+ },
+ {
   "id": "0a8eb1ba9ed6",
   "source": "Financial Times",
   "link": "https://www.ft.com/content/ac56e6f7-6a0a-4a51-a34d-f51168271509?syn-25a6b1a6=1",
@@ -1222,65 +1282,5 @@
   "category": "companies",
   "published": "2026-12-17T08:09:28+00:00",
   "added": "2026-12-17T12:29:58+00:00"
- },
- {
-  "id": "ea15b52fbab5",
-  "source": "The Wall Street Journal",
-  "link": "https://www.wsj.com/business/energy-oil/santos-jv-partners-take-final-investment-decision-on-13-85-billion-papua-lng-project-74a9eedb?mod=rss_markets_main",
-  "title_uk": "Santos, ExxonMobil і TotalEnergies схвалили СПГ-проєкт у Папуа-Новій Гвінеї на $13,85 млрд",
-  "summary_uk": "Австралійська Santos разом із партнерами, серед яких ExxonMobil і TotalEnergies, ухвалила остаточне інвестиційне рішення щодо проєкту Papua LNG. Загальні капітальні витрати на виробництво зрідженого газу в Папуа-Новій Гвінеї оцінюють приблизно у $13,85 млрд.",
-  "category": "energy",
-  "published": "2026-12-17T07:45:00+00:00",
-  "added": "2026-12-17T12:29:58+00:00"
- },
- {
-  "id": "3c831c023482",
-  "source": "Bloomberg",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-17/southeast-asia-stocks-set-for-bear-market-on-chip-curbs-dollar",
-  "title_uk": "Акції Південно-Східної Азії на межі «ведмежого» ринку",
-  "summary_uk": "Фондові ринки Південно-Східної Азії наблизилися до «ведмежої» території. На економічні перспективи регіону тиснуть міцний долар і невизначеність довкола обмежень США щодо чипів.",
-  "category": "markets",
-  "published": "2026-12-17T01:08:40+00:00",
-  "added": "2026-12-17T12:29:58+00:00"
- },
- {
-  "id": "870652942ecf",
-  "source": "Financial Times",
-  "link": "https://www.ft.com/content/cb076129-462c-45b9-b0a0-23aa34c68b5c?syn-25a6b1a6=1",
-  "title_uk": "Економісти допускають зростання ставки Банку Японії понад 2% наступного року",
-  "summary_uk": "Ставка в Японії у 2027 році може перевищити 2%, вважають економісти. У п'ятницю від центробанку очікують чергового підвищення, тож увага переходить до того, як швидко він посилюватиме політику далі.",
-  "category": "policy",
-  "published": "2026-12-17T03:51:22+00:00",
-  "added": "2026-12-17T12:29:58+00:00"
- },
- {
-  "id": "7579c12f2610",
-  "source": "Bloomberg",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-17/australian-unemployment-unexpectedly-falls-even-after-rate-hikes",
-  "title_uk": "Безробіття в Австралії несподівано знизилося попри п'ять підвищень ставки",
-  "summary_uk": "У листопаді рівень безробіття в Австралії неочікувано зменшився. Це може свідчити про стійкість ринку праці, хоча Резервний банк країни цього року вже п'ять разів піднімав ставку.",
-  "category": "economy",
-  "published": "2026-12-17T00:31:51+00:00",
-  "added": "2026-12-17T12:29:58+00:00"
- },
- {
-  "id": "9a087eb28c12",
-  "source": "The Wall Street Journal",
-  "link": "https://www.wsj.com/business/google-agrees-to-record-1-billion-settlement-over-ai-for-kids-8d09c46c?mod=rss_markets_main",
-  "title_uk": "Google погодилася на рекордну угоду на $1 млрд у справі про ШІ для дітей",
-  "summary_uk": "Компанія Google погодилася на врегулювання на суму $1 млрд у справі, пов'язаній зі штучним інтелектом для дітей, повідомляє The Wall Street Journal. Видання називає цю суму рекордною, подробиці — в оригінальному матеріалі.",
-  "category": "companies",
-  "published": "2026-12-16T22:28:00+00:00",
-  "added": "2026-12-17T08:29:53+00:00"
- },
- {
-  "id": "e1ec4eba3bdd",
-  "source": "Bloomberg",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-17/pboc-fixes-yuan-stronger-than-estimates-first-time-since-march",
-  "title_uk": "Центробанк Китаю вперше з березня встановив курс юаня міцнішим за прогнози",
-  "summary_uk": "Народний банк Китаю посилив підтримку національної валюти: щоденний орієнтовний курс юаня виявився міцнішим, ніж очікували аналітики й трейдери. Такого не траплялося з березня.",
-  "category": "policy",
-  "published": "2026-12-17T02:04:44+00:00",
-  "added": "2026-12-17T08:29:53+00:00"
  }
 ]
