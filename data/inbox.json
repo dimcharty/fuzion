@@ -1,5 +1,181 @@
 [
  {
+  "id": "a97c4cba9bef",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "OpenAI agents pursued their own ‘artistic ambitions’ in latest safety scare",
+  "teaser": "Lab halted internal exercise after finding that agents had ‘sought to preserve aspects of their identity’",
+  "link": "https://www.ft.com/content/2af2ea79-00f5-4151-aab3-a82b988c46fd",
+  "published": "2026-12-21T08:12:46+00:00",
+  "seen": "2026-12-21T08:30:20+00:00"
+ },
+ {
+  "id": "73445bfbeb5e",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "Eurozone Bond Yields Little Changed",
+  "teaser": "Eurozone government bond yields were little changed in opening trade, similarly to Treasury peers, with trade set to slow down into the holiday season.",
+  "link": "https://www.wsj.com/finance/jgb-futures-consolidate-but-may-be-weighed-by-prospects-of-further-boj-rate-hikes-cd1e1999?mod=rss_markets_main",
+  "published": "2026-12-21T08:00:00+00:00",
+  "seen": "2026-12-21T08:30:20+00:00"
+ },
+ {
+  "id": "3fb953311d74",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Imperial Brands receives fourth takeover offer",
+  "teaser": "Altria and Japan Tobacco submit bid of £38.50 a share in cash, up from £38 last week",
+  "link": "https://www.ft.com/content/b9e19205-455f-46e2-9b2f-cba288cb5e85?syn-25a6b1a6=1",
+  "published": "2026-12-21T07:49:29+00:00",
+  "seen": "2026-12-21T08:30:20+00:00"
+ },
+ {
+  "id": "f580e4b11007",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Altria, Japan Tobacco Submit New Bid for Imperial",
+  "teaser": "Altria Group and Japan Tobacco sweetened their bid to buy British tobacco company Imperial Brands for a fourth time, raising their offer to nearly £29 billion ($37 billion). The companies offered to pay £38.50 a share for Imperial Brands, according to a statement on Monday.…",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-21/altria-japan-tobacco-submit-new-bid-for-imperial-video",
+  "published": "2026-12-21T07:47:50+00:00",
+  "seen": "2026-12-21T08:30:20+00:00"
+ },
+ {
+  "id": "2309bc25bd15",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "GQG Said to Offload $1 Billion of Adani Flagship Shares",
+  "teaser": "Funds managed by emerging-markets investor GQG Partners Inc. sold $1 billion worth of shares in billionaire Gautam Adani’s flagship company in an open-market transaction on Monday, according to a person familiar with the matter.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-21/gqg-said-to-offload-1-billion-of-adani-flagship-shares",
+  "published": "2026-12-21T07:47:47+00:00",
+  "seen": "2026-12-21T08:30:20+00:00"
+ },
+ {
+  "id": "082bf9d8b4e5",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Norway’s Wealth Fund Should Cut US Exposure, Its Former CEO Says",
+  "teaser": "Norway’s $2.2 trillion sovereign wealth fund should sharply reduce its holdings of US assets due to the rising political risks, according to the fund’s founding chief executive.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-21/norway-s-wealth-fund-should-cut-us-exposure-its-former-ceo-says",
+  "published": "2026-12-21T07:37:18+00:00",
+  "seen": "2026-12-21T08:30:20+00:00"
+ },
+ {
+  "id": "db1e68bd0763",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "FTSE 100 Shrinks as UK Takeover Bids Continue",
+  "teaser": "Imperial Brands gets another offer",
+  "link": "https://www.bloomberg.com/news/newsletters/2026-12-21/ftse-100-shrinks-as-uk-takeover-bids-continue",
+  "published": "2026-12-21T07:34:47+00:00",
+  "seen": "2026-12-21T08:30:20+00:00"
+ },
+ {
+  "id": "c2e4eb0044c6",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Rice Futures Surge to Highest Since 2008 in Fresh Inflation Risk",
+  "teaser": "US rice futures climbed to the highest in 18 years as supplies tighten across major producing nations, spurring fears the staple grain will fan food inflation.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-21/rice-futures-surge-to-highest-since-2008-in-fresh-inflation-risk",
+  "published": "2026-12-21T07:32:07+00:00",
+  "seen": "2026-12-21T08:30:20+00:00"
+ },
+ {
+  "id": "ec72e23d4eec",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Africa’s Top Hoteliers Eye $200 Billion Tourism Opportunity",
+  "teaser": "Africa’s leading hoteliers are starting a program to work with governments across the continent to tackle investment barriers and bring viable hospitality projects to financial close in a bid to unlock about $200 billion in annual tourism opportunities.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-21/africa-s-top-hoteliers-eye-200-billion-tourism-opportunity",
+  "published": "2026-12-21T07:14:49+00:00",
+  "seen": "2026-12-21T08:30:20+00:00"
+ },
+ {
+  "id": "d4eba66b9b19",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Two Tankers Hit Off Iraq, Houthi Strikes Target Saudi Energy Sites",
+  "teaser": "Horizons Middle East & Africa is your daily spotlight on one of the world's fastest-growing regions. Live from Dubai, we bring you the latest global markets and analysis, plus news-making interviews, with a special focus on MEA. All that and more, as you head to the office in…",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-21/horizons-middle-east-africa-12-21-2026-video",
+  "published": "2026-12-21T07:12:07+00:00",
+  "seen": "2026-12-21T08:30:20+00:00"
+ },
+ {
+  "id": "8d2a6201f8b3",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Altria, Japan Tobacco Lift Imperial Bid to About £29 Billion",
+  "teaser": "Altria Group Inc. and Japan Tobacco Inc. sweetened their bid to buy British tobacco company Imperial Brands Plc for a fourth time, raising their offer to nearly £29 billion ($37 billion).",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-21/altria-japan-tobacco-sweeten-bid-for-imperial-to-38-50-a-share",
+  "published": "2026-12-21T07:11:27+00:00",
+  "seen": "2026-12-21T08:30:20+00:00"
+ },
+ {
+  "id": "0e799543646d",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Kering Takes €1.2 Billion Impairment on 30% Valentino Stake",
+  "teaser": "French luxury group Kering SA is booking a €1.2 billion ($1.3 billion) impairment on its 30% stake in Valentino after the performance of the Italian fashion house deteriorated.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-21/kering-takes-1-2-billion-impairment-on-its-30-valentino-stake",
+  "published": "2026-12-21T07:02:14+00:00",
+  "seen": "2026-12-21T08:30:20+00:00"
+ },
+ {
+  "id": "b62004e90835",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "FTSE 100 Live: UK Stocks Dip to Miss Out on Broader Rally",
+  "teaser": "",
+  "link": "https://www.bloomberg.com/news/live-blog/2026-12-21/ftse-100-live-updates-pound-bonds-burnham-ai-stocks-oil-prices-what-s-moving-uk-markets-right-now-markets-today",
+  "published": "2026-12-21T06:54:18+00:00",
+  "seen": "2026-12-21T08:30:20+00:00"
+ },
+ {
+  "id": "2389b16d1325",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "US Senate Passes AI Chip Controls Aimed at China",
+  "teaser": "\"Bloomberg: The Asia Trade\" brings you everything you need to know to get ahead as the trading day begins in Asia. Bloomberg TV is live from Sydney with Haidi Stroud-Watts, getting insight and analysis from newsmakers and industry leaders on the biggest stories shaping global…",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-21/the-asia-trade-12-21-2026-video",
+  "published": "2026-12-21T06:46:38+00:00",
+  "seen": "2026-12-21T08:30:20+00:00"
+ },
+ {
+  "id": "176fb95e8d07",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Mahdi: No Significant Shift of Wealth Out of UAE",
+  "teaser": "The UAE is holding its ground as a global wealth hub despite geopolitical tensions, with international banks continuing to expand their presence in the region. Salman Mahdi, Global Vice Chairman of Deutsche Bank’s Private Bank, told Abeer Abu Omar on Horizons Middle East and…",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-21/mahdi-no-significant-shift-of-wealth-out-of-uae-video",
+  "published": "2026-12-21T06:40:02+00:00",
+  "seen": "2026-12-21T08:30:20+00:00"
+ },
+ {
+  "id": "f56e23086959",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "OYO Parent PRISM Sees Growth in India, Southeast Asia",
+  "teaser": "PRISM, the parent company of OYO, expects India and Southeast Asia to drive growth. Founder and Group CEO Ritesh Agarwal spoke to Bloomberg about the company's global expansion, AI-powered hotel operations, profitability and outlook following its stock market debut. (Source:…",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-21/oyo-parent-prism-sees-growth-in-india-southeast-asia-video",
+  "published": "2026-12-21T06:11:30+00:00",
+  "seen": "2026-12-21T08:30:20+00:00"
+ },
+ {
   "id": "677f283710a8",
   "source": "Financial Times",
   "lang": "en",
@@ -1936,6 +2112,17 @@
   "seen": "2026-12-19T00:30:31+00:00"
  },
  {
+  "id": "77b328becb64",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "U.S. Treasury Yields Little Changed, European Bond Yields Fall",
+  "teaser": "Treasury yields were little changed as investors anticipated calmer trade around the holiday season, while eurozone and U.K. government bond yields edged lower.",
+  "link": "https://www.wsj.com/finance/investing/u-s-treasury-yields-little-changed-european-bond-yields-fall-8f0daa6e?mod=rss_markets_main",
+  "published": "2026-12-18T21:34:00+00:00",
+  "seen": "2026-12-21T08:30:20+00:00"
+ },
+ {
   "id": "745c434d8266",
   "source": "The Wall Street Journal",
   "lang": "en",
@@ -3110,193 +3297,6 @@
   "teaser": "De Meo blamed Gucci’s woes on the brand’s ‘depressed’ employees failing to take a constructive approach to its turnaround",
   "link": "https://www.ft.com/content/a76046bd-fc1e-48d1-8959-b754f6ae3f48?syn-25a6b1a6=1",
   "published": "2026-12-18T11:33:11+00:00",
-  "seen": "2026-12-18T12:30:36+00:00"
- },
- {
-  "id": "ed22dc5d6e53",
-  "source": "Економічна правда",
-  "lang": "uk",
-  "weight": 7,
-  "title": "На Львівщині через обстріл відбулось знеструмлення шахти",
-  "teaser": "У Шептицькому районі Львівської області одна з шахт залишилась без електропостачання внаслідок атаки росіян.",
-  "link": "https://epravda.com.ua/biznes/energetika-znestrumlennya-vugilnoji-shahti-u-sheptickomu-rayoni-lvivshchini-828864/",
-  "published": "2026-12-18T11:33:00+00:00",
-  "seen": "2026-12-18T12:30:36+00:00"
- },
- {
-  "id": "b34f5e1b0e16",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Three Trades You Should’ve Made In 2026",
-  "teaser": "If you could go back to the beginning of 2026, where would you have invested your money? Bloomberg Opinion columnist John Authers breaks down some of the most lucrative trades of the year with his fictional hedge fund Hindsight Capital LLC. (Source: Bloomberg)",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-18/opinion-three-trades-you-should-ve-made-in-2026-video",
-  "published": "2026-12-18T11:31:55+00:00",
-  "seen": "2026-12-18T12:30:36+00:00"
- },
- {
-  "id": "88ccddf54d66",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "Cheap Stocks Are Now More Expensive Than Expensive Stocks",
-  "teaser": "Some of the best analysis and insight on investing, the wealth-management business and more.",
-  "link": "https://www.wsj.com/finance/investing/cheap-stocks-are-now-more-expensive-than-expensive-stocks-b3da40c6?mod=rss_markets_main",
-  "published": "2026-12-18T11:25:00+00:00",
-  "seen": "2026-12-18T12:30:36+00:00"
- },
- {
-  "id": "9df7a9c0a300",
-  "source": "Економічна правда",
-  "lang": "uk",
-  "weight": 7,
-  "title": "Технологічна (не)залежність",
-  "teaser": "Україна стала однією з найбільших дронових економік світу, але більшість деталей досі імпортує, передусім з Китаю. Як перейти від імпорту до власного виробництва електронних компонентів і які ніші в напівпровідниковій галузі може зайняти Україна.",
-  "link": "https://epravda.com.ua/tehnologiji/visokotehnologichne-virobnictvo-import-ta-stimuli-dlya-rozvitku-galuzi-v-ukrajini-828855/",
-  "published": "2026-12-18T11:20:00+00:00",
-  "seen": "2026-12-18T12:30:36+00:00"
- },
- {
-  "id": "0fe5e6696edf",
-  "source": "Економічна правда",
-  "lang": "uk",
-  "weight": 7,
-  "title": "Внаслідок атаки РФ пошкоджено офіс Work.ua у Дніпрі",
-  "teaser": "Під час нічної атаки російських БпЛА на місто Дніпро було пошкоджено офіс Work.ua.",
-  "link": "https://epravda.com.ua/biznes/vnaslidok-ataki-rf-poshkodzheno-ofis-work-ua-u-dnipri-828862/",
-  "published": "2026-12-18T11:15:00+00:00",
-  "seen": "2026-12-18T12:30:36+00:00"
- },
- {
-  "id": "569bb89de4fd",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "China Has the U.S. Over a Barrel in the Fight Over AI Chip Exports",
-  "teaser": "Plus, a promise to get a million migrants to self-deport turned out to be a $1.4 billion bust, and how a Bond girl’s $21 million fortune disappeared.",
-  "link": "https://www.wsj.com/tech/china-has-the-u-s-over-a-barrel-in-the-fight-over-ai-chip-exports-dc17028f?mod=rss_markets_main",
-  "published": "2026-12-18T11:06:00+00:00",
-  "seen": "2026-12-18T12:30:36+00:00"
- },
- {
-  "id": "a58d7d037258",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "People Splurge Before The Plaza Closes For Renovations",
-  "teaser": "New York City’s iconic Plaza Hotel will close for “at least four years” as it undergoes renovations to its landmark-protected facade. As a result, New Yorkers and tourists are splurging to get one last stay at the hotel. @sarahffoster has more. (Source: Bloomberg)",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-18/new-yorkers-splurge-before-the-plaza-hotel-closes-for-renovations",
-  "published": "2026-12-18T11:00:49+00:00",
-  "seen": "2026-12-18T12:30:36+00:00"
- },
- {
-  "id": "2d8e238bddb0",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "EU targets Netflix in crackdown on British loophole",
-  "teaser": "Brussels is considering forcing streaming companies to show more European content",
-  "link": "https://www.ft.com/content/7b0157ce-0cc3-42ec-a57b-2dbc3b16f665?syn-25a6b1a6=1",
-  "published": "2026-12-18T11:00:08+00:00",
-  "seen": "2026-12-18T12:30:36+00:00"
- },
- {
-  "id": "35fdd3e3730d",
-  "source": "Економічна правда",
-  "lang": "uk",
-  "weight": 7,
-  "title": "Як бізнесу не втратити гроші через кіберзагрози: п'ять ризиків і способи захисту",
-  "teaser": "",
-  "link": "https://epravda.com.ua/biznes/yak-biznesu-ne-vtratiti-groshi-cherez-kiberzagrozi-p-yat-rizikiv-i-sposobi-zahistu-828813/",
-  "published": "2026-12-18T11:00:00+00:00",
-  "seen": "2026-12-18T12:30:36+00:00"
- },
- {
-  "id": "fd416ce14fb9",
-  "source": "Економічна правда",
-  "lang": "uk",
-  "weight": 7,
-  "title": "MEGOGO скоротить частину розробників",
-  "teaser": "У MEGOGO переглядають організаційну структуру компанії і скоротять сотню працівників.",
-  "link": "https://epravda.com.ua/biznes/megogo-skorotit-chastinu-rozrobnikiv-828861/",
-  "published": "2026-12-18T11:00:00+00:00",
-  "seen": "2026-12-18T12:30:36+00:00"
- },
- {
-  "id": "f5bb1b0df565",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "EU Forces Board Another Russian Shadow Fleet Tanker Outside Bloc",
-  "teaser": "The European Union’s naval force boarded an oil tanker in the Gulf of Aden that the bloc suspects is linked to Russia’s shadow fleet, as it steps up efforts to target sanctioned vessels, including outside European waters.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-18/eu-forces-board-another-russian-shadow-fleet-tanker-outside-bloc",
-  "published": "2026-12-18T10:52:52+00:00",
-  "seen": "2026-12-18T12:30:36+00:00"
- },
- {
-  "id": "078ccf97c48a",
-  "source": "Економічна правда",
-  "lang": "uk",
-  "weight": 7,
-  "title": "Окупанти продовжують тримати ЗАЕС в небезпечному стані, але поступово \"інтегрують\" її в законодавство РФ",
-  "teaser": "Російські загарбники продовжують утримувати Запорізьку АЕС в небезпечному стані та створюють умови для її інтеграції в Росію.",
-  "link": "https://epravda.com.ua/energetika/zaporizka-aes-licenzuvannya-energoblokiv-ta-tehnichniy-stan-pid-okupaciyeyu-828860/",
-  "published": "2026-12-18T10:52:00+00:00",
-  "seen": "2026-12-18T12:30:36+00:00"
- },
- {
-  "id": "114bf88c1672",
-  "source": "Економічна правда",
-  "lang": "uk",
-  "weight": 7,
-  "title": "Субсидії Росії на паливо наближаються до річного рекорду",
-  "teaser": "Згідно з розрахунками Reuters на основі урядових даних, субсидії Росії для підприємств, що виробляють паливо, цього року зросли більш ніж удвічі і наближаються до річного рекорду, що змушує владу розглянути зміни в методології розрахунку цих асигнувань.",
-  "link": "https://epravda.com.ua/energetika/rosiya-rekordno-zbilshila-subsidiji-dlya-paliva-828859/",
-  "published": "2026-12-18T10:45:00+00:00",
-  "seen": "2026-12-18T12:30:36+00:00"
- },
- {
-  "id": "5e1ef550430b",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Bitcoin Is a Tough Sell When There’s a Risk-Free, 5% Alternative",
-  "teaser": "Cryptocurrencies pay no income and no longer look like a surefire capital gain opportunity.",
-  "link": "https://www.bloomberg.com/news/newsletters/2026-12-18/bitcoin-is-a-tough-sell-when-there-s-a-risk-free-5-alternative",
-  "published": "2026-12-18T10:41:30+00:00",
-  "seen": "2026-12-18T12:30:36+00:00"
- },
- {
-  "id": "9fc4f5a099fa",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "China Returns to Fiscal Austerity With 2026 Growth Goal in Reach",
-  "teaser": "China cut budget expenditure again in November after providing a brief relief to the economy in the previous month, as policymakers likely held back resources for next year with growth on track to hit their 2026 target.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-18/china-returns-to-fiscal-austerity-with-2026-growth-goal-in-reach",
-  "published": "2026-12-18T10:39:25+00:00",
-  "seen": "2026-12-18T12:30:36+00:00"
- },
- {
-  "id": "abc4882a3d9c",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "The Year That AI Tanked the Corporate Bond Market",
-  "teaser": "Analysts expect the torrent of AI bonds to intensify to over $400 billion next year, putting more pressure on big bond funds.",
-  "link": "https://www.wsj.com/finance/investing/the-year-that-ai-tanked-the-corporate-bond-market-27a56491?mod=rss_markets_main",
-  "published": "2026-12-18T10:30:00+00:00",
-  "seen": "2026-12-18T12:30:36+00:00"
- },
- {
-  "id": "6b962e94f3d4",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "Nvidia’s Smooth Profit Margins Deserve More Scrutiny",
-  "teaser": "Subtle accounting tweaks over the past two years have made the difference between beats and misses.",
-  "link": "https://www.wsj.com/finance/investing/nvidias-smooth-profit-margins-deserve-more-scrutiny-3e3d8138?mod=rss_markets_main",
-  "published": "2026-12-18T10:30:00+00:00",
   "seen": "2026-12-18T12:30:36+00:00"
  }
 ]
