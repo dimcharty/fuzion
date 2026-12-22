@@ -1,5 +1,16 @@
 [
  {
+  "id": "ea885dd3f4c0",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Stocks Can Extend Higher but Face Tough 2027: Market Analysis",
+  "teaser": "Anna Edwards, Tom Mackenzie and Adam Linton break down today's key themes for analysts and investors on \"Bloomberg: The Opening Trade.\" (Source: Bloomberg)",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-22/stocks-can-extend-higher-but-face-tough-2027-3-min-mliv-video",
+  "published": "2026-12-22T08:28:57+00:00",
+  "seen": "2026-12-22T08:58:03+00:00"
+ },
+ {
   "id": "008a9ea7dc41",
   "source": "Bloomberg",
   "lang": "en",
@@ -592,6 +603,17 @@
   "link": "https://www.bloomberg.com/news/articles/2026-12-21/lng-glut-fears-resurface-with-300-billion-investment-splurge",
   "published": "2026-12-21T23:00:00+00:00",
   "seen": "2026-12-22T00:30:28+00:00"
+ },
+ {
+  "id": "bc611a35c442",
+  "source": "MarketWatch",
+  "lang": "en",
+  "weight": 6,
+  "title": "Buy-now-pay-later may push teens to overspend. Here’s how to prepare them.",
+  "teaser": "Those pervasive consumer installment loans are a ‘slippery slope’ for young consumers",
+  "link": "https://www.marketwatch.com/story/buy-now-pay-later-is-a-slippery-slope-for-teens-learning-to-use-money-f8f56c24?mod=mw_rss_topstories",
+  "published": "2026-12-21T22:47:00+00:00",
+  "seen": "2026-12-22T08:58:03+00:00"
  },
  {
   "id": "298a74235968",
@@ -3276,27 +3298,5 @@
   "link": "https://www.bloomberg.com/news/videos/2026-12-19/bloomberg-this-weekend-12-19-2026-video",
   "published": "2026-12-19T17:20:22+00:00",
   "seen": "2026-12-19T20:29:56+00:00"
- },
- {
-  "id": "730b1416173d",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Esiri Brothers Bring Virginia Woolf to Nigeria",
-  "teaser": "Nigerian filmmakers and twin brothers Arie and Chuko Esiri join Bloomberg This Weekend to discuss Clarissa, their adaptation of Virginia Woolf’s Mrs. Dalloway set in modern-day Lagos and featuring Sophie Okonedo and Ayo Edebiri. Speaking with hosts David Gura and Christina…",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-19/esiri-brothers-bring-virginia-woolf-to-nigeria-video",
-  "published": "2026-12-19T17:13:35+00:00",
-  "seen": "2026-12-19T17:39:27+00:00"
- },
- {
-  "id": "6fd149de342e",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "By The Way: Headlines You May Have Missed",
-  "teaser": "“Cash maxxing”, “vibe schooling”, New York's Plaza Hotel closing and mounting pressure on mothers during the holidays. Join Christina Ruffini, David Gura and Lisa Mateo for a roundup of headlines you may have missed, but gotta see. (Source: Bloomberg)",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-19/by-the-way-headlines-you-may-have-missed",
-  "published": "2026-12-19T16:58:10+00:00",
-  "seen": "2026-12-19T17:39:27+00:00"
  }
 ]
