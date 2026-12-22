@@ -1,5 +1,60 @@
 [
  {
+  "id": "fe0d96b18087",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Kast Scores Another Win as Chile Passes Capital Markets Overhaul",
+  "teaser": "Chile President José Antonio Kast’s administration steamrolled another flagship economic bill through Congress on Tuesday when the Lower House gave final approval to an overhaul of capital markets.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-22/kast-scores-another-win-as-chile-passes-capital-markets-overhaul",
+  "published": "2026-12-22T16:44:27+00:00",
+  "seen": "2026-12-22T16:50:52+00:00"
+ },
+ {
+  "id": "1404fad4d0a5",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Why Gold Could Rebound in 2027",
+  "teaser": "Standard Chartered’s Suki Cooper explains why gold could rebound in 2027 despite rising oil prices, inflation fears and potential Fed rate hikes. She highlights resilient Chinese buying, continued central-bank demand and why gold remains her top precious metals pick over silver.…",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-22/why-gold-could-rebound-in-2027-video",
+  "published": "2026-12-22T16:41:44+00:00",
+  "seen": "2026-12-22T16:50:52+00:00"
+ },
+ {
+  "id": "06dd0745c65b",
+  "source": "MarketWatch",
+  "lang": "en",
+  "weight": 6,
+  "title": "Cybersecurity is turning into the next big AI trade after an ‘unprecedented’ wave of attacks",
+  "teaser": "Protecting against quantum attacks was once thought of as a research question. Now, it’s starting to become an investment reality.",
+  "link": "https://www.marketwatch.com/story/cybersecurity-is-turning-into-the-next-big-ai-trade-after-an-unprecedented-wave-of-attacks-529e807c?mod=mw_rss_topstories",
+  "published": "2026-12-22T16:40:00+00:00",
+  "seen": "2026-12-22T16:50:52+00:00"
+ },
+ {
+  "id": "228c70062c10",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Peru Raises Deficit Ceiling as it Braces for El Niño Fallout",
+  "teaser": "Peru’s Congress voted to loosen fiscal rules through 2030, giving one of Latin America’s most financially stable economies room to ramp up spending as it braces for extreme weather.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-22/peru-raises-deficit-ceiling-as-it-braces-for-el-nino-fallout",
+  "published": "2026-12-22T16:34:48+00:00",
+  "seen": "2026-12-22T16:50:52+00:00"
+ },
+ {
+  "id": "d6095aca08b6",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Paschi’s Biggest Investor Tenders Its Stake in Intesa Tender Bid",
+  "teaser": "Delfin Sarl, the largest shareholder in Banca Monte dei Paschi di Siena SpA, tendered its entire stake in Intesa Sanpaolo SpA’s takeover offer, marking a major step forward for Chief Executive Officer Carlo Messina’s efforts to clinch one of Italy’s largest banking deals.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-22/paschi-s-biggest-investor-tenders-its-stake-in-intesa-tender-bid",
+  "published": "2026-12-22T16:25:33+00:00",
+  "seen": "2026-12-22T16:50:52+00:00"
+ },
+ {
   "id": "fdc100842481",
   "source": "MarketWatch",
   "lang": "en",
@@ -3242,61 +3297,6 @@
   "teaser": "Asian equities advanced early Monday amid improved investor sentiment toward artificial intelligence.",
   "link": "https://www.wsj.com/finance/stocks/asian-equities-rise-amid-improved-sentiment-toward-artificial-intelligence-1c3b1afd?mod=rss_markets_main",
   "published": "2026-12-21T01:40:00+00:00",
-  "seen": "2026-12-21T02:10:37+00:00"
- },
- {
-  "id": "d683c84f307e",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "India’s Richest City Body Eyes Foreign Debt in Infrastructure Push",
-  "teaser": "India’s richest municipal government is looking at foreign-currency borrowings including bonds as it broadens financing sources to fund an ambitious infrastructure overhaul in Mumbai, according to its top official.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-21/india-s-richest-city-body-eyes-foreign-debt-in-infrastructure-push",
-  "published": "2026-12-21T01:30:00+00:00",
-  "seen": "2026-12-21T02:10:37+00:00"
- },
- {
-  "id": "ca068284913a",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "Oil Rises Amid Concerns Over Supply Disruptions in Middle East",
-  "teaser": "Oil rose in early Asian trade amid concerns over supply disruptions in the Middle East",
-  "link": "https://www.wsj.com/finance/commodities-futures/oil-rises-amid-concerns-over-supply-disruptions-in-middle-east-1890561c?mod=rss_markets_main",
-  "published": "2026-12-21T01:19:00+00:00",
-  "seen": "2026-12-21T02:10:37+00:00"
- },
- {
-  "id": "ce91de890e1c",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "Gold Rises on Improving Sentiment",
-  "teaser": "Gold gained in early Asian trade. An improvement in sentiment is likely bolstering markets.",
-  "link": "https://www.wsj.com/finance/commodities-futures/gold-rises-on-improving-sentiment-7302c930?mod=rss_markets_main",
-  "published": "2026-12-21T01:05:00+00:00",
-  "seen": "2026-12-21T02:10:37+00:00"
- },
- {
-  "id": "3e76df016e7c",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "Asian Currencies Consolidate, But May Be Weighed by Fed Rate-Hike Expectations",
-  "teaser": "Asian currencies consolidated against the dollar in early trade, but may be weighed by expectations of further Fed rate increases that typically enhance the allure of U.S. fixed-income assets.",
-  "link": "https://www.wsj.com/finance/currencies/asian-currencies-consolidate-but-may-be-weighed-by-fed-rate-hike-expectations-1df970ca?mod=rss_markets_main",
-  "published": "2026-12-21T01:02:00+00:00",
-  "seen": "2026-12-21T02:10:37+00:00"
- },
- {
-  "id": "3966f98e92a7",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "A $4 Billion Buyout Collapsed in a Wrangle Over Tougher Scrutiny of Life Insurers",
-  "teaser": "Life insurance firms are bracing for tougher oversight in the wake of the Mark Walter probes: “The tone is definitely changing.”",
-  "link": "https://www.wsj.com/finance/a-4-billion-buyout-collapsed-in-a-wrangle-over-tougher-scrutiny-of-life-insurers-ed3729ac?mod=rss_markets_main",
-  "published": "2026-12-21T01:00:00+00:00",
   "seen": "2026-12-21T02:10:37+00:00"
  }
 ]
