@@ -1,5 +1,65 @@
 [
  {
+  "id": "1df00ec8a538",
+  "source": "Financial Times",
+  "link": "https://www.ft.com/content/fed7d6e2-1430-43e2-ad55-8d33a3ba6c0a?syn-25a6b1a6=1",
+  "title_uk": "Суд в Іспанії зобов'язав Santander виплатити Андреа Орселю €41 млн",
+  "summary_uk": "Іспанський суд підтримав позов італійського банкіра Андреа Орселя до банку Santander і зобов'язав кредитора виплатити йому €41 млн. Рішення завершує судову суперечку, що тривала сім років.",
+  "category": "banks",
+  "published": "2026-12-22T15:08:52+00:00",
+  "added": "2026-12-22T20:30:04+00:00"
+ },
+ {
+  "id": "866f6dd407da",
+  "source": "Bloomberg",
+  "link": "https://www.bloomberg.com/news/newsletters/2026-12-22/aluminum-s-50-day-squeeze-puts-lme-under-growing-pressure",
+  "title_uk": "50-денне «стискання» на ринку алюмінію посилює тиск на Лондонську біржу металів",
+  "summary_uk": "«Стискання» на ринку алюмінію триває вже 50 днів, а витрати на хеджування для промисловців стали обтяжливими. Виробники попереджають про можливе закриття заводів і скорочення робочих місць та закликають Лондонську біржу металів (LME) втрутитися рішучіше.",
+  "category": "markets",
+  "published": "2026-12-22T12:22:31+00:00",
+  "added": "2026-12-22T20:30:04+00:00"
+ },
+ {
+  "id": "d6095aca08b6",
+  "source": "Bloomberg",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-22/paschi-s-biggest-investor-tenders-its-stake-in-intesa-tender-bid",
+  "title_uk": "Найбільший акціонер Monte dei Paschi приєднався до тендерної пропозиції Intesa Sanpaolo",
+  "summary_uk": "Компанія Delfin, найбільший акціонер італійського банку Monte dei Paschi di Siena, передала весь свій пакет акцій у межах пропозиції Intesa Sanpaolo про поглинання. Це суттєво наближає Intesa та її гендиректора Карло Мессіну до успішного завершення угоди.",
+  "category": "banks",
+  "published": "2026-12-22T16:25:33+00:00",
+  "added": "2026-12-22T20:30:04+00:00"
+ },
+ {
+  "id": "14f98fa2db19",
+  "source": "The Wall Street Journal",
+  "link": "https://www.wsj.com/business/energy-oil/shell-to-sell-stake-in-silicon-ranch-to-apollo-for-1-46-billion-4a69f35d?mod=rss_markets_main",
+  "title_uk": "Shell продає Apollo частку в сонячній компанії Silicon Ranch за $1,46 млрд",
+  "summary_uk": "Нафтогазовий гігант Shell погодився продати свою частку в американському розробнику сонячних електростанцій Silicon Ranch інвестфонду Apollo. У компанії пояснюють угоду переорієнтацією капіталу на напрями з вищою дохідністю, зокрема на мережу АЗС і магазинів у США.",
+  "category": "energy",
+  "published": "2026-12-22T13:35:00+00:00",
+  "added": "2026-12-22T20:30:04+00:00"
+ },
+ {
+  "id": "67e9ae86c9a8",
+  "source": "The Wall Street Journal",
+  "link": "https://www.wsj.com/finance/currencies/dollar-on-track-for-best-year-since-2015-44f027f9?mod=rss_markets_main",
+  "title_uk": "Долар іде до найкращого річного результату з 2015 року",
+  "summary_uk": "Індекс долара DXY від початку року зріс приблизно на 8%. Якщо тенденція збережеться до кінця грудня, це буде найсильніший рік для американської валюти за понад десятиліття. Курс долара впливає і на міжбанківський курс гривні, і на вартість імпорту для України.",
+  "category": "markets",
+  "published": "2026-12-22T14:30:00+00:00",
+  "added": "2026-12-22T20:30:04+00:00"
+ },
+ {
+  "id": "a909623afb0f",
+  "source": "Економічна правда",
+  "link": "https://epravda.com.ua/biznes/virobnictvo-stali-v-ukrajini-u-listopadi-2026-skorotilosya-u-5-6-raza-828970/",
+  "title_uk": "Україна опустилася на 42-ге місце у світовому рейтингу виробників сталі",
+  "summary_uk": "У листопаді українські металурги виплавили 115 тис. тонн сталі проти 641 тис. тонн роком раніше, тобто у 5,6 раза менше. Ще рік тому Україна посідала 21-ше місце в рейтингу. Металургія залишається одним із ключових експортних секторів, тож падіння виробництва б'є по валютних надходженнях країни.",
+  "category": "ukraine",
+  "published": "2026-12-22T10:52:00+00:00",
+  "added": "2026-12-22T20:30:04+00:00"
+ },
+ {
   "id": "0f2f99835dc9",
   "source": "Bloomberg",
   "link": "https://www.bloomberg.com/news/articles/2026-12-22/indian-banks-face-worst-cash-crunch-since-2010-on-tax-drain",
@@ -1222,65 +1282,5 @@
   "category": "world",
   "published": "2026-12-18T14:03:57+00:00",
   "added": "2026-12-18T16:30:10+00:00"
- },
- {
-  "id": "f5bb1b0df565",
-  "source": "Bloomberg",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-18/eu-forces-board-another-russian-shadow-fleet-tanker-outside-bloc",
-  "title_uk": "Військові ЄС оглянули танкер в Аденській затоці, який пов'язують із тіньовим флотом РФ",
-  "summary_uk": "Військово-морські сили Євросоюзу висадилися на нафтовий танкер в Аденській затоці. У ЄС підозрюють, що судно належить до тіньового флоту Росії. Блок посилює полювання на підсанкційні кораблі й діє вже не лише у європейських водах.",
-  "category": "ukraine",
-  "published": "2026-12-18T10:52:52+00:00",
-  "added": "2026-12-18T16:30:10+00:00"
- },
- {
-  "id": "3fa0e04fe24a",
-  "source": "Bloomberg",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-18/turkey-eases-some-consumer-credit-rules-as-bad-loans-mount",
-  "title_uk": "Туреччина пом'якшила правила споживчих кредитів через зростання проблемних боргів",
-  "summary_uk": "Турецькі домогосподарства отримають більше часу на погашення боргів: влада послабила частину правил споживчого кредитування. Причина — збільшення обсягу проблемних позик після тривалого періоду високих ставок.",
-  "category": "banks",
-  "published": "2026-12-18T09:12:07+00:00",
-  "added": "2026-12-18T12:29:57+00:00"
- },
- {
-  "id": "7709cb6ddbcf",
-  "source": "Financial Times",
-  "link": "https://www.ft.com/content/8989a867-f6e7-4f23-bc87-8c1588f3ee94?syn-25a6b1a6=1",
-  "title_uk": "Кіберстрахування у США: вимоги про виплати сягнули рекорду",
-  "summary_uk": "Американські компанії дедалі частіше звертаються по виплати за кіберстраховками після сплеску атак із використанням штучного інтелекту. Страховики ледве справляються з потоком заяв, пише Financial Times.",
-  "category": "companies",
-  "published": "2026-12-18T05:00:22+00:00",
-  "added": "2026-12-18T12:29:57+00:00"
- },
- {
-  "id": "0cab2a485ffe",
-  "source": "MarketWatch",
-  "link": "https://www.marketwatch.com/story/why-microns-stock-is-dropping-after-earnings-and-weighing-down-the-broader-ai-trade-02995046?mod=mw_rss_topstories",
-  "title_uk": "Акції Micron дешевшають після звіту й тиснуть на ШІ-сектор",
-  "summary_uk": "Квартальний звіт виробника чипів пам'яті Micron не розвіяв побоювань інвесторів, що бум у цьому сегменті наближається до піка. Падіння акцій компанії позначається і на інших паперах, пов'язаних зі штучним інтелектом.",
-  "category": "markets",
-  "published": "2026-12-18T09:07:00+00:00",
-  "added": "2026-12-18T12:29:57+00:00"
- },
- {
-  "id": "12b7db2f7913",
-  "source": "Економічна правда",
-  "link": "https://epravda.com.ua/svit/u-polshchi-shche-odna-kiberataka-na-energetichnu-kompaniyu-828851/",
-  "title_uk": "Кібератака на Orlen зачепила НПЗ у Плоцьку та торгівлю газом",
-  "summary_uk": "Польський енергетичний концерн Orlen у четвер став ціллю кібератаки. Завод у Плоцьку довелося від'єднати від ІТ-систем, також постраждала торгівля газом. Ймовірно, атака надійшла «зі сходу».",
-  "category": "companies",
-  "published": "2026-12-18T09:21:00+00:00",
-  "added": "2026-12-18T12:29:57+00:00"
- },
- {
-  "id": "90f108df1543",
-  "source": "Економічна правда",
-  "link": "https://epravda.com.ua/svit/pererobka-nafti-v-rosiji-u-grudni-vpala-do-rekordno-nizkogo-rivnya-828846/",
-  "title_uk": "Reuters: нафтопереробка в Росії у грудні найнижча за пострадянський період",
-  "summary_uk": "Російські НПЗ у грудні працюють приблизно на половину номінальної потужності, повідомляє Reuters. Таких низьких обсягів переробки нафти в країні не було від часу розпаду СРСР.",
-  "category": "energy",
-  "published": "2026-12-18T08:01:00+00:00",
-  "added": "2026-12-18T12:29:57+00:00"
  }
 ]
