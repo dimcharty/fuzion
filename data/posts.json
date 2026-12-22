@@ -1,5 +1,55 @@
 [
  {
+  "id": "26c9ccaa1ce8",
+  "source": "The Wall Street Journal",
+  "link": "https://www.wsj.com/finance/commodities-futures/oil-futures-mixed-as-markets-face-escalating-geopolitical-risks-6703af7f?mod=rss_markets_main",
+  "title_uk": "Ціни на нафту без єдиного напрямку на тлі ризиків для постачання з Близького Сходу",
+  "summary_uk": "Ф'ючерси на нафту торгуються різноспрямовано. Аналітики XS.com, на яких посилається WSJ, вказують на зростання загроз для безпеки постачання з Близького Сходу. Ціни на нафту впливають і на вартість пального в Україні.",
+  "category": "energy",
+  "published": "2026-12-22T01:58:00+00:00",
+  "added": "2026-12-22T12:30:04+00:00"
+ },
+ {
+  "id": "83996f98e2af",
+  "source": "Financial Times",
+  "link": "https://www.ft.com/content/eeeb63b5-ffcd-4fb1-9e59-ab2dc2bca602?syn-25a6b1a6=1",
+  "title_uk": "Індійські акції відіграли всі втрати року завдяки «антиШІ-торгівлі»",
+  "summary_uk": "Інвестори, які виходять із технологічних акцій на тлі світового розпродажу, переводять кошти в Індію. За даними FT, індійський ринок, який був серед найгірших у світі, тепер вийшов у нуль за підсумками 2026 року.",
+  "category": "markets",
+  "published": "2026-12-22T01:40:53+00:00",
+  "added": "2026-12-22T12:30:04+00:00"
+ },
+ {
+  "id": "fadaee5aede6",
+  "source": "Bloomberg",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-22/europe-car-sales-extend-gains-as-chinese-rivals-turn-up-pressure",
+  "title_uk": "Продажі авто в Європі зростають десятий місяць поспіль",
+  "summary_uk": "У листопаді продажі нових автомобілів у Європі знову зросли, і це вже десятий місяць зростання поспіль. Попит на електромобілі посилює конкуренцію між європейськими виробниками та китайськими брендами.",
+  "category": "companies",
+  "published": "2026-12-22T05:00:00+00:00",
+  "added": "2026-12-22T12:30:04+00:00"
+ },
+ {
+  "id": "7ce986a80acc",
+  "source": "Bloomberg",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-22/uk-government-borrowed-less-than-forecast-in-november",
+  "title_uk": "Дефіцит бюджету Британії в листопаді виявився меншим за очікування",
+  "summary_uk": "Запозичення британського уряду в листопаді були нижчими, ніж прогнозували. Надходження підтримало рішення заморозити поріг для виплат за студентськими кредитами, і це дає канцлеру Джону Гілі шанс скоротити дефіцит цього року.",
+  "category": "economy",
+  "published": "2026-12-22T07:08:32+00:00",
+  "added": "2026-12-22T12:30:04+00:00"
+ },
+ {
+  "id": "cc9215d32441",
+  "source": "Financial Times",
+  "link": "https://www.ft.com/content/c1b84838-575f-4ec2-a9f6-05d81f144bb2?syn-25a6b1a6=1",
+  "title_uk": "Китай викликав своїх виробників чипів через загрозу нових експортних обмежень США",
+  "summary_uk": "За даними FT, китайська влада викликала компанії CXMT і YMTC, щоб ті звітували про запаси ключового обладнання для виробництва чипів. Саме на це обладнання спрямоване нове законодавство США про експортний контроль.",
+  "category": "world",
+  "published": "2026-12-22T05:12:13+00:00",
+  "added": "2026-12-22T12:30:04+00:00"
+ },
+ {
   "id": "03d91a1b935e",
   "source": "Bloomberg",
   "link": "https://www.bloomberg.com/news/articles/2026-12-22/copper-steadies-above-12-000-as-supply-concerns-offer-support",
@@ -1232,76 +1282,5 @@
   "category": "ukraine",
   "published": "2026-12-18T04:21:25+00:00",
   "added": "2026-12-18T08:29:58+00:00"
- },
- {
-  "id": "digest-2026-12-18",
-  "kind": "digest",
-  "category": "digest",
-  "title_uk": "Ранковий дайджест: 18 грудня",
-  "summary_uk": "Три головні події фінансового світу за минулу добу.",
-  "source": "Fuzion Societe",
-  "link": "https://t.me/fuzionsoc",
-  "items": [
-   {
-    "title_uk": "Голова НБУ залишає посаду, заявивши про політичний тиск",
-    "summary_uk": "За даними Bloomberg, відплив кадрів із Нацбанку посилюється: слідом за очільником регулятора може піти ще один член правління.",
-    "source": "Bloomberg",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-17/outgoing-ukraine-central-banker-says-he-was-pressured-to-quit"
-   },
-   {
-    "title_uk": "Банк Японії підвищив ставку до найвищого рівня за 31 рік",
-    "summary_uk": "Регулятор додав чверть відсоткового пункту на тлі інфляції, яка в Японії прискорилася до річного максимуму.",
-    "source": "Financial Times",
-    "link": "https://www.ft.com/content/d7637fa3-197f-4c83-9b13-5ce3d6488898?syn-25a6b1a6=1"
-   },
-   {
-    "title_uk": "Nasdaq злетів на 4,1% завдяки поверненню інвесторів до ШІ",
-    "summary_uk": "Американський індекс, у якому велику вагу мають технологічні компанії, завершив найкращі для себе два дні торгів від початку року.",
-    "source": "The Wall Street Journal",
-    "link": "https://www.wsj.com/finance/stocks/tech-stocks-soar-as-investors-rush-back-in-to-ai-7e43c5a9?mod=rss_markets_main"
-   }
-  ],
-  "published": "2026-12-18T05:45:27+00:00",
-  "added": "2026-12-18T05:45:27+00:00"
- },
- {
-  "id": "17cf75fb5146",
-  "source": "Financial Times",
-  "link": "https://www.ft.com/content/83cd8f09-9775-43af-9fce-d1703a22faf0?syn-25a6b1a6=1",
-  "title_uk": "Нью-Йорк схвалив законопроєкт, що б'є по моделі доставки Amazon",
-  "summary_uk": "Нові правила в Нью-Йорку зобов'яжуть операторів доставки отримувати ліцензію. Документ, спрямований проти моделі роботи Amazon, підтримав мер міста Зоран Мамдані.",
-  "category": "companies",
-  "published": "2026-12-17T21:25:11+00:00",
-  "added": "2026-12-18T04:29:50+00:00"
- },
- {
-  "id": "33353e4cba8f",
-  "source": "Bloomberg",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-17/moody-s-cuts-colombia-outlook-to-negative-as-fiscal-woes-mount",
-  "title_uk": "Moody's погіршило прогноз рейтингу Колумбії до негативного",
-  "summary_uk": "Рейтингове агентство Moody's змінило прогноз кредитного рейтингу Колумбії на негативний. Там вважають, що зріс ризик того, що заходів країни для оздоровлення державних фінансів виявиться недостатньо.",
-  "category": "world",
-  "published": "2026-12-17T22:01:56+00:00",
-  "added": "2026-12-18T04:29:50+00:00"
- },
- {
-  "id": "76aedf45c5ea",
-  "source": "Financial Times",
-  "link": "https://www.ft.com/content/32172922-e667-4fcc-ba46-e50267fcc7f7?syn-25a6b1a6=1",
-  "title_uk": "Novo Nordisk отримала дозвіл США на нову ін'єкцію проти ожиріння",
-  "summary_uk": "Американський регулятор схвалив новий препарат данської Novo Nordisk для лікування ожиріння. Компанія намагається наздогнати Eli Lilly, проте в прямому порівняльному дослідженні її засіб забезпечив менше зниження ваги, ніж ліки конкурента.",
-  "category": "companies",
-  "published": "2026-12-17T23:19:44+00:00",
-  "added": "2026-12-18T04:29:50+00:00"
- },
- {
-  "id": "3eb233d08c39",
-  "source": "The Wall Street Journal",
-  "link": "https://www.wsj.com/finance/banking/banks-facing-ai-fueled-cyberattacks-suspected-from-china-state-actors-043d9930?mod=rss_markets_main",
-  "title_uk": "WSJ: банки зазнають кібератак із застосуванням ШІ, підозрюють Китай і державних хакерів",
-  "summary_uk": "Банки зіткнулися з кібератаками, посиленими штучним інтелектом, пише The Wall Street Journal. За ними, як припускають, стоять Китай та інші пов'язані з державами групи. За словами обізнаних співрозмовників видання, нападників, імовірно, передусім цікавили відомості про фінансову систему США.",
-  "category": "banks",
-  "published": "2026-12-18T00:16:00+00:00",
-  "added": "2026-12-18T04:29:50+00:00"
  }
 ]
