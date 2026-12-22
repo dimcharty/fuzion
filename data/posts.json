@@ -1,5 +1,65 @@
 [
  {
+  "id": "0f2f99835dc9",
+  "source": "Bloomberg",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-22/indian-banks-face-worst-cash-crunch-since-2010-on-tax-drain",
+  "title_uk": "Індійські банки потерпають від найгіршого дефіциту ліквідності з 2010 року",
+  "summary_uk": "Банки Індії зіткнулися з найсильнішою нестачею грошей майже за 17 років через відтік коштів на податкові платежі. Це ускладнює завдання Резервного банку Індії, який намагається стримувати вартість запозичень.",
+  "category": "banks",
+  "published": "2026-12-22T07:12:16+00:00",
+  "added": "2026-12-22T16:30:09+00:00"
+ },
+ {
+  "id": "8cc9b0aeb6df",
+  "source": "Financial Times",
+  "link": "https://www.ft.com/content/7151c063-5106-466a-b450-fb6e15bdf00f?syn-25a6b1a6=1",
+  "title_uk": "Акції європейських банків ідуть до найгіршого року з 2022-го",
+  "summary_uk": "Банківський сектор Європи завершує рік із найслабшими результатами за останні чотири роки, пише Financial Times. На котирування тиснуть побоювання через зростання державного боргу та кіберризики, пов'язані зі штучним інтелектом.",
+  "category": "banks",
+  "published": "2026-12-22T11:00:03+00:00",
+  "added": "2026-12-22T16:30:09+00:00"
+ },
+ {
+  "id": "1428013ac883",
+  "source": "The Wall Street Journal",
+  "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-22-2026?mod=rss_markets_main",
+  "title_uk": "Нові обмеження на експорт чипів тиснуть на технологічні акції США",
+  "summary_uk": "Після ухвалення Конгресом США законів про обмеження експорту чипів до Китаю акції Nvidia на передринкових торгах дешевшали майже на 5%, а ф'ючерси на Nasdaq знижувалися. Інвестори оцінюють ризик загострення торговельного протистояння Вашингтона й Пекіна.",
+  "category": "markets",
+  "published": "2026-12-22T09:56:07+00:00",
+  "added": "2026-12-22T16:30:09+00:00"
+ },
+ {
+  "id": "972a609660b9",
+  "source": "Bloomberg",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-22/russia-s-oil-exports-slip-to-the-lowest-in-six-weeks-as-refinery-strikes-ease",
+  "title_uk": "Експорт російської нафти впав до мінімуму за шість тижнів",
+  "summary_uk": "За даними Bloomberg, морські поставки нафти з Росії скоротилися до найнижчого рівня за шість тижнів. На обсяги вплинули погодні перебої, а також затишшя в атаках на НПЗ. Нафтові доходи залишаються ключовим джерелом фінансування війни РФ.",
+  "category": "energy",
+  "published": "2026-12-22T11:50:56+00:00",
+  "added": "2026-12-22T16:30:09+00:00"
+ },
+ {
+  "id": "eb3a072b29e3",
+  "source": "Економічна правда",
+  "link": "https://epravda.com.ua/biznes/ukrajina-otrimala-mayzhe-desyat-milyardiv-yevro-vid-yes-828972/",
+  "title_uk": "Україна отримала від ЄС ще 9,85 млрд євро за програмою Ukraine Support Loan",
+  "summary_uk": "Євросоюз перерахував Україні 9,85 млрд євро в межах фінансового інструменту Ukraine Support Loan. Таким чином Україна отримала весь обсяг фінансування, запланований за цим механізмом на поточний рік.",
+  "category": "ukraine",
+  "published": "2026-12-22T11:25:00+00:00",
+  "added": "2026-12-22T16:30:09+00:00"
+ },
+ {
+  "id": "ef30c28408c4",
+  "source": "Економічна правда",
+  "link": "https://epravda.com.ua/power/kadrovi-rishennya-verhovna-rada-zvilnila-golovu-nbu-andriya-pishnogo-828975/",
+  "title_uk": "Верховна Рада звільнила Андрія Пишного з посади голови НБУ",
+  "summary_uk": "22 грудня парламент ухвалив рішення про звільнення Андрія Пишного з посади голови Національного банку України. Зміна керівника центробанку важлива для монетарної політики, курсу гривні та співпраці з міжнародними кредиторами.",
+  "category": "ukraine",
+  "published": "2026-12-22T11:56:00+00:00",
+  "added": "2026-12-22T16:30:09+00:00"
+ },
+ {
   "id": "26c9ccaa1ce8",
   "source": "The Wall Street Journal",
   "link": "https://www.wsj.com/finance/commodities-futures/oil-futures-mixed-as-markets-face-escalating-geopolitical-risks-6703af7f?mod=rss_markets_main",
@@ -1222,65 +1282,5 @@
   "category": "energy",
   "published": "2026-12-18T08:01:00+00:00",
   "added": "2026-12-18T12:29:57+00:00"
- },
- {
-  "id": "9d27464305e8",
-  "source": "Bloomberg",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-18/europe-set-to-cut-off-russian-lng-supplies-on-jan-1-video",
-  "title_uk": "ЄС з 1 січня припиняє імпорт російського СПГ",
-  "summary_uk": "Європа готується відмовитися від другого за обсягом джерела скрапленого газу: заборона має запрацювати 1 січня. Момент непростий: запаси газу в сховищах низькі, рахунки за енергію мають зрости, а найхолодніші місяці зими ще попереду.",
-  "category": "energy",
-  "published": "2026-12-18T09:30:30+00:00",
-  "added": "2026-12-18T12:29:57+00:00"
- },
- {
-  "id": "92ab4e3bebac",
-  "source": "MarketWatch",
-  "link": "https://www.marketwatch.com/story/census-data-flashes-a-warning-for-social-security-and-healthcare-ac8d193e?mod=mw_rss_topstories",
-  "title_uk": "Зі США вперше з 1930-х років виїхало більше людей, ніж приїхало",
-  "summary_uk": "Про це свідчать дані Бюро перепису населення США. MarketWatch називає їх тривожним сигналом для країни, що старіє, і розглядає можливі наслідки для системи соціального забезпечення.",
-  "category": "economy",
-  "published": "2026-12-17T22:31:00+00:00",
-  "added": "2026-12-18T08:29:58+00:00"
- },
- {
-  "id": "99d104894fa7",
-  "source": "The Wall Street Journal",
-  "link": "https://www.wsj.com/finance/commodities-futures/oil-declines-market-caught-between-geopolitical-risk-rising-supply-503db0a4?mod=rss_markets_main",
-  "title_uk": "Нафта дешевшає на азійських торгах: геополітичні ризики проти зростання пропозиції",
-  "summary_uk": "Ціни на нафту знизилися під час торгів в Азії. За оцінкою Infinox, на ринок одночасно тиснуть два протилежні чинники: геополітична напруга та поліпшення фізичних поставок сировини.",
-  "category": "energy",
-  "published": "2026-12-18T01:29:00+00:00",
-  "added": "2026-12-18T08:29:58+00:00"
- },
- {
-  "id": "b65b52e9ddb9",
-  "source": "Bloomberg",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-18/czechs-fear-jpmorgan-upgrade-would-backfire-and-spur-bond-losses",
-  "title_uk": "Чехія побоюється, що статус розвиненого ринку від JPMorgan зашкодить її облігаціям",
-  "summary_uk": "JPMorgan може перевести Чехію до категорії розвинених ринків, і в країні готуються до можливого відпливу коштів з облігацій. Досі чеський борг вважали одним із найнадійніших серед ринків, що розвиваються.",
-  "category": "markets",
-  "published": "2026-12-18T05:15:00+00:00",
-  "added": "2026-12-18T08:29:58+00:00"
- },
- {
-  "id": "8e86c1f6f260",
-  "source": "Financial Times",
-  "link": "https://www.ft.com/content/a27f4008-2ba1-46a5-b9ba-357cf8f35d94?syn-25a6b1a6=1",
-  "title_uk": "Франція близька до ухвалення бюджету після поступок Лекорню щодо пенсій",
-  "summary_uk": "Прем'єр-міністр Франції запропонував щедріші пенсії, і це наблизило ухвалення бюджету. Очікується, що його уряд меншості встоїть під час голосування про довіру в Національних зборах.",
-  "category": "policy",
-  "published": "2026-12-18T05:00:31+00:00",
-  "added": "2026-12-18T08:29:58+00:00"
- },
- {
-  "id": "d9ec2e0f6abb",
-  "source": "Bloomberg",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-18/india-s-modi-meets-with-zelenskyy-discusses-black-sea-security",
-  "title_uk": "Зеленський і Моді обговорили безпеку в Чорному морі",
-  "summary_uk": "Президент України та прем'єр-міністр Індії зустрілися у Брюсселі на полях засідання Європейської ради. Однією з тем стала безпекова ситуація в Чорному морі, яке для України є ключовим шляхом морського експорту.",
-  "category": "ukraine",
-  "published": "2026-12-18T04:21:25+00:00",
-  "added": "2026-12-18T08:29:58+00:00"
  }
 ]
