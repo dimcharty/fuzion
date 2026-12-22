@@ -1,5 +1,60 @@
 [
  {
+  "id": "dfbd13412c74",
+  "source": "CNBC",
+  "lang": "en",
+  "weight": 6,
+  "title": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Niño",
+  "teaser": "Commercial insurance rates could stay under pressure across much of Asia in 2027, even as disaster and geopolitical risks persist, experts told CNBC.",
+  "link": "https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html",
+  "published": "2026-12-22T01:14:14+00:00",
+  "seen": "2026-12-22T01:28:43+00:00"
+ },
+ {
+  "id": "1be6f7c25c66",
+  "source": "CNBC",
+  "lang": "en",
+  "weight": 6,
+  "title": "Small businesses are betting against their own losses. Here’s how it could pay off",
+  "teaser": "Small businesses are increasingly using prediction markets to hedge operating risks, but low liquidity, wide spreads and basis risk can limit the upsides.",
+  "link": "https://www.cnbc.com/2026/12/17/prediction-market-small-business-hedges-risk-loss.html",
+  "published": "2026-12-22T01:08:17+00:00",
+  "seen": "2026-12-22T01:28:43+00:00"
+ },
+ {
+  "id": "3c55435b4e49",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "Gold Drops; Fed Rate Hike Expectations Continue to Weigh",
+  "teaser": "Gold declined in Asian trade. The yellow metal likely remains under pressure due to expectations that the Fed could proceed with more rate increases than other major central banks, XM said.",
+  "link": "https://www.wsj.com/finance/commodities-futures/gold-drops-fed-rate-hike-expectations-continue-to-weigh-7fdaf409?mod=rss_markets_main",
+  "published": "2026-12-22T01:01:00+00:00",
+  "seen": "2026-12-22T01:28:43+00:00"
+ },
+ {
+  "id": "ae8bb01886e7",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Akasa Air Eyes New Jet Order Within Two Years, India IPO by 2030",
+  "teaser": "Akasa Air plans to order more aircraft within the next two years and is targeting an initial public offering by 2030, as India’s youngest airline seeks to challenge the dominance of IndiGo and Air India Ltd. in domestic skies.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-22/akasa-air-eyes-new-jet-order-within-two-years-india-ipo-by-2030",
+  "published": "2026-12-22T01:00:00+00:00",
+  "seen": "2026-12-22T01:28:43+00:00"
+ },
+ {
+  "id": "481560d4ac8f",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "Nikkei Falls 0.3%, Dragged by Chip-Related Stocks",
+  "teaser": "Japan’s Nikkei Stock Average was down 0.3% as drops in chip-related shares offset gains in auto and construction stocks.",
+  "link": "https://www.wsj.com/finance/stocks/nikkei-falls-0-3-dragged-by-chip-related-stocks-66c1c548?mod=rss_markets_main",
+  "published": "2026-12-22T00:56:00+00:00",
+  "seen": "2026-12-22T01:28:43+00:00"
+ },
+ {
   "id": "41f0bb7a263a",
   "source": "The Wall Street Journal",
   "lang": "en",
@@ -3242,61 +3297,6 @@
   "teaser": "Marex Group is diving into corners of finance that big banks won’t touch, from leveraged ETFs to crypto.",
   "link": "https://www.wsj.com/finance/investing/the-risk-loving-lehman-alums-taking-london-finance-by-storm-3aa6df21?mod=rss_markets_main",
   "published": "2026-12-19T00:00:00+00:00",
-  "seen": "2026-12-19T00:30:31+00:00"
- },
- {
-  "id": "c0b6c2f83b33",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Sanofi-Backed Biotech Diagonal Therapeutics Files for US IPO",
-  "teaser": "Diagonal Therapeutics Inc. filed for a US initial public offering, positioning the drug developer to potentially be among the first listings slated for the new year.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-18/sanofi-backed-biotech-diagonal-therapeutics-files-for-us-ipo",
-  "published": "2026-12-18T23:56:31+00:00",
-  "seen": "2026-12-19T00:30:31+00:00"
- },
- {
-  "id": "665406e2b177",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Trump holds meeting with feuding cabinet members Lutnick and Bessent",
-  "teaser": "Tensions between the commerce and Treasury secretaries have spilled into the open over the Nvidia scandal",
-  "link": "https://www.ft.com/content/e7b56fbc-fd69-45ad-8f92-1772ee2c8e9b?syn-25a6b1a6=1",
-  "published": "2026-12-18T23:46:30+00:00",
-  "seen": "2026-12-19T00:30:31+00:00"
- },
- {
-  "id": "65afb7f0bacb",
-  "source": "CNBC",
-  "lang": "en",
-  "weight": 6,
-  "title": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
-  "teaser": "Gannon Ken Van Dyke was acquitted of four other charges related to trades he was accused of placing.",
-  "link": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html",
-  "published": "2026-12-18T23:35:23+00:00",
-  "seen": "2026-12-19T00:30:31+00:00"
- },
- {
-  "id": "28946a176168",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "US soldier who bet on Maduro capture convicted in Polymarket trading case",
-  "teaser": "Special forces operative made more than $400,000 from prediction market trades on Venezuela raid",
-  "link": "https://www.ft.com/content/3178036f-87d0-46f1-a764-baf274cf7a27?syn-25a6b1a6=1",
-  "published": "2026-12-18T23:30:31+00:00",
-  "seen": "2026-12-19T00:30:31+00:00"
- },
- {
-  "id": "ab6a2e3103f2",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Mangione Gets 35 Years in Prison for Killing Healthcare CEO",
-  "teaser": "Luigi Mangione was sentenced to 35 years in federal prison for killing UnitedHealthcare CEO Brian Thompson, in an act that the judge said was an “ideological assassination” designed to send a message about the healthcare system. Molly Smith has more (Source: Bloomberg)",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-18/mangione-gets-35-years-for-killing-healthcare-ceo-video",
-  "published": "2026-12-18T23:28:20+00:00",
   "seen": "2026-12-19T00:30:31+00:00"
  }
 ]
