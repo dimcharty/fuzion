@@ -1,5 +1,104 @@
 [
  {
+  "id": "03d91a1b935e",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Copper Steadies Above $12,000 as Supply Concerns Offer Support",
+  "teaser": "Copper edged higher, holding above $12,000 a ton, as worries over supply from Chile to Congo helped support the market.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-22/copper-steadies-above-12-000-as-supply-concerns-offer-support",
+  "published": "2026-12-22T03:43:20+00:00",
+  "seen": "2026-12-22T04:30:20+00:00"
+ },
+ {
+  "id": "0e85c3ff9ecc",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "India Banking Cash Crunch Deepens as Government Spending Slows",
+  "teaser": "The RBI has so far kept overnight borrowing costs in check by injecting cash through short-term operations.",
+  "link": "https://www.bloomberg.com/news/newsletters/2026-12-22/india-banking-cash-crunch-deepens-as-government-spending-slows",
+  "published": "2026-12-22T02:30:53+00:00",
+  "seen": "2026-12-22T04:30:20+00:00"
+ },
+ {
+  "id": "035488c9a686",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "India Finds Trade Allies in West to Counter China’s Dominance",
+  "teaser": "India is increasingly aligning its trade and strategic interests with Western nations as China’s growing economic dominance and tariff wars reshape the world order.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-22/india-finds-trade-allies-in-west-to-counter-china-s-dominance",
+  "published": "2026-12-22T02:30:00+00:00",
+  "seen": "2026-12-22T04:30:20+00:00"
+ },
+ {
+  "id": "1ba21f09b068",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "Asian Equities Mixed as Investors Weigh Sustainability of AI Rally",
+  "teaser": "Trading across markets is likely to be thin as the year-end holidays approach, which could lead to choppy conditions.",
+  "link": "https://www.wsj.com/finance/stocks/asian-equities-mixed-as-investors-weigh-sustainability-of-ai-rally-bc5668c8?mod=rss_markets_main",
+  "published": "2026-12-22T02:13:00+00:00",
+  "seen": "2026-12-22T04:30:20+00:00"
+ },
+ {
+  "id": "603dbc2e332e",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "Venture-Capital Firms Are Betting That More Startups Will Be Worth $1 Trillion",
+  "teaser": "Investors are bidding up valuations for the startups they believe could be the next Anthropic, raising concerns of their ability to generate outsize returns.",
+  "link": "https://www.wsj.com/tech/venture-capital-firms-are-betting-that-more-startups-will-be-worth-1-trillion-0f9bf93c?mod=rss_markets_main",
+  "published": "2026-12-22T02:00:00+00:00",
+  "seen": "2026-12-22T04:30:20+00:00"
+ },
+ {
+  "id": "26c9ccaa1ce8",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "Oil Futures Mixed as Markets Face Escalating Geopolitical Risks",
+  "teaser": "Oil futures were mixed. The oil market faces escalating risks to the safety of supplies from the Middle East, said XS.com.",
+  "link": "https://www.wsj.com/finance/commodities-futures/oil-futures-mixed-as-markets-face-escalating-geopolitical-risks-6703af7f?mod=rss_markets_main",
+  "published": "2026-12-22T01:58:00+00:00",
+  "seen": "2026-12-22T04:30:20+00:00"
+ },
+ {
+  "id": "13dbbbef29c5",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Bank of Korea fights plan to move it out of Seoul",
+  "teaser": "Governor warns of threat to independence as Lee Jae Myung’s administration eyes ways to boost economic activity outside capital",
+  "link": "https://www.ft.com/content/164307d7-c695-4afb-b435-a33891216744",
+  "published": "2026-12-22T01:52:42+00:00",
+  "seen": "2026-12-22T04:30:20+00:00"
+ },
+ {
+  "id": "83996f98e2af",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Indian stocks reverse all of year’s losses on ‘anti-AI trade’",
+  "teaser": "Investors fleeing global tech rout lift market from one of world’s worst performers to flat for 2026",
+  "link": "https://www.ft.com/content/eeeb63b5-ffcd-4fb1-9e59-ab2dc2bca602?syn-25a6b1a6=1",
+  "published": "2026-12-22T01:40:53+00:00",
+  "seen": "2026-12-22T04:30:20+00:00"
+ },
+ {
+  "id": "30915c3be7a6",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "India looks to increase foreign ownership in public sector banks",
+  "teaser": "Also, your top stories of 2026",
+  "link": "https://www.ft.com/content/1acd8be5-a828-401e-8a68-53f19ecfdf81?syn-25a6b1a6=1",
+  "published": "2026-12-22T01:30:03+00:00",
+  "seen": "2026-12-22T04:30:20+00:00"
+ },
+ {
   "id": "dfbd13412c74",
   "source": "CNBC",
   "lang": "en",
@@ -1076,6 +1175,17 @@
   "link": "https://www.wsj.com/finance/investing/when-investors-try-to-make-sense-of-the-unpredictable-3f586f3a?mod=rss_markets_main",
   "published": "2026-12-21T11:25:00+00:00",
   "seen": "2026-12-21T12:30:29+00:00"
+ },
+ {
+  "id": "c51a5bb02c8d",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Year in a word: Cockroaches",
+  "teaser": "A snide comment spawned a protest movement in India",
+  "link": "https://www.ft.com/content/ddced099-f39e-4e15-be13-6ec3b378d46b?syn-25a6b1a6=1",
+  "published": "2026-12-21T11:23:48+00:00",
+  "seen": "2026-12-22T04:30:20+00:00"
  },
  {
   "id": "878a9c12382d",
@@ -3188,115 +3298,5 @@
   "link": "https://www.bloomberg.com/news/articles/2026-12-19/guangdong-authorities-say-huafa-payment-plan-shows-commitment",
   "published": "2026-12-19T06:17:45+00:00",
   "seen": "2026-12-19T08:30:23+00:00"
- },
- {
-  "id": "45fae64d3456",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Santa Claude is coming to town. No more checking it twice",
-  "teaser": "The end of having to fill in online forms is AI’s greatest gift to us",
-  "link": "https://www.ft.com/content/7b1ee53f-9ab6-4ac1-a88d-46a024da71a3?syn-25a6b1a6=1",
-  "published": "2026-12-19T05:00:41+00:00",
-  "seen": "2026-12-19T05:45:30+00:00"
- },
- {
-  "id": "892a3447ec4d",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Macquarie hands KCom to lenders after £500mn writedown",
-  "teaser": "Move by Australian financial services group comes as UK broadband sector battles fierce competition and rising borrowing costs",
-  "link": "https://www.ft.com/content/7fa8c515-d920-45e4-8193-ab18a03a0abd",
-  "published": "2026-12-19T05:00:40+00:00",
-  "seen": "2026-12-19T08:30:23+00:00"
- },
- {
-  "id": "13d54a5c7664",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Be a Buffett of ideas",
-  "teaser": "Contempt for novelty is even more important in intellectual life than in investment",
-  "link": "https://www.ft.com/content/a6e21723-1d79-45e6-90d9-bf56e62b7efb?syn-25a6b1a6=1",
-  "published": "2026-12-19T05:00:30+00:00",
-  "seen": "2026-12-19T05:45:30+00:00"
- },
- {
-  "id": "bcc4beff8947",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Gabriel Attal takes aim at French pensioners in bid for presidency",
-  "teaser": "Former premier says nation risks being a ‘gerontocracy’ unless it limits spending on pensions",
-  "link": "https://www.ft.com/content/202cfe5f-3def-45c1-9deb-e1f3fe1e5642?syn-25a6b1a6=1",
-  "published": "2026-12-19T05:00:30+00:00",
-  "seen": "2026-12-19T05:45:30+00:00"
- },
- {
-  "id": "68fbdc21238d",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "The big cultural quiz of 2026",
-  "teaser": "From AI to ET, Dylan to ‘Devil Woman’, SZA to Spider-Man: how well do you remember this year’s art, books, movies and music?",
-  "link": "https://www.ft.com/content/2f6caf55-1b77-4907-af05-e55d350cd152?syn-25a6b1a6=1",
-  "published": "2026-12-19T05:00:20+00:00",
-  "seen": "2026-12-19T05:45:30+00:00"
- },
- {
-  "id": "80f51eeca93b",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "First Brands’ Trustee Objects to Weil’s $165 Million Case Fees",
-  "teaser": "First Brands Group’s Chapter 7 trustee has objected to the $165 million in fees and expenses law firm Weil, Gotshal & Manges is seeking for its work in the bankruptcy of the defunct auto-parts supplier.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-19/first-brands-trustee-objects-to-weil-s-165-million-case-fees",
-  "published": "2026-12-19T03:45:46+00:00",
-  "seen": "2026-12-19T04:30:16+00:00"
- },
- {
-  "id": "8541baff4767",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "VietJet to Take Delivery of 14 New Aircraft After Legal Dispute",
-  "teaser": "VietJet Aviation JSC is set to take delivery of 14 new aircraft over the next two weeks as it seeks to put a long-running leasing dispute that has overshadowed its ambitious expansion plans behind it.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-19/vietjet-to-take-delivery-of-14-new-aircraft-after-legal-dispute",
-  "published": "2026-12-19T02:11:55+00:00",
-  "seen": "2026-12-19T04:30:16+00:00"
- },
- {
-  "id": "e956ef539705",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Blackstone Mortgage Trust Foreclosing on Debt of NYC’s Terminal Warehouse",
-  "teaser": "Blackstone Mortgage Trust Inc. is foreclosing on a $244 million loan on a redevelopment project near Manhattan’s Hudson Yards where an ownership group including an affiliate of Pacific Investment Management Co. has invested roughly $2 billion.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-19/blackstone-mortgage-trust-foreclosing-on-debt-of-nyc-s-terminal-warehouse",
-  "published": "2026-12-19T01:42:53+00:00",
-  "seen": "2026-12-19T04:30:16+00:00"
- },
- {
-  "id": "23ad2bb8e21c",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Wall Street Week | Making Cities Investable, Milk Tea Goes Global, AI’s Year in Review",
-  "teaser": "This week, after the G20 Summit, questions about America’s reliability are getting harder to ignore. And, Tulsa’s economic comeback shows why rebuilding struggling cities takes more than capital alone. Plus, what does America’s milk tea boom tell us about China’s consumer…",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-19/wall-street-week-investable-cities-ai-year-in-review-video",
-  "published": "2026-12-19T00:12:55+00:00",
-  "seen": "2026-12-19T04:30:16+00:00"
- },
- {
-  "id": "5472e5ac625d",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "The Risk-Loving Lehman Alums Taking London Finance by Storm",
-  "teaser": "Marex Group is diving into corners of finance that big banks won’t touch, from leveraged ETFs to crypto.",
-  "link": "https://www.wsj.com/finance/investing/the-risk-loving-lehman-alums-taking-london-finance-by-storm-3aa6df21?mod=rss_markets_main",
-  "published": "2026-12-19T00:00:00+00:00",
-  "seen": "2026-12-19T00:30:31+00:00"
  }
 ]
