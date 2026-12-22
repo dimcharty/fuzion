@@ -1,5 +1,55 @@
 [
  {
+  "id": "0ab97e6a7163",
+  "source": "The Economist",
+  "link": "https://www.economist.com/finance-and-economics/2026/12/21/how-private-credit-toughed-out-its-annus-horribilis",
+  "title_uk": "The Economist: приватне кредитування пережило найважчий рік, але дефолти зростають",
+  "summary_uk": "Ринок приватного кредиту витримав складний 2026 рік, пише The Economist. Водночас кількість дефолтів збільшується, і це загрожує сектору новими труднощами. Подробиці — в оригінальній статті.",
+  "category": "markets",
+  "published": "2026-12-21T13:45:56+00:00",
+  "added": "2026-12-22T00:30:11+00:00"
+ },
+ {
+  "id": "050256b2c82c",
+  "source": "MarketWatch",
+  "link": "https://www.marketwatch.com/story/alphabets-stock-gets-a-much-needed-jolt-from-rapid-fire-ai-launches-e8eedc5c?mod=mw_rss_topstories",
+  "title_uk": "Акції Alphabet підскочили після серії запусків ШІ-продуктів",
+  "summary_uk": "Вихід Gemini Agent та нових моделей штучного інтелекту підтримав акції материнської компанії Google. Для Alphabet 2026 рік на біржі був млявим, і швидкі релізи допомагають змінити настрій інвесторів.",
+  "category": "companies",
+  "published": "2026-12-21T18:02:00+00:00",
+  "added": "2026-12-22T00:30:11+00:00"
+ },
+ {
+  "id": "d34bd1233643",
+  "source": "MarketWatch",
+  "link": "https://www.marketwatch.com/story/washingtons-on-track-to-curb-foreign-access-to-ai-chips-what-it-means-for-nvidia-and-the-u-s-china-trade-truce-a449ba26?mod=mw_rss_topstories",
+  "title_uk": "Конгрес США наближається до обмеження доступу іноземців до ШІ-чипів",
+  "summary_uk": "Палата представників голосує за пакет правил експортного контролю на чипи для штучного інтелекту, який Сенат схвалив минулими вихідними. Ухвалення закону може вплинути на бізнес Nvidia та на торговельне перемир'я між США і Китаєм.",
+  "category": "policy",
+  "published": "2026-12-21T16:10:00+00:00",
+  "added": "2026-12-22T00:30:11+00:00"
+ },
+ {
+  "id": "63bd859f56b4",
+  "source": "Bloomberg",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-21/lutnick-backed-rare-earth-firm-warns-of-default-risk-on-us-deal",
+  "title_uk": "USA Rare Earth попередила про ризик дефолту за угодою з урядом США на $1,6 млрд",
+  "summary_uk": "Невелика компанія USA Rare Earth, яку адміністрація Трампа обрала для важливої ролі у нарощуванні видобутку критичних мінералів у США, заявила про ризик порушити умови державного фінансування на $1,6 млрд. Компанію підтримує міністр торгівлі Говард Лютнік.",
+  "category": "companies",
+  "published": "2026-12-21T14:39:22+00:00",
+  "added": "2026-12-22T00:30:11+00:00"
+ },
+ {
+  "id": "81a9229046f2",
+  "source": "Bloomberg",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-21/eu-set-to-cut-tariffs-on-venezuelan-goods-as-trade-surges",
+  "title_uk": "ЄС готується знизити мита на венесуельські товари на тлі зростання торгівлі",
+  "summary_uk": "Європейський Союз планує зменшити або повністю скасувати мита на широкий перелік товарів із Венесуели. Це ще один крок до повернення країни у світову економіку після років ізоляції, а торгівля між сторонами останнім часом помітно зросла.",
+  "category": "world",
+  "published": "2026-12-21T17:49:26+00:00",
+  "added": "2026-12-22T00:30:11+00:00"
+ },
+ {
   "id": "443e209588d1",
   "source": "CNBC",
   "link": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
@@ -1232,55 +1282,5 @@
   "category": "markets",
   "published": "2026-12-17T16:40:58+00:00",
   "added": "2026-12-17T20:29:49+00:00"
- },
- {
-  "id": "e074f42bd8b9",
-  "source": "Financial Times",
-  "link": "https://www.ft.com/content/ad0b0a5c-df5c-404d-94d9-3af2a0d99584?syn-25a6b1a6=1",
-  "title_uk": "Nasdaq різко зріс: інвестори повертаються до акцій ШІ-компаній",
-  "summary_uk": "Американський індекс Nasdaq відчутно додав у четвер, бо трейдери знову купують папери компаній, пов'язаних зі штучним інтелектом. Лідером зростання стала Nvidia. Цьому передували кілька тижнів різких коливань на Волл-стрит.",
-  "category": "markets",
-  "published": "2026-12-17T15:51:34+00:00",
-  "added": "2026-12-17T20:29:49+00:00"
- },
- {
-  "id": "f17888bf2526",
-  "source": "Financial Times",
-  "link": "https://www.ft.com/content/123215b3-f2d6-4384-893d-9215f625a83a?syn-25a6b1a6=1",
-  "title_uk": "ЄЦБ підвищив ставку на чверть пункту, до 2,75%",
-  "summary_uk": "Європейський центральний банк підняв ставку на 0,25 процентного пункту, до 2,75%. Водночас регулятор погіршив прогнози щодо інфляції, тобто очікує вищого зростання цін, хоча енергоносії помітно подешевшали.",
-  "category": "policy",
-  "published": "2026-12-17T14:55:16+00:00",
-  "added": "2026-12-17T20:29:49+00:00"
- },
- {
-  "id": "0c35fab4979c",
-  "source": "Bloomberg",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-17/outgoing-ukraine-central-banker-says-he-was-pressured-to-quit",
-  "title_uk": "Bloomberg: після відставки голови НБУ посаду може залишити ще один член правління",
-  "summary_uk": "З Національного банку України йдуть керівники: за даними Bloomberg, імовірна відставка вже другого члена правління. Раніше пост залишив голова НБУ, який заявив про політичний тиск. Від роботи регулятора залежать курсова політика, облікова ставка та нагляд за банками в Україні.",
-  "category": "ukraine",
-  "published": "2026-12-17T13:00:36+00:00",
-  "added": "2026-12-17T20:29:49+00:00"
- },
- {
-  "id": "13ee4340b5db",
-  "source": "MarketWatch",
-  "link": "https://www.marketwatch.com/story/modernas-stock-soars-25-as-cancer-vaccine-developde-with-merck-shows-encouraging-results-in-bladder-cancer-092db6b4?mod=mw_rss_topstories",
-  "title_uk": "Акції Moderna злетіли після даних про вакцину проти раку, створену з Merck",
-  "summary_uk": "Компанії повідомили про обнадійливі результати другої фази випробувань вакцини у пацієнтів із раком сечового міхура. Після цієї новини папери Moderna різко подорожчали.",
-  "category": "companies",
-  "published": "2026-12-17T12:11:00+00:00",
-  "added": "2026-12-17T16:29:54+00:00"
- },
- {
-  "id": "b5f035851609",
-  "source": "The Wall Street Journal",
-  "link": "https://www.wsj.com/finance/commodities-futures/gold-is-headed-for-its-weakest-year-since-2013-heres-what-could-turn-it-around-fd4f9e9d?mod=rss_markets_main",
-  "title_uk": "Золото прямує до найгіршого року з 2013-го",
-  "summary_uk": "Після січневих рекордів ціни на золото різко розвернулися, і рік може стати для металу найслабшим за понад десятиліття. The Wall Street Journal розбирає, які чинники могли б змінити ситуацію у 2027 році.",
-  "category": "markets",
-  "published": "2026-12-17T10:30:00+00:00",
-  "added": "2026-12-17T16:29:54+00:00"
  }
 ]
