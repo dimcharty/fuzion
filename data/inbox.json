@@ -1,5 +1,93 @@
 [
  {
+  "id": "4718b0985066",
+  "source": "MarketWatch",
+  "lang": "en",
+  "weight": 6,
+  "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
+  "teaser": "“My father has diabetes, my mother has arthritis, and neither has long-term-care insurance.”",
+  "link": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
+  "published": "2026-12-22T21:45:00+00:00",
+  "seen": "2026-12-22T22:00:24+00:00"
+ },
+ {
+  "id": "afc01a4073d0",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "U.S. Stocks Fall as AI, War Worries Return",
+  "teaser": "U.S. stocks fell as the return of artificial-intelligence and Strait of Hormuz jitters moderated recent gains.",
+  "link": "https://www.wsj.com/finance/stocks/u-s-stocks-fall-as-ai-war-worries-return-fe9a0384?mod=rss_markets_main",
+  "published": "2026-12-22T21:39:00+00:00",
+  "seen": "2026-12-22T22:00:24+00:00"
+ },
+ {
+  "id": "802a3dc1b7c9",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Nike May Cut Ties With NBA Star LeBron James",
+  "teaser": "Nike Inc. has held discussions about cutting ties with NBA star LeBron James over his involvement in the Futures Basketball League, a competitor to the company's own youth organization. The company just ended its 20-year endorsement deal with basketball star Kevin Durant.…",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-22/nike-may-cut-ties-with-nba-star-lebron-james-video",
+  "published": "2026-12-22T21:16:16+00:00",
+  "seen": "2026-12-22T22:00:24+00:00"
+ },
+ {
+  "id": "706a3271b105",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Brookfield Sells Google-Tied Hydropower Stake for $3 Billion",
+  "teaser": "Brookfield Asset Management Ltd. is selling the bulk of its stake in Google-anchored hydropower-generating facilities in Pennsylvania for about $3 billion.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-22/brookfield-sells-google-tied-hydropower-stake-for-3-billion",
+  "published": "2026-12-22T21:01:21+00:00",
+  "seen": "2026-12-22T22:00:24+00:00"
+ },
+ {
+  "id": "aa10b7a82b7d",
+  "source": "MarketWatch",
+  "lang": "en",
+  "weight": 6,
+  "title": "SpaceX achieves its ‘holy grail’ — and Wall Street should pay attention",
+  "teaser": "While SpaceX’s valuation is mostly driven by AI pursuits now, an analyst says the company’s latest rocketry accomplishment is important, as it paves the way for more frequent launches.",
+  "link": "https://www.marketwatch.com/story/spacex-achieves-its-holy-grail-and-wall-street-should-pay-attention-cdfa384f?mod=mw_rss_topstories",
+  "published": "2026-12-22T21:00:00+00:00",
+  "seen": "2026-12-22T22:00:24+00:00"
+ },
+ {
+  "id": "a34dfae282bb",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "Opinion | Musk Sets an Example for the Buffetts",
+  "teaser": "Why not put Berkshire Hathaway shares into the Trump Accounts of every eligible child?",
+  "link": "https://www.wsj.com/opinion/musk-sets-an-example-for-the-buffetts-011d387b?mod=rss_markets_main",
+  "published": "2026-12-22T20:58:00+00:00",
+  "seen": "2026-12-22T22:00:24+00:00"
+ },
+ {
+  "id": "658e9586362c",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Thales Bribery, Corruption Probe Dropped by UK Fraud Prosecutor",
+  "teaser": "UK prosecutors dropped a bribery and corruption investigation into Thales SA, ending a two-year probe of a weapons contract in Asia.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-22/thales-bribery-corruption-probe-dropped-by-uk-fraud-prosecutor",
+  "published": "2026-12-22T20:32:29+00:00",
+  "seen": "2026-12-22T22:00:24+00:00"
+ },
+ {
+  "id": "f09ae97c700c",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Hong Kong’s Jimmy Lai hospitalised",
+  "teaser": "Pro-democracy campaigner and staunch critic of China is serving a 20-year jail sentence",
+  "link": "https://www.ft.com/content/847f52a1-1279-4f2b-9168-0c8cfc1ab436?syn-25a6b1a6=1",
+  "published": "2026-12-22T20:27:21+00:00",
+  "seen": "2026-12-22T22:00:24+00:00"
+ },
+ {
   "id": "adce759a6afc",
   "source": "MarketWatch",
   "lang": "en",
@@ -3210,93 +3298,5 @@
   "link": "https://www.bloomberg.com/news/articles/2026-12-21/africa-s-top-hoteliers-eye-200-billion-tourism-opportunity",
   "published": "2026-12-21T07:14:49+00:00",
   "seen": "2026-12-21T08:30:20+00:00"
- },
- {
-  "id": "d4eba66b9b19",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Two Tankers Hit Off Iraq, Houthi Strikes Target Saudi Energy Sites",
-  "teaser": "Horizons Middle East & Africa is your daily spotlight on one of the world's fastest-growing regions. Live from Dubai, we bring you the latest global markets and analysis, plus news-making interviews, with a special focus on MEA. All that and more, as you head to the office in…",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-21/horizons-middle-east-africa-12-21-2026-video",
-  "published": "2026-12-21T07:12:07+00:00",
-  "seen": "2026-12-21T08:30:20+00:00"
- },
- {
-  "id": "8d2a6201f8b3",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Altria, Japan Tobacco Lift Imperial Bid to About £29 Billion",
-  "teaser": "Altria Group Inc. and Japan Tobacco Inc. sweetened their bid to buy British tobacco company Imperial Brands Plc for a fourth time, raising their offer to nearly £29 billion ($37 billion).",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-21/altria-japan-tobacco-sweeten-bid-for-imperial-to-38-50-a-share",
-  "published": "2026-12-21T07:11:27+00:00",
-  "seen": "2026-12-21T08:30:20+00:00"
- },
- {
-  "id": "0e799543646d",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Kering Takes €1.2 Billion Impairment on 30% Valentino Stake",
-  "teaser": "French luxury group Kering SA is booking a €1.2 billion ($1.3 billion) impairment on its 30% stake in Valentino after the performance of the Italian fashion house deteriorated.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-21/kering-takes-1-2-billion-impairment-on-its-30-valentino-stake",
-  "published": "2026-12-21T07:02:14+00:00",
-  "seen": "2026-12-21T08:30:20+00:00"
- },
- {
-  "id": "b62004e90835",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "FTSE 100 Live: UK Stocks Dip to Miss Out on Broader Rally",
-  "teaser": "",
-  "link": "https://www.bloomberg.com/news/live-blog/2026-12-21/ftse-100-live-updates-pound-bonds-burnham-ai-stocks-oil-prices-what-s-moving-uk-markets-right-now-markets-today",
-  "published": "2026-12-21T06:54:18+00:00",
-  "seen": "2026-12-21T08:30:20+00:00"
- },
- {
-  "id": "2389b16d1325",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "US Senate Passes AI Chip Controls Aimed at China",
-  "teaser": "\"Bloomberg: The Asia Trade\" brings you everything you need to know to get ahead as the trading day begins in Asia. Bloomberg TV is live from Sydney with Haidi Stroud-Watts, getting insight and analysis from newsmakers and industry leaders on the biggest stories shaping global…",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-21/the-asia-trade-12-21-2026-video",
-  "published": "2026-12-21T06:46:38+00:00",
-  "seen": "2026-12-21T08:30:20+00:00"
- },
- {
-  "id": "176fb95e8d07",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Mahdi: No Significant Shift of Wealth Out of UAE",
-  "teaser": "The UAE is holding its ground as a global wealth hub despite geopolitical tensions, with international banks continuing to expand their presence in the region. Salman Mahdi, Global Vice Chairman of Deutsche Bank’s Private Bank, told Abeer Abu Omar on Horizons Middle East and…",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-21/mahdi-no-significant-shift-of-wealth-out-of-uae-video",
-  "published": "2026-12-21T06:40:02+00:00",
-  "seen": "2026-12-21T08:30:20+00:00"
- },
- {
-  "id": "f56e23086959",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "OYO Parent PRISM Sees Growth in India, Southeast Asia",
-  "teaser": "PRISM, the parent company of OYO, expects India and Southeast Asia to drive growth. Founder and Group CEO Ritesh Agarwal spoke to Bloomberg about the company's global expansion, AI-powered hotel operations, profitability and outlook following its stock market debut. (Source:…",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-21/oyo-parent-prism-sees-growth-in-india-southeast-asia-video",
-  "published": "2026-12-21T06:11:30+00:00",
-  "seen": "2026-12-21T08:30:20+00:00"
- },
- {
-  "id": "a129ddc7da10",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "No. 1 Stock Market in 2026 Gets Surprise Euro-Adoption Lift",
-  "teaser": "Bulgaria’s first year as a member of the eurozone is ending with a surprise that few, if any, saw coming: the country’s stock index is the world’s best performer in 2026.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-21/no-1-stock-market-in-2026-gets-surprise-lift-from-euro-adoption",
-  "published": "2026-12-21T06:00:00+00:00",
-  "seen": "2026-12-21T16:30:23+00:00"
  }
 ]
