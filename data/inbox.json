@@ -1,5 +1,181 @@
 [
  {
+  "id": "008a9ea7dc41",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Commerzbank CEO Offers to Step Down",
+  "teaser": "Commerzbank Chief Executive Officer Bettina Orlopp has offered to step aside in a move that avoids a potentially bruising showdown with UniCredit. Bloomberg's Tom Mackenzie and Anna Edwards discuss. (Source: Bloomberg)",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-22/commerzbank-ceo-offers-to-step-down-video",
+  "published": "2026-12-22T08:01:59+00:00",
+  "seen": "2026-12-22T08:30:08+00:00"
+ },
+ {
+  "id": "1c290e2ac3e0",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "UK Borrowing Figures Offer Support for Gilt Market",
+  "teaser": "Plus, a look at what’s in store for homebuilders next year",
+  "link": "https://www.bloomberg.com/news/newsletters/2026-12-22/uk-borrowing-figures-offer-support-for-gilt-market",
+  "published": "2026-12-22T07:57:00+00:00",
+  "seen": "2026-12-22T08:30:08+00:00"
+ },
+ {
+  "id": "6e8221c4f830",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "China Warns Against 'Silicon Curtain' as US Tightens Chip Curbs",
+  "teaser": "Insight with Haslinda Amin, a daily news program featuring in-depth, high-profile interviews and analysis to give viewers the complete picture on the stories that matter. The show features prominent leaders spanning the worlds of business, finance, politics and culture. (Source:…",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-22/insight-with-haslinda-amin-12-22-2026-video",
+  "published": "2026-12-22T07:40:36+00:00",
+  "seen": "2026-12-22T08:30:08+00:00"
+ },
+ {
+  "id": "642f7d73d600",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Reckitt Cuts Revenue Outlook on Demand Slump in China",
+  "teaser": "Reckitt Benckiser Group Plc trimmed its sales forecast for the second time in as many months, amid falling demand in China after a local vitamin and supplements scandal dented shopper confidence across brands.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-22/reckitt-trims-revenue-outlook-on-falling-demand-in-china",
+  "published": "2026-12-22T07:16:15+00:00",
+  "seen": "2026-12-22T08:30:08+00:00"
+ },
+ {
+  "id": "9939b5089ff9",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Radiant World Founder on Fraud Allegations",
+  "teaser": "Radiant World Founder Pinkesh Nahar has been accused of being behind one of the biggest commodity frauds since Enron. But in a TV interview with Bloomberg's Francine Lacqua he's claimed that fake invoices aren't fraud, and alleged that Glencore instructed his staff to fabricate…",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-22/radiant-world-founder-on-fraud-allegations-video",
+  "published": "2026-12-22T07:14:46+00:00",
+  "seen": "2026-12-22T08:30:08+00:00"
+ },
+ {
+  "id": "0f2f99835dc9",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Indian Banks Face Worst Cash Crunch Since 2010 on Tax Drain",
+  "teaser": "Indian banks are facing their worst cash squeeze in nearly 17 years, adding to the challenges for the central bank as it seeks to keep borrowing costs in check.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-22/indian-banks-face-worst-cash-crunch-since-2010-on-tax-drain",
+  "published": "2026-12-22T07:12:16+00:00",
+  "seen": "2026-12-22T08:30:08+00:00"
+ },
+ {
+  "id": "38365f075960",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Eisenkot To Meet Trump on Iran, US Congress Passes China Chip Curbs",
+  "teaser": "Horizons Middle East & Africa is your daily spotlight on one of the world's fastest-growing regions. Live from Dubai, we bring you the latest global markets and analysis, plus news-making interviews, with a special focus on MEA. All that and more, as you head to the office in…",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-22/horizons-middle-east-africa-12-22-2026-video",
+  "published": "2026-12-22T07:09:19+00:00",
+  "seen": "2026-12-22T08:30:08+00:00"
+ },
+ {
+  "id": "7ce986a80acc",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "UK Budget Deficit Undershoots as Student Loans Help Receipts",
+  "teaser": "UK government borrowing came in lower than expected in November as a decision to freeze the student loan repayment threshold helped lift receipts and put Chancellor of the Exchequer John Healey on track to cut the deficit this year.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-22/uk-government-borrowed-less-than-forecast-in-november",
+  "published": "2026-12-22T07:08:32+00:00",
+  "seen": "2026-12-22T08:30:08+00:00"
+ },
+ {
+  "id": "a5c756c86047",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Israel’s Eisenkot to Meet Trump Later Tuesday",
+  "teaser": "Israeli Prime Minister Gadi Eisenkot is set to meet President Donald Trump at his Mar-a-Lago resort on Tuesday. As Dan Williams explains the meeting will mark Eisenkot’s first trip abroad as prime minister, and Iran is set to be the main focus of the talks. (Source: Bloomberg)",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-22/israel-s-eisenkot-to-meet-trump-later-tuesday-video",
+  "published": "2026-12-22T07:07:19+00:00",
+  "seen": "2026-12-22T08:30:08+00:00"
+ },
+ {
+  "id": "4dee26f83451",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "FTSE 100 Live: UK Stocks Rise to Sidestep Tech Stock Weakness",
+  "teaser": "",
+  "link": "https://www.bloomberg.com/news/live-blog/2026-12-22/ftse-100-live-uk-gdp-trade-data-pound-bonds-ai-stocks-oil-price-what-s-moving-uk-markets-right-now-markets-today",
+  "published": "2026-12-22T06:54:49+00:00",
+  "seen": "2026-12-22T08:30:08+00:00"
+ },
+ {
+  "id": "e5d9f86eab92",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Investors Bet on European Diversified Mining Stocks After Slump",
+  "teaser": "European mining stocks are finishing the year among the region’s weakest sectors, a sharp turnaround from their top-tier performance in 2025. Now, investors from Vontobel Asset Management AG to Ninety One Plc are looking to diversified miners to drive a recovery.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-22/investors-bet-on-european-diversified-mining-stocks-after-slump",
+  "published": "2026-12-22T06:32:07+00:00",
+  "seen": "2026-12-22T08:30:08+00:00"
+ },
+ {
+  "id": "902c40ce81b0",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Radiant World Boss Says Fake Invoices Aren’t Fraud in Interview",
+  "teaser": "Speaking to Bloomberg TV in his first interview, Pinkesh Nahar accepted that Radiant World had fabricated emails and created multiple invoices for the same cargo but argued his company had done nothing wrong.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-22/radiant-world-boss-says-fake-invoices-aren-t-fraud-in-interview",
+  "published": "2026-12-22T06:30:23+00:00",
+  "seen": "2026-12-22T08:30:08+00:00"
+ },
+ {
+  "id": "1b8aee07ee94",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Best and Worst UK Stocks of 2026: AI Winners, Battered Builders",
+  "teaser": "UK stocks are on track to beat Wall Street on a total-return basis for the second year in a row, lifted by a rare homegrown AI play and a cruise firm catering to affluent over-50s.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-22/best-and-worst-uk-stocks-of-2026-ai-winners-battered-builders",
+  "published": "2026-12-22T06:15:00+00:00",
+  "seen": "2026-12-22T08:30:08+00:00"
+ },
+ {
+  "id": "18b07fea14f5",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Top Polish Arms Producer PGZ Eyes Takeovers on NATO’s Eastern Flank",
+  "teaser": "PGZ SA is looking for acquisitions on NATO’s eastern flank as Poland’s largest arms producer sees revenue reaching record highs on rising military army orders.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-22/poland-defense-producer-pgz-adam-leszkiewicz-takeovers-nato-eastern-flank",
+  "published": "2026-12-22T06:00:00+00:00",
+  "seen": "2026-12-22T08:30:08+00:00"
+ },
+ {
+  "id": "6fbb73552b99",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "US Passes Sweeping Chip Curbs Aimed at China",
+  "teaser": "\"Bloomberg: The China Show is your definitive source for news and analysis on the world's second-biggest economy. From politics and policy to tech and trends, Stephen Engle and David Ingles give global investors unique insight, delivering in-depth discussions with the newsmakers…",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-22/the-china-show-12-22-2026-video",
+  "published": "2026-12-22T05:59:49+00:00",
+  "seen": "2026-12-22T08:30:08+00:00"
+ },
+ {
+  "id": "40283e35d2be",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "US Chip Curb Bill Heads to Trump After House Passage",
+  "teaser": "\"Bloomberg: The Asia Trade\" brings you everything you need to know to get ahead as the trading day begins in Asia. Bloomberg TV is live from Sydney with Haidi Stroud-Watts, getting insight and analysis from newsmakers and industry leaders on the biggest stories shaping global…",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-22/the-asia-trade-12-22-2026-video",
+  "published": "2026-12-22T05:34:14+00:00",
+  "seen": "2026-12-22T08:30:08+00:00"
+ },
+ {
   "id": "5866d7681bef",
   "source": "Bloomberg",
   "lang": "en",
@@ -999,6 +1175,17 @@
   "link": "https://www.bloomberg.com/news/videos/2026-12-21/stock-movers-cars-vst-goog-video",
   "published": "2026-12-21T14:29:09+00:00",
   "seen": "2026-12-21T16:30:23+00:00"
+ },
+ {
+  "id": "e2ab920426e3",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "CITIC Securities Unit Debuts Stock Futures in India Low-Tax Hub",
+  "teaser": "CLSA carried out its first single-stock futures trade at India’s low-tax hub on Monday, according to a top executive, months after Singapore discontinued such transactions.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-21/citic-owned-firm-debuts-stock-futures-in-india-low-tax-hub",
+  "published": "2026-12-21T14:16:49+00:00",
+  "seen": "2026-12-22T08:30:08+00:00"
  },
  {
   "id": "9ec38cc14b29",
@@ -3111,192 +3298,5 @@
   "link": "https://www.bloomberg.com/news/videos/2026-12-19/by-the-way-headlines-you-may-have-missed",
   "published": "2026-12-19T16:58:10+00:00",
   "seen": "2026-12-19T17:39:27+00:00"
- },
- {
-  "id": "30557e1b90c1",
-  "source": "Економічна правда",
-  "lang": "uk",
-  "weight": 7,
-  "title": "Росіяни двічі атакували промислове підприємство у Кривому Розі",
-  "teaser": "Російські загарбники протягом дня двічі атакували промислове підприємство у Кривому Розі Дніпропетровської області.",
-  "link": "https://epravda.com.ua/infrastruktura/rosiyani-atakuvali-pidpriyemstvo-u-krivomu-rozi-828893/",
-  "published": "2026-12-19T16:00:00+00:00",
-  "seen": "2026-12-20T01:00:26+00:00"
- },
- {
-  "id": "9c5c3004d22d",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "Wired headphones and digital cameras are topping wish lists again. Why the retro tech comeback is just beginning.",
-  "teaser": "78% of Gen Z shoppers want nostalgic, screen-free gifts this holiday. Here’s why we’re returning to retro devices and analog everything.",
-  "link": "https://www.marketwatch.com/story/wired-headphones-and-digital-cameras-are-topping-wish-lists-again-why-the-retro-tech-comeback-is-just-beginning-5d2bd736?mod=mw_rss_topstories",
-  "published": "2026-12-19T15:13:00+00:00",
-  "seen": "2026-12-19T16:30:09+00:00"
- },
- {
-  "id": "7dc149b4a8d3",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "How Struggling Cities Become Investable Again",
-  "teaser": "Tulsa, Oklahoma lost much of the economic base that once made it the “oil capital of the world,” but years of coordinated investment have helped the city build new momentum. The George Kaiser Family Foundation, local government and private businesses have invested in everything…",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-19/how-struggling-cities-become-investable-again-video",
-  "published": "2026-12-19T15:04:35+00:00",
-  "seen": "2026-12-19T16:30:09+00:00"
- },
- {
-  "id": "b2539541754a",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Crypto Stocks Cap Brutal Year of Hacks, AI Fears and Politics",
-  "teaser": "In early December, crypto stocks sank to the lowest level in years, Bitcoin gave up all of the gains it experienced after the 2024 election and Bitwise Asset Management Chief Investment Officer Matt Hougan’s phone wouldn’t stop ringing.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-19/crypto-stocks-cap-brutal-year-of-hacks-ai-fears-and-politics",
-  "published": "2026-12-19T15:00:00+00:00",
-  "seen": "2026-12-19T16:30:09+00:00"
- },
- {
-  "id": "bc611a35c442",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "Buy-now-pay-later is a ‘slippery slope’ for teens learning to use money",
-  "teaser": "How to prepare your kids for those pervasive consumer installment loans.",
-  "link": "https://www.marketwatch.com/story/buy-now-pay-later-is-a-slippery-slope-for-teens-learning-to-use-money-f8f56c24?mod=mw_rss_topstories",
-  "published": "2026-12-19T15:00:00+00:00",
-  "seen": "2026-12-19T16:30:09+00:00"
- },
- {
-  "id": "771926697b86",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Iraq Lures Exxon, Chevron With Oil Riches as OPEC Relations Sour",
-  "teaser": "Iraq is offering lucrative new contracts to lure US oil companies back to its vast crude fields, a move its leaders say will boost revenue and help fund pipelines to bypass the Strait of Hormuz. It could also raise tensions with OPEC.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-19/iraq-lures-exxon-chevron-with-oil-riches-as-opec-relations-sour",
-  "published": "2026-12-19T14:56:56+00:00",
-  "seen": "2026-12-19T16:30:09+00:00"
- },
- {
-  "id": "fd8d6df7bf36",
-  "source": "Економічна правда",
-  "lang": "uk",
-  "weight": 7,
-  "title": "Президент Румунії звинувачує Росію в ударах по суднах у Чорному морі",
-  "teaser": "За словами президента Нікусора Дана, висловленими в суботу, Росія \"без сумніву\" стоїть за п'ятничними ударами безпілотників по трьох торгових суднах у румунських територіальних водах або поблизу них у Чорному морі.",
-  "link": "https://epravda.com.ua/svit/prezident-rumuniji-zvinuvachuye-rosiyu-v-udarah-u-chornomu-mori-828892/",
-  "published": "2026-12-19T14:44:00+00:00",
-  "seen": "2026-12-20T01:00:26+00:00"
- },
- {
-  "id": "ee835052d812",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "‘Avengers’ and ‘Dune’ Eye Box Office Records",
-  "teaser": "Bloomberg’s Chris Palmeri joins Bloomberg This Weekend to discuss how the simultaneous releases of Avengers: Doomsday and Dune: Part Three could deliver a record box office weekend and help annual ticket sales surpass $10 billion for the first time since 2019. Speaking with…",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-19/-avengers-and-dune-eye-box-office-records-video",
-  "published": "2026-12-19T14:17:35+00:00",
-  "seen": "2026-12-19T16:30:09+00:00"
- },
- {
-  "id": "daf0b81d259f",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Anglo Ordered to Shut Chile Mine For 10 Days After New Spill",
-  "teaser": "Anglo American Plc’s Los Bronces copper mine in Chile was ordered to shut down for 10 days following a string of spills that have contaminated drinking water in the capital Santiago.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-19/anglo-faces-copper-mine-shutdown-after-fresh-spill-in-chile",
-  "published": "2026-12-19T14:01:45+00:00",
-  "seen": "2026-12-19T16:30:09+00:00"
- },
- {
-  "id": "a012996f2d7f",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Vance and Rubio pivot away from Trump as 2028 shadow campaign heats up",
-  "teaser": "Vice-president and secretary of state lay groundwork for a potential run while holding key positions in the unpopular administration",
-  "link": "https://www.ft.com/content/778fbc8e-fcea-45f4-999a-0cc07f0bd93e?syn-25a6b1a6=1",
-  "published": "2026-12-19T14:00:00+00:00",
-  "seen": "2026-12-19T16:30:09+00:00"
- },
- {
-  "id": "2060c908cbbe",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "AI Breather or Bust? A $4.5 Trillion Debate Looms Over Market",
-  "teaser": "Wall Street will remember 2026 as the year the artificial intelligence trade cracked — at least temporarily.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-19/ai-breather-or-bust-a-4-5-trillion-debate-looms-over-market",
-  "published": "2026-12-19T14:00:00+00:00",
-  "seen": "2026-12-19T16:30:09+00:00"
- },
- {
-  "id": "4b91197efa3c",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "The economy is beset by high inflation and an AI backlash. Will the new year be better?",
-  "teaser": "High inflation, rising interest rates and AI anxiety pose obstacles to growth",
-  "link": "https://www.marketwatch.com/story/the-economy-is-beset-by-high-inflation-and-an-ai-backlash-will-the-new-year-be-better-43672276?mod=mw_rss_topstories",
-  "published": "2026-12-19T14:00:00+00:00",
-  "seen": "2026-12-19T16:30:09+00:00"
- },
- {
-  "id": "da21da8b32a7",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Burnham Faces Questions Over Sweeping UK Reforms",
-  "teaser": "Bloomberg Daybreak Europe Anchor Caroline Hepker joins Bloomberg This Weekend to discuss UK Prime Minister Andy Burnham’s sweeping reform agenda, including plans to abolish the House of Lords, expand social housing and devolve more powers to local governments. Speaking with…",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-19/burnham-faces-questions-over-sweeping-uk-reforms-video",
-  "published": "2026-12-19T13:50:36+00:00",
-  "seen": "2026-12-19T16:30:09+00:00"
- },
- {
-  "id": "59c2046206de",
-  "source": "Економічна правда",
-  "lang": "uk",
-  "weight": 7,
-  "title": "В \"Епіцентрі\" оголосили \"фінальний розпродаж\", але мережа не закривається",
-  "teaser": "Мережа гіпермаркетів \"Епіцентр\" напередодні новорічних свят оголосила \"тотальний фінальний розпродаж\", з натяком на тяжкі втрати через російські удари по бізнесу. Водночас у коментарі для журналістів у компанії заявили, що мережа не закривається.",
-  "link": "https://epravda.com.ua/biznes/epicentr-ne-zakrivayetsya-828891/",
-  "published": "2026-12-19T13:34:00+00:00",
-  "seen": "2026-12-20T01:00:26+00:00"
- },
- {
-  "id": "fb09a53da4ab",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "Why this bond-market indicator suggests the stock market’s selloff has further to go",
-  "teaser": "Credit spreads aren’t nearly as tight as they need to be — and that’s bad news for the S&P 500",
-  "link": "https://www.marketwatch.com/story/why-this-bond-market-indicator-suggests-the-stock-markets-selloff-has-further-to-go-bf9eb022?mod=mw_rss_topstories",
-  "published": "2026-12-19T13:31:00+00:00",
-  "seen": "2026-12-19T16:30:09+00:00"
- },
- {
-  "id": "feac65aa7088",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Luigi Mangione Sentenced to 35 Years in Prison",
-  "teaser": "Bloomberg News Senior Reporter Miles Miller joins Bloomberg This Weekend to discuss Luigi Mangione’s federal prison sentence of more than 35 years, emotional testimony from UnitedHealthcare CEO Brian Thompson’s family and the upcoming state murder trial. Speaking with hosts…",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-19/luigi-mangione-sentenced-to-35-years-in-prison-video",
-  "published": "2026-12-19T13:28:53+00:00",
-  "seen": "2026-12-19T16:30:09+00:00"
- },
- {
-  "id": "3cdf78042b9f",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "Wall Street’s new ‘chipdollar’ theory — that AI is fueling the dollar — has one fatal flaw",
-  "teaser": "Chipdollar describes a new era of U.S. dollar strength driven by commerce tied to artificial intelligence and semiconductors rather than oil.",
-  "link": "https://www.marketwatch.com/story/wall-streets-new-chipdollar-theory-that-ai-is-fueling-the-dollar-has-one-fatal-flaw-c0def744?mod=mw_rss_topstories",
-  "published": "2026-12-19T13:20:00+00:00",
-  "seen": "2026-12-19T16:30:09+00:00"
  }
 ]
