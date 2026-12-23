@@ -1,5 +1,148 @@
 [
  {
+  "id": "50e316d6a2c6",
+  "source": "MarketWatch",
+  "lang": "en",
+  "weight": 6,
+  "title": "Retailers are patenting tech that could use your data to set in-store prices — and takes it further online",
+  "teaser": "Online retailers have used digital cookies to follow shoppers from click to click for years. Now, retail chains are patenting ways to do the exact same thing physically in your local produce aisle.",
+  "link": "https://www.marketwatch.com/story/retailers-are-patenting-tech-that-could-use-your-data-to-set-in-store-prices-and-takes-it-further-online-de179efa?mod=mw_rss_topstories",
+  "published": "2026-12-23T20:21:00+00:00",
+  "seen": "2026-12-23T20:30:25+00:00"
+ },
+ {
+  "id": "57dcba40366e",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "MUFG Sees US Two-Year Yield at 3.75% in 2027 on Fed Rate Cuts",
+  "teaser": "Mitsubishi UFJ Financial Group Inc. predicts the two-year US Treasury yield will fall to 3.75% by the end of next year as the Federal Reserve is forced to cut interest rates.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-23/mufg-sees-us-two-year-yield-at-3-75-in-2027-on-fed-rate-cuts",
+  "published": "2026-12-23T20:19:34+00:00",
+  "seen": "2026-12-23T20:30:25+00:00"
+ },
+ {
+  "id": "a9cbdd14e7fd",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Pension Funds Warn Cyber Spending Will Eat Into Company Profits",
+  "teaser": "Top Australian pension fund investment bosses say the surge in global cyberattacks will force companies to take an earnings hit as they ramp up spending on digital defenses.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-23/pension-funds-warn-cyber-spending-will-eat-into-company-profits",
+  "published": "2026-12-23T20:00:00+00:00",
+  "seen": "2026-12-23T20:30:25+00:00"
+ },
+ {
+  "id": "307009db6e4b",
+  "source": "MarketWatch",
+  "lang": "en",
+  "weight": 6,
+  "title": "Meta headlines Citi’s list of top tech picks for 2027 — alongside these under-the-radar stocks",
+  "teaser": "Carvana, Airbnb and a little-known manufacturing marketplace are among favored internet picks.",
+  "link": "https://www.marketwatch.com/story/meta-headlines-citis-list-of-top-tech-picks-for-2027-alongside-these-under-the-radar-stocks-5a0ed194?mod=mw_rss_topstories",
+  "published": "2026-12-23T19:51:00+00:00",
+  "seen": "2026-12-23T20:30:25+00:00"
+ },
+ {
+  "id": "cf060582571d",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Investors backed by powerful UAE royal divest from Trump crypto firm",
+  "teaser": "Abu Dhabi braces for greater scrutiny over deals with US president and his affiliates as Democrats circle",
+  "link": "https://www.ft.com/content/8d630fc6-82a7-46a0-a423-4555eec0fc28?syn-25a6b1a6=1",
+  "published": "2026-12-23T19:28:30+00:00",
+  "seen": "2026-12-23T20:30:25+00:00"
+ },
+ {
+  "id": "ac149c4de77d",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Anglo Chile Mine Faces Open-Ended Halt Over Safety Failings",
+  "teaser": "Chile’s mining regulator is ordering an Anglo American Plc copper mine to remain shut until it implements corrective measures needed to ensure safe operations, escalating the government’s response to an environmental crisis that has contaminated waterways supplying Santiago.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-23/anglo-s-chile-mine-faces-open-ended-halt-over-safety-failings",
+  "published": "2026-12-23T18:53:05+00:00",
+  "seen": "2026-12-23T20:30:25+00:00"
+ },
+ {
+  "id": "2fb28737d22f",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "A Stunning Report About How Anthropic Really Works",
+  "teaser": "Is this what it takes to win?",
+  "link": "https://www.bloomberg.com/news/newsletters/2026-12-23/a-stunning-report-about-how-anthropic-really-works",
+  "published": "2026-12-23T18:35:34+00:00",
+  "seen": "2026-12-23T20:30:25+00:00"
+ },
+ {
+  "id": "fa2687e80668",
+  "source": "MarketWatch",
+  "lang": "en",
+  "weight": 6,
+  "title": "Anthropic’s stock jumps 10% as analysts chart a path to more gains in 2027",
+  "teaser": "Anthropic’s fiery rally puts a $2 trillion market cap back into view.",
+  "link": "https://www.marketwatch.com/story/anthropics-stock-jumps-10-as-analysts-chart-a-path-to-more-gains-in-2027-5713d15e?mod=mw_rss_topstories",
+  "published": "2026-12-23T18:16:00+00:00",
+  "seen": "2026-12-23T20:30:25+00:00"
+ },
+ {
+  "id": "56cc57101dcd",
+  "source": "MarketWatch",
+  "lang": "en",
+  "weight": 6,
+  "title": "As Trump signs farm bill into law, there’s a boost in it for grocery stocks",
+  "teaser": "President Donald Trump is expected to sign the farm bill at an event at around 4 p.m. Eastern time today.",
+  "link": "https://www.marketwatch.com/story/as-trump-signs-farm-bill-into-law-theres-a-boost-in-it-for-grocery-stocks-f131e2ac?mod=mw_rss_topstories",
+  "published": "2026-12-23T18:08:00+00:00",
+  "seen": "2026-12-23T20:30:25+00:00"
+ },
+ {
+  "id": "2edc6a9a5adc",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Pepper International CEO Sees Bumpy Ride for Markets",
+  "teaser": "The uncertain path for interest rates is among the biggest risks facing investors heading into 2027. Pepper International CEO Carol Pepper joins Bloomberg TV and Radio to discuss the risk of further rate hikes and a potential correction in tech stocks. (Source: Bloomberg)",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-23/pepper-international-ceo-sees-bumpy-ride-for-markets-video",
+  "published": "2026-12-23T17:53:56+00:00",
+  "seen": "2026-12-23T20:30:25+00:00"
+ },
+ {
+  "id": "f49b2b6b19a5",
+  "source": "MarketWatch",
+  "lang": "en",
+  "weight": 6,
+  "title": "How AI helped us plan our 55th anniversary trip to Italy",
+  "teaser": "Artificial intelligence helped us hammer out accommodations, transportation, activities, tours and restaurants",
+  "link": "https://www.marketwatch.com/story/how-ai-helped-us-plan-a-trip-to-italy-on-our-social-security-budget-and-save-hundreds-of-dollars-e9d73e0d?mod=mw_rss_topstories",
+  "published": "2026-12-23T17:44:00+00:00",
+  "seen": "2026-12-23T20:30:25+00:00"
+ },
+ {
+  "id": "1918cdd88ff4",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Lennar Eyes Worst Year Since 2008 as Housing Recovery Stalls",
+  "teaser": "Lennar Corp. stock is on pace for its worst year since 2008 as elevated borrowing costs and inflation have kept prospective homebuyers on the sidelines.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-23/lennar-eyes-worst-year-since-2008-as-housing-recovery-stalls",
+  "published": "2026-12-23T17:24:55+00:00",
+  "seen": "2026-12-23T20:30:25+00:00"
+ },
+ {
+  "id": "37b732e3fac7",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Russian Gasoline Price Rise Slows on Repairs to Some Refineries",
+  "teaser": "Russia’s gasoline pump prices rose at the slowest pace in five weeks as fewer Ukrainian attacks on the country’s oil refineries allowed them to restore processing.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-23/russian-gasoline-price-rise-slows-on-repairs-to-some-refineries",
+  "published": "2026-12-23T17:21:47+00:00",
+  "seen": "2026-12-23T20:30:25+00:00"
+ },
+ {
   "id": "a30c76d420c7",
   "source": "MarketWatch",
   "lang": "en",
@@ -1373,6 +1516,17 @@
   "link": "https://www.ft.com/content/2d65f671-24d0-4da1-8c87-6622fef0db52?syn-25a6b1a6=1",
   "published": "2026-12-22T22:53:27+00:00",
   "seen": "2026-12-23T00:30:20+00:00"
+ },
+ {
+  "id": "41f0bb7a263a",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "The WSJ Dollar Index Falls 0.02% to 100.39",
+  "teaser": "The WSJ Dollar Index fell slightly, down for two consecutive trading days.",
+  "link": "https://www.wsj.com/finance/currencies/yen-may-weaken-vs-some-currencies-amid-risk-appetite-43112eea?mod=rss_markets_main",
+  "published": "2026-12-22T22:47:00+00:00",
+  "seen": "2026-12-23T20:30:25+00:00"
  },
  {
   "id": "42b239bf47fe",
@@ -3144,159 +3298,5 @@
   "link": "https://www.bloomberg.com/news/articles/2026-12-22/australia-s-pls-said-to-eye-more-lithium-sales-via-spot-market",
   "published": "2026-12-22T04:33:58+00:00",
   "seen": "2026-12-22T05:45:45+00:00"
- },
- {
-  "id": "03d91a1b935e",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Copper Steadies Above $12,000 as Supply Concerns Offer Support",
-  "teaser": "Copper edged higher, holding above $12,000 a ton, as worries over supply from Chile to Congo helped support the market.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-22/copper-steadies-above-12-000-as-supply-concerns-offer-support",
-  "published": "2026-12-22T03:43:20+00:00",
-  "seen": "2026-12-22T04:30:20+00:00"
- },
- {
-  "id": "0e85c3ff9ecc",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "India Banking Cash Crunch Deepens as Government Spending Slows",
-  "teaser": "The RBI has so far kept overnight borrowing costs in check by injecting cash through short-term operations.",
-  "link": "https://www.bloomberg.com/news/newsletters/2026-12-22/india-banking-cash-crunch-deepens-as-government-spending-slows",
-  "published": "2026-12-22T02:30:53+00:00",
-  "seen": "2026-12-22T04:30:20+00:00"
- },
- {
-  "id": "035488c9a686",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "India Finds Trade Allies in West to Counter China’s Dominance",
-  "teaser": "India is increasingly aligning its trade and strategic interests with Western nations as China’s growing economic dominance and tariff wars reshape the world order.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-22/india-finds-trade-allies-in-west-to-counter-china-s-dominance",
-  "published": "2026-12-22T02:30:00+00:00",
-  "seen": "2026-12-22T04:30:20+00:00"
- },
- {
-  "id": "1ba21f09b068",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "Asian Equities Mixed as Investors Weigh Sustainability of AI Rally",
-  "teaser": "Trading across markets is likely to be thin as the year-end holidays approach, which could lead to choppy conditions.",
-  "link": "https://www.wsj.com/finance/stocks/asian-equities-mixed-as-investors-weigh-sustainability-of-ai-rally-bc5668c8?mod=rss_markets_main",
-  "published": "2026-12-22T02:13:00+00:00",
-  "seen": "2026-12-22T04:30:20+00:00"
- },
- {
-  "id": "603dbc2e332e",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "Venture-Capital Firms Are Betting That More Startups Will Be Worth $1 Trillion",
-  "teaser": "Investors are bidding up valuations for the startups they believe could be the next Anthropic, raising concerns of their ability to generate outsize returns.",
-  "link": "https://www.wsj.com/tech/venture-capital-firms-are-betting-that-more-startups-will-be-worth-1-trillion-0f9bf93c?mod=rss_markets_main",
-  "published": "2026-12-22T02:00:00+00:00",
-  "seen": "2026-12-22T04:30:20+00:00"
- },
- {
-  "id": "26c9ccaa1ce8",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "Oil Futures Mixed as Markets Face Escalating Geopolitical Risks",
-  "teaser": "Oil futures were mixed. The oil market faces escalating risks to the safety of supplies from the Middle East, said XS.com.",
-  "link": "https://www.wsj.com/finance/commodities-futures/oil-futures-mixed-as-markets-face-escalating-geopolitical-risks-6703af7f?mod=rss_markets_main",
-  "published": "2026-12-22T01:58:00+00:00",
-  "seen": "2026-12-22T04:30:20+00:00"
- },
- {
-  "id": "13dbbbef29c5",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Bank of Korea fights plan to move it out of Seoul",
-  "teaser": "Governor warns of threat to independence as Lee Jae Myung’s administration eyes ways to boost economic activity outside capital",
-  "link": "https://www.ft.com/content/164307d7-c695-4afb-b435-a33891216744",
-  "published": "2026-12-22T01:52:42+00:00",
-  "seen": "2026-12-22T04:30:20+00:00"
- },
- {
-  "id": "83996f98e2af",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Indian stocks reverse all of year’s losses on ‘anti-AI trade’",
-  "teaser": "Investors fleeing global tech rout lift market from one of world’s worst performers to flat for 2026",
-  "link": "https://www.ft.com/content/eeeb63b5-ffcd-4fb1-9e59-ab2dc2bca602?syn-25a6b1a6=1",
-  "published": "2026-12-22T01:40:53+00:00",
-  "seen": "2026-12-22T04:30:20+00:00"
- },
- {
-  "id": "30915c3be7a6",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "India looks to increase foreign ownership in public sector banks",
-  "teaser": "Also, your top stories of 2026",
-  "link": "https://www.ft.com/content/1acd8be5-a828-401e-8a68-53f19ecfdf81?syn-25a6b1a6=1",
-  "published": "2026-12-22T01:30:03+00:00",
-  "seen": "2026-12-22T04:30:20+00:00"
- },
- {
-  "id": "dfbd13412c74",
-  "source": "CNBC",
-  "lang": "en",
-  "weight": 6,
-  "title": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Niño",
-  "teaser": "Commercial insurance rates could stay under pressure across much of Asia in 2027, even as disaster and geopolitical risks persist, experts told CNBC.",
-  "link": "https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html",
-  "published": "2026-12-22T01:14:14+00:00",
-  "seen": "2026-12-22T01:28:43+00:00"
- },
- {
-  "id": "1be6f7c25c66",
-  "source": "CNBC",
-  "lang": "en",
-  "weight": 6,
-  "title": "Small businesses are betting against their own losses. Here’s how it could pay off",
-  "teaser": "Small businesses are increasingly using prediction markets to hedge operating risks, but low liquidity, wide spreads and basis risk can limit the upsides.",
-  "link": "https://www.cnbc.com/2026/12/17/prediction-market-small-business-hedges-risk-loss.html",
-  "published": "2026-12-22T01:08:17+00:00",
-  "seen": "2026-12-22T01:28:43+00:00"
- },
- {
-  "id": "3c55435b4e49",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "Gold Drops; Fed Rate Hike Expectations Continue to Weigh",
-  "teaser": "Gold declined in Asian trade. The yellow metal likely remains under pressure due to expectations that the Fed could proceed with more rate increases than other major central banks, XM said.",
-  "link": "https://www.wsj.com/finance/commodities-futures/gold-drops-fed-rate-hike-expectations-continue-to-weigh-7fdaf409?mod=rss_markets_main",
-  "published": "2026-12-22T01:01:00+00:00",
-  "seen": "2026-12-22T01:28:43+00:00"
- },
- {
-  "id": "ae8bb01886e7",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Akasa Air Eyes New Jet Order Within Two Years, India IPO by 2030",
-  "teaser": "Akasa Air plans to order more aircraft within the next two years and is targeting an initial public offering by 2030, as India’s youngest airline seeks to challenge the dominance of IndiGo and Air India Ltd. in domestic skies.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-22/akasa-air-eyes-new-jet-order-within-two-years-india-ipo-by-2030",
-  "published": "2026-12-22T01:00:00+00:00",
-  "seen": "2026-12-22T01:28:43+00:00"
- },
- {
-  "id": "481560d4ac8f",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "Nikkei Falls 0.3%, Dragged by Chip-Related Stocks",
-  "teaser": "Japan’s Nikkei Stock Average was down 0.3% as drops in chip-related shares offset gains in auto and construction stocks.",
-  "link": "https://www.wsj.com/finance/stocks/nikkei-falls-0-3-dragged-by-chip-related-stocks-66c1c548?mod=rss_markets_main",
-  "published": "2026-12-22T00:56:00+00:00",
-  "seen": "2026-12-22T01:28:43+00:00"
  }
 ]
