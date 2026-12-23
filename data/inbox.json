@@ -1,5 +1,170 @@
 [
  {
+  "id": "7ed001cf0faf",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "Asian Currencies Consolidate Ahead of Major U.S. Data",
+  "teaser": "Asian currencies consolidated against the dollar in early trade ahead of major U.S. data, due out later today.",
+  "link": "https://www.wsj.com/finance/currencies/asian-currencies-consolidate-ahead-of-major-u-s-data-bb279c9a?mod=rss_markets_main",
+  "published": "2026-12-23T00:28:00+00:00",
+  "seen": "2026-12-23T00:30:20+00:00"
+ },
+ {
+  "id": "c8d830d2963d",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "Nikkei Slips 0.3%, Dragged by Chip-Related Stocks",
+  "teaser": "Japanese stocks were lower amid concerns about higher energy costs and caution ahead of U.S. inflation data due later Wednesday.",
+  "link": "https://www.wsj.com/finance/stocks/nikkei-slips-0-3-dragged-by-chip-related-stocks-e70dffcf?mod=rss_markets_main",
+  "published": "2026-12-23T00:24:00+00:00",
+  "seen": "2026-12-23T00:30:20+00:00"
+ },
+ {
+  "id": "d493cc5a5ae4",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Gold Holds Three-Day Drop as Higher Oil Fans Inflation Risks",
+  "teaser": "Gold held a decline as concerns deepened over rising oil prices and further interest-rate hikes by the Federal Reserve.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-22/gold-holds-three-day-drop-as-higher-oil-fans-inflation-risks",
+  "published": "2026-12-22T23:55:51+00:00",
+  "seen": "2026-12-23T00:30:20+00:00"
+ },
+ {
+  "id": "9359a9f15fec",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Grab to Hike Singapore Customer Fees to Fund Worker Pensions",
+  "teaser": "Grab Holdings Ltd. will raise platform fees for users in Singapore from Jan. 1, citing higher mandatory pension contributions for gig workers.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-22/grab-to-hike-singapore-customer-fees-to-fund-worker-pensions",
+  "published": "2026-12-22T23:36:18+00:00",
+  "seen": "2026-12-23T00:30:20+00:00"
+ },
+ {
+  "id": "ba8630aac8d5",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Woodside Ships First LNG From $12.5 Billion Scarborough Project",
+  "teaser": "Woodside Energy Group Ltd. shipped the first liquefied natural gas cargo from its $12.5 billion Scarborough project, a key part of the Australian producer’s plans to increase sales volumes by about a third by 2032.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-22/woodside-ships-first-lng-from-12-5-billion-scarborough-project",
+  "published": "2026-12-22T23:20:13+00:00",
+  "seen": "2026-12-23T00:30:20+00:00"
+ },
+ {
+  "id": "992805180851",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Latest Oil Market News and Analysis for Dec. 23",
+  "teaser": "Oil steadied — after surging more than 3% on Tuesday — as a rise in attacks on shipping in the Middle East threatened to curtail supplies.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-22/latest-oil-market-news-and-analysis-for-dec-23",
+  "published": "2026-12-22T23:02:40+00:00",
+  "seen": "2026-12-23T00:30:20+00:00"
+ },
+ {
+  "id": "e0767640b576",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Trump says he will discuss US military aid to Israel with Gadi Eisenkot",
+  "teaser": "US president’s comments raise questions about plan to end $3.8bn annual subsidy by the end of the year",
+  "link": "https://www.ft.com/content/2d65f671-24d0-4da1-8c87-6622fef0db52?syn-25a6b1a6=1",
+  "published": "2026-12-22T22:53:27+00:00",
+  "seen": "2026-12-23T00:30:20+00:00"
+ },
+ {
+  "id": "42b239bf47fe",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "KB Home Sees Rocky Start to 2027 as Borrowing Costs Stay High",
+  "teaser": "KB Home sees revenue shrinking in the first quarter following a steep annual decline, falling short of expectations amid high mortgage rates and weak demand.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-22/kb-home-sees-rocky-start-to-2027-as-borrowing-costs-stay-high",
+  "published": "2026-12-22T22:39:05+00:00",
+  "seen": "2026-12-23T00:30:20+00:00"
+ },
+ {
+  "id": "c0f9415283a7",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Stephen Yalof Says Shoppers Remain “Relentless” Despite Headwinds",
+  "teaser": "Tanger President and CEO Stephen Yalof says shoppers are continuing to visit Tanger locations and spend during the holiday season despite inflation, high gas prices and lingering tariff effects. He points to Nordstrom Rack’s appeal—brands consumers love at attractive prices—as a…",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-22/yalof-says-shoppers-are-relentless-despite-headwinds-video",
+  "published": "2026-12-22T22:38:32+00:00",
+  "seen": "2026-12-23T00:30:20+00:00"
+ },
+ {
+  "id": "0fdf7859b4fa",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Inside NATO, Palantir Faces Rivals and Mistrust Over AI-Assisted Targeting",
+  "teaser": "At Latvia’s largest military base, a NATO experiment is trying to deliver a faster and more lethal version of war without harming civilians. Katrina Manson reports. (Source: Bloomberg)",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-22/inside-nato-palantir-faces-rivals-and-mistrust-over-ai-assisted-targeting",
+  "published": "2026-12-22T22:34:42+00:00",
+  "seen": "2026-12-23T00:30:20+00:00"
+ },
+ {
+  "id": "f8b20d607e8d",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Rob Meyerson Calls SpaceX’s Starship Double Catch Transformational for Reusable Spaceflight",
+  "teaser": "SpaceX completed the first recovery of both parts of its Starship rocket in one mission, catching the booster at the launch tower and landing the spacecraft at the launch pad. Rob Meyerson, former Blue Origin President and Interlune CEO, called the achievement breathtaking and…",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-22/meyerson-spacex-double-catch-transforms-spaceflight-video",
+  "published": "2026-12-22T22:32:44+00:00",
+  "seen": "2026-12-23T00:30:20+00:00"
+ },
+ {
+  "id": "b9f113f81ac0",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Asian Stocks Rise as Trump Cautious on Chip Curbs: Markets Wrap",
+  "teaser": "Asian stocks opened higher and US equity futures rose after President Donald Trump signaled skepticism toward a congressional bill tightening US chip export controls.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-22/stock-market-today-dow-s-p-live-updates",
+  "published": "2026-12-22T22:05:38+00:00",
+  "seen": "2026-12-23T00:30:20+00:00"
+ },
+ {
+  "id": "b54b831a02bf",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "Wall Street’s Greatest Fear for 2027? AI-Powered Cyberattacks",
+  "teaser": "A spate of recent breaches prompts warnings that the worst has yet to come and weighs on stock prices.",
+  "link": "https://www.wsj.com/finance/stocks/wall-streets-greatest-fear-for-2027-ai-powered-cyberattacks-3c1c2cf8?mod=rss_markets_main",
+  "published": "2026-12-22T22:01:00+00:00",
+  "seen": "2026-12-23T00:30:20+00:00"
+ },
+ {
+  "id": "6fc3315d914e",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "What China Is Doing to Save Its Stock Market",
+  "teaser": "Beijing is stepping up efforts to support its stock market, a crucial source of funding for its AI ambitions. Can its “National Team” restore investor confidence? (Source: Bloomberg)",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-22/china-s-market-rescue-squad-video",
+  "published": "2026-12-22T22:00:59+00:00",
+  "seen": "2026-12-23T00:30:20+00:00"
+ },
+ {
+  "id": "644aa618d55c",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Venezuela Grants Shell Exploration License for Offshore Field",
+  "teaser": "Venezuela granted Shell Plc exploration rights to a large offshore natural gas field, expanding the energy giant’s presence in the South American country.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-22/venezuela-grants-shell-exploration-license-for-offshore-field",
+  "published": "2026-12-22T21:59:22+00:00",
+  "seen": "2026-12-23T00:30:20+00:00"
+ },
+ {
   "id": "4718b0985066",
   "source": "MarketWatch",
   "lang": "en",
@@ -660,6 +825,17 @@
   "seen": "2026-12-22T16:30:27+00:00"
  },
  {
+  "id": "7d4dd3e9a999",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Three Iranians killed in drone strike in Iraq",
+  "teaser": "Tehran blames US for attack as tensions escalate in the Middle East",
+  "link": "https://www.ft.com/content/29854c6c-72c0-421f-a583-62d4f7ea1e6f?syn-25a6b1a6=1",
+  "published": "2026-12-22T13:18:02+00:00",
+  "seen": "2026-12-23T00:30:20+00:00"
+ },
+ {
   "id": "66b621028838",
   "source": "Bloomberg",
   "lang": "en",
@@ -977,6 +1153,17 @@
   "link": "https://www.ft.com/content/7151c063-5106-466a-b450-fb6e15bdf00f?syn-25a6b1a6=1",
   "published": "2026-12-22T11:00:03+00:00",
   "seen": "2026-12-22T12:30:33+00:00"
+ },
+ {
+  "id": "a18d771a398e",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Trump’s ‘most consequential accomplishment’: a new US judicial order",
+  "teaser": "The president has installed more than 300 federal judges, many of whom will be on the bench for decades",
+  "link": "https://www.ft.com/content/28fdcd65-953c-4b02-83a1-b09dff576dea?syn-25a6b1a6=1",
+  "published": "2026-12-22T11:00:03+00:00",
+  "seen": "2026-12-23T00:30:20+00:00"
  },
  {
   "id": "034e84389e72",
@@ -3111,192 +3298,5 @@
   "link": "https://epravda.com.ua/energetika/z-1-sichnya-zrostut-tarifi-na-rozpodil-elektroenergiji-828918/",
   "published": "2026-12-21T09:55:00+00:00",
   "seen": "2026-12-21T12:30:29+00:00"
- },
- {
-  "id": "a78f55838fb3",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "Stock Futures Edge Higher Ahead of Holiday-Shortened Week",
-  "teaser": "U.S. stock futures rose—led by the tech sector—after closing a volatile week higher on Friday.",
-  "link": "https://www.wsj.com/finance/stocks/stock-futures-edge-higher-ahead-of-holiday-shortened-week-02cbbc82?mod=rss_markets_main",
-  "published": "2026-12-21T09:25:00+00:00",
-  "seen": "2026-12-21T12:30:29+00:00"
- },
- {
-  "id": "575326f97192",
-  "source": "Економічна правда",
-  "lang": "uk",
-  "weight": 7,
-  "title": "У семи областях України – нові знеструмлення",
-  "teaser": "Внаслідок російських обстрілів енергетичної інфраструктури та бойових дій в Україні знеструмлена частина споживачів у Дніпропетровській, Донецькій, Полтавській, Запорізькій, Тернопільській, Сумській та Харківській областях.",
-  "link": "https://epravda.com.ua/biznes/u-semi-oblastyah-ukrajini-novi-znestrumlennya-828917/",
-  "published": "2026-12-21T09:23:00+00:00",
-  "seen": "2026-12-21T12:30:29+00:00"
- },
- {
-  "id": "4fd774779291",
-  "source": "Економічна правда",
-  "lang": "uk",
-  "weight": 7,
-  "title": "В одній із країн Африки починається голод: люди їдять коріння, щоб вижити",
-  "teaser": "",
-  "link": "https://epravda.com.ua/svit/pivdennomu-sudanu-zagrozhuye-golod-uzhe-u-grudni-828911/",
-  "published": "2026-12-21T09:20:00+00:00",
-  "seen": "2026-12-21T12:30:29+00:00"
- },
- {
-  "id": "4181c4454b34",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Adam Tooze on the 20th Anniversary of Wages of Destruction",
-  "teaser": "A legendary historian looks back at his seminal work.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-21/adam-tooze-on-the-20th-anniversary-of-wages-of-destruction",
-  "published": "2026-12-21T09:00:12+00:00",
-  "seen": "2026-12-21T12:30:29+00:00"
- },
- {
-  "id": "53fdae11c2b0",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Odd Lots: Tooze on Wages of Destruction 20 Years Later (Podcast)",
-  "teaser": "We've been wanting to speak with Adam Tooze about The Wages of Destruction — which celebrated its 20th anniversary earlier this year — for a long time. Across the world, across disciplines, so many people have made this book a key part of their thinking, even their…",
-  "link": "https://www.bloomberg.com/news/audio/2026-12-21/odd-lots-tooze-on-wages-of-destruction-20-years-later-podcast",
-  "published": "2026-12-21T09:00:00+00:00",
-  "seen": "2026-12-21T12:30:29+00:00"
- },
- {
-  "id": "3b4d35a54abe",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Former Serbian PM Vucevic Arrested in Crackdown on Former Regime",
-  "teaser": "Milos Vucevic, a top ally of Serbia’s former strongman Aleksandar Vucic, has been arrested on suspicion of abuse of office, tax evasion and money laundering. He is the highest-ranking official of the former administration to be targeted by corruption investigators following a…",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-21/former-serbian-pm-vucevic-arrested-in-crackdown-on-former-regime",
-  "published": "2026-12-21T08:37:44+00:00",
-  "seen": "2026-12-21T08:58:43+00:00"
- },
- {
-  "id": "9a08b556da0a",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Anthropic Holds Key to How Far AI Rebound Runs: Market Analysis",
-  "teaser": "Anna Edwards, Tom Mackenzie and David Savage break down today's key themes for analysts and investors on \"Bloomberg: The Opening Trade.\" (Source: Bloomberg)",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-21/anthropic-holds-key-to-how-far-ai-rebound-runs-mliv-video",
-  "published": "2026-12-21T08:37:17+00:00",
-  "seen": "2026-12-21T08:58:43+00:00"
- },
- {
-  "id": "c5408503fc71",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Asian Investors Shrug Off New US AI Chip Restrictions on China",
-  "teaser": "Insight with Haslinda Amin, a daily news program featuring in-depth, high-profile interviews and analysis to give viewers the complete picture on the stories that matter. The show features prominent leaders spanning the worlds of business, finance, politics and culture. (Source:…",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-21/insight-with-haslinda-amin-12-21-2026-video",
-  "published": "2026-12-21T08:22:58+00:00",
-  "seen": "2026-12-21T12:30:29+00:00"
- },
- {
-  "id": "a97c4cba9bef",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "OpenAI agents pursued their own ‘artistic ambitions’ in latest safety scare",
-  "teaser": "Lab halted internal exercise after finding that agents had ‘sought to preserve aspects of their identity’",
-  "link": "https://www.ft.com/content/2af2ea79-00f5-4151-aab3-a82b988c46fd",
-  "published": "2026-12-21T08:12:46+00:00",
-  "seen": "2026-12-21T08:30:20+00:00"
- },
- {
-  "id": "73445bfbeb5e",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "Eurozone Bond Yields Little Changed",
-  "teaser": "Eurozone government bond yields were little changed in opening trade, similarly to Treasury peers, with trade set to slow down into the holiday season.",
-  "link": "https://www.wsj.com/finance/jgb-futures-consolidate-but-may-be-weighed-by-prospects-of-further-boj-rate-hikes-cd1e1999?mod=rss_markets_main",
-  "published": "2026-12-21T08:00:00+00:00",
-  "seen": "2026-12-21T08:30:20+00:00"
- },
- {
-  "id": "3fb953311d74",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Imperial Brands receives fourth takeover offer",
-  "teaser": "Altria and Japan Tobacco submit bid of £38.50 a share in cash, up from £38 last week",
-  "link": "https://www.ft.com/content/b9e19205-455f-46e2-9b2f-cba288cb5e85?syn-25a6b1a6=1",
-  "published": "2026-12-21T07:49:29+00:00",
-  "seen": "2026-12-21T08:30:20+00:00"
- },
- {
-  "id": "f580e4b11007",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Altria, Japan Tobacco Submit New Bid for Imperial",
-  "teaser": "Altria Group and Japan Tobacco sweetened their bid to buy British tobacco company Imperial Brands for a fourth time, raising their offer to nearly £29 billion ($37 billion). The companies offered to pay £38.50 a share for Imperial Brands, according to a statement on Monday.…",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-21/altria-japan-tobacco-submit-new-bid-for-imperial-video",
-  "published": "2026-12-21T07:47:50+00:00",
-  "seen": "2026-12-21T08:30:20+00:00"
- },
- {
-  "id": "2309bc25bd15",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "GQG Said to Offload $1 Billion of Adani Flagship Shares",
-  "teaser": "Funds managed by emerging-markets investor GQG Partners Inc. sold $1 billion worth of shares in billionaire Gautam Adani’s flagship company in an open-market transaction on Monday, according to a person familiar with the matter.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-21/gqg-said-to-offload-1-billion-of-adani-flagship-shares",
-  "published": "2026-12-21T07:47:47+00:00",
-  "seen": "2026-12-21T08:30:20+00:00"
- },
- {
-  "id": "082bf9d8b4e5",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Norway’s Wealth Fund Should Cut US Exposure, Its Former CEO Says",
-  "teaser": "Norway’s $2.2 trillion sovereign wealth fund should sharply reduce its holdings of US assets due to the rising political risks, according to the fund’s founding chief executive.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-21/norway-s-wealth-fund-should-cut-us-exposure-its-former-ceo-says",
-  "published": "2026-12-21T07:37:18+00:00",
-  "seen": "2026-12-21T08:30:20+00:00"
- },
- {
-  "id": "db1e68bd0763",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "FTSE 100 Shrinks as UK Takeover Bids Continue",
-  "teaser": "Imperial Brands gets another offer",
-  "link": "https://www.bloomberg.com/news/newsletters/2026-12-21/ftse-100-shrinks-as-uk-takeover-bids-continue",
-  "published": "2026-12-21T07:34:47+00:00",
-  "seen": "2026-12-21T08:30:20+00:00"
- },
- {
-  "id": "c2e4eb0044c6",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Rice Futures Surge to Highest Since 2008 in Fresh Inflation Risk",
-  "teaser": "US rice futures climbed to the highest in 18 years as supplies tighten across major producing nations, spurring fears the staple grain will fan food inflation.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-21/rice-futures-surge-to-highest-since-2008-in-fresh-inflation-risk",
-  "published": "2026-12-21T07:32:07+00:00",
-  "seen": "2026-12-21T08:30:20+00:00"
- },
- {
-  "id": "ec72e23d4eec",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Africa’s Top Hoteliers Eye $200 Billion Tourism Opportunity",
-  "teaser": "Africa’s leading hoteliers are starting a program to work with governments across the continent to tackle investment barriers and bring viable hospitality projects to financial close in a bid to unlock about $200 billion in annual tourism opportunities.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-21/africa-s-top-hoteliers-eye-200-billion-tourism-opportunity",
-  "published": "2026-12-21T07:14:49+00:00",
-  "seen": "2026-12-21T08:30:20+00:00"
  }
 ]
