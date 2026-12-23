@@ -1,5 +1,55 @@
 [
  {
+  "id": "7ae56111b5c6",
+  "source": "Financial Times",
+  "link": "https://www.ft.com/content/0698c2d4-97f8-4730-b086-435755c6535b?syn-25a6b1a6=1",
+  "title_uk": "McKinsey обмежує витрати консультантів на ШІ через стрімке зростання рахунків",
+  "summary_uk": "McKinsey вирішила стримати «бездумні» витрати своїх консультантів на інструменти штучного інтелекту, повідомляє FT. Компанія опинилася перед дилемою: заохочувати працівників користуватися технологією і водночас контролювати швидке зростання витрат на неї.",
+  "category": "companies",
+  "published": "2026-12-23T05:00:03+00:00",
+  "added": "2026-12-23T16:30:19+00:00"
+ },
+ {
+  "id": "b052d57cb38a",
+  "source": "MarketWatch",
+  "link": "https://www.marketwatch.com/story/largest-u-s-grid-operator-misses-power-target-again-as-ai-demand-outpaces-new-supply-2-to-1-e491d5d5?mod=mw_rss_topstories",
+  "title_uk": "Найбільший енергооператор США PJM знову не досяг цілі з потужностей через попит від ШІ",
+  "summary_uk": "Аукціон потужностей PJM Interconnection на 2029–2030 роки завершився з дефіцитом 16,3 ГВт відносно цільового рівня. За даними MarketWatch, попит з боку дата-центрів для ШІ зростає вдвічі швидше, ніж з'являються нові генеруючі потужності.",
+  "category": "energy",
+  "published": "2026-12-23T11:52:00+00:00",
+  "added": "2026-12-23T16:30:19+00:00"
+ },
+ {
+  "id": "5ad6c2959e0d",
+  "source": "Bloomberg",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-23/mexico-s-inflation-soars-more-than-expected-in-test-for-banxico",
+  "title_uk": "Інфляція в Мексиці на початку грудня прискорилася значно сильніше за прогнози",
+  "summary_uk": "Річна інфляція в Мексиці на початку грудня зросла набагато більше, ніж очікували аналітики. Це створює проблему для центробанку Banxico, який пообіцяв тривалий час не змінювати облікову ставку.",
+  "category": "economy",
+  "published": "2026-12-23T12:17:17+00:00",
+  "added": "2026-12-23T16:30:19+00:00"
+ },
+ {
+  "id": "c04c4dc2726d",
+  "source": "The Wall Street Journal",
+  "link": "https://www.wsj.com/finance/european-defense-stocks-regain-momentum-as-russia-threats-escalate-38b76019?mod=rss_markets_main",
+  "title_uk": "Акції європейських оборонних компаній знову набирають обертів на тлі загроз із боку Росії",
+  "summary_uk": "Після бурхливого зростання акції європейського оборонного сектору були охололи, але тепер знову пожвавилися. За оцінкою WSJ, посилення загроз із боку Росії та попит на ППО й військові технології можуть підтримати нову хвилю зростання. Для України це сигнал, що європейська оборонна промисловість і далі нарощує потужності.",
+  "category": "markets",
+  "published": "2026-12-23T10:30:00+00:00",
+  "added": "2026-12-23T16:30:19+00:00"
+ },
+ {
+  "id": "0068d47b3f4f",
+  "source": "Bloomberg",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-23/the-opening-trade-12-23-2026-video",
+  "title_uk": "Масована атака Росії на Київ і ризики Трампа через обмеження на експорт чипів",
+  "summary_uk": "Bloomberg повідомляє про масовану атаку Росії на Київ. Водночас Трамп не дав чіткої відповіді, чи підпише ухвалені Конгресом обмеження на експорт чипів, а Китай, за даними Reuters, розглядає у відповідь широкі обмеження на експорт рідкісноземельних металів.",
+  "category": "ukraine",
+  "published": "2026-12-23T11:27:57+00:00",
+  "added": "2026-12-23T16:30:19+00:00"
+ },
+ {
   "id": "cd6292b19832",
   "source": "Financial Times",
   "link": "https://www.ft.com/content/9c5caedc-cac6-44b8-bd66-176f82ecbafd?syn-25a6b1a6=1",
@@ -1232,76 +1282,5 @@
   "category": "companies",
   "published": "2026-12-19T02:11:55+00:00",
   "added": "2026-12-19T08:30:06+00:00"
- },
- {
-  "id": "e956ef539705",
-  "source": "Bloomberg",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-19/blackstone-mortgage-trust-foreclosing-on-debt-of-nyc-s-terminal-warehouse",
-  "title_uk": "Blackstone Mortgage Trust стягує заставу за кредитом на $244 млн у Нью-Йорку",
-  "summary_uk": "Фонд розпочав звернення стягнення за позикою на реконструкцію комплексу Terminal Warehouse поблизу мангеттенського району Гудзон-Ярдс. Власники, серед яких структура, пов'язана з Pimco, вклали в проєкт близько $2 млрд, пише Bloomberg.",
-  "category": "companies",
-  "published": "2026-12-19T01:42:53+00:00",
-  "added": "2026-12-19T08:30:06+00:00"
- },
- {
-  "id": "273d7f54ed19",
-  "source": "MarketWatch",
-  "link": "https://www.marketwatch.com/story/marijuana-stocks-plunge-after-judge-recommends-against-rescheduling-for-recreational-weed-4737e6f1?mod=mw_rss_topstories",
-  "title_uk": "Акції канабісних компаній обвалилися після рекомендації судді DEA",
-  "summary_uk": "Суддя Управління з боротьби з наркотиками США (DEA) порадив не змінювати правову категорію рекреаційного канабісу. На цьому тлі папери галузі в п'ятницю подешевшали, а один із профільних біржових фондів втратив 25%, повідомляє MarketWatch.",
-  "category": "markets",
-  "published": "2026-12-18T21:37:00+00:00",
-  "added": "2026-12-19T08:30:06+00:00"
- },
- {
-  "id": "95d6ed5f79ad",
-  "source": "MarketWatch",
-  "link": "https://www.marketwatch.com/story/how-nvidias-stock-faded-from-the-markets-hottest-ai-trade-to-one-of-its-biggest-laggards-120e2d34?mod=mw_rss_topstories",
-  "title_uk": "Nvidia стала однією з найслабших акцій у чиповому індексі за підсумками року",
-  "summary_uk": "Папери Nvidia, які раніше були головною ставкою ринку на штучний інтелект, тепер серед найбільших аутсайдерів. За динамікою від початку року вони посідають передостаннє місце в одному з ключових індексів виробників чипів, пише MarketWatch.",
-  "category": "markets",
-  "published": "2026-12-18T21:47:00+00:00",
-  "added": "2026-12-19T08:30:06+00:00"
- },
- {
-  "id": "665406e2b177",
-  "source": "Financial Times",
-  "link": "https://www.ft.com/content/e7b56fbc-fd69-45ad-8f92-1772ee2c8e9b?syn-25a6b1a6=1",
-  "title_uk": "FT: Трамп зустрівся з міністрами Лютником і Бессентом на тлі їхнього конфлікту",
-  "summary_uk": "Президент США провів зустріч із міністром торгівлі Говардом Лютником і міністром фінансів Скоттом Бессентом, які ворогують між собою. За даними Financial Times, напруга між ними стала публічною через скандал навколо Nvidia.",
-  "category": "policy",
-  "published": "2026-12-18T23:46:30+00:00",
-  "added": "2026-12-19T08:30:06+00:00"
- },
- {
-  "id": "digest-2026-12-19",
-  "kind": "digest",
-  "category": "digest",
-  "title_uk": "Ранковий дайджест: 19 грудня",
-  "summary_uk": "Три головні події фінансового світу за минулу добу.",
-  "source": "Fuzion Societe",
-  "link": "https://t.me/fuzionsoc",
-  "items": [
-   {
-    "title_uk": "Банк Японії підвищив ставку до 1,5%, максимуму за 30 років",
-    "summary_uk": "Рішення ухвалили сімома голосами проти двох; уперше за 37 років регулятор підняв ставку тричі протягом одного року.",
-    "source": "Bloomberg",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-18/ishihara-japan-firms-can-absorb-further-rate-hikes-video"
-   },
-   {
-    "title_uk": "Європа з 1 січня припиняє імпорт російського скрапленого газу",
-    "summary_uk": "Заборона відріже ЄС від другого за обсягом джерела СПГ посеред зими, коли запаси газу низькі, а рахунки за енергію мають зрости.",
-    "source": "Bloomberg",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-18/europe-set-to-cut-off-russian-lng-supplies-on-jan-1-video"
-   },
-   {
-    "title_uk": "Американські акції завершили тиждень зростанням",
-    "summary_uk": "Ринок підтримали кращі споживчі настрої у США та новий оптимізм інвесторів щодо штучного інтелекту.",
-    "source": "The Wall Street Journal",
-    "link": "https://www.wsj.com/finance/stocks/u-s-stocks-extend-rally-amid-improving-consumer-and-ai-sentiment-930a981b?mod=rss_markets_main"
-   }
-  ],
-  "published": "2026-12-19T05:45:16+00:00",
-  "added": "2026-12-19T05:45:16+00:00"
  }
 ]
