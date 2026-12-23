@@ -1,5 +1,115 @@
 [
  {
+  "id": "467d174bab2a",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Former Serbia Central Bank Chief Soskic Named PM Designate: N1",
+  "teaser": "A former governor of the National Bank of Serbia will lead the Balkan country’s next government following the ouster of the veteran leader Aleksandar Vucic and his party in October election, the regional broadcaster N1 reported early Wednesday.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-23/former-serbia-central-bank-chief-soskic-named-pm-designate-n1",
+  "published": "2026-12-23T05:16:06+00:00",
+  "seen": "2026-12-23T05:45:51+00:00"
+ },
+ {
+  "id": "55828bfbb196",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Louis Vuitton Faces Sales Drop in China",
+  "teaser": "Louis Vuitton is losing its grip on one of its most important markets, with sales in China tumbling. The downturn is putting fresh pressure on parent company LVMH and billionaire Bernard Arnault, who's now overseeing a rethink of the luxury brand's China strategy. Bloomberg’s…",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-23/louis-vuitton-faces-sales-drop-in-china-video",
+  "published": "2026-12-23T05:14:17+00:00",
+  "seen": "2026-12-23T05:45:51+00:00"
+ },
+ {
+  "id": "2d4389dc9e56",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "How Younger Wealth Is Reshaping Private Jet Travel",
+  "teaser": "A new generation of wealthy travelers is transforming private aviation, prioritizing flexibility, connectivity and family experiences over aircraft ownership. With 47 percent of VistaJet’s first-time private flyers now under 45 years of age, Vista’s investment in the Challenger…",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-23/how-younger-wealth-is-reshaping-private-jet-travel-video",
+  "published": "2026-12-23T05:13:24+00:00",
+  "seen": "2026-12-23T05:45:51+00:00"
+ },
+ {
+  "id": "c9ad87e8c990",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Andreessen Horowitz has invested in ‘nudify’ apps and sex chatbots",
+  "teaser": "Influential venture capital firm’s portfolio includes companies that offer explicit images, including AI-generated bikini or lingerie snaps",
+  "link": "https://www.ft.com/content/0efebbc8-b889-4637-b25b-957761dfde03?syn-25a6b1a6=1",
+  "published": "2026-12-23T05:00:22+00:00",
+  "seen": "2026-12-23T05:45:51+00:00"
+ },
+ {
+  "id": "cd6292b19832",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "The stock market winners and losers of 2026",
+  "teaser": "Memory stocks, US refiners and Moderna thrived, while European luxury and carmakers struggled",
+  "link": "https://www.ft.com/content/9c5caedc-cac6-44b8-bd66-176f82ecbafd?syn-25a6b1a6=1",
+  "published": "2026-12-23T05:00:13+00:00",
+  "seen": "2026-12-23T05:45:51+00:00"
+ },
+ {
+  "id": "f4e1adae60c7",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Rheinmetall boss loses €4mn betting on his own company",
+  "teaser": "Armin Papperger bought more shares in 2026 even as the defence group suffered a series of setbacks",
+  "link": "https://www.ft.com/content/4e526d29-604c-48ba-9ff7-90fa8c75c975?syn-25a6b1a6=1",
+  "published": "2026-12-23T05:00:04+00:00",
+  "seen": "2026-12-23T05:45:51+00:00"
+ },
+ {
+  "id": "7ae56111b5c6",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "McKinsey curbs ‘mindless’ AI spending by consultants as costs soar",
+  "teaser": "Move underlines dilemma between encouraging employees to embrace the technology while grappling with rapid rise in bills",
+  "link": "https://www.ft.com/content/0698c2d4-97f8-4730-b086-435755c6535b?syn-25a6b1a6=1",
+  "published": "2026-12-23T05:00:03+00:00",
+  "seen": "2026-12-23T05:45:51+00:00"
+ },
+ {
+  "id": "93bdb8619d28",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "India’s Company Bond Rush Sets Stage for Record December Quarter",
+  "teaser": "India’s local-currency corporate bond market is heading for its record December-quarter sales as companies race to lock in borrowing costs in anticipation of further monetary tightening and higher yields.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-23/india-s-company-bond-rush-sets-stage-for-record-december-quarter",
+  "published": "2026-12-23T04:40:10+00:00",
+  "seen": "2026-12-23T05:45:51+00:00"
+ },
+ {
+  "id": "de99c84384ab",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Soybeans Rise on Brazil Weather During Choppy Christmas Trade",
+  "teaser": "Soybeans recovered some losses – after falling more than 2% on Tuesday – on expectations that hot and dry weather in Brazil could boost demand for US exports.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-23/soybeans-rise-on-brazil-weather-during-choppy-christmas-trade",
+  "published": "2026-12-23T04:26:32+00:00",
+  "seen": "2026-12-23T05:45:51+00:00"
+ },
+ {
+  "id": "001f0539f28f",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Trump Signals Skepticism With 10 Days to Sign or Veto US Chip Bill",
+  "teaser": "\"Bloomberg: The Asia Trade\" brings you everything you need to know to get ahead as the trading day begins in Asia. Bloomberg TV is live from Sydney with Haidi Stroud-Watts, getting insight and analysis from newsmakers and industry leaders on the biggest stories shaping global…",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-23/the-asia-trade-12-23-2026-video",
+  "published": "2026-12-23T04:17:35+00:00",
+  "seen": "2026-12-23T05:45:51+00:00"
+ },
+ {
   "id": "4264a29d0152",
   "source": "Financial Times",
   "lang": "en",
@@ -3187,116 +3297,6 @@
   "teaser": "The US has urged Belgium to authorize the purchase of F-35 fighter jets from Lockheed Martin Corp after a decision on the issue was postponed due to the collapse of the Belgian government.",
   "link": "https://www.bloomberg.com/news/articles/2026-12-21/us-presses-belgium-to-approve-lockheed-martin-f-35-jet-purchase",
   "published": "2026-12-21T11:37:02+00:00",
-  "seen": "2026-12-21T12:30:29+00:00"
- },
- {
-  "id": "b28a4f5861d8",
-  "source": "Економічна правда",
-  "lang": "uk",
-  "weight": 7,
-  "title": "Брак робочої сили є найбільшою перешкодою для бізнесу: що ще впливає на підприємців",
-  "teaser": "Найбільшою перешкодою для роботи українського бізнесу є брак робочої сили, на другому та третьому місцях – небезпека працювати та зростання цін на сировину. Водночас перебої з електропостачанням торкаються все більшої частини бізнесів.",
-  "link": "https://epravda.com.ua/biznes/ukrajinskiy-biznes-deficit-kadriv-pereboji-z-elektrikoyu-cini-na-sirovinu-828924/",
-  "published": "2026-12-21T11:28:00+00:00",
-  "seen": "2026-12-21T12:30:29+00:00"
- },
- {
-  "id": "0a88e977feb2",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "When Investors Try To Make Sense of the Unpredictable",
-  "teaser": "Some of the best analysis and insight on investing, the wealth-management business and more.",
-  "link": "https://www.wsj.com/finance/investing/when-investors-try-to-make-sense-of-the-unpredictable-3f586f3a?mod=rss_markets_main",
-  "published": "2026-12-21T11:25:00+00:00",
-  "seen": "2026-12-21T12:30:29+00:00"
- },
- {
-  "id": "c51a5bb02c8d",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Year in a word: Cockroaches",
-  "teaser": "A snide comment spawned a protest movement in India",
-  "link": "https://www.ft.com/content/ddced099-f39e-4e15-be13-6ec3b378d46b?syn-25a6b1a6=1",
-  "published": "2026-12-21T11:23:48+00:00",
-  "seen": "2026-12-22T04:30:20+00:00"
- },
- {
-  "id": "878a9c12382d",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "A $1.6 trillion retirement wave is coming for your S&P 500 index fund, Bank of America warns",
-  "teaser": "Slowing U.S. population growth, rising retirements and artificial-intelligence layoffs put a durable and simple investing strategy in peril, a new report warns.",
-  "link": "https://www.marketwatch.com/story/a-1-6-trillion-retirement-wave-is-coming-for-your-s-p-500-index-fund-bank-of-america-warns-a89f812f?mod=mw_rss_topstories",
-  "published": "2026-12-21T11:21:00+00:00",
-  "seen": "2026-12-21T12:30:29+00:00"
- },
- {
-  "id": "b67f4ac38e6f",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Anthropic to Join Nasdaq 100, OpenAI Halts Experimental AI Model",
-  "teaser": "Anthropic and four other companies are set to join the Nasdaq 100 during the index’s annual reconstitution. Anthropic’s inclusion, roughly a month after it went public, shows how quickly AI companies are becoming embedded in the global financial system. OpenAI said it shut down…",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-21/the-opening-trade-12-21-2026-video",
-  "published": "2026-12-21T11:19:15+00:00",
-  "seen": "2026-12-21T12:30:29+00:00"
- },
- {
-  "id": "e8f1e2d5b463",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Pedro Sánchez sparks fury by pardoning ally as he leaves office",
-  "teaser": "Outgoing Spanish premier reduces punishment for former attorney-general convicted of leaking information about boyfriend of PM’s rival",
-  "link": "https://www.ft.com/content/a825e21c-fd4d-4f74-bba3-a2dc296953e9?syn-25a6b1a6=1",
-  "published": "2026-12-21T11:12:20+00:00",
-  "seen": "2026-12-21T12:30:29+00:00"
- },
- {
-  "id": "eeedeac2566b",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Refinery Attacks Force Russia to Cut Oil Output to 23-Year Low",
-  "teaser": "Russia’s crude oil output has dropped to the lowest in almost a quarter century, as it struggles to export or store barrels that it can’t process because of Ukraine’s attacks on its refineries.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-21/refinery-attacks-force-russia-to-cut-oil-output-to-23-year-low",
-  "published": "2026-12-21T11:11:57+00:00",
-  "seen": "2026-12-21T12:30:29+00:00"
- },
- {
-  "id": "0a10f5b57eb7",
-  "source": "Економічна правда",
-  "lang": "uk",
-  "weight": 7,
-  "title": "Мільярдер Абрамович лобіював платформу для обходу санкцій росіянами — ЗМІ",
-  "teaser": "Платіжну платформу A7, яку Росія використовує для обходу санкцій, лобіював і добився підтримки з боку лідера РФ Володимира Путіна мільярдер Роман Абрамович.",
-  "link": "https://epravda.com.ua/biznes/milyarder-abramovich-lobiyuvav-platformu-dlya-obhodu-sankciy-rosiyanami-zmi-828923/",
-  "published": "2026-12-21T11:03:00+00:00",
-  "seen": "2026-12-21T12:30:29+00:00"
- },
- {
-  "id": "c452df135dad",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Royal Caribbean Looks To Conquer Land After Wins At Sea",
-  "teaser": "Left for dead during Covid-19, cruises are back and have captured the most coveted demographic in the travel business: the under 40 crowd. And leading the pack is Royal Caribbean. Ian Frisch spoke to CEO Jason Liberty to find out how the company managed the remarkable comeback…",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-21/royal-caribbean-looks-to-conquer-land-after-wins-at-sea",
-  "published": "2026-12-21T11:00:37+00:00",
-  "seen": "2026-12-21T12:30:29+00:00"
- },
- {
-  "id": "462ec4034e1b",
-  "source": "European Central Bank",
-  "lang": "en",
-  "weight": 8,
-  "title": "ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers",
-  "teaser": "",
-  "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html",
-  "published": "2026-12-21T11:00:00+00:00",
   "seen": "2026-12-21T12:30:29+00:00"
  }
 ]
