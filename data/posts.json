@@ -1,5 +1,55 @@
 [
  {
+  "id": "650186fe14f8",
+  "source": "Financial Times",
+  "link": "https://www.ft.com/content/5d6399e7-f6b4-470f-8e94-94e1d90380b3?syn-25a6b1a6=1",
+  "title_uk": "Чилі подала кримінальну скаргу проти працівників Anglo American через забруднення води",
+  "summary_uk": "Влада Чилі звернулася з кримінальною скаргою проти персоналу Anglo American після витоків із мідного руднику Los Bronces, які спричинили кризу із забрудненням води. Інцидент викликав обурення у столиці країни, найбільшого у світі виробника міді.",
+  "category": "world",
+  "published": "2026-12-22T16:19:53+00:00",
+  "added": "2026-12-23T00:29:59+00:00"
+ },
+ {
+  "id": "9e306392eb75",
+  "source": "The Wall Street Journal",
+  "link": "https://www.wsj.com/business/deals/access-industries-to-buy-brian-robertss-stake-in-versant-media-0e7d7353?mod=rss_markets_main",
+  "title_uk": "Access Industries Блаватника викупить частку Браяна Робертса у Versant Media",
+  "summary_uk": "Інвестиційна компанія Access Industries, заснована мільярдером Леонардом Блаватником, домовилася придбати частку Браяна Робертса у Versant Media Group. Угода передасть їй усі акції класу B медіакомпанії.",
+  "category": "companies",
+  "published": "2026-12-22T14:29:00+00:00",
+  "added": "2026-12-23T00:29:59+00:00"
+ },
+ {
+  "id": "aa02ac274c55",
+  "source": "Bloomberg",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-22/adnoc-seeks-to-purchase-two-older-lng-ships-for-hormuz-runs",
+  "title_uk": "Adnoc хоче купити два старі газовози для перевезень через Ормузьку протоку",
+  "summary_uk": "Державна нафтогазова компанія Абу-Дабі оголосила тендер на придбання двох немолодих танкерів для зрідженого газу. Так вона намагається зберегти експорт, поки триває війна з Іраном. Ризики для постачання з Перської затоки впливають на ціни енергоносіїв, зокрема й у Європі.",
+  "category": "energy",
+  "published": "2026-12-22T15:05:06+00:00",
+  "added": "2026-12-23T00:29:59+00:00"
+ },
+ {
+  "id": "0e17784877a1",
+  "source": "Bloomberg",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-22/nvidia-s-credit-rating-cut-by-s-p-on-senior-management-failure",
+  "title_uk": "S&P знизило кредитний рейтинг Nvidia на одну сходинку через провали управління",
+  "summary_uk": "Агентство S&P Global Ratings у вівторок погіршило кредитну оцінку Nvidia на один щабель, пославшись на недоліки в управлінні компанією. Рішення стало ще одним наслідком низки скандалів навколо гендиректора Дженсена Хуанга.",
+  "category": "companies",
+  "published": "2026-12-22T17:29:40+00:00",
+  "added": "2026-12-23T00:29:59+00:00"
+ },
+ {
+  "id": "afc01a4073d0",
+  "source": "The Wall Street Journal",
+  "link": "https://www.wsj.com/finance/stocks/u-s-stocks-fall-as-ai-war-worries-return-fe9a0384?mod=rss_markets_main",
+  "title_uk": "Акції США знизилися через повернення тривог щодо ШІ та Ормузької протоки",
+  "summary_uk": "Американський фондовий ринок завершив день падінням: інвестори знову занепокоїлися перспективами штучного інтелекту та ризиками навколо Ормузької протоки. Це стримало зростання, яке ринок показував останніми днями.",
+  "category": "markets",
+  "published": "2026-12-22T21:39:00+00:00",
+  "added": "2026-12-23T00:29:59+00:00"
+ },
+ {
   "id": "1df00ec8a538",
   "source": "Financial Times",
   "link": "https://www.ft.com/content/fed7d6e2-1430-43e2-ad55-8d33a3ba6c0a?syn-25a6b1a6=1",
@@ -1232,55 +1282,5 @@
   "category": "ukraine",
   "published": "2026-12-18T15:45:00+00:00",
   "added": "2026-12-18T20:30:04+00:00"
- },
- {
-  "id": "98ff49013623",
-  "source": "The Wall Street Journal",
-  "link": "https://www.wsj.com/business/man-truck-bus-eyes-1-1-billion-germany-investment-following-labor-deal-927c5fb0?mod=rss_markets_main",
-  "title_uk": "MAN планує інвестувати $1,1 млрд у Німеччині після угоди з працівниками",
-  "summary_uk": "Виробник вантажівок і автобусів MAN Truck & Bus, що входить до групи Traton концерну Volkswagen, досяг трудової угоди й готує великі вкладення в Німеччині. Стратегія компанії передбачає ширше використання ШІ, розвиток лінійки продуктів і послуг та скорочення витрат.",
-  "category": "companies",
-  "published": "2026-12-18T11:58:00+00:00",
-  "added": "2026-12-18T16:30:10+00:00"
- },
- {
-  "id": "04b07362e56e",
-  "source": "CNBC",
-  "link": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
-  "title_uk": "Глава ФРБ Нью-Йорка Вільямс: інфляція через ШІ, ймовірно, вимагатиме вищих ставок",
-  "summary_uk": "Президент Федерального резервного банку Нью-Йорка Джон Вільямс заявив в ефірі CNBC, що штучний інтелект створює в економіці додатковий попит і цим розганяє ціни. На його думку, відсоткові ставки у США, ймовірно, доведеться підвищувати.",
-  "category": "economy",
-  "published": "2026-12-18T14:48:16+00:00",
-  "added": "2026-12-18T16:30:10+00:00"
- },
- {
-  "id": "045a2bc1dd69",
-  "source": "Bloomberg",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-18/us-consumer-sentiment-climbs-to-10-month-high-exceeds-forecasts",
-  "title_uk": "Споживчі настрої у США піднялися до максимуму за 10 місяців",
-  "summary_uk": "У грудні американці стали оптимістичніше оцінювати перспективи власних фінансів та економіки загалом. Показник споживчих настроїв виявився кращим за прогнози, повідомляє Bloomberg.",
-  "category": "economy",
-  "published": "2026-12-18T15:00:00+00:00",
-  "added": "2026-12-18T16:30:10+00:00"
- },
- {
-  "id": "2bb1c4659a7a",
-  "source": "Економічна правда",
-  "link": "https://epravda.com.ua/svit/rosiya-ekonomit-na-zakupivlyah-zbroji-cherez-deficit-byudzhetu-828866/",
-  "title_uk": "Росія скорочує видатки на закупівлю зброї через дефіцит бюджету",
-  "summary_uk": "Москва вперше від початку повномасштабного вторгнення урізає витрати на військові потреби, повідомляє «Економічна правда». Причина — нестача грошей у держфінансах: так влада РФ намагається стабілізувати бюджет.",
-  "category": "ukraine",
-  "published": "2026-12-18T12:21:00+00:00",
-  "added": "2026-12-18T16:30:10+00:00"
- },
- {
-  "id": "96cdcf3cd668",
-  "source": "Financial Times",
-  "link": "https://www.ft.com/content/35a65714-950c-422a-9a33-9f1aad8889c9?syn-25a6b1a6=1",
-  "title_uk": "FT: 2026 рік став найнебезпечнішим для світового судноплавства за десятиліття",
-  "summary_uk": "Цього року ударів зазнали понад 500 суден, пише Financial Times. Атаки пов'язані з конфліктами від Перської затоки до Чорного моря, яким іде й український морський експорт.",
-  "category": "world",
-  "published": "2026-12-18T14:03:57+00:00",
-  "added": "2026-12-18T16:30:10+00:00"
  }
 ]
