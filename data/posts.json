@@ -1,5 +1,55 @@
 [
  {
+  "id": "cd6292b19832",
+  "source": "Financial Times",
+  "link": "https://www.ft.com/content/9c5caedc-cac6-44b8-bd66-176f82ecbafd?syn-25a6b1a6=1",
+  "title_uk": "FT: хто виграв і хто програв на фондовому ринку у 2026 році",
+  "summary_uk": "Financial Times підбило підсумки року на біржах. Серед лідерів 2026 року — виробники мікросхем пам'яті, американські нафтопереробники та Moderna, тоді як європейські люксові бренди й автовиробники опинилися серед аутсайдерів.",
+  "category": "markets",
+  "published": "2026-12-23T05:00:13+00:00",
+  "added": "2026-12-23T12:29:58+00:00"
+ },
+ {
+  "id": "dabc5c101816",
+  "source": "The Wall Street Journal",
+  "link": "https://www.wsj.com/politics/policy/emirati-royal-exits-trump-crypto-venture-ahead-of-looming-democratic-probes-c8add0be?mod=rss_markets_main",
+  "title_uk": "Член королівської родини ОАЕ вийшов із криптопроєкту родини Трампа World Liberty",
+  "summary_uk": "Представник еміратської королівської родини позбувся частки в криптокомпанії World Liberty, пов'язаній із Трампом, напередодні можливих розслідувань з боку демократів. Пакет у 49% передали трасту, яким опікується колишній сенатор-демократ від штату Айова.",
+  "category": "crypto",
+  "published": "2026-12-23T10:00:00+00:00",
+  "added": "2026-12-23T12:29:58+00:00"
+ },
+ {
+  "id": "8844de456f4f",
+  "source": "Bloomberg",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-23/world-bank-approves-400-million-budget-support-for-senegal",
+  "title_uk": "Світовий банк схвалив $400 млн бюджетної підтримки для Сенегалу",
+  "summary_uk": "Світовий банк затвердив новий пакет фінансової підтримки бюджету Сенегалу обсягом $400 млн. Це частина міжнародних зусиль із відновлення фінансової стабільності країни після того, як з'ясувалося, що вона мала раніше не задекларовані борги.",
+  "category": "world",
+  "published": "2026-12-23T07:45:08+00:00",
+  "added": "2026-12-23T12:29:58+00:00"
+ },
+ {
+  "id": "b6a948269399",
+  "source": "The Wall Street Journal",
+  "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-23-2026?mod=rss_markets_main",
+  "title_uk": "Ф'ючерси на акції США зростають, але ринки стежать за законом про експорт чипів",
+  "summary_uk": "Ф'ючерси на американські фондові індекси трохи підвищилися, однак над ринками тяжіє законопроєкт про обмеження експорту чипів. Президент Трамп висловив побоювання, що нові обмеження можуть зашкодити економіці США.",
+  "category": "markets",
+  "published": "2026-12-23T09:52:56+00:00",
+  "added": "2026-12-23T12:29:58+00:00"
+ },
+ {
+  "id": "c1e43e1acd9b",
+  "source": "Bloomberg",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-23/european-gas-fluctuates-as-us-rules-out-immediate-strike-on-iran",
+  "title_uk": "Ціни на газ у Європі коливаються після заяви Трампа щодо Ірану",
+  "summary_uk": "Європейський природний газ торгувався нестабільно після того, як президент США Дональд Трамп заявив, що негайного удару по Ірану не планується. Водночас атаки на танкери на Близькому Сході посилилися, що підтримує побоювання щодо перебоїв у постачанні. Для України ціни на європейському газовому ринку важливі через імпорт палива взимку.",
+  "category": "energy",
+  "published": "2026-12-23T07:51:04+00:00",
+  "added": "2026-12-23T12:29:58+00:00"
+ },
+ {
   "id": "389c8368e7ba",
   "source": "The Wall Street Journal",
   "link": "https://www.wsj.com/finance/wall-street-is-making-more-money-than-ever-on-an-asian-stock-boom-f304d7a6?mod=rss_markets_main",
@@ -1253,55 +1303,5 @@
   ],
   "published": "2026-12-19T05:45:16+00:00",
   "added": "2026-12-19T05:45:16+00:00"
- },
- {
-  "id": "e8b8b23effb5",
-  "source": "Bloomberg",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-18/mark-walter-s-insurers-get-credit-ratings-downgraded-by-am-best",
-  "title_uk": "AM Best знизило рейтинги страховиків Марка Волтера",
-  "summary_uk": "Рейтингове агентство AM Best погіршило кредитні оцінки компаній зі страхування життя, що належать американському бізнесмену Марку Волтеру. Аналітиків занепокоїло, якими темпами він згортає позики на мільярди доларів, які ці страховики надали іншим його бізнесам.",
-  "category": "companies",
-  "published": "2026-12-18T22:19:41+00:00",
-  "added": "2026-12-19T04:29:55+00:00"
- },
- {
-  "id": "28946a176168",
-  "source": "Financial Times",
-  "link": "https://www.ft.com/content/3178036f-87d0-46f1-a764-baf274cf7a27?syn-25a6b1a6=1",
-  "title_uk": "Військового США визнали винним у справі про ставки на Polymarket щодо Мадуро",
-  "summary_uk": "Військовослужбовця сил спецоперацій США визнали винним у справі про ставки на захоплення Ніколаса Мадуро. За даними Financial Times, на угодах на ринку прогнозів, пов'язаних з операцією у Венесуелі, він заробив понад $400 тис.",
-  "category": "world",
-  "published": "2026-12-18T23:30:31+00:00",
-  "added": "2026-12-19T04:29:55+00:00"
- },
- {
-  "id": "ccaa3e9d554f",
-  "source": "MarketWatch",
-  "link": "https://www.marketwatch.com/story/anthropic-is-now-in-rarefied-air-as-stock-surge-pushes-valuation-above-2-trillion-1bdc0dda?mod=mw_rss_topstories",
-  "title_uk": "Ринкова вартість Anthropic перевищила $2 трлн",
-  "summary_uk": "Стрибок акцій підняв капіталізацію розробника штучного інтелекту Anthropic вище $2 трлн, пише MarketWatch. Раніше цю позначку долали лише сім інших американських компаній.",
-  "category": "companies",
-  "published": "2026-12-18T23:12:00+00:00",
-  "added": "2026-12-19T04:29:55+00:00"
- },
- {
-  "id": "7a117932c0d1",
-  "source": "Bloomberg",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-18/wall-street-regulator-scraps-equities-trade-through-rule",
-  "title_uk": "SEC скасувала багаторічне правило про найкращу ціну угод з акціями",
-  "summary_uk": "Комісія з цінних паперів і бірж США у п'ятницю остаточно затвердила відмову від правила trade-through. Ця норма діяла десятиліттями й мала гарантувати інвесторам виконання угод за найвигіднішою доступною ціною.",
-  "category": "policy",
-  "published": "2026-12-18T23:14:46+00:00",
-  "added": "2026-12-19T04:29:55+00:00"
- },
- {
-  "id": "9ddff74fff51",
-  "source": "Financial Times",
-  "link": "https://www.ft.com/content/6b29389c-6b87-438e-8912-27717c443319?syn-25a6b1a6=1",
-  "title_uk": "FT: посол України у Великій Британії йде з посади",
-  "summary_uk": "Посол України в Лондоні, колишній головнокомандувач часів війни, залишає посаду, повідомляє Financial Times. Видання називає це рішення несподіваним і зазначає, що воно знову привернуло увагу до його стосунків із президентом Володимиром Зеленським.",
-  "category": "ukraine",
-  "published": "2026-12-18T19:36:08+00:00",
-  "added": "2026-12-19T04:29:55+00:00"
  }
 ]
