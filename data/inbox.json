@@ -1,5 +1,71 @@
 [
  {
+  "id": "a30c76d420c7",
+  "source": "MarketWatch",
+  "lang": "en",
+  "weight": 6,
+  "title": "Software engineers are having an identity crisis: ‘No one here is writing code anymore’",
+  "teaser": "Some software engineers dread babysitting AI agents all day. Others like the challenge of delving deeper into product design.",
+  "link": "https://www.marketwatch.com/story/software-engineers-are-having-an-identity-crisis-no-one-here-is-writing-code-anymore-023ed473?mod=mw_rss_topstories",
+  "published": "2026-12-23T17:12:00+00:00",
+  "seen": "2026-12-23T17:22:13+00:00"
+ },
+ {
+  "id": "62124f4c58e7",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Oaktree Braces for the Biggest Junk Maturity Wall It’s Ever Seen",
+  "teaser": "US junk-rated companies will face mounting strains over the next three years as $1.7 trillion in debt comes due and funding costs stay elevated, according to Oaktree Capital Management.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-23/oaktree-braces-for-the-biggest-junk-maturity-wall-it-s-ever-seen",
+  "published": "2026-12-23T17:10:02+00:00",
+  "seen": "2026-12-23T17:22:13+00:00"
+ },
+ {
+  "id": "627a10e09e79",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "What Makes A \"Nollywood\" Film?",
+  "teaser": "What’s makes a Nollywood film? On Bloomberg This Weekend, David Gura and Christina Ruffini sat down with the Esiri brothers to talk about how the industry is growing (Source: Bloomberg)",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-23/what-makes-a-nollywood-film-video",
+  "published": "2026-12-23T17:09:52+00:00",
+  "seen": "2026-12-23T17:22:13+00:00"
+ },
+ {
+  "id": "a0be0a94dd94",
+  "source": "MarketWatch",
+  "lang": "en",
+  "weight": 6,
+  "title": "Rare-earth stocks surge as China weighs banning critical-mineral exports, threatening new U.S. trade war",
+  "teaser": "China is reportedly threatening to curb its rare-earth sales in the wake of Washington’s move to restrict chip exports.",
+  "link": "https://www.marketwatch.com/story/rare-earth-stocks-surge-as-china-weighs-banning-critical-mineral-exports-threatening-new-u-s-trade-war-fe6a5c3f?mod=mw_rss_topstories",
+  "published": "2026-12-23T16:59:00+00:00",
+  "seen": "2026-12-23T17:22:13+00:00"
+ },
+ {
+  "id": "6d45c5caf303",
+  "source": "MarketWatch",
+  "lang": "en",
+  "weight": 6,
+  "title": "AI is hungry for energy and debt — and individual investors could help feed it in 2027",
+  "teaser": "“Prepay” energy municipal bonds are a new frontier for AI funding.",
+  "link": "https://www.marketwatch.com/story/ai-is-hungry-for-energy-and-debt-and-individual-investors-could-help-feed-it-in-2027-fb6291e3?mod=mw_rss_topstories",
+  "published": "2026-12-23T16:55:00+00:00",
+  "seen": "2026-12-23T17:22:13+00:00"
+ },
+ {
+  "id": "420bc7e9aff4",
+  "source": "MarketWatch",
+  "lang": "en",
+  "weight": 6,
+  "title": "The AI investment boom drove the economy in 2026. Is it running out of steam?",
+  "teaser": "AI skepticism has pummeled the stock market in the past month.",
+  "link": "https://www.marketwatch.com/story/the-ai-investment-boom-drove-the-economy-in-2026-is-it-running-out-of-steam-c8f7725c?mod=mw_rss_topstories",
+  "published": "2026-12-23T16:35:00+00:00",
+  "seen": "2026-12-23T17:22:13+00:00"
+ },
+ {
   "id": "3a0a8f3f7a49",
   "source": "MarketWatch",
   "lang": "en",
@@ -20,6 +86,17 @@
   "link": "https://www.wsj.com/business/energy-oil/u-s-crude-oil-supplies-post-weekly-increase-c4ad62f8?mod=rss_markets_main",
   "published": "2026-12-23T16:18:00+00:00",
   "seen": "2026-12-23T16:30:38+00:00"
+ },
+ {
+  "id": "5e8e94eca7d6",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Insurer Santa Lucía is Said in Talks to Buy Elliott’s Medvida",
+  "teaser": "Spanish insurer Santa Lucía is in talks to acquire smaller rival Medvida Partners from Elliott Investment Management LP, according to people familiar with the matter.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-23/insurer-santa-lucia-is-said-in-talks-to-buy-elliott-s-medvida",
+  "published": "2026-12-23T16:11:46+00:00",
+  "seen": "2026-12-23T17:22:13+00:00"
  },
  {
   "id": "e597d4496a8f",
@@ -957,6 +1034,17 @@
   "seen": "2026-12-23T05:45:51+00:00"
  },
  {
+  "id": "771675b36da4",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Global warming cools winter coat sales",
+  "teaser": "Companies are adjusting materials, product mix and stock calendars to account for changes in the climate",
+  "link": "https://www.ft.com/content/68636b3b-2172-4769-a69f-285fe5175d4c?syn-25a6b1a6=1",
+  "published": "2026-12-23T05:00:23+00:00",
+  "seen": "2026-12-23T17:22:13+00:00"
+ },
+ {
   "id": "c9ad87e8c990",
   "source": "Financial Times",
   "lang": "en",
@@ -1868,6 +1956,17 @@
   "link": "https://www.marketwatch.com/story/ready-to-retire-answer-these-5-questions-to-make-sure-your-life-after-work-is-a-happy-one-ad372f87?mod=mw_rss_topstories",
   "published": "2026-12-22T15:29:00+00:00",
   "seen": "2026-12-22T16:30:27+00:00"
+ },
+ {
+  "id": "33fa2bed941a",
+  "source": "CNBC",
+  "lang": "en",
+  "weight": 6,
+  "title": "Christmas tree indicator points to cautious consumer spending",
+  "teaser": "A late burst of tree-buying helped rescue a slow start, but signs of a cautious shopper are emerging as the year winds down.",
+  "link": "https://www.cnbc.com/2026/12/21/christmas-tree-sales-holiday-spending-2026.html",
+  "published": "2026-12-22T15:27:35+00:00",
+  "seen": "2026-12-23T17:22:13+00:00"
  },
  {
   "id": "474874197b8f",
@@ -3199,104 +3298,5 @@
   "link": "https://www.wsj.com/finance/stocks/nikkei-falls-0-3-dragged-by-chip-related-stocks-66c1c548?mod=rss_markets_main",
   "published": "2026-12-22T00:56:00+00:00",
   "seen": "2026-12-22T01:28:43+00:00"
- },
- {
-  "id": "41f0bb7a263a",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "Yen May Weaken Vs. Some Currencies Amid Risk Appetite",
-  "teaser": "With Wall Street recovering and favorable seasonal trends kicking in, several currencies were showing early signs of a potential rebound versus the yen, StoneX said.",
-  "link": "https://www.wsj.com/finance/currencies/yen-may-weaken-vs-some-currencies-amid-risk-appetite-43112eea?mod=rss_markets_main",
-  "published": "2026-12-21T23:57:00+00:00",
-  "seen": "2026-12-22T00:30:28+00:00"
- },
- {
-  "id": "1b95ff95c8d0",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Gold Holds Loss as Rally in Crude Oil Revives Inflation Risks",
-  "teaser": "Gold held a loss as a recent rise in energy prices revived inflation concerns, sending US Treasury yields and the opportunity cost of holding the metal higher.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-21/gold-holds-loss-as-rally-in-crude-oil-revives-inflation-risks",
-  "published": "2026-12-21T23:45:50+00:00",
-  "seen": "2026-12-22T00:30:28+00:00"
- },
- {
-  "id": "5f654ea3e861",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "SpaceX shares are landing in ‘Trump accounts.’ This is the best way to use that investment.",
-  "teaser": "More than 70 million children have a Trump account in their name, and more than 30 million accounts have funds waiting to be claimed",
-  "link": "https://www.marketwatch.com/story/spacex-shares-are-landing-in-trump-accounts-this-is-the-best-way-to-use-that-investment-a6094c69?mod=mw_rss_topstories",
-  "published": "2026-12-21T23:25:00+00:00",
-  "seen": "2026-12-22T00:30:28+00:00"
- },
- {
-  "id": "b16adc1cbb0a",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "US lawmakers vote for sweeping controls on AI chip exports to China",
-  "teaser": "Bipartisan support for legislation is a rebuke to the Trump administration’s handling of the Nvidia scandal",
-  "link": "https://www.ft.com/content/e517cb5f-6522-4c66-af47-6707fc99d8ae?syn-25a6b1a6=1",
-  "published": "2026-12-21T23:11:12+00:00",
-  "seen": "2026-12-22T00:30:28+00:00"
- },
- {
-  "id": "a946f874494a",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Latest Oil Market News and Analysis for Dec. 22",
-  "teaser": "Oil steadied, with attacks on ships in the Middle East and a meeting between Israel’s new leader and President Donald Trump in focus.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-21/latest-oil-market-news-and-analysis-for-dec-22",
-  "published": "2026-12-21T23:02:32+00:00",
-  "seen": "2026-12-22T00:30:28+00:00"
- },
- {
-  "id": "2b5902a2796d",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Korea Turns to CEO Behind 1,800% Rally to Fix Its Stock Market",
-  "teaser": "The chief executive of South Korea’s Meritz Financial Group Inc. repeats a mantra so often that it’s emblazoned on the company’s webpage: a minority shareholder’s share is worth just as much as a major owner’s.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-21/korea-turns-to-ceo-behind-1-800-rally-to-fix-its-stock-market",
-  "published": "2026-12-21T23:00:00+00:00",
-  "seen": "2026-12-22T00:30:28+00:00"
- },
- {
-  "id": "f201ea06f41e",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Chinese-Built Railway Offers Hope to Malaysia’s Poor East Coast",
-  "teaser": "For Ahmad Nazri Che Omar, the opening this month of a railway linking Malaysia’s impoverished northeast to its prosperous west coast couldn’t come soon enough.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-21/chinese-built-railway-offers-hope-to-malaysia-s-poor-east-coast",
-  "published": "2026-12-21T23:00:00+00:00",
-  "seen": "2026-12-22T00:30:28+00:00"
- },
- {
-  "id": "1591ea9c0288",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "LNG Glut Fears Resurface With $300 Billion Investment Splurge",
-  "teaser": "Even as the war in the Middle East squeezes the global liquefied natural gas market, the industry is bracing for a $300 billion avalanche of new supply that threatens to turn a shortage into a glut.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-21/lng-glut-fears-resurface-with-300-billion-investment-splurge",
-  "published": "2026-12-21T23:00:00+00:00",
-  "seen": "2026-12-22T00:30:28+00:00"
- },
- {
-  "id": "bc611a35c442",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "Buy-now-pay-later may push teens to overspend. Here’s how to prepare them.",
-  "teaser": "Those pervasive consumer installment loans are a ‘slippery slope’ for young consumers",
-  "link": "https://www.marketwatch.com/story/buy-now-pay-later-is-a-slippery-slope-for-teens-learning-to-use-money-f8f56c24?mod=mw_rss_topstories",
-  "published": "2026-12-21T22:47:00+00:00",
-  "seen": "2026-12-22T08:58:03+00:00"
  }
 ]
