@@ -1,5 +1,82 @@
 [
  {
+  "id": "4264a29d0152",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Chinese investors pile back into US stocks",
+  "teaser": "Purchases come as China’s holdings of Treasuries fall to lowest level since 2008",
+  "link": "https://www.ft.com/content/dfa70a36-81a8-4cef-8e94-4e3626e817fb?syn-25a6b1a6=1",
+  "published": "2026-12-23T04:07:40+00:00",
+  "seen": "2026-12-23T04:30:30+00:00"
+ },
+ {
+  "id": "1e28a8ad7d1e",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Thai Startup’s IPO Defies Worst Listing Slump in 24 Years",
+  "teaser": "Thailand’s first venture capital-backed startup to go public is offering a rare bright spot for a stock market where new listings have fallen to the lowest level in at least 24 years despite a double-digit rally in equities.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-23/thai-startup-s-ipo-defies-worst-listing-slump-in-24-years",
+  "published": "2026-12-23T03:53:06+00:00",
+  "seen": "2026-12-23T04:30:30+00:00"
+ },
+ {
+  "id": "3fecbadef96d",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Industrial Metals Fall as Chip Export Concerns Sap Risk Appetite",
+  "teaser": "Industrial metals fell as renewed concerns over US restrictions on chip exports dampened risk appetite across financial markets.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-23/industrial-metals-fall-as-chip-export-concerns-sap-risk-appetite",
+  "published": "2026-12-23T03:49:04+00:00",
+  "seen": "2026-12-23T04:30:30+00:00"
+ },
+ {
+  "id": "e5e2ba90c8f0",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Bank of Korea staff vow ‘all-out war’ as government confirms relocation plan",
+  "teaser": "Central bank argues it needs to be close to financial institutions in Seoul, while government is pushing for regional development",
+  "link": "https://www.ft.com/content/14b9284d-d695-4181-9170-3ea171a21ad4?syn-25a6b1a6=1",
+  "published": "2026-12-23T03:42:30+00:00",
+  "seen": "2026-12-23T04:30:30+00:00"
+ },
+ {
+  "id": "389c8368e7ba",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "Wall Street Is Making More Money Than Ever on an Asian Stock Boom",
+  "teaser": "Banks are reaping fees, traders are signing office leases and it seems like everyone is seeking a piece of the AI-fueled boom in Asian markets.",
+  "link": "https://www.wsj.com/finance/wall-street-is-making-more-money-than-ever-on-an-asian-stock-boom-f304d7a6?mod=rss_markets_main",
+  "published": "2026-12-23T03:00:00+00:00",
+  "seen": "2026-12-23T04:30:30+00:00"
+ },
+ {
+  "id": "2d0c2cb15edd",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "India Rupee Extends Slide as Oil Rebounds, Inflows Slow",
+  "teaser": "The rupee fell for the fifth straight day, its longest losing streak in more than three months.",
+  "link": "https://www.bloomberg.com/news/newsletters/2026-12-23/india-rupee-extends-slide-as-oil-rebounds-inflows-slow",
+  "published": "2026-12-23T02:35:16+00:00",
+  "seen": "2026-12-23T04:30:30+00:00"
+ },
+ {
+  "id": "9fe536c172b5",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Clint Eastwood, actor and director, 1930-2026",
+  "teaser": "After making his name in westerns and action flicks, he later became an Oscar-winning director — and mayor of Carmel",
+  "link": "https://www.ft.com/content/493faa5e-5ad7-458f-98d6-a6fcc601a1db?syn-25a6b1a6=1",
+  "published": "2026-12-23T02:33:55+00:00",
+  "seen": "2026-12-23T04:30:30+00:00"
+ },
+ {
   "id": "a02502a9a0f6",
   "source": "Bloomberg",
   "lang": "en",
@@ -108,6 +185,17 @@
   "link": "https://www.wsj.com/finance/stocks/nikkei-slips-0-3-dragged-by-chip-related-stocks-e70dffcf?mod=rss_markets_main",
   "published": "2026-12-23T00:24:00+00:00",
   "seen": "2026-12-23T00:30:20+00:00"
+ },
+ {
+  "id": "437d1477ae41",
+  "source": "MarketWatch",
+  "lang": "en",
+  "weight": 6,
+  "title": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
+  "teaser": "“If they can afford a $1,000 dog, they don’t need my help.”",
+  "link": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
+  "published": "2026-12-23T00:10:00+00:00",
+  "seen": "2026-12-23T04:30:30+00:00"
  },
  {
   "id": "d493cc5a5ae4",
@@ -306,6 +394,17 @@
   "link": "https://www.marketwatch.com/story/spacex-achieves-its-holy-grail-and-wall-street-should-pay-attention-cdfa384f?mod=mw_rss_topstories",
   "published": "2026-12-22T21:00:00+00:00",
   "seen": "2026-12-22T22:00:24+00:00"
+ },
+ {
+  "id": "2653cd9185f8",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "South Korea’s BOK Relocation Plan Prompts Head-Shaving Protest",
+  "teaser": "The Bank of Korea’s union will hold a head-shaving demonstration to protest the government’s plans to move the central bank away from Seoul as part of a broader relocation campaign meant to ease congestion in the capital.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-22/korea-to-unveil-financial-institutions-for-relocation-from-seoul",
+  "published": "2026-12-22T21:00:00+00:00",
+  "seen": "2026-12-23T04:30:30+00:00"
  },
  {
   "id": "a34dfae282bb",
@@ -1560,6 +1659,17 @@
   "link": "https://www.bloomberg.com/news/newsletters/2026-12-22/uk-borrowing-figures-offer-support-for-gilt-market",
   "published": "2026-12-22T07:57:00+00:00",
   "seen": "2026-12-22T08:30:08+00:00"
+ },
+ {
+  "id": "8b75986fc0b8",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Two LNG Tanker Attacks Near Hormuz Jolt European Gas Market",
+  "teaser": "Two liquefied natural gas tankers were attacked near the Strait of Hormuz on Tuesday, reigniting concerns over the security of fuel supplies from the Middle East and sending European gas prices higher.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-22/european-gas-edges-higher-as-traders-weigh-mideast-developments",
+  "published": "2026-12-22T07:46:53+00:00",
+  "seen": "2026-12-23T04:30:30+00:00"
  },
  {
   "id": "6e8221c4f830",
@@ -3187,116 +3297,6 @@
   "teaser": "",
   "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html",
   "published": "2026-12-21T11:00:00+00:00",
-  "seen": "2026-12-21T12:30:29+00:00"
- },
- {
-  "id": "6f91ca6b1bbd",
-  "source": "European Central Bank",
-  "lang": "en",
-  "weight": 8,
-  "title": "Eurosystem position paper outlines concrete proposals related to upcoming reform of EU prudential framework",
-  "teaser": "",
-  "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221~54ea4b183b.en.html",
-  "published": "2026-12-21T11:00:00+00:00",
-  "seen": "2026-12-21T12:30:29+00:00"
- },
- {
-  "id": "6f7c9607ec4d",
-  "source": "Економічна правда",
-  "lang": "uk",
-  "weight": 7,
-  "title": "Поломка чи страховий випадок: де закінчується КАСКО",
-  "teaser": "За підтримки страхової компанії \"Експрес Страхування\"",
-  "link": "https://epravda.com.ua/projects/strakhovyi-hid/de-zakinchuyetsya-kasko-828909/",
-  "published": "2026-12-21T11:00:00+00:00",
-  "seen": "2026-12-21T12:30:29+00:00"
- },
- {
-  "id": "71d65636d14c",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Sun International Shares Tumble After CEO Bengtsson Resigns",
-  "teaser": "Shares in South African entertainment and leisure group Sun International Ltd. slumped after the company said Chief Executive Officer Ulrik Bengtsson resigned.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-21/sun-international-shares-tumble-after-ceo-bengtsson-resigns",
-  "published": "2026-12-21T10:54:22+00:00",
-  "seen": "2026-12-21T12:30:29+00:00"
- },
- {
-  "id": "70bf947f09ed",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Cash Was the Place to Be for Bond Investors Again This Year",
-  "teaser": "T-bills outperform bonds for the fifth time in six years.",
-  "link": "https://www.bloomberg.com/news/newsletters/2026-12-21/cash-was-the-place-to-be-for-bond-investors-again-this-year",
-  "published": "2026-12-21T10:53:40+00:00",
-  "seen": "2026-12-21T12:30:29+00:00"
- },
- {
-  "id": "f6db5e8775b4",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Bond Buyers Fear a Hangover as Sweetened Deals Spread Beyond AI",
-  "teaser": "Ever since hyperscalers arrived on the scene with $25 billion mega deals, money managers have grown accustomed to getting discounts on new corporate bonds. The trouble is, those bargains come at a cost.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-21/bond-buyers-fear-a-hangover-as-sweetened-deals-spread-beyond-ai",
-  "published": "2026-12-21T10:49:46+00:00",
-  "seen": "2026-12-21T12:30:29+00:00"
- },
- {
-  "id": "2d333532cdf7",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Kering chief Luca de Meo backtracks on criticism of Gucci staff",
-  "teaser": "De Meo tells employees he never intended ‘to blame anyone or single out individuals or teams’ after suffering backlash",
-  "link": "https://www.ft.com/content/3987dba4-8a63-4d8d-b2c9-84d113fcd6e7?syn-25a6b1a6=1",
-  "published": "2026-12-21T10:43:02+00:00",
-  "seen": "2026-12-21T12:30:29+00:00"
- },
- {
-  "id": "903f5e5ebdb0",
-  "source": "Економічна правда",
-  "lang": "uk",
-  "weight": 7,
-  "title": "В Україну завезли пальне з гіршими характеристиками, ніж обіцяли – трейдери",
-  "teaser": "",
-  "link": "https://epravda.com.ua/energetika/treyderi-zayavili-pro-problemi-z-morozostiykistyu-greckogo-dizelyu-828919/",
-  "published": "2026-12-21T10:40:00+00:00",
-  "seen": "2026-12-21T12:30:29+00:00"
- },
- {
-  "id": "a0fd0ddf116e",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "Warning Signs in AI Debt Are Making Stock Investors Nervous",
-  "teaser": "Elevated yield premiums on bonds are reflecting the risk that an investment boom is turning into a bust.",
-  "link": "https://www.wsj.com/finance/investing/warning-signs-in-ai-debt-are-making-stock-investors-nervous-5a7c4515?mod=rss_markets_main",
-  "published": "2026-12-21T10:30:00+00:00",
-  "seen": "2026-12-21T12:30:29+00:00"
- },
- {
-  "id": "17e268d182e5",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "America’s Drugmakers Can’t Quit China",
-  "teaser": "The industry found a cheaper, faster way to develop drugs. Washington wants to make it harder.",
-  "link": "https://www.wsj.com/health/pharma/americas-drugmakers-cant-quit-china-98509730?mod=rss_markets_main",
-  "published": "2026-12-21T10:30:00+00:00",
-  "seen": "2026-12-21T12:30:29+00:00"
- },
- {
-  "id": "a3ed12a003e3",
-  "source": "Економічна правда",
-  "lang": "uk",
-  "weight": 7,
-  "title": "\"Податок на Google\" з початку року перевищив 18 мільярдів",
-  "teaser": "За 11 місяців року до державного бюджету надійшло 18,1 мільярда гривень в еквіваленті від нерезидентів, які постачають електронні послуги фізичним особам на території України.",
-  "link": "https://epravda.com.ua/finances/nadhodzhennya-do-byudzhetu-vid-podatku-na-elektronni-poslugi-18-1-mlrd-grn-828922/",
-  "published": "2026-12-21T10:30:00+00:00",
   "seen": "2026-12-21T12:30:29+00:00"
  }
 ]
