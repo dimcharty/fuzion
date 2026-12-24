@@ -1,5 +1,55 @@
 [
  {
+  "id": "02259184d4aa",
+  "source": "Bloomberg",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-24/big-short-s-michael-burry-places-a-bet-on-british-housing-market",
+  "title_uk": "Майкл Беррі робить ставку на відновлення британського житлового будівництва",
+  "summary_uk": "Інвестор Майкл Беррі, відомий ставкою проти ринку житла США напередодні кризи 2008 року, тепер очікує пожвавлення серед британських забудовників. Bloomberg повідомляє, що він відкрив позицію, яка виграє від відновлення цього сектору у Великій Британії.",
+  "category": "world",
+  "published": "2026-12-24T10:32:04+00:00",
+  "added": "2026-12-24T12:30:08+00:00"
+ },
+ {
+  "id": "94939ba99a15",
+  "source": "Financial Times",
+  "link": "https://www.ft.com/content/a9ea9800-4b1d-4699-aa2f-f788aea577a4?syn-25a6b1a6=1",
+  "title_uk": "Крипто-проєкти родини Трампа втратили близько $8,5 млрд вартості",
+  "summary_uk": "Падіння ринку цифрових активів сильно вдарило по криптовалютних проєктах, у яких частки мають президент США або члени його родини. За оцінкою Financial Times, їхня сукупна вартість скоротилася приблизно на $8,5 млрд.",
+  "category": "crypto",
+  "published": "2026-12-24T05:00:18+00:00",
+  "added": "2026-12-24T12:30:08+00:00"
+ },
+ {
+  "id": "6082b3478f35",
+  "source": "The Wall Street Journal",
+  "link": "https://www.wsj.com/finance/stocks/stock-futures-edge-higher-after-u-s-china-extend-trade-truce-4728ffc4?mod=rss_markets_main",
+  "title_uk": "Ф'ючерси на акції США зростають після продовження торговельного перемир'я з Китаєм",
+  "summary_uk": "Ф'ючерси на американські фондові індекси трохи піднялися перед святковою перервою. Інвестори оцінюють вищі за очікування дані про інфляцію, оприлюднені в середу, а також домовленість Вашингтона й Пекіна продовжити торговельне перемир'я.",
+  "category": "markets",
+  "published": "2026-12-24T09:53:00+00:00",
+  "added": "2026-12-24T12:30:08+00:00"
+ },
+ {
+  "id": "278ea73c5afe",
+  "source": "Bloomberg",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-24/european-gas-set-for-longest-run-of-weekly-declines-since-2023",
+  "title_uk": "Ціни на газ у Європі йдуть до найдовшої серії тижневих падінь з 2023 року",
+  "summary_uk": "Європейський природний газ дешевшає вже кілька тижнів поспіль, і ця серія може стати найдовшою за понад три роки. Тиск на ціни чинять м'яка зимова погода та стабільні поставки, хоча побоювання щодо крихкого балансу ринку зберігаються. Для України, яка імпортує газ з ЄС, динаміка європейських цін важлива під час опалювального сезону.",
+  "category": "energy",
+  "published": "2026-12-24T07:38:19+00:00",
+  "added": "2026-12-24T12:30:08+00:00"
+ },
+ {
+  "id": "df489c8e0888",
+  "source": "The Wall Street Journal",
+  "link": "https://www.wsj.com/business/imperial-brands-signals-support-for-altria-japan-tobaccos-38-5-billion-bid-proposal-2cf83c7e?mod=rss_markets_main",
+  "title_uk": "Imperial Brands готова підтримати пропозицію Altria та Japan Tobacco на $38,5 млрд",
+  "summary_uk": "Британський тютюновий виробник Imperial Brands заявив, що рекомендуватиме акціонерам останню пропозицію Altria та Japan Tobacco, якщо ті зроблять офіційну оферту. Термін для переговорів щодо поглинання продовжено до 15 січня. Це може стати найбільшою угодою в індексі FTSE 100 з 2018 року.",
+  "category": "companies",
+  "published": "2026-12-24T07:32:00+00:00",
+  "added": "2026-12-24T12:30:08+00:00"
+ },
+ {
   "id": "27d359393303",
   "source": "The Wall Street Journal",
   "link": "https://www.wsj.com/finance/stocks/asian-equities-rise-on-hopes-for-trump-veto-of-u-s-chip-export-bill-e4089fc7?mod=rss_markets_main",
@@ -1232,55 +1282,5 @@
   "category": "companies",
   "published": "2026-12-20T15:01:00+00:00",
   "added": "2026-12-20T20:29:51+00:00"
- },
- {
-  "id": "cc5689a1f14b",
-  "source": "Bloomberg",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-20/boeing-enters-2027-with-777x-jet-debut-clouded-in-uncertainty",
-  "title_uk": "Boeing входить у 2027 рік без ясності щодо запуску літака 777X",
-  "summary_uk": "Терміни комерційного дебюту флагманського лайнера Boeing 777X, який уже затримується, знову під питанням. Сумніви щодо того, коли почнуть літати на цьому літаку, висловили і його перший, і найбільший замовники.",
-  "category": "companies",
-  "published": "2026-12-20T12:56:36+00:00",
-  "added": "2026-12-20T20:29:51+00:00"
- },
- {
-  "id": "d490b30d74e0",
-  "source": "Bloomberg",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-20/us-senate-confirms-new-wall-street-regulators-cfpb-director",
-  "title_uk": "Сенат США затвердив нових регуляторів Волл-стрит і директора CFPB",
-  "summary_uk": "Сенат США затвердив нового керівника Бюро фінансового захисту споживачів (CFPB), а також членів Комісії з цінних паперів і бірж (SEC) та Комісії з торгівлі товарними ф'ючерсами (CFTC). Так поповнено склад ключових фінансових наглядових органів країни.",
-  "category": "policy",
-  "published": "2026-12-20T14:33:51+00:00",
-  "added": "2026-12-20T20:29:51+00:00"
- },
- {
-  "id": "32c9e281efef",
-  "source": "The Wall Street Journal",
-  "link": "https://www.wsj.com/finance/investing/trumps-peace-gambit-raises-fears-of-a-new-russian-sphere-of-influence-c97bc4e4?mod=rss_markets_main",
-  "title_uk": "Мирна ініціатива Трампа породжує побоювання щодо нової сфери впливу Росії",
-  "summary_uk": "The Wall Street Journal пише, що мирний план президента США Дональда Трампа викликає побоювання: він може дати Росії нову сферу впливу. Подробиці видання наводить в оригінальному матеріалі.",
-  "category": "world",
-  "published": "2026-12-20T12:02:00+00:00",
-  "added": "2026-12-20T20:29:51+00:00"
- },
- {
-  "id": "cefc1a22a5f3",
-  "source": "The Wall Street Journal",
-  "link": "https://www.wsj.com/business/retail/nikes-comeback-remains-a-shot-in-the-dark-a8204beb?mod=rss_markets_main",
-  "title_uk": "WSJ: план відновлення Nike залишається нечітким",
-  "summary_uk": "Виробник спортивного одягу та взуття Nike розраховує зрештою виправити становище в бізнесі, але майже не розкриває, як саме це зробить. Тому успіх розвороту поки що під питанням, зазначає The Wall Street Journal.",
-  "category": "companies",
-  "published": "2026-12-20T10:30:00+00:00",
-  "added": "2026-12-20T16:29:57+00:00"
- },
- {
-  "id": "aea53889ebaa",
-  "source": "Bloomberg",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-20/how-china-s-milk-tea-wars-sparked-an-export-boom",
-  "title_uk": "Китайські мережі чаю з молоком ідуть у США через перенасичення ринку вдома",
-  "summary_uk": "Китайські бренди чаю з молоком швидко розширюються в Сполучених Штатах, бо внутрішній ринок уже насичений, пише Bloomberg. Мережа HeyTea, яка вийшла на американський ринок наприкінці 2023 року, має там понад 50 закладів, тоді як у Китаї її розвиток сповільнився.",
-  "category": "companies",
-  "published": "2026-12-20T13:03:43+00:00",
-  "added": "2026-12-20T16:29:57+00:00"
  }
 ]
