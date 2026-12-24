@@ -1,5 +1,38 @@
 [
  {
+  "id": "425e86ff2a9e",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Gold Holds Gain as Inflation Data Offers Clues to Fed Rate Path",
+  "teaser": "Gold held a modest gain, as traders assessed the Federal Reserve’s interest-rate path after US consumer spending picked up in November.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-24/gold-holds-gain-as-inflation-data-offers-clues-to-fed-rate-path",
+  "published": "2026-12-24T00:06:52+00:00",
+  "seen": "2026-12-24T00:30:36+00:00"
+ },
+ {
+  "id": "5086b8a2ae7b",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "SpaceX confirms it slowed satellite communication system in Ukraine",
+  "teaser": "Elon Musk’s group acknowledges for the first time that it restricted the war-torn country’s use of its Starshield system",
+  "link": "https://www.ft.com/content/c4f5faf4-5e77-45b3-b4d5-8db4944d8f69?syn-25a6b1a6=1",
+  "published": "2026-12-23T23:40:38+00:00",
+  "seen": "2026-12-24T00:30:36+00:00"
+ },
+ {
+  "id": "c314f392a038",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Latest Oil Market News and Analysis for Dec. 24",
+  "teaser": "Oil steadied — following a slump of almost 4% on Wednesday — as traders assessed threats to shipping in the Middle East.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-23/latest-oil-market-news-and-analysis-for-dec-24",
+  "published": "2026-12-23T23:10:41+00:00",
+  "seen": "2026-12-24T00:30:36+00:00"
+ },
+ {
   "id": "3fa41258d9ce",
   "source": "Bloomberg",
   "lang": "en",
@@ -3265,38 +3298,5 @@
   "link": "https://www.bloomberg.com/news/videos/2026-12-22/the-asia-trade-12-22-2026-video",
   "published": "2026-12-22T05:34:14+00:00",
   "seen": "2026-12-22T08:30:08+00:00"
- },
- {
-  "id": "5866d7681bef",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Hungary’s Sizzling Shares Head Into 2027 With Gains Seen Slowing",
-  "teaser": "Hungary’s rocketing stock market is heading into 2027 with brokers and asset managers predicting further gains, albeit at a slower pace amid rising valuations and concerns about corporate profits.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-22/hungary-peter-magyar-2027-valuations-corporate-profits-bux-index",
-  "published": "2026-12-22T05:30:00+00:00",
-  "seen": "2026-12-22T05:45:45+00:00"
- },
- {
-  "id": "1fb1245e9817",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Albanese Faces Mounting Cybersecurity Concerns in Australia",
-  "teaser": "Australian Prime Minister Anthony Albanese has vowed to remain vigilant as a wave of cyberattacks hits businesses and government websites. The attacks have targeted supermarkets, retailers and wealth managers, raising concerns about cybersecurity and supply chains. University of…",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-22/australia-ahead-12-22-2026-video",
-  "published": "2026-12-22T05:19:21+00:00",
-  "seen": "2026-12-22T05:45:45+00:00"
- },
- {
-  "id": "cc9215d32441",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "China summons its chipmakers over threat from new US export controls",
-  "teaser": "CXMT and YMTC called in to report on stocks of key chipmaking equipment targeted by legislation",
-  "link": "https://www.ft.com/content/c1b84838-575f-4ec2-a9f6-05d81f144bb2?syn-25a6b1a6=1",
-  "published": "2026-12-22T05:12:13+00:00",
-  "seen": "2026-12-22T05:45:45+00:00"
  }
 ]
