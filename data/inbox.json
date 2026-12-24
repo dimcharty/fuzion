@@ -1,5 +1,137 @@
 [
  {
+  "id": "76ca66985607",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Corn Edges Higher on Strong US Export Sales and Ethanol Output",
+  "teaser": "Corn futures edged higher in Chicago as stronger-than-expected US exports and elevated ethanol production signaled robust demand for the grain.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-24/corn-edges-higher-on-strong-us-export-sales-and-ethanol-output",
+  "published": "2026-12-24T05:28:41+00:00",
+  "seen": "2026-12-24T05:45:54+00:00"
+ },
+ {
+  "id": "a9e096c398c2",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Nissan Jumps on Reports of Honda Merger Talk",
+  "teaser": "Nissan shares jumped the most in more than a year on reports that the carmaker revived talks to combine with Honda and is seeking an engine procurement partnership with Toyota. Bloomberg’s Aya Wagatsuma considers some of the implications for Nissan and the auto sector. (Source:…",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-24/nissan-jumps-on-reports-of-honda-merger-talk-video",
+  "published": "2026-12-24T05:05:55+00:00",
+  "seen": "2026-12-24T05:45:54+00:00"
+ },
+ {
+  "id": "26948e7f9b3f",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "The SpaceX moonshot | FT Film",
+  "teaser": "SpaceX’s $1.8tn IPO: can Musk deliver?",
+  "link": "https://www.ft.com/content/1e85e63f-dc8c-40a4-b47d-76f3ce231ca1",
+  "published": "2026-12-24T05:01:35+00:00",
+  "seen": "2026-12-24T05:45:54+00:00"
+ },
+ {
+  "id": "c24e50de3a86",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "US eyes $45bn windfall from EU ban on Russian LNG",
+  "teaser": "US ambassador to Belgium Bill White tells the FT that there is a ‘huge gap’ that America is going to fill",
+  "link": "https://www.ft.com/content/dc06fb37-a001-4710-bc43-ad726bc495ae?syn-25a6b1a6=1",
+  "published": "2026-12-24T05:00:27+00:00",
+  "seen": "2026-12-24T05:45:54+00:00"
+ },
+ {
+  "id": "37b78b88e8f3",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Wall Street buybacks hit record $1.2tn despite AI spending boom",
+  "teaser": "Chipmakers and hardware companies have replaced a decline in repurchases by Big Tech ‘hyperscalers’",
+  "link": "https://www.ft.com/content/3a95a04c-bdda-468f-ac54-5a979b1890d5",
+  "published": "2026-12-24T05:00:18+00:00",
+  "seen": "2026-12-24T05:45:54+00:00"
+ },
+ {
+  "id": "94939ba99a15",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Trump family crypto ventures hard hit in digital assets slump",
+  "teaser": "Roughly $8.5bn has been wiped off the value of projects in which the US president or his family hold stakes",
+  "link": "https://www.ft.com/content/a9ea9800-4b1d-4699-aa2f-f788aea577a4?syn-25a6b1a6=1",
+  "published": "2026-12-24T05:00:18+00:00",
+  "seen": "2026-12-24T05:45:54+00:00"
+ },
+ {
+  "id": "46173a9d8ec8",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Global trade: a nativity story",
+  "teaser": "The Markangel Carney, the three wise men and a Starlink in the east",
+  "link": "https://www.ft.com/content/fd7ce2be-d82f-4cf4-8257-104afb831021?syn-25a6b1a6=1",
+  "published": "2026-12-24T05:00:17+00:00",
+  "seen": "2026-12-24T05:45:54+00:00"
+ },
+ {
+  "id": "23179ef2b3fa",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Can China's COMAC Become a Global Aviation Player?",
+  "teaser": "China's COMAC has unveiled orders for more than 200 aircraft, including a potential landmark C919 deal with Hong Kong's Greater Bay Airlines. AeroDynamic Advisory's Richard Aboulafia says international partnerships and innovation will be crucial to COMAC's ambitions of becoming…",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-24/can-china-s-comac-become-a-global-aviation-player-video",
+  "published": "2026-12-24T04:51:19+00:00",
+  "seen": "2026-12-24T05:45:54+00:00"
+ },
+ {
+  "id": "f514429ce9a8",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Foreigners Sell Vietnam Stocks at Record Pace to Chase AI Gains",
+  "teaser": "Foreign investors are on track to pull a record amount of money from Vietnamese equities this year, as trade tensions and funds’ focus on AI-heavy markets outweigh rapid economic growth.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-24/foreigners-sell-vietnam-stocks-at-record-pace-to-chase-ai-gains",
+  "published": "2026-12-24T04:38:33+00:00",
+  "seen": "2026-12-24T05:45:54+00:00"
+ },
+ {
+  "id": "58e8c12b4b60",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Can JSW Become India's Next Car Giant?",
+  "teaser": "JSW’s new SUV offers a glimpse of how Indian companies can tap advanced Chinese car technology. But its high price and heavy reliance on sourcing parts from China could complicate the steelmaker’s automotive ambitions. Bloomberg's Alisha Sachdev reports. (Source: Bloomberg)",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-24/can-jsw-become-india-s-next-car-giant-video",
+  "published": "2026-12-24T04:33:48+00:00",
+  "seen": "2026-12-24T05:45:54+00:00"
+ },
+ {
+  "id": "34a967df9326",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "US-China Trade Truce, Tech Rally Lift Sentiment",
+  "teaser": "\"Bloomberg: The Asia Trade\" brings you everything you need to know to get ahead as the trading day begins in Asia. Bloomberg TV is live from Sydney and Singapore with Haidi Stroud-Watts and Avril Hong, getting insight and analysis from newsmakers and industry leaders on the…",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-24/the-asia-trade-12-24-2026-video",
+  "published": "2026-12-24T04:21:15+00:00",
+  "seen": "2026-12-24T05:45:54+00:00"
+ },
+ {
+  "id": "3200f75d330c",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Transport Fuels to Boost Indian Influence Over Global Oil Demand",
+  "teaser": "Transport fuels will drive Indian oil demand over the next decade, cementing the country’s position as a key engine of global consumption growth even as electric vehicles and biofuels make inroads.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-24/transport-fuels-to-boost-indian-influence-over-global-oil-demand",
+  "published": "2026-12-24T04:14:22+00:00",
+  "seen": "2026-12-24T05:45:54+00:00"
+ },
+ {
   "id": "914b740f8b63",
   "source": "Bloomberg",
   "lang": "en",
@@ -108,6 +240,17 @@
   "link": "https://www.wsj.com/finance/currencies/asian-currencies-consolidate-but-fed-rate-hike-prospects-may-weigh-88f7c4f2?mod=rss_markets_main",
   "published": "2026-12-24T01:07:00+00:00",
   "seen": "2026-12-24T03:19:04+00:00"
+ },
+ {
+  "id": "05f92d369d6d",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Is this the end for Nvidia in China?",
+  "teaser": "New US export controls on AI chips make the outlook for Jensen Huang’s company even dimmer",
+  "link": "https://www.ft.com/content/4d424279-6fb1-4ca0-92f1-57cb9ab4a1ef?syn-25a6b1a6=1",
+  "published": "2026-12-24T01:04:15+00:00",
+  "seen": "2026-12-24T05:45:54+00:00"
  },
  {
   "id": "9087bc3da27a",
@@ -3155,148 +3298,5 @@
   "link": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories",
   "published": "2026-12-22T10:15:00+00:00",
   "seen": "2026-12-22T12:30:33+00:00"
- },
- {
-  "id": "e359da077f99",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "Why Citi says stocks have room to breathe right now, yet are missing a crucial spark",
-  "teaser": "Earnings revisions have slowed markedly in the last quarter of 2026, removing some of the impetus behind stocks. Good fourth-quarter numbers hitting the tape in January could fuel further gains.",
-  "link": "https://www.marketwatch.com/story/why-citi-says-stocks-have-room-to-breathe-right-now-yet-are-missing-a-crucial-spark-9c095461?mod=mw_rss_topstories",
-  "published": "2026-12-22T10:13:00+00:00",
-  "seen": "2026-12-22T12:30:33+00:00"
- },
- {
-  "id": "82f2d8291a1b",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Diageo East African Sale to Asahi Now Seen in First Half of 2027",
-  "teaser": "The transfer of Diageo Plc’s 65% stake in East African Breweries Plc has been delayed to the first of half of 2027 due to ongoing legal proceedings.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-22/diageo-east-african-sale-to-asahi-now-seen-in-first-half-of-2027",
-  "published": "2026-12-22T10:08:49+00:00",
-  "seen": "2026-12-22T12:30:33+00:00"
- },
- {
-  "id": "3fa287384dcb",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "The $537 million personal real-estate portfolio of Mark Zuckerberg and Priscilla Chan",
-  "teaser": "Mark Zuckerberg and his wife, Priscilla Chan, have officially become a family of six—and their newborn son will have no shortage of extraordinary places to call home.",
-  "link": "https://www.marketwatch.com/story/the-537-million-personal-real-estate-portfolio-of-mark-zuckerberg-and-priscilla-chan-490bd6ee?mod=mw_rss_topstories",
-  "published": "2026-12-22T10:05:00+00:00",
-  "seen": "2026-12-22T12:30:33+00:00"
- },
- {
-  "id": "895bdea5a7ce",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Options Traders Unwind Bearish EM Stock Bets as Optimism Grows",
-  "teaser": "Investors are unwinding bearish trades on emerging-market equities as optimism grows heading into next year.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-22/options-traders-unwind-bearish-em-stock-bets-as-optimism-grows",
-  "published": "2026-12-22T09:58:00+00:00",
-  "seen": "2026-12-22T12:30:33+00:00"
- },
- {
-  "id": "95742c363f3f",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "‘Million Dollar Listing’ star Josh Flagg’s real estate empire grows with a $17.2 million NYC purchase",
-  "teaser": "Josh Flagg has expanded his impressive real estate portfolio with the $17.2 million purchase of three buildings on New York City’s prestigious Upper East Side.",
-  "link": "https://www.marketwatch.com/story/million-dollar-listing-star-josh-flaggs-real-estate-empire-grows-with-a-17-2-million-nyc-purchase-82f36c33?mod=mw_rss_topstories",
-  "published": "2026-12-22T09:58:00+00:00",
-  "seen": "2026-12-22T12:30:33+00:00"
- },
- {
-  "id": "1428013ac883",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "Stock Market Today: Chip Restrictions Send Tech Stocks Lower",
-  "teaser": "Nvidia falls nearly 5% premarket; Nasdaq futures slide",
-  "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-22-2026?mod=rss_markets_main",
-  "published": "2026-12-22T09:56:07+00:00",
-  "seen": "2026-12-22T12:30:33+00:00"
- },
- {
-  "id": "5fc94a6b3988",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Nuveen's Cooper Sees Possible 'Disinflationary Trend'",
-  "teaser": "Laura Cooper, global investment strategist at Nuveen, discusses factors that have pushed core US inflation above the 2% target and what to expect in 2027. \"If we look out to the end of next year, we're likely to see a disinflationary trend more entrenched,\" Cooper tells…",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-22/nuveen-s-cooper-sees-possible-disinflationary-trend-video",
-  "published": "2026-12-22T09:51:19+00:00",
-  "seen": "2026-12-22T12:30:33+00:00"
- },
- {
-  "id": "20e2771f613c",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "US Stocks Set to Snap Four-Day Advance on Stricter Chip Rules",
-  "teaser": "US equity futures pointed to a weaker open on Wall Street after a four-day rally, as Congress moved to restrict China’s ability to access artificial intelligence chips, risking reprisal by Beijing.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-22/us-stocks-set-to-snap-four-day-advance-on-stricter-chip-rules",
-  "published": "2026-12-22T09:39:35+00:00",
-  "seen": "2026-12-22T12:30:33+00:00"
- },
- {
-  "id": "4966636c6a42",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "Nasdaq Futures Fall as Congress Moves to Restrict Chip Exports",
-  "teaser": "Nasdaq futures fell as the AI trade looked set to break a four-day rally after Congress voted to pass a suite of measures restricting the export of computing chips and manufacturing equipment.",
-  "link": "https://www.wsj.com/finance/stocks/nasdaq-futures-fall-as-congress-moves-to-restrict-chip-exports-4fa37926?mod=rss_markets_main",
-  "published": "2026-12-22T09:37:00+00:00",
-  "seen": "2026-12-22T12:30:33+00:00"
- },
- {
-  "id": "e155236f1f8b",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Congo Lifts Temporary Export Restrictions for Some Copper Firms",
-  "teaser": "The Democratic Republic of Congo’s customs authority has allowed some copper producers to resume exports, after earlier this month temporarily blocking shipments for 45 companies.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-22/congo-lifts-temporary-export-restrictions-for-some-copper-firms",
-  "published": "2026-12-22T09:26:27+00:00",
-  "seen": "2026-12-22T12:30:33+00:00"
- },
- {
-  "id": "ea885dd3f4c0",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Stocks Can Extend Higher but Face Tough 2027: Market Analysis",
-  "teaser": "Anna Edwards, Tom Mackenzie and Adam Linton break down today's key themes for analysts and investors on \"Bloomberg: The Opening Trade.\" (Source: Bloomberg)",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-22/stocks-can-extend-higher-but-face-tough-2027-3-min-mliv-video",
-  "published": "2026-12-22T08:28:57+00:00",
-  "seen": "2026-12-22T08:58:03+00:00"
- },
- {
-  "id": "008a9ea7dc41",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Commerzbank CEO Offers to Step Down",
-  "teaser": "Commerzbank Chief Executive Officer Bettina Orlopp has offered to step aside in a move that avoids a potentially bruising showdown with UniCredit. Bloomberg's Tom Mackenzie and Anna Edwards discuss. (Source: Bloomberg)",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-22/commerzbank-ceo-offers-to-step-down-video",
-  "published": "2026-12-22T08:01:59+00:00",
-  "seen": "2026-12-22T08:30:08+00:00"
- },
- {
-  "id": "1c290e2ac3e0",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "UK Borrowing Figures Offer Support for Gilt Market",
-  "teaser": "Plus, a look at what’s in store for homebuilders next year",
-  "link": "https://www.bloomberg.com/news/newsletters/2026-12-22/uk-borrowing-figures-offer-support-for-gilt-market",
-  "published": "2026-12-22T07:57:00+00:00",
-  "seen": "2026-12-22T08:30:08+00:00"
  }
 ]
