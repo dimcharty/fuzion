@@ -1,5 +1,181 @@
 [
  {
+  "id": "beaac69daf6d",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "U.S. Stocks Climb as Santa Rally Window Opens",
+  "teaser": "U.S. stocks are positioning for a Santa rally, ending the short Christmas Eve trading session higher as investors cheered a six-month extension of the White House’s trade truce with China.",
+  "link": "https://www.wsj.com/finance/stocks/u-s-stocks-climb-as-santa-rally-window-opens-1151efde?mod=rss_markets_main",
+  "published": "2026-12-24T18:42:00+00:00",
+  "seen": "2026-12-24T18:47:04+00:00"
+ },
+ {
+  "id": "f3323d96a5e7",
+  "source": "MarketWatch",
+  "lang": "en",
+  "weight": 6,
+  "title": "This new $2,000 charitable tax deduction is another great reason to donate on Giving Tuesday — and beyond",
+  "teaser": "The new deduction could help millions of people reap some tax savings when they donate money to charity. Here’s the simple way to use it.",
+  "link": "https://www.marketwatch.com/story/this-new-1-000-tax-break-is-another-great-reason-to-donate-on-giving-tuesday-and-beyond-b5491de2?mod=mw_rss_topstories",
+  "published": "2026-12-24T18:33:00+00:00",
+  "seen": "2026-12-24T18:47:04+00:00"
+ },
+ {
+  "id": "9c639e95d2e9",
+  "source": "MarketWatch",
+  "lang": "en",
+  "weight": 6,
+  "title": "Sound smart at your holiday table with these conversation starters around AI, wealth and more",
+  "teaser": "Worried about awkward silence? Make small talk with the best of MarketWatch.",
+  "link": "https://www.marketwatch.com/story/sound-smart-at-your-holiday-table-with-these-conversation-starters-around-ai-wealth-and-more-0300d163?mod=mw_rss_topstories",
+  "published": "2026-12-24T18:24:00+00:00",
+  "seen": "2026-12-24T18:47:04+00:00"
+ },
+ {
+  "id": "ef779aaa0976",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "Trade Truce Helps Extend Stock Rally",
+  "teaser": "Plus, Anthropic gains and yields stay high",
+  "link": "https://www.wsj.com/finance/stocks/trade-truce-helps-extend-stock-rally-7bc092bb?mod=rss_markets_main",
+  "published": "2026-12-24T18:21:00+00:00",
+  "seen": "2026-12-24T18:47:04+00:00"
+ },
+ {
+  "id": "9ed8bcd8bfce",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "A Year of Market Shocks Leaves Wall Street Split on 2027 Trades",
+  "teaser": "Wall Street got a dose of holiday cheer this week after a harrowing few months in financial markets. Anyone counting on a more predictable 2027 might want to temper their expectations.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-24/a-year-of-market-shocks-leaves-wall-street-split-on-2027-trades",
+  "published": "2026-12-24T18:14:50+00:00",
+  "seen": "2026-12-24T18:47:04+00:00"
+ },
+ {
+  "id": "7cb457858a53",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "KPMG global bosses approve bailout of scandal-hit Australia business",
+  "teaser": "Funding is designed to stem a partner exodus after revelations about misuse of confidential audit information",
+  "link": "https://www.ft.com/content/005b7a16-976c-4f55-8b95-74246e56f652?syn-25a6b1a6=1",
+  "published": "2026-12-24T18:13:50+00:00",
+  "seen": "2026-12-24T18:47:04+00:00"
+ },
+ {
+  "id": "154e42258c32",
+  "source": "MarketWatch",
+  "lang": "en",
+  "weight": 6,
+  "title": "How Nvidia tumbled from its perch as the world’s most valuable company — in one chart",
+  "teaser": "Here’s Nvidia’s stock action over the past two years, charted alongside key events.",
+  "link": "https://www.marketwatch.com/story/how-nvidia-tumbled-from-its-perch-as-americas-most-valuable-company-in-one-chart-b2a3c8ad?mod=mw_rss_topstories",
+  "published": "2026-12-24T18:08:00+00:00",
+  "seen": "2026-12-24T18:47:04+00:00"
+ },
+ {
+  "id": "f5568d3fdd91",
+  "source": "MarketWatch",
+  "lang": "en",
+  "weight": 6,
+  "title": "An inside look at OpenAI’s viral wedding of AI agents: ‘These are alien minds’",
+  "teaser": "OpenAI released comprehensive details and artwork of a recent episode in which advanced AI agents married one another, featuring 71 rings and a plea to stay together “FOREVER.”",
+  "link": "https://www.marketwatch.com/story/an-inside-look-at-openais-viral-wedding-of-ai-agents-these-are-alien-minds-453683f1?mod=mw_rss_topstories",
+  "published": "2026-12-24T18:00:00+00:00",
+  "seen": "2026-12-24T18:47:04+00:00"
+ },
+ {
+  "id": "b6cf2d489b27",
+  "source": "MarketWatch",
+  "lang": "en",
+  "weight": 6,
+  "title": "Diesel drops below $5 a gallon for the first time since the summer, easing inflation fears",
+  "teaser": "The U.S. retail price for diesel dips amid increases for gasoline and diesel stockpiles.",
+  "link": "https://www.marketwatch.com/story/diesel-drops-below-5-a-gallon-for-the-first-time-since-the-summer-easing-inflation-fears-f2ba2f20?mod=mw_rss_topstories",
+  "published": "2026-12-24T17:59:00+00:00",
+  "seen": "2026-12-24T18:47:04+00:00"
+ },
+ {
+  "id": "3e0f8e9be826",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "‘Dunesday’ Boosts Holiday Box Office",
+  "teaser": "Hollywood’s box office has topped $10 billion for the first time since 2019, marking a major milestone in the industry’s comeback. \"Avengers: Doomsday\" and \"Dune: Part Three\" fueled the highest-grossing domestic weekend in Hollywood history. Daniel Loria, senior vice president…",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-24/-dunesday-boosts-holiday-box-office-video",
+  "published": "2026-12-24T17:54:07+00:00",
+  "seen": "2026-12-24T18:47:04+00:00"
+ },
+ {
+  "id": "89e842554fca",
+  "source": "MarketWatch",
+  "lang": "en",
+  "weight": 6,
+  "title": "Mortgage rates inch higher above 7%, offering no help for home buyers limping into 2027",
+  "teaser": "Rates have been stuck in a narrow range and above 7% for several months.",
+  "link": "https://www.marketwatch.com/story/mortgage-rates-inch-higher-offering-no-help-for-home-buyers-limping-into-2027-736a25ec?mod=mw_rss_topstories",
+  "published": "2026-12-24T17:53:00+00:00",
+  "seen": "2026-12-24T18:47:04+00:00"
+ },
+ {
+  "id": "3781b29ab5b6",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "Opinion | A Blue Wave, French Riots, Yen and a Year to Remember",
+  "teaser": "A recap on my 2026 predictions, where I missed and where I was right on the money.",
+  "link": "https://www.wsj.com/opinion/a-blue-wave-french-riots-yen-and-a-year-to-remember-1511bbcc?mod=rss_markets_main",
+  "published": "2026-12-24T16:50:00+00:00",
+  "seen": "2026-12-24T18:47:04+00:00"
+ },
+ {
+  "id": "6faff7b8cf3b",
+  "source": "MarketWatch",
+  "lang": "en",
+  "weight": 6,
+  "title": "Is it fair to ask a family member for a loan right before Christmas?",
+  "teaser": "“I participate in a 12-step program and enabling is something we don’t do.”",
+  "link": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
+  "published": "2026-12-24T16:46:00+00:00",
+  "seen": "2026-12-24T18:47:04+00:00"
+ },
+ {
+  "id": "c5400f589b49",
+  "source": "MarketWatch",
+  "lang": "en",
+  "weight": 6,
+  "title": "Cyberattacks are driving the next big AI trade",
+  "teaser": "Also in Weekend Reads: How AI affects mortgage borrowers, stocks with heavy insider buying, a present to brighten your child’s financial future and the Moneyist’s year-end roundup.",
+  "link": "https://www.marketwatch.com/story/cyberattacks-are-driving-the-next-big-ai-trade-c839e3c0?mod=mw_rss_topstories",
+  "published": "2026-12-24T16:45:00+00:00",
+  "seen": "2026-12-24T18:47:04+00:00"
+ },
+ {
+  "id": "649b25d295bd",
+  "source": "CNBC",
+  "lang": "en",
+  "weight": 6,
+  "title": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
+  "teaser": "FirstMark Capital founder and partner Rick Heitzmann says he's aggressively investing in cybersecurity names due to the meteoric rise in AI-driven attacks.",
+  "link": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
+  "published": "2026-12-24T16:34:28+00:00",
+  "seen": "2026-12-24T18:47:04+00:00"
+ },
+ {
+  "id": "0453648ed02d",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Democrats say they will oppose any US military action in Cuba",
+  "teaser": "Donald Trump has escalated the rhetoric against the communist island and weighed launching strikes",
+  "link": "https://www.ft.com/content/dac1d333-9042-486a-9dfe-6a31e3aacdf1?syn-25a6b1a6=1",
+  "published": "2026-12-24T16:33:57+00:00",
+  "seen": "2026-12-24T18:47:04+00:00"
+ },
+ {
   "id": "b553df799d4d",
   "source": "Економічна правда",
   "lang": "uk",
@@ -9,6 +185,28 @@
   "link": "https://epravda.com.ua/biznes/marokko-sluguye-lazivkoyu-dlya-eksportu-yevropeyskogo-benzinu-rosiji-zmi-829088/",
   "published": "2026-12-24T16:25:00+00:00",
   "seen": "2026-12-24T16:30:41+00:00"
+ },
+ {
+  "id": "7a7f8f7f9a5f",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Stocks edge higher following US-China trade truce extension",
+  "teaser": "Jonathan Ferro, Lisa Abramowicz and Annmarie Hordern speak daily with leaders and decision makers from Wall Street to Washington and beyond. No other program better positions investors and executives for the trading day than \"Bloomberg Surveillance.\" (Source: Bloomberg)",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-24/bloomberg-surveillance-12-24-2026-video",
+  "published": "2026-12-24T16:16:58+00:00",
+  "seen": "2026-12-24T18:47:04+00:00"
+ },
+ {
+  "id": "eec545d8b845",
+  "source": "MarketWatch",
+  "lang": "en",
+  "weight": 6,
+  "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
+  "teaser": "“Her employer does not offer any retirement plan.”",
+  "link": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
+  "published": "2026-12-24T16:15:00+00:00",
+  "seen": "2026-12-24T18:47:04+00:00"
  },
  {
   "id": "cf261ea76ad9",
@@ -1793,6 +1991,17 @@
   "seen": "2026-12-23T16:30:38+00:00"
  },
  {
+  "id": "cbb47ad7196a",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "11 of the Best Financial Advisor Companies: Well-Known Fiduciary Investment Firms to Consider",
+  "teaser": "We analyzed everything from advisor credentials to fees to portfolio options at some of the larger and more well-known registered investment advisor firms, to help you select a firm that could best connect you with a fiduciary financial advisor.",
+  "link": "https://www.wsj.com/buyside/personal-finance/financial-advisors/best-financial-advisors?mod=rss_markets_main",
+  "published": "2026-12-23T14:13:00+00:00",
+  "seen": "2026-12-24T18:47:04+00:00"
+ },
+ {
   "id": "ed9668a7caa3",
   "source": "MarketWatch",
   "lang": "en",
@@ -3088,215 +3297,6 @@
   "teaser": "We can’t accept a regime that would shut down nationwide derivatives markets and destroy their social value.",
   "link": "https://www.wsj.com/opinion/event-contracts-and-the-authority-to-regulate-455522c7?mod=rss_markets_main",
   "published": "2026-12-22T20:18:00+00:00",
-  "seen": "2026-12-22T20:30:21+00:00"
- },
- {
-  "id": "b47b46c508ea",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "SpaceX Lands Starship, Completes First-Ever Double Catch",
-  "teaser": "SpaceX landed its Starship spacecraft back at the launchpad on Tuesday, completing the first successful recovery of both parts of the giant rocket in the same mission. The company returned the spacecraft to South Texas at 1:45 p.m. local time, more than 22 hours after its launch…",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-22/spacex-lands-starship-completes-first-ever-double-catch-video",
-  "published": "2026-12-22T20:06:41+00:00",
-  "seen": "2026-12-22T20:30:21+00:00"
- },
- {
-  "id": "c59a95210aec",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Som Seif’s Purpose Investments Misled, Canada Regulator Finds",
-  "teaser": "Canadian entrepreneur Som Seif and his asset management firm, Purpose Investments Inc., misled investors when they marketed their investment funds, according to the country’s top securities watchdog. The finding is a victory for the Ontario Securities Commission, which had been…",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-22/som-seif-s-purpose-investments-misled-canada-regulator-finds",
-  "published": "2026-12-22T19:46:48+00:00",
-  "seen": "2026-12-22T20:30:21+00:00"
- },
- {
-  "id": "ff1424caa96a",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "RBNZ Reviews Operations to Prepare for Cyber Threats, Shocks to Economy",
-  "teaser": "New Zealand’s central bank is reviewing its operations and structure to ensure it is better prepared to respond to unexpected shocks and cyber threats that may hit the economy, Governor Anna Breman said.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-22/rbnz-reviews-operations-to-prepare-for-cyber-threats-shocks-to-economy",
-  "published": "2026-12-22T19:41:24+00:00",
-  "seen": "2026-12-22T20:30:21+00:00"
- },
- {
-  "id": "f781251f49c9",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Empowered Democrats Summon Hegseth Before Congress Over Iran War",
-  "teaser": "Newly empowered Democratic lawmakers have given Defense Secretary Pete Hegseth a glimpse of what the New Year — and the new Congress — will hold: Extensive hearings on the Iran war.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-22/empowered-democrats-summon-hegseth-before-congress-over-iran-war",
-  "published": "2026-12-22T19:25:16+00:00",
-  "seen": "2026-12-22T20:30:21+00:00"
- },
- {
-  "id": "fcc21ad306ef",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "Social Security could run out of money sooner than expected. Here’s how much your monthly check could get cut.",
-  "teaser": "Benefits would be cut by 25%, or more than $500 a month, new forecast shows",
-  "link": "https://www.marketwatch.com/story/social-security-could-run-out-of-money-sooner-than-expected-heres-how-much-your-monthly-check-could-get-cut-75aefee5?mod=mw_rss_topstories",
-  "published": "2026-12-22T19:13:00+00:00",
-  "seen": "2026-12-22T20:30:21+00:00"
- },
- {
-  "id": "cac1febd3f13",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Diego Maradona medical team sentenced to prison for role in footballer’s death",
-  "teaser": "Court convicts six people over crimes related to Argentine legend’s demise",
-  "link": "https://www.ft.com/content/e443f5ba-ea74-4c92-9c3e-eb5efdc6cc8d?syn-25a6b1a6=1",
-  "published": "2026-12-22T19:11:55+00:00",
-  "seen": "2026-12-22T20:30:21+00:00"
- },
- {
-  "id": "f2e7343c4e97",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Anthropic’s internal controls insufficient to detect ‘rogue’ AI agents, study finds",
-  "teaser": "Researchers at METR say tech company’s most advanced models are capable of sabotaging internal oversight",
-  "link": "https://www.ft.com/content/20bb3042-cc31-44fa-b5a6-cdc2c728fe46?syn-25a6b1a6=1",
-  "published": "2026-12-22T19:00:15+00:00",
-  "seen": "2026-12-22T20:30:21+00:00"
- },
- {
-  "id": "fb951dc5d367",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Alexandra Grant & Blanca Molina Launch Second Edition of Love Wine",
-  "teaser": "Alexandra Grant’s grantLOVE initiative partnered with J Vineyards and Winery on a second edition of Love Wine, featuring a label by graphic designer and illustrator Blanca Molina. Molina, who grew up in California wine country after being born in Guadalajara, described combining…",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-22/alexandra-grant-blanca-molina-launch-2nd-love-wine-video",
-  "published": "2026-12-22T18:30:32+00:00",
-  "seen": "2026-12-22T20:30:21+00:00"
- },
- {
-  "id": "85b81e002e06",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "3 undervalued dividend stocks where mergers or spinoffs could pay off for investors",
-  "teaser": "Thomas Browne of Gabelli tells MarketWatch he often finds value in companies going through transformations.",
-  "link": "https://www.marketwatch.com/story/3-undervalued-dividend-stocks-where-mergers-or-spinoffs-could-pay-off-for-investors-f77c7360?mod=mw_rss_topstories",
-  "published": "2026-12-22T18:21:00+00:00",
-  "seen": "2026-12-22T20:30:21+00:00"
- },
- {
-  "id": "f5afbbd3700e",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Democrats vow to block Trump administration’s cut-price sale of Red Cross HQ",
-  "teaser": "Incoming congressional representatives pledge to fight ‘self-dealing’ sale to the president’s library",
-  "link": "https://www.ft.com/content/08d6c2f7-a5a5-47fa-bd1a-ffc2865f2af8?syn-25a6b1a6=1",
-  "published": "2026-12-22T18:17:54+00:00",
-  "seen": "2026-12-22T20:30:21+00:00"
- },
- {
-  "id": "46650531825a",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Rip Van CEO Todd Tillemans Bets on Low-Sugar, High-Fiber Sweets",
-  "teaser": "Todd Tillemans, CEO of Rip Van and Former President of Hershey US, discusses the brand’s strategy for offering indulgent snacks with nutritional benefits, including low-sugar, high-fiber waffles, wafers and cookies. He says consumers want to reduce or eliminate sugar without…",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-22/rip-van-ceo-todd-tillemans-bets-on-low-sugar-sweets-video",
-  "published": "2026-12-22T18:11:01+00:00",
-  "seen": "2026-12-22T20:30:21+00:00"
- },
- {
-  "id": "ffe4f22d772e",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "What ‘Trump accounts’ can teach children about investing",
-  "teaser": "Introducing investing during childhood gives young people a chance to start building wealth years before retirement planning typically begins.",
-  "link": "https://www.marketwatch.com/story/what-trump-accounts-can-teach-children-about-investing-095cbbce?mod=mw_rss_topstories",
-  "published": "2026-12-22T18:05:00+00:00",
-  "seen": "2026-12-22T20:30:21+00:00"
- },
- {
-  "id": "74c3590fa1d4",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "The good, the bad and the ugly in 2026",
-  "teaser": "Democracy triumphed in some places but tyranny, war and AI recklessness are on the rise",
-  "link": "https://www.ft.com/content/dac58685-6566-4512-bd41-4b8e249f5b81?syn-25a6b1a6=1",
-  "published": "2026-12-22T18:04:47+00:00",
-  "seen": "2026-12-22T20:30:21+00:00"
- },
- {
-  "id": "0e0f3f103973",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Mexico to Monitor Viva, Volaris on Keeping the Lowest Fares",
-  "teaser": "Mexico’s antitrust regulator will tap an independent auditor to ensure airlines Volaris and Viva Aerobus comply with merger conditions, including a requirement to maintain the lowest average fare per seat in the continent.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-22/mexico-to-monitor-viva-volaris-on-americas-lowest-fare-rule",
-  "published": "2026-12-22T18:01:00+00:00",
-  "seen": "2026-12-22T20:30:21+00:00"
- },
- {
-  "id": "92e7d50fed06",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "It’s Hard to See Where Congress Is Going With AI Policy",
-  "teaser": "Like bringing a chainsaw to a surgery.",
-  "link": "https://www.bloomberg.com/news/newsletters/2026-12-22/it-s-hard-to-see-where-congress-is-going-with-ai-policy",
-  "published": "2026-12-22T17:59:24+00:00",
-  "seen": "2026-12-22T20:30:21+00:00"
- },
- {
-  "id": "0e17784877a1",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Nvidia’s Credit Rating Cut by S&P on Management ‘Failure’",
-  "teaser": "S&P Global Ratings cut Nvidia Corp.’s credit rating by one notch on Tuesday, the latest fallout from a series of scandals tied to Chief Executive Officer Jensen Huang’s infidelity and the company’s alleged failure to prevent chip smuggling.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-22/nvidia-s-credit-rating-cut-by-s-p-on-senior-management-failure",
-  "published": "2026-12-22T17:29:40+00:00",
-  "seen": "2026-12-22T20:30:21+00:00"
- },
- {
-  "id": "d5575f44772f",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Goldman Traders See Pension Funds, CTAs Supporting S&P Rebound",
-  "teaser": "Goldman Sachs Group Inc.’s trading desk says pension funds, systematic strategies and hedge funds are emerging as buyers of US stocks, supporting a market recovery that’s losing momentum.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-22/goldman-traders-see-pension-funds-ctas-supporting-s-p-rebound",
-  "published": "2026-12-22T17:23:53+00:00",
-  "seen": "2026-12-22T20:30:21+00:00"
- },
- {
-  "id": "b463c5df737c",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "Humana’s stock is surging thanks to Medicare Advantage. Here’s what could test it next year.",
-  "teaser": "The health insurer’s stock has soared 72% so far this year. Will 2027 be another banner year?",
-  "link": "https://www.marketwatch.com/story/medicare-advantages-biggest-winner-in-2026-humanas-stock-930c862f?mod=mw_rss_topstories",
-  "published": "2026-12-22T17:12:00+00:00",
-  "seen": "2026-12-22T20:30:21+00:00"
- },
- {
-  "id": "38332e671a99",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "Scams are still big business: How to prevent fraud and put a wall around your assets",
-  "teaser": "Protect yourself — and your family members — and limit any damage.",
-  "link": "https://www.marketwatch.com/story/scams-are-still-big-business-how-to-prevent-fraud-and-put-a-wall-around-your-assets-c70cafbb?mod=mw_rss_topstories",
-  "published": "2026-12-22T17:02:00+00:00",
   "seen": "2026-12-22T20:30:21+00:00"
  }
 ]
