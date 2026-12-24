@@ -1,5 +1,27 @@
 [
  {
+  "id": "00539f235795",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Mexico’s Utility Grants Approval To 46 Renewable Energy Projects",
+  "teaser": "Mexico’s state power utility Comision Federal de Electricidad granted approval to 46 renewable energy projects under its public-private partnership plan, paving the way for more clean energy generation to be added to the country’s strained grid.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-24/mexico-s-utility-grants-approval-to-46-renewable-energy-projects",
+  "published": "2026-12-24T22:48:39+00:00",
+  "seen": "2026-12-24T23:28:52+00:00"
+ },
+ {
+  "id": "e5395af65b32",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Trump set to impose export controls on AI chips to China",
+  "teaser": "President says he will not veto the legislation even though it will ‘cause lots of problems’ amid fragile trade truce",
+  "link": "https://www.ft.com/content/a1c420b6-a0a0-48f5-8b28-5b22ade35aa2?syn-25a6b1a6=1",
+  "published": "2026-12-24T22:09:34+00:00",
+  "seen": "2026-12-24T23:28:52+00:00"
+ },
+ {
   "id": "8f266dcfa962",
   "source": "Bloomberg",
   "lang": "en",
@@ -207,6 +229,17 @@
   "link": "https://www.ft.com/content/dac1d333-9042-486a-9dfe-6a31e3aacdf1?syn-25a6b1a6=1",
   "published": "2026-12-24T16:33:57+00:00",
   "seen": "2026-12-24T18:47:04+00:00"
+ },
+ {
+  "id": "40b44e93fd58",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Former BP boss lined up as chair of trading house Mercuria",
+  "teaser": "Murray Auchincloss was replaced as CEO of oil major in December 2025",
+  "link": "https://www.ft.com/content/8c38d7f5-a25e-48e8-bc9b-d7db1e73fbb1?syn-25a6b1a6=1",
+  "published": "2026-12-24T16:27:17+00:00",
+  "seen": "2026-12-24T23:28:52+00:00"
  },
  {
   "id": "b553df799d4d",
@@ -1164,6 +1197,17 @@
   "link": "https://www.ft.com/content/23cfee43-bc69-4a78-bbef-f0524f6ad4a6?syn-25a6b1a6=1",
   "published": "2026-12-24T05:00:09+00:00",
   "seen": "2026-12-24T08:30:34+00:00"
+ },
+ {
+  "id": "bfcbeb1e130b",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Inside Moderna’s cancer vaccine factory",
+  "teaser": "The US drugmaker’s oncology ambitions are sky-high. Can it pull them off?",
+  "link": "https://www.ft.com/content/a181e32e-45a1-44bc-879e-3fe273dd0007?syn-25a6b1a6=1",
+  "published": "2026-12-24T05:00:09+00:00",
+  "seen": "2026-12-24T23:28:52+00:00"
  },
  {
   "id": "23179ef2b3fa",
@@ -3253,50 +3297,6 @@
   "teaser": "Brookfield Asset Management Ltd. is selling the bulk of its stake in Google-anchored hydropower-generating facilities in Pennsylvania for about $3 billion.",
   "link": "https://www.bloomberg.com/news/articles/2026-12-22/brookfield-sells-google-tied-hydropower-stake-for-3-billion",
   "published": "2026-12-22T21:01:21+00:00",
-  "seen": "2026-12-22T22:00:24+00:00"
- },
- {
-  "id": "aa10b7a82b7d",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "SpaceX achieves its ‘holy grail’ — and Wall Street should pay attention",
-  "teaser": "While SpaceX’s valuation is mostly driven by AI pursuits now, an analyst says the company’s latest rocketry accomplishment is important, as it paves the way for more frequent launches.",
-  "link": "https://www.marketwatch.com/story/spacex-achieves-its-holy-grail-and-wall-street-should-pay-attention-cdfa384f?mod=mw_rss_topstories",
-  "published": "2026-12-22T21:00:00+00:00",
-  "seen": "2026-12-22T22:00:24+00:00"
- },
- {
-  "id": "2653cd9185f8",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "South Korea’s BOK Relocation Plan Prompts Head-Shaving Protest",
-  "teaser": "The Bank of Korea’s union will hold a head-shaving demonstration to protest the government’s plans to move the central bank away from Seoul as part of a broader relocation campaign meant to ease congestion in the capital.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-22/korea-to-unveil-financial-institutions-for-relocation-from-seoul",
-  "published": "2026-12-22T21:00:00+00:00",
-  "seen": "2026-12-23T04:30:30+00:00"
- },
- {
-  "id": "a34dfae282bb",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "Opinion | Musk Sets an Example for the Buffetts",
-  "teaser": "Why not put Berkshire Hathaway shares into the Trump Accounts of every eligible child?",
-  "link": "https://www.wsj.com/opinion/musk-sets-an-example-for-the-buffetts-011d387b?mod=rss_markets_main",
-  "published": "2026-12-22T20:58:00+00:00",
-  "seen": "2026-12-22T22:00:24+00:00"
- },
- {
-  "id": "658e9586362c",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Thales Bribery, Corruption Probe Dropped by UK Fraud Prosecutor",
-  "teaser": "UK prosecutors dropped a bribery and corruption investigation into Thales SA, ending a two-year probe of a weapons contract in Asia.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-22/thales-bribery-corruption-probe-dropped-by-uk-fraud-prosecutor",
-  "published": "2026-12-22T20:32:29+00:00",
   "seen": "2026-12-22T22:00:24+00:00"
  }
 ]
