@@ -1,5 +1,36 @@
 [
  {
+  "id": "digest-2026-12-24",
+  "kind": "digest",
+  "category": "digest",
+  "title_uk": "Ранковий дайджест: 24 грудня",
+  "summary_uk": "Три головні події фінансового світу за минулу добу.",
+  "source": "Fuzion Societe",
+  "link": "https://t.me/fuzionsoc",
+  "items": [
+   {
+    "title_uk": "США і Китай продовжили торговельне перемир'я ще на пів року",
+    "summary_uk": "За словами міністра фінансів США Скотта Бессента, строк дії Пусанської угоди між двома країнами перенесено на липень.",
+    "source": "Financial Times",
+    "link": "https://www.ft.com/content/07d20f82-4e8e-45da-98a8-cd3a722f23c5?syn-25a6b1a6=1"
+   },
+   {
+    "title_uk": "Азійські акції зросли на сподіваннях на вето Трампа щодо чипового закону",
+    "summary_uk": "Інвестори в Азії розраховують, що президент США заблокує законопроєкт про обмеження експорту чипів, і чекають сезонного «різдвяного ралі».",
+    "source": "The Wall Street Journal",
+    "link": "https://www.wsj.com/finance/stocks/asian-equities-rise-on-hopes-for-trump-veto-of-u-s-chip-export-bill-e4089fc7?mod=rss_markets_main"
+   },
+   {
+    "title_uk": "Бензин у Росії дорожчає найповільніше за п'ять тижнів",
+    "summary_uk": "Українські удари по російських НПЗ стали рідшими, тож частина заводів після ремонту відновила переробку, і подорожчання пального сповільнилося.",
+    "source": "Bloomberg",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-23/russian-gasoline-price-rise-slows-on-repairs-to-some-refineries"
+   }
+  ],
+  "published": "2026-12-24T05:45:29+00:00",
+  "added": "2026-12-24T05:45:29+00:00"
+ },
+ {
   "id": "653e9b1d0439",
   "source": "The Wall Street Journal",
   "link": "https://www.wsj.com/finance/commodities-futures/gold-falls-prices-may-remain-weighed-by-elevated-yields-caa2030b?mod=rss_markets_main",
@@ -1251,15 +1282,5 @@
   "category": "ukraine",
   "published": "2026-12-20T08:00:00+00:00",
   "added": "2026-12-20T12:29:51+00:00"
- },
- {
-  "id": "802cde53bfe9",
-  "source": "Bloomberg",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-20/essar-ports-wins-bid-for-867-million-india-logistics-hub",
-  "title_uk": "Essar Ports збудує в Індії логістичний хаб за $867 млн",
-  "summary_uk": "Індійська компанія Essar Ports виграла контракт на створення інтегрованого інфраструктурного хабу в Дадрі на півночі країни. Інвестиції становитимуть близько 80 млрд рупій. Так оператор морських портів виходить у сегмент внутрішніх вантажних перевезень і логістики.",
-  "category": "companies",
-  "published": "2026-12-20T05:20:28+00:00",
-  "added": "2026-12-20T08:29:45+00:00"
  }
 ]
