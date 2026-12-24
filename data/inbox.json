@@ -1,5 +1,38 @@
 [
  {
+  "id": "8f266dcfa962",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Bloomberg News Now",
+  "teaser": "Bloomberg News Now -Wall Street Closes Higher on Christmas Eve -East Coast Braces for Heavy Rain and Strong Winds -High Winds Trigger Ground Stops and Flight Disruptions -US Signals Signing of Chip Export Bill Amid China Truce -Crude Oil and Diesel Prices Pull Back -Ukraine…",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-24/bloomberg-news-now-video-my1zl6as",
+  "published": "2026-12-24T20:00:49+00:00",
+  "seen": "2026-12-24T20:30:10+00:00"
+ },
+ {
+  "id": "a4706cb61cce",
+  "source": "MarketWatch",
+  "lang": "en",
+  "weight": 6,
+  "title": "SpaceX stands to be the biggest contributor to the AI buildout — and these stocks could benefit",
+  "teaser": "SpaceX’s big spending is key to revving power stocks once more, according to Jefferies analysts.",
+  "link": "https://www.marketwatch.com/story/spacex-stands-to-be-the-biggest-contributor-to-the-ai-buildout-and-these-stocks-could-benefit-1d919c16?mod=mw_rss_topstories",
+  "published": "2026-12-24T19:08:00+00:00",
+  "seen": "2026-12-24T20:30:10+00:00"
+ },
+ {
+  "id": "2b007fc69638",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Strong, Unusually Warm Storm Lashes Northeastern US",
+  "teaser": "A strong, unusually warm storm system is lashing the Northeastern US with rain and high winds on Christmas Eve, disrupting holiday air travel on one of the busiest days of the year. (Source: Bloomberg)",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-24/strong-unusually-warm-storm-lashes-northeastern-us-video",
+  "published": "2026-12-24T19:06:12+00:00",
+  "seen": "2026-12-24T20:30:10+00:00"
+ },
+ {
   "id": "beaac69daf6d",
   "source": "The Wall Street Journal",
   "lang": "en",
@@ -3265,38 +3298,5 @@
   "link": "https://www.bloomberg.com/news/articles/2026-12-22/thales-bribery-corruption-probe-dropped-by-uk-fraud-prosecutor",
   "published": "2026-12-22T20:32:29+00:00",
   "seen": "2026-12-22T22:00:24+00:00"
- },
- {
-  "id": "f09ae97c700c",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Hong Kong’s Jimmy Lai hospitalised",
-  "teaser": "Pro-democracy campaigner and staunch critic of China is serving a 20-year jail sentence",
-  "link": "https://www.ft.com/content/847f52a1-1279-4f2b-9168-0c8cfc1ab436?syn-25a6b1a6=1",
-  "published": "2026-12-22T20:27:21+00:00",
-  "seen": "2026-12-22T22:00:24+00:00"
- },
- {
-  "id": "adce759a6afc",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "Moderna is this year’s top stock. Here’s what next for its personalized cancer vaccine.",
-  "teaser": "U.S. regulators are expected to decide whether to approve the experimental cancer vaccine by June of next year.",
-  "link": "https://www.marketwatch.com/story/moderna-is-this-years-top-stock-heres-what-next-for-its-personalized-cancer-vaccine-08fabd3c?mod=mw_rss_topstories",
-  "published": "2026-12-22T20:19:00+00:00",
-  "seen": "2026-12-22T20:30:21+00:00"
- },
- {
-  "id": "0602e6531278",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "Opinion | Event Contracts and the Authority to Regulate",
-  "teaser": "We can’t accept a regime that would shut down nationwide derivatives markets and destroy their social value.",
-  "link": "https://www.wsj.com/opinion/event-contracts-and-the-authority-to-regulate-455522c7?mod=rss_markets_main",
-  "published": "2026-12-22T20:18:00+00:00",
-  "seen": "2026-12-22T20:30:21+00:00"
  }
 ]
