@@ -1,5 +1,148 @@
 [
  {
+  "id": "56eddcc7f89b",
+  "source": "MarketWatch",
+  "lang": "en",
+  "weight": 6,
+  "title": "AI is getting smarter than people, Sam Altman warns — as he pitches new federal guardrails",
+  "teaser": "As a new Congress prepares to take over, the OpenAI CEO outlined his vision for a federal agency that “will have to place limits on how smart AI can be relative to people.”",
+  "link": "https://www.marketwatch.com/story/ai-is-getting-smarter-than-people-sam-altman-warns-as-he-pitches-new-federal-guardrails-7d327936?mod=mw_rss_topstories",
+  "published": "2026-12-24T02:52:00+00:00",
+  "seen": "2026-12-24T03:19:04+00:00"
+ },
+ {
+  "id": "d174cdd5985e",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "India Stock Turnover Trails Record as Retail Investors Stay Wary",
+  "teaser": "Retail investors have been using rallies to take profits in their favored mid- and small-cap stocks.",
+  "link": "https://www.bloomberg.com/news/newsletters/2026-12-24/india-stock-turnover-trails-record-as-retail-investors-stay-wary",
+  "published": "2026-12-24T02:34:18+00:00",
+  "seen": "2026-12-24T03:19:04+00:00"
+ },
+ {
+  "id": "653e9b1d0439",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "Gold Falls; Prices May Remain Weighed by Elevated Yields",
+  "teaser": "Gold edged lower in thin pre-holiday trading. Tighter monetary policy across major economies could keep global yields elevated and continue to favor interest-bearing assets over gold, Kudo.com said.",
+  "link": "https://www.wsj.com/finance/commodities-futures/gold-falls-prices-may-remain-weighed-by-elevated-yields-caa2030b?mod=rss_markets_main",
+  "published": "2026-12-24T02:29:00+00:00",
+  "seen": "2026-12-24T03:19:04+00:00"
+ },
+ {
+  "id": "65d379b86153",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "Oil Mixed as U.S. Signals No Immediate Action on Iran",
+  "teaser": "Oil prices were mixed in holiday-thinned trade. Prices have been easing after President Trump signaled that the U.S. doesn’t intend to escalate the conflict with Iran, XS.com said.",
+  "link": "https://www.wsj.com/finance/commodities-futures/oil-mixed-as-u-s-signals-no-immediate-action-on-iran-a5928132?mod=rss_markets_main",
+  "published": "2026-12-24T01:58:00+00:00",
+  "seen": "2026-12-24T03:19:04+00:00"
+ },
+ {
+  "id": "27d359393303",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "Asian Equities Rise on Hopes for Trump Veto of U.S. Chip-Export Bill",
+  "teaser": "Investors are hoping for a so-called “Santa Claus” rally, a seasonal trend where equities typically climb in the final weeks of the year.",
+  "link": "https://www.wsj.com/finance/stocks/asian-equities-rise-on-hopes-for-trump-veto-of-u-s-chip-export-bill-e4089fc7?mod=rss_markets_main",
+  "published": "2026-12-24T01:48:00+00:00",
+  "seen": "2026-12-24T03:19:04+00:00"
+ },
+ {
+  "id": "31f8443251f9",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Carlsberg India Set to Debut as Liquor Makers Line Up IPOs",
+  "teaser": "Carlsberg India Ltd.’s trading debut on Thursday will set the tone for a wave of initial public offerings by alcoholic beverage makers seeking to tap growing demand for premium products in the world’s third-largest alcohol market.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-24/carlsberg-india-set-to-debut-as-liquor-makers-line-up-ipos",
+  "published": "2026-12-24T01:30:00+00:00",
+  "seen": "2026-12-24T03:19:04+00:00"
+ },
+ {
+  "id": "f78748d3c3c6",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Bloomberg News Now",
+  "teaser": "Bloomberg News Now - US-China Trade Truce Extended - Russia-Ukraine Holiday Ceasefire - Storm Threatens Holiday Travel - US Weighs Military Action in Cuba - Judge Halts Somali Deportations - Stocks Rally as Inflation Persists (Source: Bloomberg)",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-24/bloomberg-news-now-video",
+  "published": "2026-12-24T01:27:03+00:00",
+  "seen": "2026-12-24T03:19:04+00:00"
+ },
+ {
+  "id": "f1188d791892",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "Asian Currencies Consolidate, But Fed-Rate Hike Prospects May Weigh",
+  "teaser": "Asian currencies consolidated against the dollar but may be weighed by prospects for Fed rate hikes that typically enhance the appeal of U.S. fixed-income assets.",
+  "link": "https://www.wsj.com/finance/currencies/asian-currencies-consolidate-but-fed-rate-hike-prospects-may-weigh-88f7c4f2?mod=rss_markets_main",
+  "published": "2026-12-24T01:07:00+00:00",
+  "seen": "2026-12-24T03:19:04+00:00"
+ },
+ {
+  "id": "9087bc3da27a",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Stock Brokers Enlist AI Trading Bots to Fuel Retail Trading Boom",
+  "teaser": "Artificial intelligence tools have proven to be a hit with retail stock traders from New York to Sydney, with more than two million clients of four major brokerages adopting the firms’ chatbots and agents this year.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-24/stock-brokers-enlist-ai-trading-bots-to-fuel-retail-trading-boom",
+  "published": "2026-12-24T01:00:09+00:00",
+  "seen": "2026-12-24T03:19:04+00:00"
+ },
+ {
+  "id": "b50756f4db4c",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "China’s robot takeover",
+  "teaser": "Beijing is betting heavily on the technology but concerns of a bubble are emerging",
+  "link": "https://www.ft.com/content/2a73cf6b-2f9b-48c8-ac48-8da87cbc6e11?syn-25a6b1a6=1",
+  "published": "2026-12-24T01:00:07+00:00",
+  "seen": "2026-12-24T03:19:04+00:00"
+ },
+ {
+  "id": "0f90ddafc502",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Tokyo’s dying nightlife",
+  "teaser": "Inflation and growing abstinence among salarymen are forcing many ‘izakaya’ to close",
+  "link": "https://www.ft.com/content/fd97e9af-dd0b-497a-a5ed-28dc792d672e?syn-25a6b1a6=1",
+  "published": "2026-12-24T01:00:07+00:00",
+  "seen": "2026-12-24T03:19:04+00:00"
+ },
+ {
+  "id": "d9b979a54966",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "Nikkei Rises 1.1%, Led by Chip-Related Stocks",
+  "teaser": "Japanese stocks were higher thanks to eased concerns about energy prices and following overnight gains in U.S. technology shares.",
+  "link": "https://www.wsj.com/finance/stocks/nikkei-rises-1-1-led-by-chip-related-stocks-d43a1f8a?mod=rss_markets_main",
+  "published": "2026-12-24T00:58:00+00:00",
+  "seen": "2026-12-24T03:19:04+00:00"
+ },
+ {
+  "id": "e085e6e53d7c",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "US and China Agree to Extend Trade Truce",
+  "teaser": "The US and China agreed to extend their trade truce by six more months, giving the two sides additional time to negotiate disagreements over tariffs. It comes as the ongoing Nvidia scandal and a move from Congress to impose new export controls threaten to inflame tensions anew.…",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-24/us-and-china-agree-to-extend-trade-truce-video",
+  "published": "2026-12-24T00:49:59+00:00",
+  "seen": "2026-12-24T03:19:04+00:00"
+ },
+ {
   "id": "425e86ff2a9e",
   "source": "Bloomberg",
   "lang": "en",
@@ -31,6 +174,17 @@
   "link": "https://www.bloomberg.com/news/articles/2026-12-23/latest-oil-market-news-and-analysis-for-dec-24",
   "published": "2026-12-23T23:10:41+00:00",
   "seen": "2026-12-24T00:30:36+00:00"
+ },
+ {
+  "id": "b108d5a61681",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Fortescue Strikes Deal to End Iron Ore Standoff With China",
+  "teaser": "Fortescue Ltd. has struck a supply deal with China’s state-backed iron ore buyer, ending a monthslong standoff between the fourth-largest miner of the steelmaking staple and the biggest consumer.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-23/fortescue-concludes-iron-ore-sales-negotiations-with-china",
+  "published": "2026-12-23T22:24:15+00:00",
+  "seen": "2026-12-24T03:19:04+00:00"
  },
  {
   "id": "3fa41258d9ce",
@@ -3143,160 +3297,6 @@
   "teaser": "Insight with Haslinda Amin, a daily news program featuring in-depth, high-profile interviews and analysis to give viewers the complete picture on the stories that matter. The show features prominent leaders spanning the worlds of business, finance, politics and culture. (Source:…",
   "link": "https://www.bloomberg.com/news/videos/2026-12-22/insight-with-haslinda-amin-12-22-2026-video",
   "published": "2026-12-22T07:40:36+00:00",
-  "seen": "2026-12-22T08:30:08+00:00"
- },
- {
-  "id": "642f7d73d600",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Reckitt Cuts Revenue Outlook on Demand Slump in China",
-  "teaser": "Reckitt Benckiser Group Plc trimmed its sales forecast for the second time in as many months, amid falling demand in China after a local vitamin and supplements scandal dented shopper confidence across brands.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-22/reckitt-trims-revenue-outlook-on-falling-demand-in-china",
-  "published": "2026-12-22T07:16:15+00:00",
-  "seen": "2026-12-22T08:30:08+00:00"
- },
- {
-  "id": "9939b5089ff9",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Radiant World Founder on Fraud Allegations",
-  "teaser": "Radiant World Founder Pinkesh Nahar has been accused of being behind one of the biggest commodity frauds since Enron. But in a TV interview with Bloomberg's Francine Lacqua he's claimed that fake invoices aren't fraud, and alleged that Glencore instructed his staff to fabricate…",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-22/radiant-world-founder-on-fraud-allegations-video",
-  "published": "2026-12-22T07:14:46+00:00",
-  "seen": "2026-12-22T08:30:08+00:00"
- },
- {
-  "id": "0f2f99835dc9",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Indian Banks Face Worst Cash Crunch Since 2010 on Tax Drain",
-  "teaser": "Indian banks are facing their worst cash squeeze in nearly 17 years, adding to the challenges for the central bank as it seeks to keep borrowing costs in check.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-22/indian-banks-face-worst-cash-crunch-since-2010-on-tax-drain",
-  "published": "2026-12-22T07:12:16+00:00",
-  "seen": "2026-12-22T08:30:08+00:00"
- },
- {
-  "id": "38365f075960",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Eisenkot To Meet Trump on Iran, US Congress Passes China Chip Curbs",
-  "teaser": "Horizons Middle East & Africa is your daily spotlight on one of the world's fastest-growing regions. Live from Dubai, we bring you the latest global markets and analysis, plus news-making interviews, with a special focus on MEA. All that and more, as you head to the office in…",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-22/horizons-middle-east-africa-12-22-2026-video",
-  "published": "2026-12-22T07:09:19+00:00",
-  "seen": "2026-12-22T08:30:08+00:00"
- },
- {
-  "id": "7ce986a80acc",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "UK Budget Deficit Undershoots as Student Loans Help Receipts",
-  "teaser": "UK government borrowing came in lower than expected in November as a decision to freeze the student loan repayment threshold helped lift receipts and put Chancellor of the Exchequer John Healey on track to cut the deficit this year.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-22/uk-government-borrowed-less-than-forecast-in-november",
-  "published": "2026-12-22T07:08:32+00:00",
-  "seen": "2026-12-22T08:30:08+00:00"
- },
- {
-  "id": "a5c756c86047",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Israel’s Eisenkot to Meet Trump Later Tuesday",
-  "teaser": "Israeli Prime Minister Gadi Eisenkot is set to meet President Donald Trump at his Mar-a-Lago resort on Tuesday. As Dan Williams explains the meeting will mark Eisenkot’s first trip abroad as prime minister, and Iran is set to be the main focus of the talks. (Source: Bloomberg)",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-22/israel-s-eisenkot-to-meet-trump-later-tuesday-video",
-  "published": "2026-12-22T07:07:19+00:00",
-  "seen": "2026-12-22T08:30:08+00:00"
- },
- {
-  "id": "4dee26f83451",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "FTSE 100 Live: UK Stocks Rise to Sidestep Tech Stock Weakness",
-  "teaser": "",
-  "link": "https://www.bloomberg.com/news/live-blog/2026-12-22/ftse-100-live-uk-gdp-trade-data-pound-bonds-ai-stocks-oil-price-what-s-moving-uk-markets-right-now-markets-today",
-  "published": "2026-12-22T06:54:49+00:00",
-  "seen": "2026-12-22T08:30:08+00:00"
- },
- {
-  "id": "e5d9f86eab92",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Investors Bet on European Diversified Mining Stocks After Slump",
-  "teaser": "European mining stocks are finishing the year among the region’s weakest sectors, a sharp turnaround from their top-tier performance in 2025. Now, investors from Vontobel Asset Management AG to Ninety One Plc are looking to diversified miners to drive a recovery.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-22/investors-bet-on-european-diversified-mining-stocks-after-slump",
-  "published": "2026-12-22T06:32:07+00:00",
-  "seen": "2026-12-22T08:30:08+00:00"
- },
- {
-  "id": "902c40ce81b0",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Radiant World Boss Says Fake Invoices Aren’t Fraud in Interview",
-  "teaser": "Speaking to Bloomberg TV in his first interview, Pinkesh Nahar accepted that Radiant World had fabricated emails and created multiple invoices for the same cargo but argued his company had done nothing wrong.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-22/radiant-world-boss-says-fake-invoices-aren-t-fraud-in-interview",
-  "published": "2026-12-22T06:30:23+00:00",
-  "seen": "2026-12-22T08:30:08+00:00"
- },
- {
-  "id": "1b8aee07ee94",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Best and Worst UK Stocks of 2026: AI Winners, Battered Builders",
-  "teaser": "UK stocks are on track to beat Wall Street on a total-return basis for the second year in a row, lifted by a rare homegrown AI play and a cruise firm catering to affluent over-50s.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-22/best-and-worst-uk-stocks-of-2026-ai-winners-battered-builders",
-  "published": "2026-12-22T06:15:00+00:00",
-  "seen": "2026-12-22T08:30:08+00:00"
- },
- {
-  "id": "18b07fea14f5",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Top Polish Arms Producer PGZ Eyes Takeovers on NATO’s Eastern Flank",
-  "teaser": "PGZ SA is looking for acquisitions on NATO’s eastern flank as Poland’s largest arms producer sees revenue reaching record highs on rising military army orders.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-22/poland-defense-producer-pgz-adam-leszkiewicz-takeovers-nato-eastern-flank",
-  "published": "2026-12-22T06:00:00+00:00",
-  "seen": "2026-12-22T08:30:08+00:00"
- },
- {
-  "id": "6fbb73552b99",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "US Passes Sweeping Chip Curbs Aimed at China",
-  "teaser": "\"Bloomberg: The China Show is your definitive source for news and analysis on the world's second-biggest economy. From politics and policy to tech and trends, Stephen Engle and David Ingles give global investors unique insight, delivering in-depth discussions with the newsmakers…",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-22/the-china-show-12-22-2026-video",
-  "published": "2026-12-22T05:59:49+00:00",
-  "seen": "2026-12-22T08:30:08+00:00"
- },
- {
-  "id": "dfbd13412c74",
-  "source": "CNBC",
-  "lang": "en",
-  "weight": 6,
-  "title": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Niño",
-  "teaser": "Commercial insurance rates could stay under pressure across much of Asia in 2027, even as disaster and geopolitical risks persist, experts told CNBC.",
-  "link": "https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html",
-  "published": "2026-12-22T05:53:00+00:00",
-  "seen": "2026-12-23T22:59:59+00:00"
- },
- {
-  "id": "40283e35d2be",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "US Chip Curb Bill Heads to Trump After House Passage",
-  "teaser": "\"Bloomberg: The Asia Trade\" brings you everything you need to know to get ahead as the trading day begins in Asia. Bloomberg TV is live from Sydney with Haidi Stroud-Watts, getting insight and analysis from newsmakers and industry leaders on the biggest stories shaping global…",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-22/the-asia-trade-12-22-2026-video",
-  "published": "2026-12-22T05:34:14+00:00",
   "seen": "2026-12-22T08:30:08+00:00"
  }
 ]
