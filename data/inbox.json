@@ -1,5 +1,60 @@
 [
  {
+  "id": "efcfb583fbfd",
+  "source": "MarketWatch",
+  "lang": "en",
+  "weight": 6,
+  "title": "The Santa Claus rally starts today. Can it snap a historic S&P 500 holiday losing streak?",
+  "teaser": "Plus, check out who tops Citi’s list of internet stocks for 2027, how retailers could use your data to set prices and why December may be the best time to book your spring-break flight.",
+  "link": "https://www.marketwatch.com/story/the-santa-claus-rally-starts-today-can-it-snap-a-historic-s-p-500-holiday-losing-streak-38235367?mod=mw_rss_topstories",
+  "published": "2026-12-24T12:06:00+00:00",
+  "seen": "2026-12-24T12:30:31+00:00"
+ },
+ {
+  "id": "4a331f6d0fee",
+  "source": "MarketWatch",
+  "lang": "en",
+  "weight": 6,
+  "title": "A record $64 billion flowed into derivative-income ETFs this year. Now investors are getting a reality check.",
+  "teaser": "Investors have piled into these complex products in search of alternative sources of income.",
+  "link": "https://www.marketwatch.com/story/a-record-64-billion-flowed-into-derivative-income-etfs-this-year-now-investors-are-getting-a-reality-check-8923e604?mod=mw_rss_topstories",
+  "published": "2026-12-24T12:00:00+00:00",
+  "seen": "2026-12-24T12:30:31+00:00"
+ },
+ {
+  "id": "ffaab45b2983",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Bloomberg News Now",
+  "teaser": "Bloomberg News Now - China Extends US Trade Truce - China Threatens Chip Retaliation - Singapore to Bring Criminal Charges in Megaspeed Probe - Winter Storm Threatens US Holiday Travel - Cuba’s Private Sector Fears It’s Now a Target of Trump’s Sanctions - WSJ: Trump Weighs Cuba…",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-24/bloomberg-news-now-video-my1i04e6",
+  "published": "2026-12-24T11:48:33+00:00",
+  "seen": "2026-12-24T12:30:31+00:00"
+ },
+ {
+  "id": "a9c4b7dcb0c1",
+  "source": "MarketWatch",
+  "lang": "en",
+  "weight": 6,
+  "title": "Davidoff maker warms to fifth offer from Marlboro owner and partner. Here’s what changed their minds.",
+  "teaser": "Davidoff maker Imperial Brands said it would be “minded to recommend” a takeover offer from Altria and Japan Tobacco.",
+  "link": "https://www.marketwatch.com/story/davidoff-maker-warms-to-fifth-offer-from-marlboro-owner-and-partner-heres-what-changed-their-minds-4d42a5ed?mod=mw_rss_topstories",
+  "published": "2026-12-24T11:42:00+00:00",
+  "seen": "2026-12-24T12:30:31+00:00"
+ },
+ {
+  "id": "6b991cf332ab",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Russia and Ukraine begin holiday ceasefire",
+  "teaser": "Conflict slows but both sides report violations of truce brokered by US President Donald Trump",
+  "link": "https://www.ft.com/content/354a790d-58e5-4005-a0dc-b43c4704367c?syn-25a6b1a6=1",
+  "published": "2026-12-24T11:40:08+00:00",
+  "seen": "2026-12-24T12:30:31+00:00"
+ },
+ {
   "id": "10c752b1b6e3",
   "source": "The Wall Street Journal",
   "lang": "en",
@@ -20,6 +75,17 @@
   "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
   "published": "2026-12-24T11:15:00+00:00",
   "seen": "2026-12-24T11:31:46+00:00"
+ },
+ {
+  "id": "1b25399ba943",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Bitcoin Climbs Above $48,000 as Oil Drops, Quantum Concerns Ease",
+  "teaser": "Bitcoin advanced as a retreat in oil prices and a rebound in technology shares lifted risk appetite, extending a modest recovery from a selloff sparked by fears over the cryptocurrency’s long-term security.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-24/bitcoin-climbs-above-48-000-as-oil-drops-quantum-concerns-ease",
+  "published": "2026-12-24T11:13:44+00:00",
+  "seen": "2026-12-24T12:30:31+00:00"
  },
  {
   "id": "eb59aaaf3940",
@@ -3232,71 +3298,5 @@
   "link": "https://www.ft.com/content/29854c6c-72c0-421f-a583-62d4f7ea1e6f?syn-25a6b1a6=1",
   "published": "2026-12-22T13:18:02+00:00",
   "seen": "2026-12-23T00:30:20+00:00"
- },
- {
-  "id": "66b621028838",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "US Funding Market Pros See Year-End Pressures Lifting Repo Costs",
-  "teaser": "Wall Street investors are bracing for year-end pressures to push funding costs higher in coming days without significantly disrupting trading.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-22/us-funding-market-pros-see-year-end-pressures-lifting-repo-costs",
-  "published": "2026-12-22T13:10:38+00:00",
-  "seen": "2026-12-22T16:30:27+00:00"
- },
- {
-  "id": "c409f9dcbe44",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "India Drops Rule Making Global Funds Reveal Ultimate Owners",
-  "teaser": "India’s markets regulator on Tuesday approved the removal of some additional disclosure requirements for foreign portfolio investors, as it steps up efforts to attract overseas flows.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-22/india-eases-disclosure-rules-for-foreign-portfolio-investors",
-  "published": "2026-12-22T12:57:40+00:00",
-  "seen": "2026-12-22T16:30:27+00:00"
- },
- {
-  "id": "ab2aaca8ea70",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "The Morning Risk Report: Congress Passes Chip Export Controls",
-  "teaser": "Plus: Royal Philips settles with DOJ over medical device risks and America’s largest electric grid warns of outages.",
-  "link": "https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-congress-passes-chip-export-controls-a4c9f735?mod=rss_markets_main",
-  "published": "2026-12-22T12:34:00+00:00",
-  "seen": "2026-12-22T16:30:27+00:00"
- },
- {
-  "id": "866f6dd407da",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Aluminum’s 50-Day Squeeze Puts LME Under Growing Pressure",
-  "teaser": "Manufacturers are warning of plant closures and job losses as punishing hedging costs fuel calls for more forceful intervention by the exchange.",
-  "link": "https://www.bloomberg.com/news/newsletters/2026-12-22/aluminum-s-50-day-squeeze-puts-lme-under-growing-pressure",
-  "published": "2026-12-22T12:22:31+00:00",
-  "seen": "2026-12-22T12:30:33+00:00"
- },
- {
-  "id": "72711f04180d",
-  "source": "Економічна правда",
-  "lang": "uk",
-  "weight": 7,
-  "title": "Тест Хауї для України",
-  "teaser": "Поки фондам нерухомості ставлять високі вимоги до активів і кількості учасників, на ринку процвітають кооперативи, інвестдоговори та інші схеми, які формально інвестиційними не є. Щоб не з'явилося два паралельні ринки, Україні варто регулювати економічну суть інвестиційної…",
-  "link": "https://epravda.com.ua/power/zakon-pro-investiciyni-fondi-vimogi-regulyuvannya-vpliv-na-rinok-828956/",
-  "published": "2026-12-22T12:20:00+00:00",
-  "seen": "2026-12-22T12:30:33+00:00"
- },
- {
-  "id": "05d63082dbbb",
-  "source": "Економічна правда",
-  "lang": "uk",
-  "weight": 7,
-  "title": "Росіяни вдарили ракетами по підстанції у Харкові, є поранений",
-  "teaser": "Збройні сили Російської Федерації вдарили по підстанції Укренерго у Харкові: є поранений, його доправили до лікарні.",
-  "link": "https://epravda.com.ua/biznes/rosiyani-vdarili-raketami-po-pidstanciji-u-harkovi-ye-poraneniy-828978/",
-  "published": "2026-12-22T12:18:00+00:00",
-  "seen": "2026-12-22T12:30:33+00:00"
  }
 ]
