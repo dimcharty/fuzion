@@ -1,5 +1,27 @@
 [
  {
+  "id": "914b740f8b63",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Japan’s Two-Year Bond Auction Passes Smoothly on Elevated Yields",
+  "teaser": "Japan’s two-year government bond auction Thursday drew demand that was roughly in line with the 12-month average, as relatively high yields helped underpin buying interest.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-24/japan-two-year-bond-auction-demand-in-line-with-12-month-average",
+  "published": "2026-12-24T03:41:17+00:00",
+  "seen": "2026-12-24T04:30:24+00:00"
+ },
+ {
+  "id": "7d74b91a7b91",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Rare-Earth Stocks Retreat After US-China Trade Truce Extension",
+  "teaser": "Rare earth-related stocks fell after the US and China agreed to extend a trade truce, easing the threat of supply disruptions.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-24/rare-earth-stocks-retreat-after-us-china-trade-truce-extension",
+  "published": "2026-12-24T03:02:48+00:00",
+  "seen": "2026-12-24T04:30:24+00:00"
+ },
+ {
   "id": "56eddcc7f89b",
   "source": "MarketWatch",
   "lang": "en",
@@ -3275,28 +3297,6 @@
   "teaser": "Plus, a look at what’s in store for homebuilders next year",
   "link": "https://www.bloomberg.com/news/newsletters/2026-12-22/uk-borrowing-figures-offer-support-for-gilt-market",
   "published": "2026-12-22T07:57:00+00:00",
-  "seen": "2026-12-22T08:30:08+00:00"
- },
- {
-  "id": "8b75986fc0b8",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Two LNG Tanker Attacks Near Hormuz Jolt European Gas Market",
-  "teaser": "Two liquefied natural gas tankers were attacked near the Strait of Hormuz on Tuesday, reigniting concerns over the security of fuel supplies from the Middle East and sending European gas prices higher.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-22/european-gas-edges-higher-as-traders-weigh-mideast-developments",
-  "published": "2026-12-22T07:46:53+00:00",
-  "seen": "2026-12-23T04:30:30+00:00"
- },
- {
-  "id": "6e8221c4f830",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "China Warns Against 'Silicon Curtain' as US Tightens Chip Curbs",
-  "teaser": "Insight with Haslinda Amin, a daily news program featuring in-depth, high-profile interviews and analysis to give viewers the complete picture on the stories that matter. The show features prominent leaders spanning the worlds of business, finance, politics and culture. (Source:…",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-22/insight-with-haslinda-amin-12-22-2026-video",
-  "published": "2026-12-22T07:40:36+00:00",
   "seen": "2026-12-22T08:30:08+00:00"
  }
 ]
