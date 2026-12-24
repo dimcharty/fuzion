@@ -1,5 +1,65 @@
 [
  {
+  "id": "653e9b1d0439",
+  "source": "The Wall Street Journal",
+  "link": "https://www.wsj.com/finance/commodities-futures/gold-falls-prices-may-remain-weighed-by-elevated-yields-caa2030b?mod=rss_markets_main",
+  "title_uk": "Золото дешевшає в тихих передсвяткових торгах",
+  "summary_uk": "Ціна золота трохи знизилася за малої активності перед святами. Аналітики, на яких посилається The Wall Street Journal, вважають, що жорсткіша монетарна політика провідних економік може втримувати дохідності облігацій високими, що робить процентні активи привабливішими за золото.",
+  "category": "markets",
+  "published": "2026-12-24T02:29:00+00:00",
+  "added": "2026-12-24T04:30:06+00:00"
+ },
+ {
+  "id": "65d379b86153",
+  "source": "The Wall Street Journal",
+  "link": "https://www.wsj.com/finance/commodities-futures/oil-mixed-as-u-s-signals-no-immediate-action-on-iran-a5928132?mod=rss_markets_main",
+  "title_uk": "Нафта торгується неоднозначно після сигналів США щодо Ірану",
+  "summary_uk": "Ціни на нафту рухалися в різні боки на тлі тонких передсвяткових торгів. Котирування знижувалися після того, як президент Трамп дав зрозуміти, що США не планують загострювати конфлікт з Іраном, пише The Wall Street Journal з посиланням на аналітиків.",
+  "category": "energy",
+  "published": "2026-12-24T01:58:00+00:00",
+  "added": "2026-12-24T04:30:06+00:00"
+ },
+ {
+  "id": "62124f4c58e7",
+  "source": "Bloomberg",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-23/oaktree-braces-for-the-biggest-junk-maturity-wall-it-s-ever-seen",
+  "title_uk": "Oaktree: американські компанії з рейтингом «сміттєвого» рівня чекає рекордна хвиля погашень",
+  "summary_uk": "За оцінкою Oaktree Capital Management, протягом наступних трьох років у компаній США з високоризиковим рейтингом настає строк погашення боргів на $1,7 трлн. Оскільки вартість фінансування лишається високою, тиск на таких позичальників, на думку інвесторів, зростатиме.",
+  "category": "markets",
+  "published": "2026-12-23T17:10:02+00:00",
+  "added": "2026-12-24T04:30:06+00:00"
+ },
+ {
+  "id": "b108d5a61681",
+  "source": "Bloomberg",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-23/fortescue-concludes-iron-ore-sales-negotiations-with-china",
+  "title_uk": "Fortescue уклала угоду з Китаєм і завершила багатомісячне протистояння щодо залізної руди",
+  "summary_uk": "Австралійська Fortescue, четвертий за величиною видобувник залізної руди у світі, домовилася про постачання з китайським державним закупівельником сировини. Угода завершує багатомісячний конфлікт між компанією та найбільшим споживачем руди для виробництва сталі.",
+  "category": "companies",
+  "published": "2026-12-23T22:24:15+00:00",
+  "added": "2026-12-24T04:30:06+00:00"
+ },
+ {
+  "id": "cf060582571d",
+  "source": "Financial Times",
+  "link": "https://www.ft.com/content/8d630fc6-82a7-46a0-a423-4555eec0fc28?syn-25a6b1a6=1",
+  "title_uk": "FT: інвестори, пов'язані з членом королівської родини ОАЕ, виходять із криптофірми Трампа",
+  "summary_uk": "Інвестори, за якими стоїть впливовий представник королівської родини ОАЕ, позбуваються частки в криптокомпанії, пов'язаній з президентом США. За даними Financial Times, Абу-Дабі готується до посиленої уваги до своїх угод із Трампом та його оточенням з боку демократів.",
+  "category": "crypto",
+  "published": "2026-12-23T19:28:30+00:00",
+  "added": "2026-12-24T04:30:06+00:00"
+ },
+ {
+  "id": "5086b8a2ae7b",
+  "source": "Financial Times",
+  "link": "https://www.ft.com/content/c4f5faf4-5e77-45b3-b4d5-8db4944d8f69?syn-25a6b1a6=1",
+  "title_uk": "SpaceX визнала, що обмежувала роботу системи зв'язку Starshield в Україні",
+  "summary_uk": "Компанія Ілона Маска вперше публічно підтвердила, що сповільнювала використання Україною своєї супутникової системи Starshield, повідомляє Financial Times. Для України, яка покладається на супутниковий зв'язок у війні, це питання надійності ключової інфраструктури.",
+  "category": "ukraine",
+  "published": "2026-12-23T23:40:38+00:00",
+  "added": "2026-12-24T04:30:06+00:00"
+ },
+ {
   "id": "a0be0a94dd94",
   "source": "MarketWatch",
   "link": "https://www.marketwatch.com/story/rare-earth-stocks-surge-as-china-weighs-banning-critical-mineral-exports-threatening-new-u-s-trade-war-fe6a5c3f?mod=mw_rss_topstories",
@@ -1201,86 +1261,5 @@
   "category": "companies",
   "published": "2026-12-20T05:20:28+00:00",
   "added": "2026-12-20T08:29:45+00:00"
- },
- {
-  "id": "bbabd7c0f2f6",
-  "source": "Bloomberg",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-20/hong-kong-s-ipo-boom-loses-steam-with-600-deals-in-waiting",
-  "title_uk": "Бум IPO у Гонконзі сповільнюється, у черзі — 600 розміщень",
-  "summary_uk": "Найбільша за кілька років хвиля залучення капіталу в Гонконзі втрачає темп, повідомляє Bloomberg. Інтерес до акцій, пов'язаних зі штучним інтелектом, слабшає, а регулятори посилюють контроль. Це ставить під сумнів, чи втримає місто відновлений статус світового центру розміщень.",
-  "category": "markets",
-  "published": "2026-12-20T01:00:00+00:00",
-  "added": "2026-12-20T08:29:45+00:00"
- },
- {
-  "id": "8308cbab24af",
-  "source": "Financial Times",
-  "link": "https://www.ft.com/content/07ab6838-53b8-4cab-9712-bc8368fa07ff?syn-25a6b1a6=1",
-  "title_uk": "Судновласники шукають безпеки в портах Індії на тлі посилення атак Ірану",
-  "summary_uk": "Власники суден дедалі частіше шукають безпечніші місця для перевалки близькосхідних вантажів і звертають увагу на індійські порти, пише Financial Times. Попит на віддаленіші від регіону локації зріс, бо біля узбережжя Еміратів почастішали удари.",
-  "category": "energy",
-  "published": "2026-12-20T05:00:11+00:00",
-  "added": "2026-12-20T08:29:45+00:00"
- },
- {
-  "id": "digest-2026-12-20",
-  "kind": "digest",
-  "category": "digest",
-  "title_uk": "Ранковий дайджест: 20 грудня",
-  "summary_uk": "Три головні події фінансового світу за минулу добу.",
-  "source": "Fuzion Societe",
-  "link": "https://t.me/fuzionsoc",
-  "items": [
-   {
-    "title_uk": "Румунія звинуватила Росію в атаці на торгові судна в Чорному морі",
-    "summary_uk": "Президент Нікушор Дан не сумнівається, що саме Росія вдарила дронами по трьох суднах у територіальних водах Румунії або поруч із ними.",
-    "source": "Економічна правда",
-    "link": "https://epravda.com.ua/svit/prezident-rumuniji-zvinuvachuye-rosiyu-v-udarah-u-chornomu-mori-828892/"
-   },
-   {
-    "title_uk": "Ірак заманює Exxon і Chevron вигідними нафтовими контрактами",
-    "summary_uk": "Багдад розраховує збільшити доходи й профінансувати трубопроводи в обхід Ормузької протоки, але ризикує загострити відносини з ОПЕК.",
-    "source": "Bloomberg",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-19/iraq-lures-exxon-chevron-with-oil-riches-as-opec-relations-sour"
-   },
-   {
-    "title_uk": "Хедж-фонди скуповують дедалі більше корпоративного боргу на тлі буму ШІ",
-    "summary_uk": "Волл-стрит усе частіше спирається на таких покупців, щоб розмістити рекордну хвилю облігацій, пов'язаних зі штучним інтелектом.",
-    "source": "Bloomberg",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-19/in-an-ai-debt-deluge-hedge-funds-gain-more-sway-credit-weekly"
-   }
-  ],
-  "published": "2026-12-20T05:45:23+00:00",
-  "added": "2026-12-20T05:45:23+00:00"
- },
- {
-  "id": "c108bbdcf4f8",
-  "source": "Bloomberg",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-20/japan-lays-groundwork-for-revival-of-its-tiny-options-market",
-  "title_uk": "Японія готує ґрунт для відродження свого невеликого ринку опціонів",
-  "summary_uk": "Японія намагається пожвавити торгівлю біржовими опціонами, ринок яких у країні досі залишається дуже малим. За даними Bloomberg, ці зусилля нарешті можуть почати давати результат. Подробиці - в оригінальному матеріалі.",
-  "category": "markets",
-  "published": "2026-12-20T00:00:00+00:00",
-  "added": "2026-12-20T04:29:51+00:00"
- },
- {
-  "id": "4b91197efa3c",
-  "source": "MarketWatch",
-  "link": "https://www.marketwatch.com/story/the-economy-is-beset-by-high-inflation-and-an-ai-backlash-will-the-new-year-be-better-43672276?mod=mw_rss_topstories",
-  "title_uk": "MarketWatch: інфляція, зростання ставок і тривога щодо ШІ заважають зростанню економіки",
-  "summary_uk": "Економіка підходить до нового року з високою інфляцією та негативною реакцією на штучний інтелект, пише MarketWatch. Серед перешкод для зростання видання називає також підвищення відсоткових ставок.",
-  "category": "economy",
-  "published": "2026-12-19T14:00:00+00:00",
-  "added": "2026-12-20T00:29:48+00:00"
- },
- {
-  "id": "b2539541754a",
-  "source": "Bloomberg",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-19/crypto-stocks-cap-brutal-year-of-hacks-ai-fears-and-politics",
-  "title_uk": "Акції криптокомпаній на початку грудня впали до багаторічного мінімуму",
-  "summary_uk": "Криптосектор завершує важкий рік, позначений зламами, побоюваннями щодо ШІ та політикою, повідомляє Bloomberg. На початку грудня акції галузі опустилися до найнижчого рівня за кілька років, а біткоїн втратив увесь приріст, здобутий після виборів у США 2024 року.",
-  "category": "crypto",
-  "published": "2026-12-19T15:00:00+00:00",
-  "added": "2026-12-20T00:29:48+00:00"
  }
 ]
