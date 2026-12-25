@@ -1,5 +1,36 @@
 [
  {
+  "id": "digest-2026-12-25",
+  "kind": "digest",
+  "category": "digest",
+  "title_uk": "Ранковий дайджест: 25 грудня",
+  "summary_uk": "Три головні події фінансового світу за минулу добу.",
+  "source": "Fuzion Societe",
+  "link": "https://t.me/fuzionsoc",
+  "items": [
+   {
+    "title_uk": "Росія та Україна розпочали святкове перемир'я",
+    "summary_uk": "Бойові дії сповільнилися, але обидві сторони повідомляють про порушення перемир'я, укладеного за посередництва Дональда Трампа.",
+    "source": "Financial Times",
+    "link": "https://www.ft.com/content/354a790d-58e5-4005-a0dc-b43c4704367c?syn-25a6b1a6=1"
+   },
+   {
+    "title_uk": "США і Китай продовжили торговельне перемир'я на пів року",
+    "summary_uk": "Акції та валюти країн, що розвиваються, зросли: продовження домовленостей зменшило побоювання інвесторів щодо світової торгівлі.",
+    "source": "Bloomberg",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-24/em-stocks-currencies-gain-as-us-china-trade-truce-extended"
+   },
+   {
+    "title_uk": "Imperial Brands готова підтримати пропозицію Altria і Japan Tobacco на $38,5 млрд",
+    "summary_uk": "Британський виробник цигарок готовий рекомендувати угоду, якщо надійде офіційна оферта, і продовжив термін для неї до 15 січня.",
+    "source": "The Wall Street Journal",
+    "link": "https://www.wsj.com/business/imperial-brands-signals-support-for-altria-japan-tobaccos-38-5-billion-bid-proposal-2cf83c7e?mod=rss_markets_main"
+   }
+  ],
+  "published": "2026-12-25T05:45:38+00:00",
+  "added": "2026-12-25T05:45:38+00:00"
+ },
+ {
   "id": "3e0f8e9be826",
   "source": "Bloomberg",
   "link": "https://www.bloomberg.com/news/videos/2026-12-24/-dunesday-boosts-holiday-box-office-video",
@@ -1250,16 +1281,6 @@
   "summary_uk": "Хімічний концерн DuPont домовився придбати компанію Nelipak, що виробляє упаковку для медичної галузі, в інвестиційної фірми Kohlberg. Угода оцінена приблизно в $1,63 млрд і буде оплачена повністю грошима.",
   "category": "companies",
   "published": "2026-12-21T12:01:00+00:00",
-  "added": "2026-12-21T16:30:01+00:00"
- },
- {
-  "id": "8d2a6201f8b3",
-  "source": "Bloomberg",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-21/altria-japan-tobacco-sweeten-bid-for-imperial-to-38-50-a-share",
-  "title_uk": "Altria і Japan Tobacco вчетверте підвищили пропозицію за Imperial Brands — до майже £29 млрд",
-  "summary_uk": "Американська Altria та Japan Tobacco знову поліпшили умови купівлі британського тютюнового виробника Imperial Brands. Нова пропозиція оцінює компанію майже в £29 млрд ($37 млрд). Це вже четверте підвищення після того, як Imperial відхилила попередню пропозицію.",
-  "category": "companies",
-  "published": "2026-12-21T07:11:27+00:00",
   "added": "2026-12-21T16:30:01+00:00"
  }
 ]
