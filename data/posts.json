@@ -1,5 +1,45 @@
 [
  {
+  "id": "0924d77dfe3e",
+  "source": "The Wall Street Journal",
+  "link": "https://www.wsj.com/finance/investing/this-years-market-swings-were-so-wild-that-even-weatherproof-hedge-funds-were-hit-2ec096bf?mod=rss_markets_main",
+  "title_uk": "Різкі коливання ринків у 2026 році зачепили навіть мультименеджерські хедж-фонди",
+  "summary_uk": "Фонди з кількома командами управляючих, зокрема Balyasny, Hudson Bay і Walleye, виявилися не готовими до цьогорічних ринкових потрясінь. Вони запевняють інвесторів, що вже вживають заходів у відповідь.",
+  "category": "markets",
+  "published": "2026-12-25T10:30:00+00:00",
+  "added": "2026-12-25T16:30:08+00:00"
+ },
+ {
+  "id": "c0ba6f158abd",
+  "source": "Financial Times",
+  "link": "https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191?syn-25a6b1a6=1",
+  "title_uk": "Amazon допускає ШІ-асистентів для покупок, попри загрозу рекламним доходам",
+  "summary_uk": "Amazon почала співпрацю з ШІ-агентом Instinct, який рекомендуватиме товари з її платформи, а також обговорює подібні інтеграції з Meta та OpenAI. Компанія йде на цей крок, хоча він несе ризики для її рекламних доходів.",
+  "category": "companies",
+  "published": "2026-12-25T11:00:08+00:00",
+  "added": "2026-12-25T16:30:08+00:00"
+ },
+ {
+  "id": "43afb866fdc3",
+  "source": "Bloomberg",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-25/stubb-says-finland-shot-down-a-likely-russian-missile-this-week",
+  "title_uk": "Фінляндія: ракета, збита в її повітряному просторі 23 грудня, ймовірно, була російською",
+  "summary_uk": "Влада Фінляндії заявила, що ракета, яку її повітряні сили знищили над територією країни в середу, з високою ймовірністю була російською. Інцидент стосується безпеки на східному кордоні ЄС і НАТО.",
+  "category": "world",
+  "published": "2026-12-25T10:58:42+00:00",
+  "added": "2026-12-25T16:30:08+00:00"
+ },
+ {
+  "id": "f05441024efb",
+  "source": "Bloomberg",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-25/china-s-central-bank-flags-bond-market-risks-after-yields-slide",
+  "title_uk": "Народний банк Китаю попередив про ризики на ринку облігацій після падіння дохідності",
+  "summary_uk": "Центробанк Китаю звернув увагу на ризики на борговому ринку й пообіцяв пильно стежити за нераціональними операціями великих інвесторів. Застереження прозвучало після того, як зростання цін на облігації опустило їхню дохідність до рекордного мінімуму.",
+  "category": "banks",
+  "published": "2026-12-25T11:06:16+00:00",
+  "added": "2026-12-25T16:30:08+00:00"
+ },
+ {
   "id": "882b89926d8e",
   "source": "Financial Times",
   "link": "https://www.ft.com/content/3dbeb85c-6d1f-43d0-bca5-5f2704f2e2ab?syn-25a6b1a6=1",
@@ -1242,45 +1282,5 @@
   "category": "policy",
   "published": "2026-12-21T16:10:00+00:00",
   "added": "2026-12-22T00:30:11+00:00"
- },
- {
-  "id": "63bd859f56b4",
-  "source": "Bloomberg",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-21/lutnick-backed-rare-earth-firm-warns-of-default-risk-on-us-deal",
-  "title_uk": "USA Rare Earth попередила про ризик дефолту за угодою з урядом США на $1,6 млрд",
-  "summary_uk": "Невелика компанія USA Rare Earth, яку адміністрація Трампа обрала для важливої ролі у нарощуванні видобутку критичних мінералів у США, заявила про ризик порушити умови державного фінансування на $1,6 млрд. Компанію підтримує міністр торгівлі Говард Лютнік.",
-  "category": "companies",
-  "published": "2026-12-21T14:39:22+00:00",
-  "added": "2026-12-22T00:30:11+00:00"
- },
- {
-  "id": "81a9229046f2",
-  "source": "Bloomberg",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-21/eu-set-to-cut-tariffs-on-venezuelan-goods-as-trade-surges",
-  "title_uk": "ЄС готується знизити мита на венесуельські товари на тлі зростання торгівлі",
-  "summary_uk": "Європейський Союз планує зменшити або повністю скасувати мита на широкий перелік товарів із Венесуели. Це ще один крок до повернення країни у світову економіку після років ізоляції, а торгівля між сторонами останнім часом помітно зросла.",
-  "category": "world",
-  "published": "2026-12-21T17:49:26+00:00",
-  "added": "2026-12-22T00:30:11+00:00"
- },
- {
-  "id": "443e209588d1",
-  "source": "CNBC",
-  "link": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
-  "title_uk": "Capital One купує автомобільний маркетплейс Cars.com приблизно за $993 млн",
-  "summary_uk": "Американський банк Capital One домовився про придбання Cars.com. Угода має розширити автомобільний напрям банку, Capital One Auto, за межі його нинішніх сервісів Auto Navigator і Dealer Navigator.",
-  "category": "banks",
-  "published": "2026-12-21T14:43:00+00:00",
-  "added": "2026-12-21T20:29:58+00:00"
- },
- {
-  "id": "0916ab2fbd26",
-  "source": "Bloomberg",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-21/anthropic-eyes-worst-drop-since-ipo-snaps-six-day-win-streak",
-  "title_uk": "Акції Anthropic падають у перший день у складі Nasdaq 100",
-  "summary_uk": "Папери ШІ-компанії Anthropic у понеділок різко знизилися і, за даними Bloomberg, ішли до найгіршого дня з моменту IPO. Падіння перервало шестиденне зростання і припало на першу сесію компанії в індексі Nasdaq 100.",
-  "category": "companies",
-  "published": "2026-12-21T15:30:52+00:00",
-  "added": "2026-12-21T20:29:58+00:00"
  }
 ]
