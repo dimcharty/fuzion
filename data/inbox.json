@@ -1,5 +1,27 @@
 [
  {
+  "id": "9f1a8ff21cd6",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "China Pledges Faster Fiscal Spending in 2027 to Bolster Economy",
+  "teaser": "China will speed up government spending in 2027 as it seeks to make fiscal policy more effective, the Ministry of Finance said, after sluggish outlays turned government finances into a major drag on economic growth this year.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-25/china-pledges-faster-fiscal-spending-in-2027-to-bolster-economy",
+  "published": "2026-12-25T05:20:41+00:00",
+  "seen": "2026-12-25T05:45:54+00:00"
+ },
+ {
+  "id": "b0e21ca8ff60",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "China Stocks Erase Rally Sparked by Authorities’ Rare Midday Vow",
+  "teaser": "Chinese shares have surrendered all their gains since authorities’ surprise gesture of support late last month, signaling investors’ disappointment with the strength of subsequent policy execution.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-25/china-stocks-erase-rally-sparked-by-authorities-rare-midday-vow",
+  "published": "2026-12-25T05:08:12+00:00",
+  "seen": "2026-12-25T05:45:54+00:00"
+ },
+ {
   "id": "709ba108a71b",
   "source": "Bloomberg",
   "lang": "en",
@@ -3276,27 +3298,5 @@
   "link": "https://www.wsj.com/finance/currencies/yen-may-weaken-vs-some-currencies-amid-risk-appetite-43112eea?mod=rss_markets_main",
   "published": "2026-12-22T22:47:00+00:00",
   "seen": "2026-12-23T20:30:25+00:00"
- },
- {
-  "id": "42b239bf47fe",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "KB Home Sees Rocky Start to 2027 as Borrowing Costs Stay High",
-  "teaser": "KB Home sees revenue shrinking in the first quarter following a steep annual decline, falling short of expectations amid high mortgage rates and weak demand.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-22/kb-home-sees-rocky-start-to-2027-as-borrowing-costs-stay-high",
-  "published": "2026-12-22T22:39:05+00:00",
-  "seen": "2026-12-23T00:30:20+00:00"
- },
- {
-  "id": "c0f9415283a7",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Stephen Yalof Says Shoppers Remain “Relentless” Despite Headwinds",
-  "teaser": "Tanger President and CEO Stephen Yalof says shoppers are continuing to visit Tanger locations and spend during the holiday season despite inflation, high gas prices and lingering tariff effects. He points to Nordstrom Rack’s appeal—brands consumers love at attractive prices—as a…",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-22/yalof-says-shoppers-are-relentless-despite-headwinds-video",
-  "published": "2026-12-22T22:38:32+00:00",
-  "seen": "2026-12-23T00:30:20+00:00"
  }
 ]
