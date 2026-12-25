@@ -1,5 +1,16 @@
 [
  {
+  "id": "9c74817a7756",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "Opinion | The Benefit of High Credit-Card Interest",
+  "teaser": "The effective deregulation of the industry in 1978 proved to be a boon for middle-class consumers.",
+  "link": "https://www.wsj.com/opinion/the-benefit-of-high-credit-card-interest-2a5e6c61?mod=rss_markets_main",
+  "published": "2026-12-25T20:00:00+00:00",
+  "seen": "2026-12-25T20:30:16+00:00"
+ },
+ {
   "id": "e9be5c996e1b",
   "source": "Financial Times",
   "lang": "en",
@@ -3286,17 +3297,6 @@
   "teaser": "Move underlines dilemma between encouraging employees to embrace the technology while grappling with rapid rise in bills",
   "link": "https://www.ft.com/content/0698c2d4-97f8-4730-b086-435755c6535b?syn-25a6b1a6=1",
   "published": "2026-12-23T05:00:03+00:00",
-  "seen": "2026-12-23T05:45:51+00:00"
- },
- {
-  "id": "93bdb8619d28",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "India’s Company Bond Rush Sets Stage for Record December Quarter",
-  "teaser": "India’s local-currency corporate bond market is heading for its record December-quarter sales as companies race to lock in borrowing costs in anticipation of further monetary tightening and higher yields.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-23/india-s-company-bond-rush-sets-stage-for-record-december-quarter",
-  "published": "2026-12-23T04:40:10+00:00",
   "seen": "2026-12-23T05:45:51+00:00"
  }
 ]
