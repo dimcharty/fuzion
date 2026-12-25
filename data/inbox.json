@@ -1,5 +1,27 @@
 [
  {
+  "id": "d0a16328571d",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "The Premium Card War Is Coming With a Steep Price Tag for American Express",
+  "teaser": "Card companies have stepped up their courtship of customers willing to pay $500 or more in annual fees.",
+  "link": "https://www.wsj.com/finance/the-premium-card-war-is-coming-with-a-steep-price-tag-for-american-express-f94a3bf5?mod=rss_markets_main",
+  "published": "2026-12-25T15:19:00+00:00",
+  "seen": "2026-12-25T16:30:21+00:00"
+ },
+ {
+  "id": "4712050cd530",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Gold to recover in 2027 after savage year-end sell-off, say Wall Street banks",
+  "teaser": "Easing US monetary policy along with continued demand from central banks and ETFs are likely to drive prices higher",
+  "link": "https://www.ft.com/content/785df7b2-734c-4cba-85da-c88e57dade7d?syn-25a6b1a6=1",
+  "published": "2026-12-25T14:00:08+00:00",
+  "seen": "2026-12-25T16:30:21+00:00"
+ },
+ {
   "id": "e2c0e5e6539b",
   "source": "Bloomberg",
   "lang": "en",
@@ -3276,27 +3298,5 @@
   "link": "https://www.bloomberg.com/news/articles/2026-12-23/soybeans-rise-on-brazil-weather-during-choppy-christmas-trade",
   "published": "2026-12-23T04:26:32+00:00",
   "seen": "2026-12-23T05:45:51+00:00"
- },
- {
-  "id": "001f0539f28f",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Trump Signals Skepticism With 10 Days to Sign or Veto US Chip Bill",
-  "teaser": "\"Bloomberg: The Asia Trade\" brings you everything you need to know to get ahead as the trading day begins in Asia. Bloomberg TV is live from Sydney with Haidi Stroud-Watts, getting insight and analysis from newsmakers and industry leaders on the biggest stories shaping global…",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-23/the-asia-trade-12-23-2026-video",
-  "published": "2026-12-23T04:17:35+00:00",
-  "seen": "2026-12-23T05:45:51+00:00"
- },
- {
-  "id": "4264a29d0152",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Chinese investors pile back into US stocks",
-  "teaser": "Purchases come as China’s holdings of Treasuries fall to lowest level since 2008",
-  "link": "https://www.ft.com/content/dfa70a36-81a8-4cef-8e94-4e3626e817fb?syn-25a6b1a6=1",
-  "published": "2026-12-23T04:07:40+00:00",
-  "seen": "2026-12-23T04:30:30+00:00"
  }
 ]
