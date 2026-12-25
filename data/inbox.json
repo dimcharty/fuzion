@@ -1,5 +1,16 @@
 [
  {
+  "id": "a4e4a56008d3",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Russia Reopens Crimea Bridge to Passenger Cars on Temporary Plan",
+  "teaser": "Russia has resumed road traffic across the Crimea Bridge under temporary traffic arrangements following damage sustained in Ukrainian attacks.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-25/russia-reopens-crimea-bridge-to-passenger-cars-on-temporary-plan",
+  "published": "2026-12-25T08:04:38+00:00",
+  "seen": "2026-12-25T08:30:42+00:00"
+ },
+ {
   "id": "9f1a8ff21cd6",
   "source": "Bloomberg",
   "lang": "en",
@@ -53,6 +64,17 @@
   "link": "https://www.ft.com/content/b86bd5f9-5c82-4830-8ddb-cb3d2fc12723?syn-25a6b1a6=1",
   "published": "2026-12-25T05:00:18+00:00",
   "seen": "2026-12-25T06:07:11+00:00"
+ },
+ {
+  "id": "a1962987aa1b",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Spectacular Northern Lights draw tourists during dark Nordic winter",
+  "teaser": "Norway and Iceland are among the countries experiencing a boom in visitors hoping to see the aurora borealis",
+  "link": "https://www.ft.com/content/338a835d-8787-47e4-a572-646c9b0bd20d?syn-25a6b1a6=1",
+  "published": "2026-12-25T05:00:18+00:00",
+  "seen": "2026-12-25T08:30:42+00:00"
  },
  {
   "id": "ea62bd695318",
@@ -3276,27 +3298,5 @@
   "link": "https://www.wsj.com/finance/currencies/asian-currencies-consolidate-ahead-of-major-u-s-data-bb279c9a?mod=rss_markets_main",
   "published": "2026-12-23T00:28:00+00:00",
   "seen": "2026-12-23T00:30:20+00:00"
- },
- {
-  "id": "c8d830d2963d",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "Nikkei Slips 0.3%, Dragged by Chip-Related Stocks",
-  "teaser": "Japanese stocks were lower amid concerns about higher energy costs and caution ahead of U.S. inflation data due later Wednesday.",
-  "link": "https://www.wsj.com/finance/stocks/nikkei-slips-0-3-dragged-by-chip-related-stocks-e70dffcf?mod=rss_markets_main",
-  "published": "2026-12-23T00:24:00+00:00",
-  "seen": "2026-12-23T00:30:20+00:00"
- },
- {
-  "id": "437d1477ae41",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
-  "teaser": "“If they can afford a $1,000 dog, they don’t need my help.”",
-  "link": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
-  "published": "2026-12-23T00:10:00+00:00",
-  "seen": "2026-12-23T04:30:30+00:00"
  }
 ]
