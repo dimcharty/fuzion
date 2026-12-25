@@ -1,5 +1,16 @@
 [
  {
+  "id": "e9be5c996e1b",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Finland says downed object was probably a Russian cruise missile",
+  "teaser": "Incident this week the latest in an escalating series of incursions by Moscow into Nato airspace",
+  "link": "https://www.ft.com/content/3e8bd92e-b0ad-4744-8a82-c7a07e742dc6?syn-25a6b1a6=1",
+  "published": "2026-12-25T18:54:11+00:00",
+  "seen": "2026-12-25T19:52:20+00:00"
+ },
+ {
   "id": "d0a16328571d",
   "source": "The Wall Street Journal",
   "lang": "en",
@@ -3286,17 +3297,6 @@
   "teaser": "India’s local-currency corporate bond market is heading for its record December-quarter sales as companies race to lock in borrowing costs in anticipation of further monetary tightening and higher yields.",
   "link": "https://www.bloomberg.com/news/articles/2026-12-23/india-s-company-bond-rush-sets-stage-for-record-december-quarter",
   "published": "2026-12-23T04:40:10+00:00",
-  "seen": "2026-12-23T05:45:51+00:00"
- },
- {
-  "id": "de99c84384ab",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Soybeans Rise on Brazil Weather During Choppy Christmas Trade",
-  "teaser": "Soybeans recovered some losses – after falling more than 2% on Tuesday – on expectations that hot and dry weather in Brazil could boost demand for US exports.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-23/soybeans-rise-on-brazil-weather-during-choppy-christmas-trade",
-  "published": "2026-12-23T04:26:32+00:00",
   "seen": "2026-12-23T05:45:51+00:00"
  }
 ]
