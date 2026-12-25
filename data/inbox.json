@@ -1,5 +1,126 @@
 [
  {
+  "id": "e2c0e5e6539b",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Everybody’s Business: In a Year of Runaway Inflation, Oil Prices Cool",
+  "teaser": "A prolonged war in Iran was expected to send oil prices soaring past $150 a barrel, with potentially devastating consequences for the global economy. So why hasn’t that happened? Javier Blas joins Stacey Vanek Smith and Max Chafkin on the Everybody’s Business podcast to discuss…",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-25/in-a-year-of-runaway-inflation-oil-prices-cool-video",
+  "published": "2026-12-25T11:10:06+00:00",
+  "seen": "2026-12-25T12:30:32+00:00"
+ },
+ {
+  "id": "f05441024efb",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "China’s Central Bank Flags Bond-Market Risks After Yields Slide",
+  "teaser": "China’s central bank highlighted risks in the bond market, saying it would closely monitor irrational trading by major investors — a sign of growing unease after a rally pushed yields to a record low.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-25/china-s-central-bank-flags-bond-market-risks-after-yields-slide",
+  "published": "2026-12-25T11:06:16+00:00",
+  "seen": "2026-12-25T12:30:32+00:00"
+ },
+ {
+  "id": "c0ba6f158abd",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Amazon opens door to AI shopping assistants despite ad revenue threat",
+  "teaser": "The ecommerce giant is partnering with AI agent Instinct to recommend Amazon products, and discussing tie-ins with Meta and OpenAI",
+  "link": "https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191?syn-25a6b1a6=1",
+  "published": "2026-12-25T11:00:08+00:00",
+  "seen": "2026-12-25T12:30:32+00:00"
+ },
+ {
+  "id": "43afb866fdc3",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Finland Says Missile It Shot Down Dec. 23 Was Likely Russian",
+  "teaser": "Finland said the missile its air force shot down in the country’s airspace on Wednesday was “highly likely” Russian.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-25/stubb-says-finland-shot-down-a-likely-russian-missile-this-week",
+  "published": "2026-12-25T10:58:42+00:00",
+  "seen": "2026-12-25T12:30:32+00:00"
+ },
+ {
+  "id": "7ee8bbda2f20",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Shake Shack Founder Danny Meyer: How Beef Is Sourced Around the World",
+  "teaser": "Restaurateur and founder of Shake Shack Danny Meyer tells Tracy Alloway and Joe Weisenthal on the Odd Lots podcast about how he sources beef for his restaurants around the world. (Source: Bloomberg)",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-25/shake-shack-founder-danny-meyer-how-beef-is-sourced-around-the-world",
+  "published": "2026-12-25T10:41:03+00:00",
+  "seen": "2026-12-25T12:30:32+00:00"
+ },
+ {
+  "id": "0924d77dfe3e",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "This Year’s Market Swings Were So Wild That Even Weatherproof Hedge Funds Were Hit",
+  "teaser": "Multimanager funds including Balyasny, Hudson Bay and Walleye were caught off guard in 2026 but tell investors they are responding.",
+  "link": "https://www.wsj.com/finance/investing/this-years-market-swings-were-so-wild-that-even-weatherproof-hedge-funds-were-hit-2ec096bf?mod=rss_markets_main",
+  "published": "2026-12-25T10:30:00+00:00",
+  "seen": "2026-12-25T12:30:32+00:00"
+ },
+ {
+  "id": "b53f8001f15f",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Danny Meyer on How Shake Shack Saved Eleven Madison Park",
+  "teaser": "How is McDonald’s restaurant decor “brilliantly designed for fast food”? On this episode of the Odd Lots podcast, restaurateur and founder of Shake Shack Danny Meyer tells Tracy Alloway and Joe Weisenthal about the science behind everything from color choices to furniture…",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-25/danny-meyer-on-how-shake-shack-saved-eleven-madison-park-my2uizv1",
+  "published": "2026-12-25T10:26:54+00:00",
+  "seen": "2026-12-25T12:30:32+00:00"
+ },
+ {
+  "id": "b014c62bab8d",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Danny Meyer on How Shake Shack Saved Eleven Madison Park",
+  "teaser": "Eleven Madison Park was featured in The World’s 50 Best Restaurants list in past years, but it was Shake Shack that kept the restaurant afloat years prior. On this episode of the Odd Lots podcast, restaurateur and founder of Shake Shack Danny Meyer tells Tracy Alloway and Joe…",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-25/danny-meyer-on-how-shake-shack-saved-eleven-madison-park",
+  "published": "2026-12-25T10:20:18+00:00",
+  "seen": "2026-12-25T12:30:32+00:00"
+ },
+ {
+  "id": "5316df165f4b",
+  "source": "MarketWatch",
+  "lang": "en",
+  "weight": 6,
+  "title": "Johnny Depp’s property portfolio: From L.A. and the Bahamas to a French estate",
+  "teaser": "Johnny Depp is the latest A-lister to invite cameras into his home for a probing documentary. These are some of his properties.",
+  "link": "https://www.marketwatch.com/story/johnny-depps-property-portfolio-from-l-a-and-the-bahamas-to-a-french-estate-21fa2581?mod=mw_rss_topstories",
+  "published": "2026-12-25T10:05:00+00:00",
+  "seen": "2026-12-25T12:30:32+00:00"
+ },
+ {
+  "id": "f4b17eed0cd8",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Shake Shake's Danny Meyer Tells Us How to Build a Restaurant Brand",
+  "teaser": "A conversation with the founder of Union Square Hospitality Group.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-25/shake-shake-s-danny-meyer-tells-us-how-to-build-a-restaurant-brand",
+  "published": "2026-12-25T09:00:27+00:00",
+  "seen": "2026-12-25T12:30:32+00:00"
+ },
+ {
+  "id": "876a5c6a3f95",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Odd Lots: Danny Meyer on Scaling Up Restaurants (Podcast)",
+  "teaser": "Danny Meyer opened his first restaurant, Union Square Cafe, in 1985. Over his four decades as a restaurateur, he’s had his fair share of successes — Shake Shack — and some failures, namely Tabla, an ahead-of-its-time Indian fine-dining restaurant. He recounts the ups and downs…",
+  "link": "https://www.bloomberg.com/news/audio/2026-12-25/odd-lots-danny-meyer-on-scaling-up-restaurants-podcast",
+  "published": "2026-12-25T09:00:00+00:00",
+  "seen": "2026-12-25T12:30:32+00:00"
+ },
+ {
   "id": "a4e4a56008d3",
   "source": "Bloomberg",
   "lang": "en",
@@ -152,6 +273,17 @@
   "link": "https://www.ft.com/content/a1c420b6-a0a0-48f5-8b28-5b22ade35aa2?syn-25a6b1a6=1",
   "published": "2026-12-24T22:09:34+00:00",
   "seen": "2026-12-24T23:28:52+00:00"
+ },
+ {
+  "id": "437d1477ae41",
+  "source": "MarketWatch",
+  "lang": "en",
+  "weight": 6,
+  "title": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
+  "teaser": "“If they can afford a $1,000 dog, they don’t need my help.”",
+  "link": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
+  "published": "2026-12-24T20:30:00+00:00",
+  "seen": "2026-12-25T12:30:32+00:00"
  },
  {
   "id": "8f266dcfa962",
@@ -3166,137 +3298,5 @@
   "link": "https://www.ft.com/content/14b9284d-d695-4181-9170-3ea171a21ad4?syn-25a6b1a6=1",
   "published": "2026-12-23T03:42:30+00:00",
   "seen": "2026-12-23T04:30:30+00:00"
- },
- {
-  "id": "389c8368e7ba",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "Wall Street Is Making More Money Than Ever on an Asian Stock Boom",
-  "teaser": "Banks are reaping fees, traders are signing office leases and it seems like everyone is seeking a piece of the AI-fueled boom in Asian markets.",
-  "link": "https://www.wsj.com/finance/wall-street-is-making-more-money-than-ever-on-an-asian-stock-boom-f304d7a6?mod=rss_markets_main",
-  "published": "2026-12-23T03:00:00+00:00",
-  "seen": "2026-12-23T04:30:30+00:00"
- },
- {
-  "id": "2d0c2cb15edd",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "India Rupee Extends Slide as Oil Rebounds, Inflows Slow",
-  "teaser": "The rupee fell for the fifth straight day, its longest losing streak in more than three months.",
-  "link": "https://www.bloomberg.com/news/newsletters/2026-12-23/india-rupee-extends-slide-as-oil-rebounds-inflows-slow",
-  "published": "2026-12-23T02:35:16+00:00",
-  "seen": "2026-12-23T04:30:30+00:00"
- },
- {
-  "id": "9fe536c172b5",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Clint Eastwood, actor and director, 1930-2026",
-  "teaser": "After making his name in westerns and action flicks, he later became an Oscar-winning director — and mayor of Carmel",
-  "link": "https://www.ft.com/content/493faa5e-5ad7-458f-98d6-a6fcc601a1db?syn-25a6b1a6=1",
-  "published": "2026-12-23T02:33:55+00:00",
-  "seen": "2026-12-23T04:30:30+00:00"
- },
- {
-  "id": "a02502a9a0f6",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Swap Traders Bet Taiwan Isn’t Done With Interest Rate Hikes Yet",
-  "teaser": "Markets are now fully pricing in another interest-rate increase from Taiwan’s central bank by the end of 2027, a shift from before last week’s policy decision, when expectations centered largely on a one-off hike.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-23/swap-traders-bet-taiwan-isn-t-done-with-interest-rate-hikes-yet",
-  "published": "2026-12-23T02:04:54+00:00",
-  "seen": "2026-12-23T02:25:15+00:00"
- },
- {
-  "id": "a002b9e1d9eb",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "Asian Stocks Mixed as Trump Expresses Skepticism on Chip Restrictions",
-  "teaser": "President Trump said the bill could harm the U.S. chip industry if it becomes law.",
-  "link": "https://www.wsj.com/finance/stocks/asian-stocks-mixed-as-trump-expresses-skepticism-on-chip-restrictions-2bdadd9d?mod=rss_markets_main",
-  "published": "2026-12-23T01:57:00+00:00",
-  "seen": "2026-12-23T02:25:15+00:00"
- },
- {
-  "id": "9080b3d75793",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "Oil Prices Mixed; Supply Surplus Likely to Limit Gains in 2027",
-  "teaser": "Oil prices were mixed. There have been escalating attacks by Iran and its allies against energy facilities and commercial shipping that threaten Middle Eastern exports.",
-  "link": "https://www.wsj.com/finance/commodities-futures/oil-prices-mixed-supply-surplus-likely-to-limit-gains-in-2027-d4f9f77a?mod=rss_markets_main",
-  "published": "2026-12-23T01:21:00+00:00",
-  "seen": "2026-12-23T02:25:15+00:00"
- },
- {
-  "id": "8abe7de08075",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "PwC international executives rush to limit damage from Japan accounting fraud",
-  "teaser": "Big Four accounting firm has repeatedly refused to sign off Nidec’s financial results",
-  "link": "https://www.ft.com/content/f5970bd7-1b66-427c-8b71-086f508b6278?syn-25a6b1a6=1",
-  "published": "2026-12-23T01:07:43+00:00",
-  "seen": "2026-12-23T02:25:15+00:00"
- },
- {
-  "id": "96929d17bfe6",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Ping-Pong Trades Swell Premiums in World’s No. 1 Warrants Market",
-  "teaser": "In the Hong Kong warrants market, the biggest of its kind in the world, the premium that investors pay to own heavily traded securities comes with a twist — and a buyer-beware warning.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-23/ping-pong-trades-swell-premiums-in-world-s-no-1-warrants-market",
-  "published": "2026-12-23T01:01:16+00:00",
-  "seen": "2026-12-23T02:25:15+00:00"
- },
- {
-  "id": "d53cd404fd11",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "Gold Ticks Higher as Key U.S. Data Loom",
-  "teaser": "Gold was 0.1% higher in early Asian trade, battling pressure from a rebound in oil prices that is giving markets more reason to bet on higher interest rates.",
-  "link": "https://www.wsj.com/finance/commodities-futures/gold-ticks-higher-as-key-u-s-data-loom-bcade0ae?mod=rss_markets_main",
-  "published": "2026-12-23T00:39:00+00:00",
-  "seen": "2026-12-23T02:25:15+00:00"
- },
- {
-  "id": "9bfe22131ac0",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "More Australians Selling Homes at Loss",
-  "teaser": "More Australians are having to offload their homes at a loss as a plummeting property market slashes the value of houses and apartments. More than 5% of sales in the three months through September were made for less than the purchase price, according to a report from property…",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-23/more-australians-selling-homes-at-loss-video",
-  "published": "2026-12-23T00:36:24+00:00",
-  "seen": "2026-12-23T02:25:15+00:00"
- },
- {
-  "id": "2031527f4f63",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
-  "teaser": "“I cannot get my head around spending.”",
-  "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
-  "published": "2026-12-23T00:30:00+00:00",
-  "seen": "2026-12-23T02:25:15+00:00"
- },
- {
-  "id": "7ed001cf0faf",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "Asian Currencies Consolidate Ahead of Major U.S. Data",
-  "teaser": "Asian currencies consolidated against the dollar in early trade ahead of major U.S. data, due out later today.",
-  "link": "https://www.wsj.com/finance/currencies/asian-currencies-consolidate-ahead-of-major-u-s-data-bb279c9a?mod=rss_markets_main",
-  "published": "2026-12-23T00:28:00+00:00",
-  "seen": "2026-12-23T00:30:20+00:00"
  }
 ]
