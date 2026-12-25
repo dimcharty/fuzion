@@ -1,5 +1,65 @@
 [
  {
+  "id": "7527761f7d64",
+  "source": "Економічна правда",
+  "link": "https://epravda.com.ua/biznes/nibulon-rozpochav-noviy-etap-restrukturizaciji-borgiv-829077/",
+  "title_uk": "«Нібулон» розпочав новий етап реструктуризації кредитів",
+  "summary_uk": "Українська агрокомпанія «Нібулон» перейшов до нового етапу реструктуризації боргу, залучивши до процесу FinPoint і Dragon Capital. Компанія заявляє, що прагне врахувати інтереси кредиторів і зберегти власну фінансову стійкість.",
+  "category": "ukraine",
+  "published": "2026-12-24T13:46:00+00:00",
+  "added": "2026-12-25T00:30:12+00:00"
+ },
+ {
+  "id": "c9e9dc4c6ffa",
+  "source": "Financial Times",
+  "link": "https://www.ft.com/content/d4ebd31b-71fc-40e4-ad87-a67610f14a85?syn-25a6b1a6=1",
+  "title_uk": "Консолідація в галузі управління активами досягла рекордного обсягу",
+  "summary_uk": "Сукупна вартість угод зі злиття та поглинання серед компаній з управління активами вийшла на історичний максимум. Під тиском на прибутковість гравці галузі купують інші компанії, щоб диверсифікувати бізнес.",
+  "category": "companies",
+  "published": "2026-12-24T13:00:08+00:00",
+  "added": "2026-12-25T00:30:12+00:00"
+ },
+ {
+  "id": "91cdaf7e4932",
+  "source": "Bloomberg",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-24/deep-junk-bond-spreads-at-recession-levels-seen-as-a-false-alarm",
+  "title_uk": "Спреди найризикованіших облігацій США сягнули рівнів рецесії, але аналітики не бачать загрози",
+  "summary_uk": "У найнижчому сегменті американського ринку високодохідних корпоративних облігацій спреди розширилися до значень, які зазвичай супроводжують рецесію. Втім, аналітики низки компаній, зокрема Boston Consulting Group, вважають цей сигнал хибним щодо стану економіки.",
+  "category": "markets",
+  "published": "2026-12-24T13:00:00+00:00",
+  "added": "2026-12-25T00:30:12+00:00"
+ },
+ {
+  "id": "4d2139f49097",
+  "source": "Bloomberg",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-24/ares-fund-to-acquire-green-energy-investor-xplr-for-1-billion",
+  "title_uk": "Фонд Ares купить власника відновлюваної енергетики XPLR Infrastructure приблизно за $1 млрд",
+  "summary_uk": "Структури інфраструктурного фонду Ares Infrastructure Equity домовилися придбати XPLR Infrastructure LP — власника активів відновлюваної енергетики в різних штатах США. Сума угоди становить близько $1 млрд.",
+  "category": "companies",
+  "published": "2026-12-24T13:04:22+00:00",
+  "added": "2026-12-25T00:30:12+00:00"
+ },
+ {
+  "id": "beaac69daf6d",
+  "source": "The Wall Street Journal",
+  "link": "https://www.wsj.com/finance/stocks/u-s-stocks-climb-as-santa-rally-window-opens-1151efde?mod=rss_markets_main",
+  "title_uk": "Фондовий ринок США завершив скорочену передріздвяну сесію зростанням",
+  "summary_uk": "Американські акції закрили короткий торговий день 24 грудня в плюсі: інвестори позитивно сприйняли продовження торговельного перемир'я Білого дому з Китаєм на шість місяців. Ринок увійшов у традиційний період так званого «різдвяного ралі».",
+  "category": "markets",
+  "published": "2026-12-24T18:42:00+00:00",
+  "added": "2026-12-25T00:30:12+00:00"
+ },
+ {
+  "id": "e5395af65b32",
+  "source": "Financial Times",
+  "link": "https://www.ft.com/content/a1c420b6-a0a0-48f5-8b28-5b22ade35aa2?syn-25a6b1a6=1",
+  "title_uk": "Трамп не ветуватиме закон про експортні обмеження на ШІ-чипи для Китаю",
+  "summary_uk": "Президент США заявив, що не накладатиме вето на законопроєкт про контроль експорту чипів для штучного інтелекту до Китаю, хоча визнав, що це створить чимало проблем. Рішення ухвалюють на тлі нестійкого торговельного перемир'я між Вашингтоном і Пекіном.",
+  "category": "policy",
+  "published": "2026-12-24T22:09:34+00:00",
+  "added": "2026-12-25T00:30:12+00:00"
+ },
+ {
   "id": "b6cf2d489b27",
   "source": "MarketWatch",
   "link": "https://www.marketwatch.com/story/diesel-drops-below-5-a-gallon-for-the-first-time-since-the-summer-easing-inflation-fears-f2ba2f20?mod=mw_rss_topstories",
@@ -1201,86 +1261,5 @@
   "category": "markets",
   "published": "2026-12-21T01:02:00+00:00",
   "added": "2026-12-21T08:30:04+00:00"
- },
- {
-  "id": "5c5b47d09a22",
-  "source": "Bloomberg",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-21/china-becomes-even-more-dependent-on-us-ethane-due-to-iran-war",
-  "title_uk": "Через війну з Іраном Китай ще більше залежить від етану зі США",
-  "summary_uk": "Імпорт американського етану до Китаю цього року різко зріс, бо війна порушила постачання з Близького Сходу. У результаті Пекін став залежнішим від Вашингтона в постачанні цієї сировини для нафтохімії.",
-  "category": "energy",
-  "published": "2026-12-21T03:58:53+00:00",
-  "added": "2026-12-21T08:30:04+00:00"
- },
- {
-  "id": "ca999879410f",
-  "source": "Bloomberg",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-21/copper-extends-rebound-on-weaker-dollar-and-supply-disruptions",
-  "title_uk": "Мідь продовжує відновлення після річного мінімуму",
-  "summary_uk": "Ціна міді зростає вже не першу сесію після падіння до найнижчого рівня за рік. Попит підтримує слабший долар, а зупинка шахти Anglo American у Чилі посилила побоювання щодо пропозиції металу на світовому ринку.",
-  "category": "markets",
-  "published": "2026-12-21T02:35:38+00:00",
-  "added": "2026-12-21T08:30:04+00:00"
- },
- {
-  "id": "3b334cee5382",
-  "source": "Financial Times",
-  "link": "https://www.ft.com/content/ee7e6b66-1ce8-4332-a127-f5903b5d11e0?syn-25a6b1a6=1",
-  "title_uk": "ЄС перегляне угоди про вільну торгівлю, щоб виявити приховані бар'єри",
-  "summary_uk": "Єврокомісар Марош Шефчович повідомив FT, що Брюссель хоче перевірити чинні торговельні угоди на наявність прихованих перешкод. Мета — не допустити з іншими країнами такого дефіциту торгівлі, як із Китаєм, де він сягає близько €1 млрд на день.",
-  "category": "policy",
-  "published": "2026-12-21T05:00:13+00:00",
-  "added": "2026-12-21T08:30:04+00:00"
- },
- {
-  "id": "712e41211b4e",
-  "source": "Financial Times",
-  "link": "https://www.ft.com/content/81145e9f-60c9-48e9-9015-5d350969cbbc?syn-25a6b1a6=1",
-  "title_uk": "FT: Абрамович допоміг Кремлю створити мережу обходу санкцій",
-  "summary_uk": "За даними співрозмовників Financial Times, колишній власник «Челсі» Роман Абрамович відіграв ключову роль у становленні A7 — структури, яку видання описує як мережу відмивання грошей і головний канал іноземних платежів Росії. Для України це питання ефективності санкцій проти Росії.",
-  "category": "policy",
-  "published": "2026-12-21T05:00:04+00:00",
-  "added": "2026-12-21T08:30:04+00:00"
- },
- {
-  "id": "digest-2026-12-21",
-  "kind": "digest",
-  "category": "digest",
-  "title_uk": "Ранковий дайджест: 21 грудня",
-  "summary_uk": "Три головні події фінансового світу за минулу добу.",
-  "source": "Fuzion Societe",
-  "link": "https://t.me/fuzionsoc",
-  "items": [
-   {
-    "title_uk": "Нафта дорожчає через ризики перебоїв постачання на Близькому Сході",
-    "summary_uk": "На ранніх азійських торгах ціни на нафту пішли вгору: інвестори побоюються збоїв у постачанні з Близькосхідного регіону.",
-    "source": "The Wall Street Journal",
-    "link": "https://www.wsj.com/finance/commodities-futures/oil-rises-amid-concerns-over-supply-disruptions-in-middle-east-1890561c?mod=rss_markets_main"
-   },
-   {
-    "title_uk": "Японські виробники обладнання для чипів дешевшають через нові обмеження США",
-    "summary_uk": "Сенат США ухвалив закон про експортний контроль ШІ-чипів і обладнання, тож ринок чекає тиску на японські компанії щодо поставок у Китай.",
-    "source": "Bloomberg",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-21/japan-chip-gear-stocks-fall-on-concern-over-us-export-controls"
-   },
-   {
-    "title_uk": "НБУ за тиждень продав на міжбанку майже 1,6 млрд доларів",
-    "summary_uk": "З 14 по 18 грудня Нацбанк продав на міжбанківському ринку 1,59 млрд дол., а купив лише 0,8 млн дол.",
-    "source": "Економічна правда",
-    "link": "https://epravda.com.ua/finances/nacbank-znovu-prodav-ponad-milyard-dolariv-na-mizhbanku-828902/"
-   }
-  ],
-  "published": "2026-12-21T05:45:34+00:00",
-  "added": "2026-12-21T05:45:34+00:00"
- },
- {
-  "id": "87e341c22661",
-  "source": "Financial Times",
-  "link": "https://www.ft.com/content/24659e1c-618d-406c-94f8-df24e8de44bd?syn-25a6b1a6=1",
-  "title_uk": "Китайська галузь штучного інтелекту переживає період песимізму",
-  "summary_uk": "За даними Financial Times, у китайському секторі ШІ панують похмурі настрої. Низка невдач суттєво послабила здатність місцевих розробників встигати за дедалі потужнішими американськими моделями.",
-  "category": "companies",
-  "published": "2026-12-20T18:00:01+00:00",
-  "added": "2026-12-21T04:30:03+00:00"
  }
 ]
