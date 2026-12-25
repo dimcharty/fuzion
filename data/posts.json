@@ -1,5 +1,25 @@
 [
  {
+  "id": "d0a16328571d",
+  "source": "The Wall Street Journal",
+  "link": "https://www.wsj.com/finance/the-premium-card-war-is-coming-with-a-steep-price-tag-for-american-express-f94a3bf5?mod=rss_markets_main",
+  "title_uk": "Боротьба за преміальні картки може дорого обійтися American Express",
+  "summary_uk": "Емітенти платіжних карток у США активніше змагаються за клієнтів, готових платити від $500 на рік за обслуговування. Для American Express, яка давно спирається на цей сегмент, загострення конкуренції може означати значні витрати.",
+  "category": "companies",
+  "published": "2026-12-25T15:19:00+00:00",
+  "added": "2026-12-25T20:30:01+00:00"
+ },
+ {
+  "id": "4712050cd530",
+  "source": "Financial Times",
+  "link": "https://www.ft.com/content/785df7b2-734c-4cba-85da-c88e57dade7d?syn-25a6b1a6=1",
+  "title_uk": "Банки Уолл-стріт очікують відновлення золота у 2027 році після різкого падіння наприкінці року",
+  "summary_uk": "Великі банки Уолл-стріт вважають, що після різкого розпродажу в останні тижні року золото може знову подорожчати у 2027-му. Серед чинників вони називають пом'якшення монетарної політики США та стабільний попит з боку центробанків і біржових фондів (ETF).",
+  "category": "markets",
+  "published": "2026-12-25T14:00:08+00:00",
+  "added": "2026-12-25T20:30:01+00:00"
+ },
+ {
   "id": "0924d77dfe3e",
   "source": "The Wall Street Journal",
   "link": "https://www.wsj.com/finance/investing/this-years-market-swings-were-so-wild-that-even-weatherproof-hedge-funds-were-hit-2ec096bf?mod=rss_markets_main",
@@ -1261,26 +1281,6 @@
   "summary_uk": "Ринок приватного кредиту витримав складний 2026 рік, пише The Economist. Водночас кількість дефолтів збільшується, і це загрожує сектору новими труднощами. Подробиці — в оригінальній статті.",
   "category": "markets",
   "published": "2026-12-21T13:45:56+00:00",
-  "added": "2026-12-22T00:30:11+00:00"
- },
- {
-  "id": "050256b2c82c",
-  "source": "MarketWatch",
-  "link": "https://www.marketwatch.com/story/alphabets-stock-gets-a-much-needed-jolt-from-rapid-fire-ai-launches-e8eedc5c?mod=mw_rss_topstories",
-  "title_uk": "Акції Alphabet підскочили після серії запусків ШІ-продуктів",
-  "summary_uk": "Вихід Gemini Agent та нових моделей штучного інтелекту підтримав акції материнської компанії Google. Для Alphabet 2026 рік на біржі був млявим, і швидкі релізи допомагають змінити настрій інвесторів.",
-  "category": "companies",
-  "published": "2026-12-21T18:02:00+00:00",
-  "added": "2026-12-22T00:30:11+00:00"
- },
- {
-  "id": "d34bd1233643",
-  "source": "MarketWatch",
-  "link": "https://www.marketwatch.com/story/washingtons-on-track-to-curb-foreign-access-to-ai-chips-what-it-means-for-nvidia-and-the-u-s-china-trade-truce-a449ba26?mod=mw_rss_topstories",
-  "title_uk": "Конгрес США наближається до обмеження доступу іноземців до ШІ-чипів",
-  "summary_uk": "Палата представників голосує за пакет правил експортного контролю на чипи для штучного інтелекту, який Сенат схвалив минулими вихідними. Ухвалення закону може вплинути на бізнес Nvidia та на торговельне перемир'я між США і Китаєм.",
-  "category": "policy",
-  "published": "2026-12-21T16:10:00+00:00",
   "added": "2026-12-22T00:30:11+00:00"
  }
 ]
