@@ -1,5 +1,16 @@
 [
  {
+  "id": "709ba108a71b",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Japan to Cut 2-Year Sales, Boost Retail Bonds For FY 2027",
+  "teaser": "Japan aims to reduce issuance of two-year bonds, ramp up retail bond sales and boost sales of discount bills under a finance ministry plan for the next fiscal year starting April.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-25/japan-to-cut-2-year-sales-boost-retail-bonds-for-fiscal-2027",
+  "published": "2026-12-25T00:22:02+00:00",
+  "seen": "2026-12-25T04:30:20+00:00"
+ },
+ {
   "id": "3e3c8aaf1a2a",
   "source": "Bloomberg",
   "lang": "en",
@@ -42,6 +53,17 @@
   "link": "https://www.bloomberg.com/news/videos/2026-12-24/bloomberg-news-now-video-my1zl6as",
   "published": "2026-12-24T20:00:49+00:00",
   "seen": "2026-12-24T20:30:10+00:00"
+ },
+ {
+  "id": "4718b0985066",
+  "source": "MarketWatch",
+  "lang": "en",
+  "weight": 6,
+  "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
+  "teaser": "“My father has diabetes, my mother has arthritis, and neither has long-term-care insurance.”",
+  "link": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
+  "published": "2026-12-24T19:30:00+00:00",
+  "seen": "2026-12-25T04:30:20+00:00"
  },
  {
   "id": "a4706cb61cce",
@@ -3275,28 +3297,6 @@
   "teaser": "Tanger President and CEO Stephen Yalof says shoppers are continuing to visit Tanger locations and spend during the holiday season despite inflation, high gas prices and lingering tariff effects. He points to Nordstrom Rack’s appeal—brands consumers love at attractive prices—as a…",
   "link": "https://www.bloomberg.com/news/videos/2026-12-22/yalof-says-shoppers-are-relentless-despite-headwinds-video",
   "published": "2026-12-22T22:38:32+00:00",
-  "seen": "2026-12-23T00:30:20+00:00"
- },
- {
-  "id": "0fdf7859b4fa",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Inside NATO, Palantir Faces Rivals and Mistrust Over AI-Assisted Targeting",
-  "teaser": "At Latvia’s largest military base, a NATO experiment is trying to deliver a faster and more lethal version of war without harming civilians. Katrina Manson reports. (Source: Bloomberg)",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-22/inside-nato-palantir-faces-rivals-and-mistrust-over-ai-assisted-targeting",
-  "published": "2026-12-22T22:34:42+00:00",
-  "seen": "2026-12-23T00:30:20+00:00"
- },
- {
-  "id": "f8b20d607e8d",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Rob Meyerson Calls SpaceX’s Starship Double Catch Transformational for Reusable Spaceflight",
-  "teaser": "SpaceX completed the first recovery of both parts of its Starship rocket in one mission, catching the booster at the launch tower and landing the spacecraft at the launch pad. Rob Meyerson, former Blue Origin President and Interlune CEO, called the achievement breathtaking and…",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-22/meyerson-spacex-double-catch-transforms-spaceflight-video",
-  "published": "2026-12-22T22:32:44+00:00",
   "seen": "2026-12-23T00:30:20+00:00"
  }
 ]
