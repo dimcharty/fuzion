@@ -1,5 +1,16 @@
 [
  {
+  "id": "3e3c8aaf1a2a",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Japan Stock Foreign Inflows Set for 13-Year High in 2026",
+  "teaser": "Foreign investors this year are on track to buy the most Japanese stocks since 2013, and some strategists are expecting the trend to continue next year as the global AI rally loses momentum.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-24/japan-stock-foreign-inflows-set-for-13-year-high-in-2026",
+  "published": "2026-12-24T23:31:33+00:00",
+  "seen": "2026-12-25T00:30:47+00:00"
+ },
+ {
   "id": "00539f235795",
   "source": "Bloomberg",
   "lang": "en",
@@ -55,6 +66,28 @@
   "seen": "2026-12-24T20:30:10+00:00"
  },
  {
+  "id": "033d6d53bccb",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Новини 24 грудня: зимова тисяча, гроші Світового банку та борги \"Нібулону\"",
+  "teaser": "",
+  "link": "https://epravda.com.ua/finances/novini-24-grudnya-zimovi-viplati-svitoviy-bank-i-borgi-nibulonu-829095/",
+  "published": "2026-12-24T19:00:00+00:00",
+  "seen": "2026-12-25T00:30:47+00:00"
+ },
+ {
+  "id": "f83de22b59d2",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Кабмін хоче зайти у 2027 рік \"у кредит\"",
+  "teaser": "",
+  "link": "https://epravda.com.ua/finances/derzhavniy-byudzhet-minfin-zaluchit-do-25-mlrd-grn-ponadplanovih-pozik-829094/",
+  "published": "2026-12-24T18:45:00+00:00",
+  "seen": "2026-12-25T00:30:47+00:00"
+ },
+ {
   "id": "beaac69daf6d",
   "source": "The Wall Street Journal",
   "lang": "en",
@@ -97,6 +130,17 @@
   "link": "https://www.wsj.com/finance/stocks/trade-truce-helps-extend-stock-rally-7bc092bb?mod=rss_markets_main",
   "published": "2026-12-24T18:21:00+00:00",
   "seen": "2026-12-24T18:47:04+00:00"
+ },
+ {
+  "id": "cd28ea2fe082",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Лівий берег Києва поступово виходить із масштабного знеструмлення",
+  "teaser": "",
+  "link": "https://epravda.com.ua/energetika/na-livomu-berezi-kiyeva-povernuli-svitlo-300-tisyacham-zhiteliv-829093/",
+  "published": "2026-12-24T18:15:00+00:00",
+  "seen": "2026-12-25T00:30:47+00:00"
  },
  {
   "id": "9ed8bcd8bfce",
@@ -143,6 +187,17 @@
   "seen": "2026-12-24T18:47:04+00:00"
  },
  {
+  "id": "d33f06308fda",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Суд відправив Олійника під варту у справі про захист підстанцій",
+  "teaser": "",
+  "link": "https://epravda.com.ua/power/antikorupciyniy-sud-zapobizhniy-zahid-dlya-ekszastupnika-ministra-oliynika-829092/",
+  "published": "2026-12-24T18:00:00+00:00",
+  "seen": "2026-12-25T00:30:47+00:00"
+ },
+ {
   "id": "b6cf2d489b27",
   "source": "MarketWatch",
   "lang": "en",
@@ -176,6 +231,28 @@
   "seen": "2026-12-24T18:47:04+00:00"
  },
  {
+  "id": "460af726d9c3",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Графіки відключень будуть і на Різдво: які обсяги",
+  "teaser": "",
+  "link": "https://epravda.com.ua/energetika/energetika-ukrajini-pogodinni-vidklyuchennya-elektroenergiji-25-grudnya-829091/",
+  "published": "2026-12-24T17:50:00+00:00",
+  "seen": "2026-12-25T00:30:47+00:00"
+ },
+ {
+  "id": "ac9c0985ce2f",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Укрзалізниця у грудні недорахувалася майже 40% торішнього експорту зерна",
+  "teaser": "",
+  "link": "https://epravda.com.ua/infrastruktura/zaliznichni-perevezennya-zerna-eksport-za-gruden-skorotivsya-na-39-829090/",
+  "published": "2026-12-24T17:20:00+00:00",
+  "seen": "2026-12-25T00:30:47+00:00"
+ },
+ {
   "id": "3781b29ab5b6",
   "source": "The Wall Street Journal",
   "lang": "en",
@@ -185,6 +262,17 @@
   "link": "https://www.wsj.com/opinion/a-blue-wave-french-riots-yen-and-a-year-to-remember-1511bbcc?mod=rss_markets_main",
   "published": "2026-12-24T16:50:00+00:00",
   "seen": "2026-12-24T18:47:04+00:00"
+ },
+ {
+  "id": "c9d5cb86b720",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Фонд енергоефективності відновив прийом заявок за програмою \"Енергодім\"",
+  "teaser": "Фонд енергоефективності відновив прийом заявок на держпідтримку з енергомодернізації будинків та відновлення пошкодженого житла.",
+  "link": "https://epravda.com.ua/biznes/fond-energoefektivnosti-vidnoviv-priyom-zayavok-za-programoyu-energodim-829089/",
+  "published": "2026-12-24T16:50:00+00:00",
+  "seen": "2026-12-25T00:30:47+00:00"
  },
  {
   "id": "6faff7b8cf3b",
@@ -3210,93 +3298,5 @@
   "link": "https://www.bloomberg.com/news/videos/2026-12-22/meyerson-spacex-double-catch-transforms-spaceflight-video",
   "published": "2026-12-22T22:32:44+00:00",
   "seen": "2026-12-23T00:30:20+00:00"
- },
- {
-  "id": "b9f113f81ac0",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Asian Stocks Rise as Trump Cautious on Chip Curbs: Markets Wrap",
-  "teaser": "Asian stocks opened higher and US equity futures rose after President Donald Trump signaled skepticism toward a congressional bill tightening US chip export controls.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-22/stock-market-today-dow-s-p-live-updates",
-  "published": "2026-12-22T22:05:38+00:00",
-  "seen": "2026-12-23T00:30:20+00:00"
- },
- {
-  "id": "b54b831a02bf",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "Wall Street’s Greatest Fear for 2027? AI-Powered Cyberattacks",
-  "teaser": "A spate of recent breaches prompts warnings that the worst has yet to come and weighs on stock prices.",
-  "link": "https://www.wsj.com/finance/stocks/wall-streets-greatest-fear-for-2027-ai-powered-cyberattacks-3c1c2cf8?mod=rss_markets_main",
-  "published": "2026-12-22T22:01:00+00:00",
-  "seen": "2026-12-23T00:30:20+00:00"
- },
- {
-  "id": "6fc3315d914e",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "What China Is Doing to Save Its Stock Market",
-  "teaser": "Beijing is stepping up efforts to support its stock market, a crucial source of funding for its AI ambitions. Can its “National Team” restore investor confidence? (Source: Bloomberg)",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-22/china-s-market-rescue-squad-video",
-  "published": "2026-12-22T22:00:59+00:00",
-  "seen": "2026-12-23T00:30:20+00:00"
- },
- {
-  "id": "644aa618d55c",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Venezuela Grants Shell Exploration License for Offshore Field",
-  "teaser": "Venezuela granted Shell Plc exploration rights to a large offshore natural gas field, expanding the energy giant’s presence in the South American country.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-22/venezuela-grants-shell-exploration-license-for-offshore-field",
-  "published": "2026-12-22T21:59:22+00:00",
-  "seen": "2026-12-23T00:30:20+00:00"
- },
- {
-  "id": "4718b0985066",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
-  "teaser": "“My father has diabetes, my mother has arthritis, and neither has long-term-care insurance.”",
-  "link": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
-  "published": "2026-12-22T21:45:00+00:00",
-  "seen": "2026-12-22T22:00:24+00:00"
- },
- {
-  "id": "afc01a4073d0",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "U.S. Stocks Fall as AI, War Worries Return",
-  "teaser": "U.S. stocks fell as the return of artificial-intelligence and Strait of Hormuz jitters moderated recent gains.",
-  "link": "https://www.wsj.com/finance/stocks/u-s-stocks-fall-as-ai-war-worries-return-fe9a0384?mod=rss_markets_main",
-  "published": "2026-12-22T21:39:00+00:00",
-  "seen": "2026-12-22T22:00:24+00:00"
- },
- {
-  "id": "802a3dc1b7c9",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Nike May Cut Ties With NBA Star LeBron James",
-  "teaser": "Nike Inc. has held discussions about cutting ties with NBA star LeBron James over his involvement in the Futures Basketball League, a competitor to the company's own youth organization. The company just ended its 20-year endorsement deal with basketball star Kevin Durant.…",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-22/nike-may-cut-ties-with-nba-star-lebron-james-video",
-  "published": "2026-12-22T21:16:16+00:00",
-  "seen": "2026-12-22T22:00:24+00:00"
- },
- {
-  "id": "706a3271b105",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Brookfield Sells Google-Tied Hydropower Stake for $3 Billion",
-  "teaser": "Brookfield Asset Management Ltd. is selling the bulk of its stake in Google-anchored hydropower-generating facilities in Pennsylvania for about $3 billion.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-22/brookfield-sells-google-tied-hydropower-stake-for-3-billion",
-  "published": "2026-12-22T21:01:21+00:00",
-  "seen": "2026-12-22T22:00:24+00:00"
  }
 ]
