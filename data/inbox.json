@@ -22,6 +22,72 @@
   "seen": "2026-12-25T05:45:54+00:00"
  },
  {
+  "id": "5a6588cb49dd",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Wine investors toast gains after three years in the red",
+  "teaser": "Michael Burry’s endorsement helps restore confidence in market for vintage champagne and burgundy",
+  "link": "https://www.ft.com/content/2d1b119a-1bb0-496f-bd37-99b7246084e0?syn-25a6b1a6=1",
+  "published": "2026-12-25T05:00:18+00:00",
+  "seen": "2026-12-25T06:07:11+00:00"
+ },
+ {
+  "id": "65e9995426c7",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "There’s a reason we return to old films at Christmas",
+  "teaser": "This is the season for temporarily liberating ourselves from the tyranny of the new",
+  "link": "https://www.ft.com/content/b2e4dc72-af16-46d4-8bde-b4e7d7ee10c5",
+  "published": "2026-12-25T05:00:18+00:00",
+  "seen": "2026-12-25T06:07:11+00:00"
+ },
+ {
+  "id": "fb4680330a4d",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Energy-importing countries paid $680bn extra for fuel in 2026",
+  "teaser": "Iran war and Ukrainian attacks on Russian oil infrastructure pushed up costs",
+  "link": "https://www.ft.com/content/b86bd5f9-5c82-4830-8ddb-cb3d2fc12723?syn-25a6b1a6=1",
+  "published": "2026-12-25T05:00:18+00:00",
+  "seen": "2026-12-25T06:07:11+00:00"
+ },
+ {
+  "id": "ea62bd695318",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Can Oxford’s great library adapt to the AI era?",
+  "teaser": "As technology reshapes learning, the Bodleian remains committed to the benefits of paper, silence and scholarly community",
+  "link": "https://www.ft.com/content/1e5a58b7-654c-4abc-931c-a4e69424f444?syn-25a6b1a6=1",
+  "published": "2026-12-25T05:00:09+00:00",
+  "seen": "2026-12-25T06:07:11+00:00"
+ },
+ {
+  "id": "7d337ad54e9c",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "How the Gulf conflict reshaped the global airline map",
+  "teaser": "Airspace closures and rerouted flights have led to carriers adding millions of extra miles and billions to their costs",
+  "link": "https://www.ft.com/content/c2af9c85-6309-4352-8c4b-81d9dcb165a7?syn-25a6b1a6=1",
+  "published": "2026-12-25T05:00:09+00:00",
+  "seen": "2026-12-25T06:07:11+00:00"
+ },
+ {
+  "id": "882b89926d8e",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Suite spot: how 5-star hotels are bucking luxury downturn",
+  "teaser": "Prices at world’s most opulent destinations soar even as high-end fashion labels struggle with weaker demand",
+  "link": "https://www.ft.com/content/3dbeb85c-6d1f-43d0-bca5-5f2704f2e2ab?syn-25a6b1a6=1",
+  "published": "2026-12-25T05:00:09+00:00",
+  "seen": "2026-12-25T06:07:11+00:00"
+ },
+ {
   "id": "709ba108a71b",
   "source": "Bloomberg",
   "lang": "en",
@@ -3232,71 +3298,5 @@
   "link": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
   "published": "2026-12-23T00:10:00+00:00",
   "seen": "2026-12-23T04:30:30+00:00"
- },
- {
-  "id": "d493cc5a5ae4",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Gold Holds Three-Day Drop as Higher Oil Fans Inflation Risks",
-  "teaser": "Gold held a decline as concerns deepened over rising oil prices and further interest-rate hikes by the Federal Reserve.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-22/gold-holds-three-day-drop-as-higher-oil-fans-inflation-risks",
-  "published": "2026-12-22T23:55:51+00:00",
-  "seen": "2026-12-23T00:30:20+00:00"
- },
- {
-  "id": "9359a9f15fec",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Grab to Hike Singapore Customer Fees to Fund Worker Pensions",
-  "teaser": "Grab Holdings Ltd. will raise platform fees for users in Singapore from Jan. 1, citing higher mandatory pension contributions for gig workers.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-22/grab-to-hike-singapore-customer-fees-to-fund-worker-pensions",
-  "published": "2026-12-22T23:36:18+00:00",
-  "seen": "2026-12-23T00:30:20+00:00"
- },
- {
-  "id": "ba8630aac8d5",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Woodside Ships First LNG From $12.5 Billion Scarborough Project",
-  "teaser": "Woodside Energy Group Ltd. shipped the first liquefied natural gas cargo from its $12.5 billion Scarborough project, a key part of the Australian producer’s plans to increase sales volumes by about a third by 2032.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-22/woodside-ships-first-lng-from-12-5-billion-scarborough-project",
-  "published": "2026-12-22T23:20:13+00:00",
-  "seen": "2026-12-23T00:30:20+00:00"
- },
- {
-  "id": "992805180851",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Latest Oil Market News and Analysis for Dec. 23",
-  "teaser": "Oil steadied — after surging more than 3% on Tuesday — as a rise in attacks on shipping in the Middle East threatened to curtail supplies.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-22/latest-oil-market-news-and-analysis-for-dec-23",
-  "published": "2026-12-22T23:02:40+00:00",
-  "seen": "2026-12-23T00:30:20+00:00"
- },
- {
-  "id": "e0767640b576",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Trump says he will discuss US military aid to Israel with Gadi Eisenkot",
-  "teaser": "US president’s comments raise questions about plan to end $3.8bn annual subsidy by the end of the year",
-  "link": "https://www.ft.com/content/2d65f671-24d0-4da1-8c87-6622fef0db52?syn-25a6b1a6=1",
-  "published": "2026-12-22T22:53:27+00:00",
-  "seen": "2026-12-23T00:30:20+00:00"
- },
- {
-  "id": "41f0bb7a263a",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "The WSJ Dollar Index Falls 0.02% to 100.39",
-  "teaser": "The WSJ Dollar Index fell slightly, down for two consecutive trading days.",
-  "link": "https://www.wsj.com/finance/currencies/yen-may-weaken-vs-some-currencies-amid-risk-appetite-43112eea?mod=rss_markets_main",
-  "published": "2026-12-22T22:47:00+00:00",
-  "seen": "2026-12-23T20:30:25+00:00"
  }
 ]
