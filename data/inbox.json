@@ -1,5 +1,137 @@
 [
  {
+  "id": "5d072335471d",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "China on course for $300bn tax record after crackdown on wealthy",
+  "teaser": "Beijing has stepped up enforcement in 2026 to boost central government revenues",
+  "link": "https://www.ft.com/content/9e6def1b-13f7-42bb-899a-a4dd7c20beda?syn-25a6b1a6=1",
+  "published": "2026-12-26T05:00:20+00:00",
+  "seen": "2026-12-26T05:45:59+00:00"
+ },
+ {
+  "id": "d28068046bb9",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Stop checking your phone and embrace Twixtmas",
+  "teaser": "We must protect these soft-bellied days as the last refuge of the value of doing as little as possible",
+  "link": "https://www.ft.com/content/fb024cb9-e264-4503-aa32-9ee89e0f63e3",
+  "published": "2026-12-26T05:00:20+00:00",
+  "seen": "2026-12-26T05:45:59+00:00"
+ },
+ {
+  "id": "89fd8afa9a24",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "German winemakers go teetotal as drinkers shy away from alcohol",
+  "teaser": "Alcohol-free wine is a rare success story in a centuries-old industry hit by surging costs and falling demand",
+  "link": "https://www.ft.com/content/3e47a7c6-3589-4a17-94bb-ffaef8096e51?syn-25a6b1a6=1",
+  "published": "2026-12-26T05:00:20+00:00",
+  "seen": "2026-12-26T05:45:59+00:00"
+ },
+ {
+  "id": "b284b56aec68",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Saab: the Swedish defence champion riding Europe’s rearmament wave",
+  "teaser": "The Gripen jet has made Sweden the envy of Europe as fellow Nato members try to build next-generation fighters",
+  "link": "https://www.ft.com/content/ea3b5169-6bbb-448d-a143-76088743c921?syn-25a6b1a6=1",
+  "published": "2026-12-26T05:00:20+00:00",
+  "seen": "2026-12-26T05:45:59+00:00"
+ },
+ {
+  "id": "a1db49a2dc17",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Amazon falls further behind Starlink in satellite internet race",
+  "teaser": "Cloud giant remains heavily dependent on the fortunes of founder Jeff Bezos’s Blue Origin",
+  "link": "https://www.ft.com/content/0a46674e-284c-41e4-8e62-940ac12d5900?syn-25a6b1a6=1",
+  "published": "2026-12-26T05:00:10+00:00",
+  "seen": "2026-12-26T05:45:59+00:00"
+ },
+ {
+  "id": "6d3aabe69761",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Luxury yachts prove no safe harbour from cyber attack",
+  "teaser": "Lawyers and advisers warn of rising number of incidents ranging from outsiders taking control of onboard technology to CCTV hacks used for blackmail",
+  "link": "https://www.ft.com/content/39e2236b-b402-4c71-9476-c1bde3c6e13c?syn-25a6b1a6=1",
+  "published": "2026-12-26T05:00:10+00:00",
+  "seen": "2026-12-26T05:45:59+00:00"
+ },
+ {
+  "id": "11e1f6b5ef63",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "China Plans Controls for Solar, Battery Output Capacity in 2027",
+  "teaser": "China plans to regulate production capacity in the solar and lithium-battery industries next year as part of efforts to tackle “disorderly and irrational competition.”",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-26/china-plans-controls-for-solar-battery-output-capacity-in-2027",
+  "published": "2026-12-26T04:13:19+00:00",
+  "seen": "2026-12-26T05:45:59+00:00"
+ },
+ {
+  "id": "5522be1d6cc8",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "16 мільйонів у клешнях. Чи можна в Україні заробити на раках",
+  "teaser": "Володимир Біленький уже вклав у господарство понад 16 млн грн, облаштував 12 басейнів і зібрав перший урожай. Однак тепер йому доводиться долати дві проблеми: втрати поголів'я та збитковий збут.",
+  "link": "https://epravda.com.ua/biznes/investiciji-u-viroshchuvannya-avstraliyskih-rakiv-dosvid-fermi-na-vinnichchini-829110/",
+  "published": "2026-12-26T04:00:00+00:00",
+  "seen": "2026-12-26T05:45:59+00:00"
+ },
+ {
+  "id": "d840d35d4de9",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Malaysia King’s Cabinet Pick Excludes Zahid, Anwar Says: Bernama",
+  "teaser": "The directive from Malaysia’s king, Sultan Ibrahim Iskandar, that United Malays National Organisation cabinet members who resigned should remain in their roles does not apply to party chief Ahmad Zahid Hamidi, Bernama cited Prime Minister Anwar Ibrahim as saying.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-26/malaysia-king-s-cabinet-pick-excludes-zahid-anwar-says-bernama",
+  "published": "2026-12-26T03:42:02+00:00",
+  "seen": "2026-12-26T05:45:59+00:00"
+ },
+ {
+  "id": "1edbb097f8e3",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "The wild year in the world’s hottest stock market",
+  "teaser": "Millions of South Koreans have experienced elation and despair as they bet on an extraordinary boom",
+  "link": "https://www.ft.com/content/c490e10a-9e34-400b-9f79-5254abefd263?syn-25a6b1a6=1",
+  "published": "2026-12-26T02:00:09+00:00",
+  "seen": "2026-12-26T05:45:59+00:00"
+ },
+ {
+  "id": "76c95ae89dcf",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Kyiv Comes Under Ballistic Missile Attack After Christmas Truce",
+  "teaser": "Ukraine’s capital Kyiv came under ballistic missile attack hours after a two-day Christmas ceasefire brokered by US President Donald Trump ended.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-26/kyiv-comes-under-ballistic-missile-attack-after-christmas-truce",
+  "published": "2026-12-26T01:32:40+00:00",
+  "seen": "2026-12-26T05:45:59+00:00"
+ },
+ {
+  "id": "1c9424a5f4a7",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Cash-Strapped Britons Turn to Boxing Day Sales for Essentials",
+  "teaser": "Britons are increasingly using the post-Christmas sales to stock up on everyday essentials rather than splash out on pricey items, as the cost-of-living squeeze reshapes one of the year’s biggest shopping events.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-26/cash-strapped-britons-turn-to-boxing-day-sales-for-essentials",
+  "published": "2026-12-26T00:01:00+00:00",
+  "seen": "2026-12-26T05:45:59+00:00"
+ },
+ {
   "id": "b6a9a830cc9c",
   "source": "Bloomberg",
   "lang": "en",
@@ -44,6 +176,28 @@
   "seen": "2026-12-25T19:52:20+00:00"
  },
  {
+  "id": "7b7e9571188a",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Трамп підпише закон про обмеження експорту чипів до Китаю: Пекін пригрозив контрзаходами",
+  "teaser": "Президент США Дональд Трамп заявив у четвер, що підпише законопроєкт, який посилює обмеження щодо доступу Китаю до передових американських чипів для штучного інтелекту; Пекін готує економічні заходи у відповідь.",
+  "link": "https://epravda.com.ua/svit/eksportniy-kontrol-ssha-obmezhennya-na-chipi-dlya-kitayu-zagroza-zahodiv-knr-829112/",
+  "published": "2026-12-25T16:00:00+00:00",
+  "seen": "2026-12-26T05:45:59+00:00"
+ },
+ {
+  "id": "ddde0134d014",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "В Україні продовжили заборону на імпорт товарів з Росії",
+  "teaser": "Кабінет міністрів продовжив заборону на ввезення в Україну товарів з Російської Федерації ще на рік - до 31 грудня 2027 року включно.",
+  "link": "https://epravda.com.ua/power/zaborona-importu-tovariv-z-rf-do-ukrajini-prodovzhena-uryadom-do-2027-roku-829111/",
+  "published": "2026-12-25T15:34:00+00:00",
+  "seen": "2026-12-26T05:45:59+00:00"
+ },
+ {
   "id": "d0a16328571d",
   "source": "The Wall Street Journal",
   "lang": "en",
@@ -55,6 +209,28 @@
   "seen": "2026-12-25T16:30:21+00:00"
  },
  {
+  "id": "bc5cd6ede029",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Світовий банк надав Україні ще $1,4 мільярда: кошти розподілять на 4 напрями",
+  "teaser": "25 грудня Україна отримала 1,4 мільярда доларів від Світового банку за підтримки Японії.",
+  "link": "https://epravda.com.ua/finances/finansuvannya-vid-svitovogo-banku-ukrajina-otrimala-1-4-mlrd-dolariv-829109/",
+  "published": "2026-12-25T14:56:00+00:00",
+  "seen": "2026-12-26T05:45:59+00:00"
+ },
+ {
+  "id": "165a7e3b223c",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Вимагання хабарів за \"єВідновлення\": депутат сільради зі спільниками одержали щонайменше 1,5 млн",
+  "teaser": "Національна поліція задокументувала шість епізодів вимагання частини держкомпенсації за програмою \"єВідновлення\" на Київщині та оголосила про підозру шістьом учасникам схеми, серед яких депутат Білогородської сільради.",
+  "link": "https://epravda.com.ua/power/derzhkompensaciji-yevidnovlennya-nacpoliciya-vikrila-shemu-na-1-5-mln-grn-u-kijivskiy-oblasti-829108/",
+  "published": "2026-12-25T14:26:00+00:00",
+  "seen": "2026-12-26T05:45:59+00:00"
+ },
+ {
   "id": "4712050cd530",
   "source": "Financial Times",
   "lang": "en",
@@ -64,6 +240,61 @@
   "link": "https://www.ft.com/content/785df7b2-734c-4cba-85da-c88e57dade7d?syn-25a6b1a6=1",
   "published": "2026-12-25T14:00:08+00:00",
   "seen": "2026-12-25T16:30:21+00:00"
+ },
+ {
+  "id": "e024ba81338f",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Уряд виділив майже мільярд на житло для ветеранів та родин загиблих захисників",
+  "teaser": "Кабінет Міністрів спрямував додаткові 965 мільйонів гривень на грошову компенсацію на житло для ветеранів та членів родин загиблих захисників та захисниць.",
+  "link": "https://epravda.com.ua/power/derzhavni-vitrati-965-mln-grn-kompensaciy-na-zhitlo-dlya-veteraniv-829107/",
+  "published": "2026-12-25T13:53:00+00:00",
+  "seen": "2026-12-26T05:45:59+00:00"
+ },
+ {
+  "id": "fd439b7edeab",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Нацбанк видав першу ліцензію банку фінансової інклюзії: хто отримав",
+  "teaser": "Національний банк видав АТ \"НоваБанк\", що входить до групи NOVA, першу ліцензію банку фінансової інклюзії для забезпечення базовими фінансовими сервісами соціально вразливих верств населення, громадян і бізнесу у віддалених, деокупованих та прифронтових районах.",
+  "link": "https://epravda.com.ua/biznes/finansova-inklyuziya-nbu-nadav-novabank-pershu-specializovanu-licenziyu-829106/",
+  "published": "2026-12-25T13:12:00+00:00",
+  "seen": "2026-12-26T05:45:59+00:00"
+ },
+ {
+  "id": "a2daf0c0c360",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "У Києві протягом року за порушення правил паркування сплатили штрафів на понад 92 мільйони",
+  "teaser": "Від початку 2026 року до 20 грудня інспектори з паркування у Києві винесли майже 290 тис. постанов за порушення правил зупинки, стоянки та паркування. За січень-листопад до міського бюджету надійшло понад 92,7 млн грн сплачених штрафів.",
+  "link": "https://epravda.com.ua/finances/shtrafi-za-porushennya-parkuvannya-u-kiyevi-skilki-nadiyshlo-do-byudzhetu-829103/",
+  "published": "2026-12-25T12:36:00+00:00",
+  "seen": "2026-12-26T05:45:59+00:00"
+ },
+ {
+  "id": "1974b8f8d41c",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Токенізація: нові гроші для бізнесу",
+  "teaser": "Закон про віртуальні активи зазвичай обговорюють через біткоїн і податки. Але для бізнесу в ньому є цікавіша можливість: токенізація реальних активів може стати новим каналом корпоративного фінансування. Що для цього потрібно і які питання ще треба вирішити.",
+  "link": "https://epravda.com.ua/finances/virtualni-aktivi-noviy-zakon-i-tokenizaciya-dlya-korporativnih-finansiv-829104/",
+  "published": "2026-12-25T12:20:00+00:00",
+  "seen": "2026-12-26T05:45:59+00:00"
+ },
+ {
+  "id": "35070fe2b6c4",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Операція \"Карфаген\": НАБУ та САП оголосили підозри \"Мексиканцю\" та \"Паші\" – джерела",
+  "teaser": "Детективи НАБУ за процесуального керівництва прокурорів САП повідомили про підозру ще двом особам у межах операції \"Карфаген 2\", а саме організатору структурної частини злочинної організації та його підлеглому.",
+  "link": "https://epravda.com.ua/finances/nabu-i-sap-pidozra-organizatoram-shahrayskih-kol-centriv-ta-habarnictva-829105/",
+  "published": "2026-12-25T11:50:00+00:00",
+  "seen": "2026-12-26T05:45:59+00:00"
  },
  {
   "id": "e2c0e5e6539b",
@@ -99,6 +330,17 @@
   "seen": "2026-12-25T12:30:32+00:00"
  },
  {
+  "id": "d39ed4ca3312",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Від науки до міжнародних ринків: як Sirion розвиває власні біотехнології в умовах війни",
+  "teaser": "",
+  "link": "https://epravda.com.ua/biznes/vid-nauki-do-mizhnarodnih-rinkiv-yak-sirion-rozvivaye-vlasni-biotehnologiji-v-umovah-viyni-829085/",
+  "published": "2026-12-25T11:00:00+00:00",
+  "seen": "2026-12-26T05:45:59+00:00"
+ },
+ {
   "id": "43afb866fdc3",
   "source": "Bloomberg",
   "lang": "en",
@@ -108,6 +350,17 @@
   "link": "https://www.bloomberg.com/news/articles/2026-12-25/stubb-says-finland-shot-down-a-likely-russian-missile-this-week",
   "published": "2026-12-25T10:58:42+00:00",
   "seen": "2026-12-25T12:30:32+00:00"
+ },
+ {
+  "id": "d0ccd79b6848",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Курс валют на 25 грудня: скільки коштують долар та євро на Різдво",
+  "teaser": "У п'ятницю, 25 грудня, готівковий долар незначно подешевшав, євро дещо подорожчав, попри ще більше зниження офіційного курсу",
+  "link": "https://epravda.com.ua/finances/kursi-valyut-gotivkoviy-dolar-znizivsya-yevro-podorozhchav-25-grudnya-829102/",
+  "published": "2026-12-25T10:57:00+00:00",
+  "seen": "2026-12-26T05:45:59+00:00"
  },
  {
   "id": "7ee8bbda2f20",
@@ -154,6 +407,17 @@
   "seen": "2026-12-25T12:30:32+00:00"
  },
  {
+  "id": "4e0ca786562d",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "\"Крокодил\" під вартою: фігуранта справи про розкрадання на захисних спорудах Соколова відправили в СІЗО",
+  "teaser": "Вищий антикорупційний суд відправив під варту на 60 діб з можливістю внесення застави у 200 млн гривень фігуранта справи про розкрадання бюджетних коштів на будівництві захисних споруд на Київщині Владислава Соколова, який є власником компанії-постачальника металопродукції.",
+  "link": "https://epravda.com.ua/power/antikorupciyniy-sud-areshtuvav-biznesmena-sokolova-iz-zastavoyu-200-mln-grn-829101/",
+  "published": "2026-12-25T10:19:00+00:00",
+  "seen": "2026-12-26T05:45:59+00:00"
+ },
+ {
   "id": "5316df165f4b",
   "source": "MarketWatch",
   "lang": "en",
@@ -163,6 +427,17 @@
   "link": "https://www.marketwatch.com/story/johnny-depps-property-portfolio-from-l-a-and-the-bahamas-to-a-french-estate-21fa2581?mod=mw_rss_topstories",
   "published": "2026-12-25T10:05:00+00:00",
   "seen": "2026-12-25T12:30:32+00:00"
+ },
+ {
+  "id": "1a1f384796fa",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "У столиці без тепла понад 2 тисячі будинків, на його відновлення потрібно до 7 діб – КМДА",
+  "teaser": "У Києві без теплопостачання після останньої ворожої атаки опинились 2100 будинків, аби відновити подачу централізованого опалення потрібно 5-7 діб.",
+  "link": "https://epravda.com.ua/power/energetika-kiyeva-2100-budinkiv-bez-tepla-vidnovlennya-za-5-7-dib-829100/",
+  "published": "2026-12-25T09:18:00+00:00",
+  "seen": "2026-12-26T05:45:59+00:00"
  },
  {
   "id": "f4b17eed0cd8",
@@ -3023,280 +3298,5 @@
   "link": "https://www.wsj.com/economy/trade/treasurys-steady-european-bond-yields-mostly-higher-ahead-of-u-s-data-367be91a?mod=rss_markets_main",
   "published": "2026-12-23T08:38:00+00:00",
   "seen": "2026-12-23T10:09:19+00:00"
- },
- {
-  "id": "e5d83bedb6e3",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "PCE to Reinforce Dollar G10 Advantage: Market Analysis",
-  "teaser": "Anna Edwards, Tom Mackenzie and Adam Linton break down today's key themes for analysts and investors on \"Bloomberg: The Opening Trade.\" (Source: Bloomberg)",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-23/pce-to-reinforce-dollar-g10-advantage-3-min-mliv-video",
-  "published": "2026-12-23T08:34:28+00:00",
-  "seen": "2026-12-23T10:09:19+00:00"
- },
- {
-  "id": "f560f7fbcd02",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "European Stocks Rise for a Fifth Day With Boost From Lower Oil",
-  "teaser": "European stocks extended their gains to a fifth session, with travel and leisure shares among the top performers following a retreat in oil prices.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-23/european-stocks-rise-for-a-fifth-day-with-boost-from-lower-oil",
-  "published": "2026-12-23T08:22:36+00:00",
-  "seen": "2026-12-23T08:30:25+00:00"
- },
- {
-  "id": "3107ab727669",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "British Tin Can Fights for Its Own Survival",
-  "teaser": "This should be the UK can industry’s moment. Instead, it’s grappling with an existential crisis, explains Brendan Murray. (Source: Bloomberg)",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-23/british-tin-can-fights-for-its-own-survival-video",
-  "published": "2026-12-23T08:17:23+00:00",
-  "seen": "2026-12-23T08:30:25+00:00"
- },
- {
-  "id": "37e5d62780d5",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "European Gas Fluctuates",
-  "teaser": "European natural gas fluctuated after US President Donald Trump said there’s no immediate plan to attack Iran. Meanwhile, concerns around disruptions to gas supplies continue as two liquefied natural gas tankers were attacked near the Strait of Hormuz on Tuesday. Bloomberg's Tom…",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-23/european-gas-fluctuates-video",
-  "published": "2026-12-23T08:13:43+00:00",
-  "seen": "2026-12-23T08:30:25+00:00"
- },
- {
-  "id": "c1e43e1acd9b",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "European Gas Fluctuates as US Rules Out Immediate Strike on Iran",
-  "teaser": "European natural gas fluctuated after US President Donald Trump said there’s no immediate plan to attack Iran even as strikes on tankers in the Middle East escalated.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-23/european-gas-fluctuates-as-us-rules-out-immediate-strike-on-iran",
-  "published": "2026-12-23T07:51:04+00:00",
-  "seen": "2026-12-23T08:30:25+00:00"
- },
- {
-  "id": "65741667b3ce",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Trump Says No Immediate Iran Strike Plan as Tanker Attacks Push Oil Higher",
-  "teaser": "Horizons Middle East & Africa is your daily spotlight on one of the world's fastest-growing regions. Live from Dubai, we bring you the latest global markets and analysis, plus news-making interviews, with a special focus on MEA. All that and more, as you head to the office in…",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-23/horizons-middle-east-africa-12-23-2026-video",
-  "published": "2026-12-23T07:47:48+00:00",
-  "seen": "2026-12-23T08:30:25+00:00"
- },
- {
-  "id": "8844de456f4f",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "World Bank Approves $400 Million Budget Support for Senegal",
-  "teaser": "The World Bank approved a new package of fiscal support for Senegal, part of international efforts to help the country restore financial stability after the disclosure of previously unreported debt.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-23/world-bank-approves-400-million-budget-support-for-senegal",
-  "published": "2026-12-23T07:45:08+00:00",
-  "seen": "2026-12-23T08:30:25+00:00"
- },
- {
-  "id": "bed2f155ed99",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "UK’s FTSE 100 Offers a Haven from Tech Stock Turmoil",
-  "teaser": "UK and European stocks are poised to outperform",
-  "link": "https://www.bloomberg.com/news/newsletters/2026-12-23/uk-s-ftse-100-offers-a-haven-from-tech-stock-turmoil",
-  "published": "2026-12-23T07:37:56+00:00",
-  "seen": "2026-12-23T08:30:25+00:00"
- },
- {
-  "id": "2328edc7efa4",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Trump and Xi in 2026: Four Summits, Few Breakthroughs",
-  "teaser": "US President Donald Trump and China’s Xi Jinping held four summits in 2026, but their diplomatic efforts led to few major breakthroughs. With trade tensions simmering and the tech rivalry intensifying, what’s next for their relations in 2027? Minmin Low explains. (Source:…",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-23/trump-and-xi-in-2026-four-summits-few-breakthroughs-video",
-  "published": "2026-12-23T07:35:46+00:00",
-  "seen": "2026-12-23T08:30:25+00:00"
- },
- {
-  "id": "7fc5db5be200",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "What's Behind Louis Vuitton's Weakness in China?",
-  "teaser": "By one estimate, Louis Vuitton’s China sales plunged by double digits last quarter, as shoppers balked at high prices and the brand drew public outrage. The fallout has touched off a leadership shuffle and a sweeping strategic review. Bloomberg's Shirley Zhao reports. (Source:…",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-23/what-s-behind-louis-vuitton-s-weakness-in-china-video",
-  "published": "2026-12-23T07:30:15+00:00",
-  "seen": "2026-12-23T08:30:25+00:00"
- },
- {
-  "id": "82ecc454fedf",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Bathla Founders Mount Bid to Regain Control of Failed Developer",
-  "teaser": "Bathla Group’s administrators will meet with its founders next month after they launched a surprise proposal to win back control of the embattled Sydney property developer that fell into insolvency in August.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-23/bathla-founders-mount-bid-to-regain-control-of-failed-developer",
-  "published": "2026-12-23T07:30:03+00:00",
-  "seen": "2026-12-23T08:30:25+00:00"
- },
- {
-  "id": "f792a902d02b",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Trump Signals Reservation on China Chip Curbs",
-  "teaser": "\"Bloomberg: The China Show is your definitive source for news and analysis on the world's second-biggest economy. From politics and policy to tech and trends, Stephen Engle and David Ingles give global investors unique insight, delivering in-depth discussions with the newsmakers…",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-23/the-china-show-12-23-2026-video",
-  "published": "2026-12-23T07:10:19+00:00",
-  "seen": "2026-12-23T08:30:25+00:00"
- },
- {
-  "id": "236fc5720042",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Trump Boxed In on New US Chip Curbs as Allies Raise Concerns",
-  "teaser": "Insight with Haslinda Amin, a daily news program featuring in-depth, high-profile interviews and analysis to give viewers the complete picture on the stories that matter. The show features prominent leaders spanning the worlds of business, finance, politics and culture. (Source:…",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-23/insight-with-haslinda-amin-12-23-26-video",
-  "published": "2026-12-23T07:09:18+00:00",
-  "seen": "2026-12-23T08:30:25+00:00"
- },
- {
-  "id": "b159e2099223",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "FTSE 100 Joins Broad European Stocks Rally - Live Updates",
-  "teaser": "",
-  "link": "https://www.bloomberg.com/news/live-blog/2026-12-23/ftse-100-live-updates-pound-bonds-ai-stocks-bitcoin-what-s-moving-uk-markets-right-now-markets-today",
-  "published": "2026-12-23T06:56:02+00:00",
-  "seen": "2026-12-23T08:30:25+00:00"
- },
- {
-  "id": "8b6dae5c6a62",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Efron: Eisenkot Has Opportunity to Reset US-Israel Ties",
-  "teaser": "Shira Efron, RAND Distinguished Chair for Israel Policy, discusses the outcome of Israeli Prime Minister Gadi Eisenkot’s first in-person meeting with US President Donald Trump, the prospects for repairing US-Israel relations and uncertainty surrounding US military aid to Israel.…",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-23/efron-eisenkot-has-opportunity-to-reset-us-israel-ties-video",
-  "published": "2026-12-23T06:54:26+00:00",
-  "seen": "2026-12-23T08:30:25+00:00"
- },
- {
-  "id": "0760abf46d89",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Dubai Developer Azizi Said to Explore $900M Financing",
-  "teaser": "Bloomberg has learned that Dubai real estate developer Azizi is working with Standard Chartered to potentially borrow around $900 million. The debt will help fund a major project and refinance existing facilities. Zainab Fattah explains on Horizons Middle East and Africa.…",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-23/dubai-developer-azizi-said-to-explore-900m-financing-video",
-  "published": "2026-12-23T06:51:58+00:00",
-  "seen": "2026-12-23T08:30:25+00:00"
- },
- {
-  "id": "dd1e413f995f",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Seychelles Central Bank Holds Key Interest Rate at 1.75% for 1Q",
-  "teaser": "The Central Bank of Seychelles kept the benchmark interest rate unchanged at a record low of 1.75% for the first quarter of 2027, Governor Sarah Lloyd told reporters in Victoria, the capital.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-23/seychelles-central-bank-holds-key-interest-rate-at-1-75-for-1q",
-  "published": "2026-12-23T06:32:50+00:00",
-  "seen": "2026-12-23T08:30:25+00:00"
- },
- {
-  "id": "e19001a3a23a",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Yen Watchers Divided on Prospect for Currency to Rebound in 2027",
-  "teaser": "Currency strategists are split on whether 2027 will bring relief for the yen or another year of pain.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-23/yen-watchers-divided-on-prospect-for-currency-to-rebound-in-2027",
-  "published": "2026-12-23T06:22:52+00:00",
-  "seen": "2026-12-23T08:30:25+00:00"
- },
- {
-  "id": "467d174bab2a",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Former Serbia Central Bank Chief Soskic Named PM Designate: N1",
-  "teaser": "A former governor of the National Bank of Serbia will lead the Balkan country’s next government following the ouster of the veteran leader Aleksandar Vucic and his party in October election, the regional broadcaster N1 reported early Wednesday.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-23/former-serbia-central-bank-chief-soskic-named-pm-designate-n1",
-  "published": "2026-12-23T05:16:06+00:00",
-  "seen": "2026-12-23T05:45:51+00:00"
- },
- {
-  "id": "55828bfbb196",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Louis Vuitton Faces Sales Drop in China",
-  "teaser": "Louis Vuitton is losing its grip on one of its most important markets, with sales in China tumbling. The downturn is putting fresh pressure on parent company LVMH and billionaire Bernard Arnault, who's now overseeing a rethink of the luxury brand's China strategy. Bloomberg’s…",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-23/louis-vuitton-faces-sales-drop-in-china-video",
-  "published": "2026-12-23T05:14:17+00:00",
-  "seen": "2026-12-23T05:45:51+00:00"
- },
- {
-  "id": "2d4389dc9e56",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "How Younger Wealth Is Reshaping Private Jet Travel",
-  "teaser": "A new generation of wealthy travelers is transforming private aviation, prioritizing flexibility, connectivity and family experiences over aircraft ownership. With 47 percent of VistaJet’s first-time private flyers now under 45 years of age, Vista’s investment in the Challenger…",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-23/how-younger-wealth-is-reshaping-private-jet-travel-video",
-  "published": "2026-12-23T05:13:24+00:00",
-  "seen": "2026-12-23T05:45:51+00:00"
- },
- {
-  "id": "771675b36da4",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Global warming cools winter coat sales",
-  "teaser": "Companies are adjusting materials, product mix and stock calendars to account for changes in the climate",
-  "link": "https://www.ft.com/content/68636b3b-2172-4769-a69f-285fe5175d4c?syn-25a6b1a6=1",
-  "published": "2026-12-23T05:00:23+00:00",
-  "seen": "2026-12-23T17:22:13+00:00"
- },
- {
-  "id": "c9ad87e8c990",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Andreessen Horowitz has invested in ‘nudify’ apps and sex chatbots",
-  "teaser": "Influential venture capital firm’s portfolio includes companies that offer explicit images, including AI-generated bikini or lingerie snaps",
-  "link": "https://www.ft.com/content/0efebbc8-b889-4637-b25b-957761dfde03?syn-25a6b1a6=1",
-  "published": "2026-12-23T05:00:22+00:00",
-  "seen": "2026-12-23T05:45:51+00:00"
- },
- {
-  "id": "cd6292b19832",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "The stock market winners and losers of 2026",
-  "teaser": "Memory stocks, US refiners and Moderna thrived, while European luxury and carmakers struggled",
-  "link": "https://www.ft.com/content/9c5caedc-cac6-44b8-bd66-176f82ecbafd?syn-25a6b1a6=1",
-  "published": "2026-12-23T05:00:13+00:00",
-  "seen": "2026-12-23T05:45:51+00:00"
- },
- {
-  "id": "f4e1adae60c7",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Rheinmetall boss loses €4mn betting on his own company",
-  "teaser": "Armin Papperger bought more shares in 2026 even as the defence group suffered a series of setbacks",
-  "link": "https://www.ft.com/content/4e526d29-604c-48ba-9ff7-90fa8c75c975?syn-25a6b1a6=1",
-  "published": "2026-12-23T05:00:04+00:00",
-  "seen": "2026-12-23T05:45:51+00:00"
  }
 ]

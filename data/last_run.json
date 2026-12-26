@@ -1,4 +1,6 @@
 {
  "tried": 2,
- "errors": []
+ "errors": [
+  "digest-2026-12-26: TimeoutError"
+ ]
 }
