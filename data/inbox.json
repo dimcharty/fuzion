@@ -55,6 +55,17 @@
   "seen": "2026-12-26T18:07:48+00:00"
  },
  {
+  "id": "200d2a455112",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "РФ атакувала три підстанції \"Укрзалізниці\" та залізничні мости",
+  "teaser": "",
+  "link": "https://epravda.com.ua/infrastruktura/rosiya-atakuvala-tri-pidstanciji-ukrzaliznici-ta-mosti-829120/",
+  "published": "2026-12-26T16:00:00+00:00",
+  "seen": "2026-12-26T21:53:56+00:00"
+ },
+ {
   "id": "44c6f158d750",
   "source": "Bloomberg",
   "lang": "en",
@@ -64,6 +75,17 @@
   "link": "https://www.bloomberg.com/news/articles/2026-12-26/more-than-dozen-air-force-tankers-land-in-florida-miami-herald",
   "published": "2026-12-26T15:56:42+00:00",
   "seen": "2026-12-26T18:07:48+00:00"
+ },
+ {
+  "id": "e0a3fb74eb0e",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "АЗС помітно скинули ціни на бензин, дизель і газ",
+  "teaser": "",
+  "link": "https://epravda.com.ua/finances/cini-na-palne-v-ukrajini-25-grudnya-dinamika-benzinu-dizelya-i-avtogazu-829119/",
+  "published": "2026-12-26T15:00:00+00:00",
+  "seen": "2026-12-26T21:53:56+00:00"
  },
  {
   "id": "e0a3d7caf381",
@@ -86,6 +108,17 @@
   "link": "https://www.ft.com/content/0ab543a7-7afb-4aa5-b743-95408def1759?syn-25a6b1a6=1",
   "published": "2026-12-26T14:00:09+00:00",
   "seen": "2026-12-26T16:30:20+00:00"
+ },
+ {
+  "id": "72937b21492a",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Уряд розглядає викуп зерна через загрозу зриву посівної",
+  "teaser": "",
+  "link": "https://epravda.com.ua/biznes/uryad-rozglyadaye-vikup-zerna-dlya-pidtrimki-posivnoji-829118/",
+  "published": "2026-12-26T14:00:00+00:00",
+  "seen": "2026-12-26T21:53:56+00:00"
  },
  {
   "id": "524f570d8867",
@@ -121,6 +154,17 @@
   "seen": "2026-12-26T16:30:20+00:00"
  },
  {
+  "id": "d978e39c87bd",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Укренерго програло суд на 6 мільярдів за неоплачену електроенергію",
+  "teaser": "",
+  "link": "https://epravda.com.ua/energetika/sud-zobov-yazav-ukrenergo-splatiti-ukrgidroenergo-ponad-6-12-mlrd-grn-829117/",
+  "published": "2026-12-26T12:50:00+00:00",
+  "seen": "2026-12-26T21:53:56+00:00"
+ },
+ {
   "id": "09854c2506ee",
   "source": "MarketWatch",
   "lang": "en",
@@ -130,6 +174,28 @@
   "link": "https://www.marketwatch.com/story/these-two-professors-say-the-unlikely-solutions-to-americas-affordability-crisis-may-come-from-the-worlds-poorest-countries-effb44cb?mod=mw_rss_topstories",
   "published": "2026-12-26T12:35:00+00:00",
   "seen": "2026-12-26T13:11:33+00:00"
+ },
+ {
+  "id": "5f0c3e073037",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Кличко допускає повернення оплати за проїзд для тих, хто хоче платити",
+  "teaser": "",
+  "link": "https://epravda.com.ua/infrastruktura/miski-perevezennya-kiyeva-mozhlivist-dobrovilnoji-oplati-pid-chas-bezkoshtovnogo-projizdu-829116/",
+  "published": "2026-12-26T11:40:00+00:00",
+  "seen": "2026-12-26T21:53:56+00:00"
+ },
+ {
+  "id": "ef8c7d497db7",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Мільярди боргів перед військовими не потрапили у звітність Міноборони",
+  "teaser": "",
+  "link": "https://epravda.com.ua/finances/viyskovim-zatrimuvali-doplati-do-11-misyaciv-829115/",
+  "published": "2026-12-26T10:30:00+00:00",
+  "seen": "2026-12-26T21:53:56+00:00"
  },
  {
   "id": "3df213b55e96",
@@ -143,6 +209,17 @@
   "seen": "2026-12-26T13:11:33+00:00"
  },
  {
+  "id": "ae8e050d3fb1",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Британія заборонить нелегальним гральним компаніям спонсорувати спортивні клуби",
+  "teaser": "",
+  "link": "https://epravda.com.ua/svit/obmezhennya-dlya-azartnih-kompaniy-u-britaniji-zaborona-sponsorstva-bez-licenziji-829113/",
+  "published": "2026-12-26T09:20:00+00:00",
+  "seen": "2026-12-26T21:53:56+00:00"
+ },
+ {
   "id": "3d9127e5cd0a",
   "source": "Bloomberg",
   "lang": "en",
@@ -152,6 +229,17 @@
   "link": "https://www.bloomberg.com/news/articles/2026-12-26/eu-s-gas-buffer-depletion-slows-with-stocks-back-at-2021-levels",
   "published": "2026-12-26T08:46:02+00:00",
   "seen": "2026-12-26T13:11:33+00:00"
+ },
+ {
+  "id": "7f59a8ee20e3",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Російські удари залишили без світла частину Києва та трьох областей",
+  "teaser": "",
+  "link": "https://epravda.com.ua/energetika/rosiyski-ataki-znestrumili-chastinu-kiyeva-ta-troh-oblastey-829114/",
+  "published": "2026-12-26T08:10:00+00:00",
+  "seen": "2026-12-26T21:53:56+00:00"
  },
  {
   "id": "5d072335471d",
@@ -3209,94 +3297,6 @@
   "teaser": "President Donald Trump remained noncommittal when asked whether he would sign legislation containing the measures that Congress approved in recent days. China is considering broad new restrictions on rare earth exports in retaliation, Reuters reported. Russia launched a massive…",
   "link": "https://www.bloomberg.com/news/videos/2026-12-23/the-opening-trade-12-23-2026-video",
   "published": "2026-12-23T11:27:57+00:00",
-  "seen": "2026-12-23T12:30:13+00:00"
- },
- {
-  "id": "366ce7da2696",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "Financial Services Roundup: Market Talk",
-  "teaser": "Find insight on Bank of Thailand, Commerzbank and more in the latest Market Talks covering Financial Services.",
-  "link": "https://www.wsj.com/business/financial-services-roundup-market-talk-106d8a40?mod=rss_markets_main",
-  "published": "2026-12-23T11:27:00+00:00",
-  "seen": "2026-12-23T12:30:13+00:00"
- },
- {
-  "id": "7c38fb5addaf",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "Trump warns a unanimous chip-export bill could spark a ‘large-scale trade war.’ Here’s how he could still derail it.",
-  "teaser": "",
-  "link": "https://www.marketwatch.com/story/trump-warns-a-unanimous-chip-export-bill-could-spark-a-large-scale-trade-war-heres-how-he-could-still-derail-it-a6cd43d8?mod=mw_rss_topstories",
-  "published": "2026-12-23T11:19:00+00:00",
-  "seen": "2026-12-23T12:30:13+00:00"
- },
- {
-  "id": "93c79a846bca",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "PwC boss sparked concern by downing whiskey on stage with Jensen Huang",
-  "teaser": "Paul Griggs’ behaviour in front of hundreds of colleagues came weeks before Nvidia scandal erupted",
-  "link": "https://www.ft.com/content/ce4a3982-07a0-4d68-9eed-19e109665276?syn-25a6b1a6=1",
-  "published": "2026-12-23T11:00:02+00:00",
-  "seen": "2026-12-23T12:30:13+00:00"
- },
- {
-  "id": "dc80f5973bc1",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "SoftBank’s $200 billion OpenAI bet: Why Masayoshi Son isn’t worried about a dot-com repeat",
-  "teaser": "Artificial intelligence plus physical robotics is going to be responsible for 40% of the world’s gross domestic product by 2040 and generate around $25 trillion in profits is the sensational forecast by the founder and chief executive of Japan’s SoftBank, Masayoshi San.",
-  "link": "https://www.marketwatch.com/story/softbanks-200-billion-openai-bet-why-masayoshi-son-isnt-worried-about-a-dot-com-repeat-21b2e73a?mod=mw_rss_topstories",
-  "published": "2026-12-23T10:58:00+00:00",
-  "seen": "2026-12-23T12:30:13+00:00"
- },
- {
-  "id": "69308908f959",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "China Said to Mull Rare Earth Curbs Over US Chip Bill | The Pulse 12/23/2026",
-  "teaser": "US President Donald Trump has cast doubt on whether he'll sign into law sweeping new AI-chip export restrictions aimed at China. This as Reuters reported that Beijing is considering broad new curbs on rare earth exports, including a potential outright ban. Today's guests: Peter…",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-23/the-pulse-12-23-2026-video",
-  "published": "2026-12-23T10:56:24+00:00",
-  "seen": "2026-12-23T12:30:13+00:00"
- },
- {
-  "id": "9a62485c3a06",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Mideast LNG Export Recovery Hinges on Aging and Vulnerable Fleet",
-  "teaser": "An increase in attacks on liquefied natural gas tankers in the Middle East is complicating efforts to restore exports from the region, with only a limited pool of aging carriers available to keep shipments flowing.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-23/mideast-lng-export-recovery-hinges-on-aging-and-vulnerable-fleet",
-  "published": "2026-12-23T10:52:52+00:00",
-  "seen": "2026-12-23T12:30:13+00:00"
- },
- {
-  "id": "7507e9db5d49",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "U.A.E. Royal Cuts Ties With Trump Crypto Firm as Democrats Scrutinize Investment",
-  "teaser": "Plus, Wall Street is cashing in like never before on an Asian stock boom, and our travel columnist shares how she leveled up her loyalty status in two quick Vegas trips.",
-  "link": "https://www.wsj.com/world/u-a-e-royal-cuts-ties-with-trump-crypto-firm-as-democrats-scrutinize-investment-f5a4606a?mod=rss_markets_main",
-  "published": "2026-12-23T10:50:00+00:00",
-  "seen": "2026-12-23T12:30:13+00:00"
- },
- {
-  "id": "4d6c61969fca",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "China Orders Property Tycoon to Pay Taxes on Her Offshore Wealth",
-  "teaser": "China has named one of the country’s wealthiest real estate tycoons in a public notice ordering five rich individuals to pay their taxes, the latest sign of an intensifying tax clampdown that has spread fear among the country’s mega-rich.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-23/china-orders-property-tycoon-to-pay-taxes-on-her-offshore-wealth",
-  "published": "2026-12-23T10:43:31+00:00",
   "seen": "2026-12-23T12:30:13+00:00"
  }
 ]
