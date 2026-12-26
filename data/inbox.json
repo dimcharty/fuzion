@@ -1,5 +1,27 @@
 [
  {
+  "id": "b6a9a830cc9c",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Compounding and the Long Game: Masters in Business with Charley Ellis",
+  "teaser": "Barry speaks with investment consultant Charles D. Ellis, Founder of Greenwich Associates and author of ‘Great American Investments: A History of the Bold Initiatives that Shaped a Nation.’ They discuss the payoffs of American’s biggest public investments, why most people…",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-25/masters-in-business-with-charley-ellis-video",
+  "published": "2026-12-25T22:13:06+00:00",
+  "seen": "2026-12-26T00:03:37+00:00"
+ },
+ {
+  "id": "587fa291a661",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Charley Ellis on the Power of Compounding",
+  "teaser": "Barry speaks with investment consultant Charles D. Ellis, Founder of Greenwich Associates and author of 'Great American Investments: A History of the Bold Initiatives that Shaped a Nation.' They discuss the payoffs of American's biggest public investments, why most people…",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-25/charley-ellis-on-the-power-of-compounding-video",
+  "published": "2026-12-25T22:01:32+00:00",
+  "seen": "2026-12-26T00:03:37+00:00"
+ },
+ {
   "id": "9c74817a7756",
   "source": "The Wall Street Journal",
   "lang": "en",
@@ -3275,28 +3297,6 @@
   "teaser": "Armin Papperger bought more shares in 2026 even as the defence group suffered a series of setbacks",
   "link": "https://www.ft.com/content/4e526d29-604c-48ba-9ff7-90fa8c75c975?syn-25a6b1a6=1",
   "published": "2026-12-23T05:00:04+00:00",
-  "seen": "2026-12-23T05:45:51+00:00"
- },
- {
-  "id": "087377143c27",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Why it takes 36 months to build a Patriot interceptor",
-  "teaser": "Lockheed is ‘on a war footing’ to boost missile supplies after Iran war depletes stocks",
-  "link": "https://www.ft.com/content/eb962b8c-4aff-4a61-b6ba-38376061ff4d?syn-25a6b1a6=1",
-  "published": "2026-12-23T05:00:04+00:00",
-  "seen": "2026-12-23T22:59:59+00:00"
- },
- {
-  "id": "7ae56111b5c6",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "McKinsey curbs ‘mindless’ AI spending by consultants as costs soar",
-  "teaser": "Move underlines dilemma between encouraging employees to embrace the technology while grappling with rapid rise in bills",
-  "link": "https://www.ft.com/content/0698c2d4-97f8-4730-b086-435755c6535b?syn-25a6b1a6=1",
-  "published": "2026-12-23T05:00:03+00:00",
   "seen": "2026-12-23T05:45:51+00:00"
  }
 ]
