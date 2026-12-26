@@ -1,5 +1,27 @@
 [
  {
+  "id": "4c3a6dec5441",
+  "source": "MarketWatch",
+  "lang": "en",
+  "weight": 6,
+  "title": "3 reasons this is a great time to buy stocks — and 3 stocks that insiders love",
+  "teaser": "Corporate insiders are unusually bullish, and that’s a good sign for everyday investors.",
+  "link": "https://www.marketwatch.com/story/3-reasons-why-this-is-a-great-time-to-buy-stocks-and-3-stocks-that-insiders-love-e597b053?mod=mw_rss_topstories",
+  "published": "2026-12-26T17:10:00+00:00",
+  "seen": "2026-12-26T18:07:48+00:00"
+ },
+ {
+  "id": "44c6f158d750",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "More Than Dozen Air Force Tankers Land in Florida: Miami Herald",
+  "teaser": "More than a dozen US Air Force aerial-refueling tankers flew to Florida on Friday and Saturday, Miami Herald reports, citing open-source flight-tracking data.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-26/more-than-dozen-air-force-tankers-land-in-florida-miami-herald",
+  "published": "2026-12-26T15:56:42+00:00",
+  "seen": "2026-12-26T18:07:48+00:00"
+ },
+ {
   "id": "e0a3d7caf381",
   "source": "Bloomberg",
   "lang": "en",
@@ -3275,28 +3297,6 @@
   "teaser": "The 49% stake in World Liberty was donated to a trust overseen by a former Democratic senator from Iowa.",
   "link": "https://www.wsj.com/politics/policy/emirati-royal-exits-trump-crypto-venture-ahead-of-looming-democratic-probes-c8add0be?mod=rss_markets_main",
   "published": "2026-12-23T10:00:00+00:00",
-  "seen": "2026-12-23T10:09:19+00:00"
- },
- {
-  "id": "437ad485942d",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "Retired MLB star Clay Buchholz relists his Texas megamansion for a reduced $10.5 million",
-  "teaser": "Former MLB star Clay Buchholz has renewed his efforts to effort to move his waterfront mansion in Austin, Texas, offering the property for $10.25 million after more than two years of trying to sell.",
-  "link": "https://www.marketwatch.com/story/retired-mlb-star-clay-buchholz-relists-his-texas-megamansion-for-a-reduced-10-5-million-8941c2d7?mod=mw_rss_topstories",
-  "published": "2026-12-23T09:59:00+00:00",
-  "seen": "2026-12-23T10:09:19+00:00"
- },
- {
-  "id": "14f3707b7b2a",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "The S&P 500 would be trading at 3,290 — if you take out all Fed decision days",
-  "teaser": "A wild stat courtesy of Goldman Sachs: The S&P 500 would be trading at 3,290 — 55% below current levels — if the returns from Federal Reserve interest-rate decision days, and the trading day before, were removed.",
-  "link": "https://www.marketwatch.com/story/the-s-p-500-would-be-trading-at-3-290-if-you-take-out-all-fed-decision-days-e3fc11cc?mod=mw_rss_topstories",
-  "published": "2026-12-23T09:59:00+00:00",
   "seen": "2026-12-23T10:09:19+00:00"
  }
 ]
