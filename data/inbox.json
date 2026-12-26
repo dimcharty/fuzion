@@ -1,5 +1,49 @@
 [
  {
+  "id": "2031527f4f63",
+  "source": "MarketWatch",
+  "lang": "en",
+  "weight": 6,
+  "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
+  "teaser": "“I cannot get my head around spending.”",
+  "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
+  "published": "2026-12-26T19:15:00+00:00",
+  "seen": "2026-12-26T20:30:02+00:00"
+ },
+ {
+  "id": "f0c5592b8e9c",
+  "source": "MarketWatch",
+  "lang": "en",
+  "weight": 6,
+  "title": "My friend of 35 years is obsessed with other people’s mortgages and homes. Should I end the friendship?",
+  "teaser": "“We’re both married, and over the decades we’ve raised children.”",
+  "link": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories",
+  "published": "2026-12-26T18:30:00+00:00",
+  "seen": "2026-12-26T20:30:02+00:00"
+ },
+ {
+  "id": "3f52678ee10d",
+  "source": "MarketWatch",
+  "lang": "en",
+  "weight": 6,
+  "title": "‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?",
+  "teaser": "“She makes $40,000 a year, and I make close to $150,000.”",
+  "link": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories",
+  "published": "2026-12-26T18:12:00+00:00",
+  "seen": "2026-12-26T20:30:02+00:00"
+ },
+ {
+  "id": "aede747aabda",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Christmas Saturday Special",
+  "teaser": "The news doesn’t stop when markets close. Hosts David Gura, Christina Ruffini and Lisa Mateo bring clarity, context and a bit of humor to the weekend’s biggest headlines, LIVE from New York. Joined by “American Pope” Author & NPR Host Scott Detrow, Nobel Prize-winning Economist…",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-26/bloomberg-this-weekend-12-26-2026-video",
+  "published": "2026-12-26T17:51:31+00:00",
+  "seen": "2026-12-26T20:30:02+00:00"
+ },
+ {
   "id": "4c3a6dec5441",
   "source": "MarketWatch",
   "lang": "en",
@@ -3254,49 +3298,5 @@
   "link": "https://www.bloomberg.com/news/articles/2026-12-23/china-orders-property-tycoon-to-pay-taxes-on-her-offshore-wealth",
   "published": "2026-12-23T10:43:31+00:00",
   "seen": "2026-12-23T12:30:13+00:00"
- },
- {
-  "id": "7f300bfeebd6",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Weakest Borrowers Face a $2.1 Trillion Debt Wall They Can’t Escape",
-  "teaser": "A $2.1 trillion debt maturity wall is looming for the weakest borrowers.",
-  "link": "https://www.bloomberg.com/news/newsletters/2026-12-23/weakest-borrowers-face-a-2-1-trillion-debt-wall-they-can-t-escape",
-  "published": "2026-12-23T10:40:51+00:00",
-  "seen": "2026-12-23T12:30:13+00:00"
- },
- {
-  "id": "c04c4dc2726d",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "European Defense Stocks Regain Momentum as Russia Threats Escalate",
-  "teaser": "Shares have cooled after a spectacular rally, but rising threats from Russia and growing demand for air defense and military technology could fuel another wave of growth.",
-  "link": "https://www.wsj.com/finance/european-defense-stocks-regain-momentum-as-russia-threats-escalate-38b76019?mod=rss_markets_main",
-  "published": "2026-12-23T10:30:00+00:00",
-  "seen": "2026-12-23T12:30:13+00:00"
- },
- {
-  "id": "9805718d0a2a",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
-  "teaser": "“I have no other income beyond Social Security, which I started receiving at 62.”",
-  "link": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
-  "published": "2026-12-23T10:15:00+00:00",
-  "seen": "2026-12-23T12:30:13+00:00"
- },
- {
-  "id": "dabc5c101816",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "Emirati Royal Exits Trump Crypto Venture Ahead of Looming Democratic Probes",
-  "teaser": "The 49% stake in World Liberty was donated to a trust overseen by a former Democratic senator from Iowa.",
-  "link": "https://www.wsj.com/politics/policy/emirati-royal-exits-trump-crypto-venture-ahead-of-looming-democratic-probes-c8add0be?mod=rss_markets_main",
-  "published": "2026-12-23T10:00:00+00:00",
-  "seen": "2026-12-23T10:09:19+00:00"
  }
 ]
