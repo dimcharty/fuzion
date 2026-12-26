@@ -1,5 +1,49 @@
 [
  {
+  "id": "9b02f2a2492d",
+  "source": "MarketWatch",
+  "lang": "en",
+  "weight": 6,
+  "title": "The S&P 500’s earnings growth runs through Nvidia and Micron — for now",
+  "teaser": "Nvidia and Micron are poised to lift S&P 500 profit growth for one more year. Then come the tough questions.",
+  "link": "https://www.marketwatch.com/story/the-s-p-500s-earnings-growth-runs-through-nvidia-and-micron-for-now-4d483bc0?mod=mw_rss_topstories",
+  "published": "2026-12-26T13:01:00+00:00",
+  "seen": "2026-12-26T13:11:33+00:00"
+ },
+ {
+  "id": "09854c2506ee",
+  "source": "MarketWatch",
+  "lang": "en",
+  "weight": 6,
+  "title": "These two professors say the unlikely solutions to America’s affordability crisis may come from the world’s poorest countries",
+  "teaser": "Vijay Govindarajan and Amos Winter, authors of ‘Global by Design,’ explain why products built for poor countries can disrupt rich ones",
+  "link": "https://www.marketwatch.com/story/these-two-professors-say-the-unlikely-solutions-to-americas-affordability-crisis-may-come-from-the-worlds-poorest-countries-effb44cb?mod=mw_rss_topstories",
+  "published": "2026-12-26T12:35:00+00:00",
+  "seen": "2026-12-26T13:11:33+00:00"
+ },
+ {
+  "id": "3df213b55e96",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Russia launches missile strikes on Ukraine as ceasefire ends",
+  "teaser": "At least one person killed and 13 injured as parts of Kyiv were left without power and water",
+  "link": "https://www.ft.com/content/5ae852fa-4c64-4db0-a5c4-2fde23e9162e",
+  "published": "2026-12-26T09:33:47+00:00",
+  "seen": "2026-12-26T13:11:33+00:00"
+ },
+ {
+  "id": "3d9127e5cd0a",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "EU’s Gas-Buffer Depletion Slows With Stocks Back at 2021 Levels",
+  "teaser": "Depletion of Europe’s natural gas buffers slowed this month, with inventories — which started winter at a historic low — inching back to 2021 levels.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-26/eu-s-gas-buffer-depletion-slows-with-stocks-back-at-2021-levels",
+  "published": "2026-12-26T08:46:02+00:00",
+  "seen": "2026-12-26T13:11:33+00:00"
+ },
+ {
   "id": "5d072335471d",
   "source": "Financial Times",
   "lang": "en",
@@ -3253,50 +3297,6 @@
   "teaser": "Japan is moving to tighten requirements for submitting shareholder proposals, potentially weakening the influence of smaller investors after years of corporate governance reforms.",
   "link": "https://www.bloomberg.com/news/articles/2026-12-23/japan-moves-to-curb-shareholder-rights-amid-activist-concerns",
   "published": "2026-12-23T09:01:53+00:00",
-  "seen": "2026-12-23T10:09:19+00:00"
- },
- {
-  "id": "b09e5e7404f9",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Hiroshima and Nagasaki: The Radiation Secret",
-  "teaser": "Eighty years after the US dropped atomic bombs on the Japanese cities of Hiroshima and Nagasaki, the true dangers of radiation are still being uncovered. Bloomberg Investigates reveals how American scientists studied the effects of radioactive fallout on Japanese civilians to…",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-23/hiroshima-and-nagasaki-the-radiation-secret-video",
-  "published": "2026-12-23T09:00:59+00:00",
-  "seen": "2026-12-23T10:09:19+00:00"
- },
- {
-  "id": "e010f733e243",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "JPM's Bilton Sees Good Setup for Risk Assets in 2027",
-  "teaser": "John Bilton, JPMorgan Asset management multi-asset solutions strategic research head, discusses the outlook for risk assets in 2027. Speaking on Bloomberg Television, he says \"we are seeing an evolution and a gradual maturing of that whole AI trade.\" Bilton adds Europe is \"super…",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-23/jpm-s-bilton-sees-good-setup-for-risk-assets-in-2027-video",
-  "published": "2026-12-23T08:51:08+00:00",
-  "seen": "2026-12-23T10:09:19+00:00"
- },
- {
-  "id": "a11d05776f13",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Kenya Declares Itself Ebola-Free After 42 Days of No Infections",
-  "teaser": "Kenya is officially free of Ebola following 42 consecutive days without a new confirmed infection, bringing an end to the Bundibugyo virus outbreak that has killed two people in the East African nation.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-23/kenya-declares-itself-ebola-free-after-42-days-of-no-infections",
-  "published": "2026-12-23T08:47:07+00:00",
-  "seen": "2026-12-23T10:09:19+00:00"
- },
- {
-  "id": "16fdb6bcb3e5",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "Treasurys Steady, European Bond Yields Mostly Higher Ahead of U.S. Data",
-  "teaser": "Treasury yields were little changed while European counterparts mostly edged higher as investors looked ahead to U.S. PCE data.",
-  "link": "https://www.wsj.com/economy/trade/treasurys-steady-european-bond-yields-mostly-higher-ahead-of-u-s-data-367be91a?mod=rss_markets_main",
-  "published": "2026-12-23T08:38:00+00:00",
   "seen": "2026-12-23T10:09:19+00:00"
  }
 ]
