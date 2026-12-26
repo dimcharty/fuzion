@@ -1,5 +1,36 @@
 [
  {
+  "id": "digest-2026-12-26",
+  "kind": "digest",
+  "category": "digest",
+  "title_uk": "Ранковий дайджест: 26 грудня",
+  "summary_uk": "Три головні події фінансового світу за минулу добу.",
+  "source": "Fuzion Societe",
+  "link": "https://t.me/fuzionsoc",
+  "items": [
+   {
+    "title_uk": "Фінляндія: збитий у її повітряному просторі об'єкт, ймовірно, російська крилата ракета",
+    "summary_uk": "Гельсінкі вважає збитий цього тижня об'єкт російською ракетою — це черговий випадок у низці дедалі частіших порушень Москвою повітряного простору НАТО.",
+    "source": "Financial Times",
+    "link": "https://www.ft.com/content/3e8bd92e-b0ad-4744-8a82-c7a07e742dc6?syn-25a6b1a6=1"
+   },
+   {
+    "title_uk": "Центробанк Китаю попередив про ризики на ринку облігацій після падіння дохідності",
+    "summary_uk": "Народний банк Китаю пообіцяв пильно стежити за ірраціональними угодами великих інвесторів після того, як ралі опустило дохідність облігацій до рекорду.",
+    "source": "Bloomberg",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-25/china-s-central-bank-flags-bond-market-risks-after-yields-slide"
+   },
+   {
+    "title_uk": "Різкі коливання ринків у 2026 році зачепили навіть найстійкіші хедж-фонди",
+    "summary_uk": "Мультименеджерські фонди, зокрема Balyasny, Hudson Bay і Walleye, не встигли підготуватися до турбулентності, але запевняють інвесторів, що вже реагують.",
+    "source": "The Wall Street Journal",
+    "link": "https://www.wsj.com/finance/investing/this-years-market-swings-were-so-wild-that-even-weatherproof-hedge-funds-were-hit-2ec096bf?mod=rss_markets_main"
+   }
+  ],
+  "published": "2026-12-26T05:45:32+00:00",
+  "added": "2026-12-26T05:45:32+00:00"
+ },
+ {
   "id": "d0a16328571d",
   "source": "The Wall Street Journal",
   "link": "https://www.wsj.com/finance/the-premium-card-war-is-coming-with-a-steep-price-tag-for-american-express-f94a3bf5?mod=rss_markets_main",
@@ -1272,15 +1303,5 @@
   "category": "banks",
   "published": "2026-12-21T22:36:00+00:00",
   "added": "2026-12-22T04:30:04+00:00"
- },
- {
-  "id": "0ab97e6a7163",
-  "source": "The Economist",
-  "link": "https://www.economist.com/finance-and-economics/2026/12/21/how-private-credit-toughed-out-its-annus-horribilis",
-  "title_uk": "The Economist: приватне кредитування пережило найважчий рік, але дефолти зростають",
-  "summary_uk": "Ринок приватного кредиту витримав складний 2026 рік, пише The Economist. Водночас кількість дефолтів збільшується, і це загрожує сектору новими труднощами. Подробиці — в оригінальній статті.",
-  "category": "markets",
-  "published": "2026-12-21T13:45:56+00:00",
-  "added": "2026-12-22T00:30:11+00:00"
  }
 ]
