@@ -1,5 +1,38 @@
 [
  {
+  "id": "e0a3d7caf381",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "MLB Labor Dispute Threatens 2027 Baseball Season",
+  "teaser": "Bloomberg Sports Reporters Randall Williams and Vanessa Perdomo join Bloomberg This Weekend to discuss how Major League Baseball’s lockout and dispute over a proposed salary cap could jeopardize the 2027 season while creating opportunities for women’s sports to attract new fans.…",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-26/mlb-labor-dispute-threatens-2027-baseball-season-video",
+  "published": "2026-12-26T14:43:11+00:00",
+  "seen": "2026-12-26T16:30:20+00:00"
+ },
+ {
+  "id": "44cda916c5e8",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Global real house prices suffer longest losing streak since 2008",
+  "teaser": "Rises in interest rates and strains on household budgets have put pressure on property markets in many economies",
+  "link": "https://www.ft.com/content/0ab543a7-7afb-4aa5-b743-95408def1759?syn-25a6b1a6=1",
+  "published": "2026-12-26T14:00:09+00:00",
+  "seen": "2026-12-26T16:30:20+00:00"
+ },
+ {
+  "id": "524f570d8867",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Russian LNG Rushes to Make It to EU Before Looming Import Ban",
+  "teaser": "Tankers carrying Russian liquefied natural gas are rushing to make it to the European Union by New Year’s Eve, as the region’s ban on seaborne supplies from the country looms.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-26/russian-lng-rushes-to-make-it-to-eu-before-looming-import-ban",
+  "published": "2026-12-26T13:49:43+00:00",
+  "seen": "2026-12-26T16:30:20+00:00"
+ },
+ {
   "id": "9b02f2a2492d",
   "source": "MarketWatch",
   "lang": "en",
@@ -9,6 +42,17 @@
   "link": "https://www.marketwatch.com/story/the-s-p-500s-earnings-growth-runs-through-nvidia-and-micron-for-now-4d483bc0?mod=mw_rss_topstories",
   "published": "2026-12-26T13:01:00+00:00",
   "seen": "2026-12-26T13:11:33+00:00"
+ },
+ {
+  "id": "fcf12e4f55c3",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Petroecuador Halts Output at Key Refinery After El Niño Floods",
+  "teaser": "Petroecuador suspended operations at Ecuador’s largest oil refinery on Friday and activated emergency protocol as a result of flooding from El Niño, the company said in a statement on X.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-26/petroecuador-halts-output-at-key-refinery-after-el-nino-floods",
+  "published": "2026-12-26T12:50:24+00:00",
+  "seen": "2026-12-26T16:30:20+00:00"
  },
  {
   "id": "09854c2506ee",
@@ -2717,6 +2761,17 @@
   "seen": "2026-12-23T16:30:38+00:00"
  },
  {
+  "id": "16fdb6bcb3e5",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "Treasury, European Bond Yields Climb After U.S. PCE Data",
+  "teaser": "Ten-year Treasury yields rose to 5.032% after the data before retreating, and ten-year German Bund yields rose to 3.260% from 3.252% beforehand.",
+  "link": "https://www.wsj.com/economy/trade/treasurys-steady-european-bond-yields-mostly-higher-ahead-of-u-s-data-367be91a?mod=rss_markets_main",
+  "published": "2026-12-23T15:03:00+00:00",
+  "seen": "2026-12-26T16:30:20+00:00"
+ },
+ {
   "id": "ab28de08be29",
   "source": "Bloomberg",
   "lang": "en",
@@ -3242,61 +3297,6 @@
   "teaser": "A wild stat courtesy of Goldman Sachs: The S&P 500 would be trading at 3,290 — 55% below current levels — if the returns from Federal Reserve interest-rate decision days, and the trading day before, were removed.",
   "link": "https://www.marketwatch.com/story/the-s-p-500-would-be-trading-at-3-290-if-you-take-out-all-fed-decision-days-e3fc11cc?mod=mw_rss_topstories",
   "published": "2026-12-23T09:59:00+00:00",
-  "seen": "2026-12-23T10:09:19+00:00"
- },
- {
-  "id": "b6a948269399",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "Stock Market Today: Stock Futures Tick Up, but Chip Export Bill Hangs Over Markets",
-  "teaser": "President Trump expresses worries new restrictions could hurt economy",
-  "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-23-2026?mod=rss_markets_main",
-  "published": "2026-12-23T09:52:56+00:00",
-  "seen": "2026-12-23T10:09:19+00:00"
- },
- {
-  "id": "ee9a0ccbc0c6",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Boeing Wins $6.8 Billion Jet Order From Taiwan’s Eva Air",
-  "teaser": "Boeing Co. secured an order for 16 widebody jets from Taiwan’s Eva Airways Corp. in a deal valued at $6.8 billion, marking another commercial win for one of the largest US exporters.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-23/boeing-wins-6-8-billion-jet-order-from-taiwan-s-eva-air",
-  "published": "2026-12-23T09:47:52+00:00",
-  "seen": "2026-12-23T10:09:19+00:00"
- },
- {
-  "id": "9b23082f41e0",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "Stock Futures Largely Steady Ahead of U.S. Inflation Data",
-  "teaser": "U.S. stock futures traded slightly higher in quiet trade ahead of the holiday break, as investors watched for inflation data.",
-  "link": "https://www.wsj.com/finance/stocks/stock-futures-largely-steady-ahead-of-u-s-inflation-data-4beba572?mod=rss_markets_main",
-  "published": "2026-12-23T09:32:00+00:00",
-  "seen": "2026-12-23T10:09:19+00:00"
- },
- {
-  "id": "f68de6643b3e",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Hong Kong Banks Take All 10 Billion Yuan in HKMA’s Debut Tender",
-  "teaser": "Hong Kong banks took all 10 billion yuan ($1.5 billion) on offer in the debut tender of the monetary authority’s new offshore yuan liquidity tool, pointing to solid initial demand for the short-term funding channel.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-23/hong-kong-banks-take-all-10-billion-yuan-in-hkma-s-debut-tender",
-  "published": "2026-12-23T09:18:09+00:00",
-  "seen": "2026-12-23T10:09:19+00:00"
- },
- {
-  "id": "a958f4989d93",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Japan Moves to Curb Shareholder Rights Amid Activist Concerns",
-  "teaser": "Japan is moving to tighten requirements for submitting shareholder proposals, potentially weakening the influence of smaller investors after years of corporate governance reforms.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-23/japan-moves-to-curb-shareholder-rights-amid-activist-concerns",
-  "published": "2026-12-23T09:01:53+00:00",
   "seen": "2026-12-23T10:09:19+00:00"
  }
 ]
