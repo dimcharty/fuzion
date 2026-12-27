@@ -1,5 +1,137 @@
 [
  {
+  "id": "dc5ef3f3a353",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "У Києві поступово відновлюють рух електротранспорту",
+  "teaser": "У столиці поступово відновлюють рух електротранспорту, трамваї та тролейбуси виходять на свої постійні маршрути.",
+  "link": "https://epravda.com.ua/infrastruktura/u-kiyevi-postupovo-vidnovlyuyut-ruh-elektrotransportu-kmda-829132/",
+  "published": "2026-12-27T16:00:00+00:00",
+  "seen": "2026-12-27T16:14:56+00:00"
+ },
+ {
+  "id": "26e1249889ff",
+  "source": "MarketWatch",
+  "lang": "en",
+  "weight": 6,
+  "title": "Why history gives the stock market a 74.1% chance of rising again in 2027",
+  "teaser": "Investors are often guilty of the ‘gambler’s fallacy.’ But here’s how the odds actually work.",
+  "link": "https://www.marketwatch.com/story/why-history-gives-the-stock-market-a-74-1-chance-of-rising-again-in-2027-85f05ac2?mod=mw_rss_topstories",
+  "published": "2026-12-27T15:25:00+00:00",
+  "seen": "2026-12-27T16:14:56+00:00"
+ },
+ {
+  "id": "1f7e4acd078c",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Одне з найбільших українських медіа оголосило про вихід із Telegram",
+  "teaser": "З 1 січня 2027 року 5 канал припиняє роботу в Telegram.",
+  "link": "https://epravda.com.ua/biznes/5-kanal-ogolosiv-pro-vihid-iz-telegram-z-1-sichnya-2027-roku-829131/",
+  "published": "2026-12-27T15:25:00+00:00",
+  "seen": "2026-12-27T16:14:56+00:00"
+ },
+ {
+  "id": "5c3155b6896e",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Kremlin’s war against Ukraine spills across Nato borders",
+  "teaser": "Poland says suspected Russian drone crashed on its territory after Finland shoots down cruise missile",
+  "link": "https://www.ft.com/content/7ed8961c-0c36-46de-b256-9e3c67005e42?syn-25a6b1a6=1",
+  "published": "2026-12-27T15:08:39+00:00",
+  "seen": "2026-12-27T16:14:56+00:00"
+ },
+ {
+  "id": "02de2a739200",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "ChatGPT’s Memory Feature Raises Privacy Concerns",
+  "teaser": "Bloomberg’s Davey Alba joins Bloomberg This Weekend to discuss her reporting on how ChatGPT’s memory feature retains sensitive personal information, including details about users’ health and relationships, raising questions about privacy and data security. Speaking with hosts…",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-27/chatgpt-s-memory-feature-raises-privacy-concerns-video",
+  "published": "2026-12-27T14:52:45+00:00",
+  "seen": "2026-12-27T16:14:56+00:00"
+ },
+ {
+  "id": "ff03c64e986a",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Кличко каже, що ситуація не критична, але транспорту бракує – Зеленський про Київ",
+  "teaser": "Президент Володимир Зеленський заявив, що попри слова міського голови Віталія Кличка про відсутність критичної ситуації з транспортом у Києві, обсяг звернень від людей суттєвий, а реальна кількість машин на маршрутах недостатня.",
+  "link": "https://epravda.com.ua/infrastruktura/zelenskiy-pro-kijiv-transportu-brakuye-popri-slova-klichka-829128/",
+  "published": "2026-12-27T14:30:00+00:00",
+  "seen": "2026-12-27T16:14:56+00:00"
+ },
+ {
+  "id": "5c0dfba98b5e",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Одеська компанія виграла суд проти Росії за знищену соняшникову олію",
+  "teaser": "Господарський суд Києва вирішив стягнути з Росії 26,32 млн грн на користь одеського ТОВ \"Холд Карго-Марін\" за знищену внаслідок ракетного обстрілу соняшникову олію.",
+  "link": "https://epravda.com.ua/biznes/vidshkoduvannya-zbitkiv-sud-zobov-yazav-rosiyu-splatiti-26-32-mln-grn-kompaniji-hold-kargo-marin-829130/",
+  "published": "2026-12-27T14:23:00+00:00",
+  "seen": "2026-12-27T16:14:56+00:00"
+ },
+ {
+  "id": "658d7a55f4e2",
+  "source": "MarketWatch",
+  "lang": "en",
+  "weight": 6,
+  "title": "Wall Street’s big year-end worry: Will Santa skip town for the 4th year in a row?",
+  "teaser": "The concept of the Santa Claus rally has been a staple on Wall Street for decades. Will Santa deliver for investors this year?",
+  "link": "https://www.marketwatch.com/story/wall-streets-big-year-end-worry-will-santa-skip-town-for-the-4th-year-in-a-row-341b81b7?mod=mw_rss_topstories",
+  "published": "2026-12-27T14:00:00+00:00",
+  "seen": "2026-12-27T16:14:56+00:00"
+ },
+ {
+  "id": "a5935f4f467e",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Food and Dining Trends to Watch in 2027",
+  "teaser": "Bloomberg Pursuits Food Editor Kate Krader joins Bloomberg This Weekend to discuss the food and dining trends expected to shape 2027, including growing demand for protein, fiber and wellness-focused products. Speaking with David Gura, Christina Ruffini and Lisa Mateo, Krader…",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-27/food-and-dining-trends-to-watch-in-2027-video",
+  "published": "2026-12-27T13:59:22+00:00",
+  "seen": "2026-12-27T16:14:56+00:00"
+ },
+ {
+  "id": "32a633329a91",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Президент розповів, де найгірша ситуація з енергетикою",
+  "teaser": "Найскладніша ситуація зі світлом, водою та теплом – у Києві, на Дніпропетровщині та в Запоріжжі.",
+  "link": "https://epravda.com.ua/energetika/zelenskiy-nazvav-regioni-z-naygirshoyu-situaciyeyu-z-energetikoyu-829129/",
+  "published": "2026-12-27T13:40:00+00:00",
+  "seen": "2026-12-27T16:14:56+00:00"
+ },
+ {
+  "id": "fa68fb9ec7a0",
+  "source": "MarketWatch",
+  "lang": "en",
+  "weight": 6,
+  "title": "Don’t worry too much about a broad stock-market crash. But these two hot sectors are another story.",
+  "teaser": "Oil and gold industries look particularly vulnerable to crashing, according to this research",
+  "link": "https://www.marketwatch.com/story/dont-worry-too-much-about-a-broad-stock-market-crash-but-these-two-hot-sectors-are-another-story-8d6a9507?mod=mw_rss_topstories",
+  "published": "2026-12-27T13:15:00+00:00",
+  "seen": "2026-12-27T16:14:56+00:00"
+ },
+ {
+  "id": "5675be58f3c0",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Останні танкери з російським газом незабаром прибудуть до ЄС",
+  "teaser": "Танкери, що перевозять російський скраплений природний газ (СПГ), поспішають дістатися до ЄС до Нового року, оскільки з 1 січня блок забороняє ввезення російського СПГ.",
+  "link": "https://epravda.com.ua/svit/ostanni-tankeri-z-rosiyskim-spg-pryamuyut-do-yes-do-embargo-829125/",
+  "published": "2026-12-27T12:50:00+00:00",
+  "seen": "2026-12-27T16:14:56+00:00"
+ },
+ {
   "id": "6b5ccaaee369",
   "source": "The Wall Street Journal",
   "lang": "en",
@@ -11,6 +143,17 @@
   "seen": "2026-12-27T12:30:24+00:00"
  },
  {
+  "id": "220d85baf533",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "У столиці дозволили рух громадського транспорту Північним мостом",
+  "teaser": "Північним мостом у Києві дозволили рух громадського транспорту в обох напрямках у реверсивному режимі.",
+  "link": "https://epravda.com.ua/infrastruktura/u-kiyevi-vidkrili-pivnichniy-mist-dlya-gromadskogo-transportu-829127/",
+  "published": "2026-12-27T11:50:00+00:00",
+  "seen": "2026-12-27T16:14:56+00:00"
+ },
+ {
   "id": "2083dd576712",
   "source": "Financial Times",
   "lang": "en",
@@ -20,6 +163,28 @@
   "link": "https://www.ft.com/content/d82db636-c3d5-4843-bea3-8707f2d64dda?syn-25a6b1a6=1",
   "published": "2026-12-27T11:44:46+00:00",
   "seen": "2026-12-27T12:30:24+00:00"
+ },
+ {
+  "id": "89487c9851a1",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Дистриб’ютор польських світильників відсудив у РФ 50 мільйонів",
+  "teaser": "Господарський суд Києва вирішив стягнути з Росії 50,03 млн грн на користь дистриб'ютора польського виробника освітлення Nowodvorski Lighting.",
+  "link": "https://epravda.com.ua/biznes/vidshkoduvannya-zbitkiv-sud-zobov-yazav-rosiyu-splatiti-50-mln-grn-distrib-yutoru-nowodvorski-829126/",
+  "published": "2026-12-27T11:44:00+00:00",
+  "seen": "2026-12-27T16:14:56+00:00"
+ },
+ {
+  "id": "48be24f5777f",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Київ повертається до графіків відключень – ДТЕК",
+  "teaser": "Енергетикам вдалося стабілізувати ситуацію в столиці, місто повертається до графіків.",
+  "link": "https://epravda.com.ua/energetika/kijiv-povertayetsya-do-grafikiv-vidklyuchen-elektriki-dtek-829124/",
+  "published": "2026-12-27T10:40:00+00:00",
+  "seen": "2026-12-27T16:14:56+00:00"
  },
  {
   "id": "2212182c0de2",
@@ -44,6 +209,17 @@
   "seen": "2026-12-27T12:30:24+00:00"
  },
  {
+  "id": "2d431269b03f",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "У всіх районах Києва відновили стабільне водопостачання",
+  "teaser": "По всій столиці відновили водопостачання та стабілізували тиск у системі.",
+  "link": "https://epravda.com.ua/infrastruktura/u-vsih-rayonah-kiyeva-vidnovili-stabilnu-podachu-vodi-v-budinki-829123/",
+  "published": "2026-12-27T09:35:00+00:00",
+  "seen": "2026-12-27T16:14:56+00:00"
+ },
+ {
   "id": "af6b0c7c9884",
   "source": "Bloomberg",
   "lang": "en",
@@ -53,6 +229,17 @@
   "link": "https://www.bloomberg.com/news/articles/2026-12-27/china-completes-us-trade-barrier-probes-set-to-release-findings",
   "published": "2026-12-27T09:31:17+00:00",
   "seen": "2026-12-27T12:30:24+00:00"
+ },
+ {
+  "id": "ede3bc42a00e",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Росіяни спричинили знеструмлення в Києві та п’яти областях",
+  "teaser": "Внаслідок російських атак на ранок знеструмлена частина споживачів у Києві, а також у Вінницькій, Дніпропетровській, Житомирській, Запорізькій та Хмельницькій областях.",
+  "link": "https://epravda.com.ua/energetika/ataki-rf-27-grudnya-znestrumlennya-v-kiyevi-ta-p-yati-oblastyah-829122/",
+  "published": "2026-12-27T08:45:00+00:00",
+  "seen": "2026-12-27T16:14:56+00:00"
  },
  {
   "id": "ff021614f7f6",
@@ -3110,193 +3297,6 @@
   "teaser": "Smaller firms are developing solutions to prevent breaches that target business software instead of just infrastructure, says Threat Point's Zulfikar Ramzan.",
   "link": "https://www.cnbc.com/2026/12/17/ai-cyberattacks-up-and-coming-cybersecurity-firms-may-help-win-fight.html",
   "published": "2026-12-23T15:55:45+00:00",
-  "seen": "2026-12-23T16:30:38+00:00"
- },
- {
-  "id": "5db724aa8b83",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Nobody Wants to Do an MBA Anymore",
-  "teaser": "The MBA is going to have to change. Applications are falling as AI challenges the value of the degree and government policies make it harder to study in the US explains Bloomberg Opinion Columnist Allison Schrager. (Source: Bloomberg)",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-23/opinion-nobody-wants-to-do-an-mba-anymore-video",
-  "published": "2026-12-23T15:50:49+00:00",
-  "seen": "2026-12-24T16:30:41+00:00"
- },
- {
-  "id": "2d46d567d5d4",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Warren Asks Watchdog to Review Integrity of Statistical Agencies",
-  "teaser": "Senator Elizabeth Warren asked Congress’s non-partisan watchdog to conduct a review of “the independence, capacity and integrity” of the US agencies that produce job numbers, Census data and other key figures on the economy.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-23/warren-asks-watchdog-to-review-integrity-of-statistical-agencies",
-  "published": "2026-12-23T15:35:17+00:00",
-  "seen": "2026-12-23T16:30:38+00:00"
- },
- {
-  "id": "1d94a2f29d8c",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "US New-Home Sales Fall by More Than Expected",
-  "teaser": "Sales of new US homes retreated in November by more than expected to the lowest since September 2022, as persistently high mortgage rates deterred would-be buyers. Michael McKee reports. (Source: Bloomberg)",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-23/us-new-home-sales-fall-by-more-than-expected-video",
-  "published": "2026-12-23T15:26:41+00:00",
-  "seen": "2026-12-23T16:30:38+00:00"
- },
- {
-  "id": "6b7f8817b79a",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "Gifting $19,000 tax-free sounds simple — until family expectations and strings attached get in the way",
-  "teaser": "Giving annual cash gifts is a common part of retirement planning, but proceed with caution.",
-  "link": "https://www.marketwatch.com/story/gifting-19-000-tax-free-sounds-simple-until-family-expectations-and-strings-attached-get-in-the-way-fc0ad235?mod=mw_rss_topstories",
-  "published": "2026-12-23T15:18:00+00:00",
-  "seen": "2026-12-23T16:30:38+00:00"
- },
- {
-  "id": "b5ff8e53a5c3",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Marvell-Lumentum Advisers Set for More Than $200 Million Pay Day",
-  "teaser": "Advisers working on the agreed $115 billion merger of Marvell Technology Inc. and Lumentum Holdings Inc. stand to earn more than $200 million in fees.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-23/marvell-lumentum-advisers-set-for-more-than-200-million-pay-day",
-  "published": "2026-12-23T15:09:25+00:00",
-  "seen": "2026-12-23T16:30:38+00:00"
- },
- {
-  "id": "47f30f359194",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Aluminum Spot Premiums Ease After Weeks of Extreme Tightness",
-  "teaser": "The premiums traders pay for prompt supplies of aluminum on the London Metal Exchange have fallen this week, easing some of the acute pressure on hedgers who have been hit by the biggest squeeze in decades.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-23/aluminum-spot-premiums-ease-after-weeks-of-extreme-tightness",
-  "published": "2026-12-23T15:07:25+00:00",
-  "seen": "2026-12-23T16:30:38+00:00"
- },
- {
-  "id": "24317ed06b88",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "US New-Home Sales Drop to Lowest Level Since September 2022",
-  "teaser": "Sales of new US homes retreated in November by more than expected to the lowest since September 2022, as persistently high mortgage rates deterred would-be buyers.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-23/us-new-home-sales-slump-to-slowest-pace-since-september-2022",
-  "published": "2026-12-23T15:03:27+00:00",
-  "seen": "2026-12-23T16:30:38+00:00"
- },
- {
-  "id": "16fdb6bcb3e5",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "Treasury, European Bond Yields Climb After U.S. PCE Data",
-  "teaser": "Ten-year Treasury yields rose to 5.032% after the data before retreating, and ten-year German Bund yields rose to 3.260% from 3.252% beforehand.",
-  "link": "https://www.wsj.com/economy/trade/treasurys-steady-european-bond-yields-mostly-higher-ahead-of-u-s-data-367be91a?mod=rss_markets_main",
-  "published": "2026-12-23T15:03:00+00:00",
-  "seen": "2026-12-26T16:30:20+00:00"
- },
- {
-  "id": "ab28de08be29",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Mizuho Seeks to Bring More US Stock Deals to Japan Households",
-  "teaser": "Mizuho Financial Group Inc.’s brokerage arm is looking to bring more US share offerings to Japan’s individual investors, building on its success as lead manager for the local tranches of blockbuster initial public offerings by Anthropic PBC and SpaceX.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-23/mizuho-seeks-to-bring-more-us-stock-deals-to-japan-households",
-  "published": "2026-12-23T15:00:01+00:00",
-  "seen": "2026-12-23T16:30:38+00:00"
- },
- {
-  "id": "e3516abb5d59",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Rates Traders’ Margin Costs Seen Tumbling in US Clearing Revamp",
-  "teaser": "The two biggest firms clearing trades in the Treasuries market plan to expand a program that would let investors betting on the direction of US interest rates slash the collateral they put up by as much as 80%.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-23/margin-costs-to-tumble-on-fed-rate-bets-in-us-clearing-revamp",
-  "published": "2026-12-23T15:00:00+00:00",
-  "seen": "2026-12-23T16:30:38+00:00"
- },
- {
-  "id": "d2b54a673e9b",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Pay Bumps Await Securitized Debt Traders After 2026 AI Binge",
-  "teaser": "Securitized debt traders are set to see a pay bump for 2026 after a flurry of transactions tied to artificial intelligence drove asset-backed deal volume to its highest level in almost two decades.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-23/pay-bumps-await-securitized-debt-traders-after-2026-ai-binge",
-  "published": "2026-12-23T15:00:00+00:00",
-  "seen": "2026-12-23T16:30:38+00:00"
- },
- {
-  "id": "163dae3c0c15",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Russian strikes pummel Ukraine ahead of Trump’s Christmas truce",
-  "teaser": "Local authorities said at least 16 people killed shortly before start of two-day ceasefire on Christmas Eve",
-  "link": "https://www.ft.com/content/e9095e5c-0624-4aa4-88cc-e4b207265b6f?syn-25a6b1a6=1",
-  "published": "2026-12-23T14:37:33+00:00",
-  "seen": "2026-12-23T16:30:38+00:00"
- },
- {
-  "id": "7ed001cf0faf",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "Dollar Rises After U.S. Inflation Data",
-  "teaser": "The dollar climbed after November’s personal consumption expenditures data came in above forecasts.",
-  "link": "https://www.wsj.com/finance/currencies/asian-currencies-consolidate-ahead-of-major-u-s-data-bb279c9a?mod=rss_markets_main",
-  "published": "2026-12-23T14:34:00+00:00",
-  "seen": "2026-12-25T13:53:25+00:00"
- },
- {
-  "id": "f8e489d093d9",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Radiant World Boss Fails to Lift Asset Freeze in Fraud Claim",
-  "teaser": "Radiant World founder Pinkesh Nahar failed in a bid to lift a worldwide freezing order that capped his living expenses as part of a lawsuit over allegations the iron ore trader falsified invoices in a large-scale fraud scheme.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-23/radiant-world-boss-fails-to-lift-asset-freeze-in-fraud-claim",
-  "published": "2026-12-23T14:28:38+00:00",
-  "seen": "2026-12-23T16:30:38+00:00"
- },
- {
-  "id": "c133b880698a",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "Cheaper gas took the edge off inflation in November, but price pressures still bedevil the economy",
-  "teaser": "The price tracker used by the Federal Reserve to influence interest rates showed sticky inflation in November aside from the cost of oil, putting the U.S. on track to end 2026 with the highest inflation rate in four years.",
-  "link": "https://www.marketwatch.com/story/cheaper-gas-took-the-edge-off-inflation-in-november-but-price-pressures-still-bedevil-the-economy-96e96df3?mod=mw_rss_topstories",
-  "published": "2026-12-23T14:25:00+00:00",
-  "seen": "2026-12-23T16:30:38+00:00"
- },
- {
-  "id": "500efdcc905e",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "U.S. Natural Gas Futures Lower Ahead of Storage Data",
-  "teaser": "U.S. natural gas futures fell ahead of EIA inventory data.",
-  "link": "https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-lower-ahead-of-storage-data-bc93c82e?mod=rss_markets_main",
-  "published": "2026-12-23T14:20:00+00:00",
-  "seen": "2026-12-23T16:30:38+00:00"
- },
- {
-  "id": "06a263f55f76",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Bostic Says 'We Have an Inflation Problem'",
-  "teaser": "Former Atlanta Fed President Raphael Bostic says \"we have an inflation problem\" and we don't have an employment problem. Bostic speaks on \"Bloomberg Surveillance.\" (Source: Bloomberg)",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-23/bostic-says-we-have-an-inflation-problem-video",
-  "published": "2026-12-23T14:18:33+00:00",
   "seen": "2026-12-23T16:30:38+00:00"
  }
 ]
