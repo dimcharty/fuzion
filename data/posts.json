@@ -1,5 +1,55 @@
 [
  {
+  "id": "169b765b766b",
+  "source": "Financial Times",
+  "link": "https://www.ft.com/content/3dd84a97-024b-432b-8898-f6f4cbd0a6d6?syn-25a6b1a6=1",
+  "title_uk": "Палестинські банки стягують із жителів Гази платежі за кредитами на зруйноване житло",
+  "summary_uk": "За даними Financial Times, банки в Палестині продовжують списувати платежі за позиками на житло та інше майно, якого часто вже не існує. Ситуація показує, як кредитні зобов'язання залишаються в силі навіть після знищення заставних активів під час війни.",
+  "category": "banks",
+  "published": "2026-12-27T05:00:11+00:00",
+  "added": "2026-12-27T16:30:04+00:00"
+ },
+ {
+  "id": "30433ac0d558",
+  "source": "The Wall Street Journal",
+  "link": "https://www.wsj.com/finance/investing/private-credit-wants-to-back-cult-movies-garbage-trucks-and-whiskey-3c9d989e?mod=rss_markets_main",
+  "title_uk": "Приватне кредитування фінансує культові фільми, сміттєвози й віскі",
+  "summary_uk": "Кредитування під забезпечення активами стало новим двигуном зростання ринку приватного кредиту, пише The Wall Street Journal. Небанківські кредитори дедалі частіше заходять у вузькі ніші — від кіновиробництва до комунальної техніки та алкогольної галузі.",
+  "category": "banks",
+  "published": "2026-12-27T10:30:00+00:00",
+  "added": "2026-12-27T16:30:04+00:00"
+ },
+ {
+  "id": "af6b0c7c9884",
+  "source": "Bloomberg",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-27/china-completes-us-trade-barrier-probes-set-to-release-findings",
+  "title_uk": "Китай завершив розслідування щодо торговельних бар'єрів США",
+  "summary_uk": "Пекін повідомив про завершення двох розслідувань стосовно ймовірних торговельних бар'єрів з боку США та ухвалення остаточних висновків за ними. Подробиці рішень у повідомленні Bloomberg не розкриваються, але тема важлива для торговельних відносин двох найбільших економік світу.",
+  "category": "policy",
+  "published": "2026-12-27T09:31:17+00:00",
+  "added": "2026-12-27T16:30:04+00:00"
+ },
+ {
+  "id": "5675be58f3c0",
+  "source": "Економічна правда",
+  "link": "https://epravda.com.ua/svit/ostanni-tankeri-z-rosiyskim-spg-pryamuyut-do-yes-do-embargo-829125/",
+  "title_uk": "Останні танкери з російським СПГ поспішають до ЄС перед забороною з 1 січня",
+  "summary_uk": "Судна з російським скрапленим природним газом намагаються встигнути розвантажитися в Євросоюзі до Нового року. З 1 січня 2027 року ЄС забороняє імпорт російського СПГ, що скоротить надходження Росії від експорту енергоносіїв до Європи.",
+  "category": "energy",
+  "published": "2026-12-27T12:50:00+00:00",
+  "added": "2026-12-27T16:30:04+00:00"
+ },
+ {
+  "id": "5c3155b6896e",
+  "source": "Financial Times",
+  "link": "https://www.ft.com/content/7ed8961c-0c36-46de-b256-9e3c67005e42?syn-25a6b1a6=1",
+  "title_uk": "Війна Росії проти України виходить за кордони НАТО: інциденти в Польщі та Фінляндії",
+  "summary_uk": "За даними Financial Times, Польща повідомила про падіння на своїй території ймовірного російського дрона, а Фінляндія збила крилату ракету. Інциденти свідчать, що наслідки російської війни проти України дедалі частіше зачіпають країни Альянсу, а це впливає на оцінку безпекових ризиків у регіоні.",
+  "category": "world",
+  "published": "2026-12-27T15:08:39+00:00",
+  "added": "2026-12-27T16:30:04+00:00"
+ },
+ {
   "id": "c09e4cec32ab",
   "source": "The Wall Street Journal",
   "link": "https://www.wsj.com/finance/stocks/forget-the-magnificent-seven-wall-street-crowns-ai-giants-as-techs-2027-champs-c7199826?mod=rss_markets_main",
@@ -1253,55 +1303,5 @@
   "category": "companies",
   "published": "2026-12-22T17:29:40+00:00",
   "added": "2026-12-23T00:29:59+00:00"
- },
- {
-  "id": "afc01a4073d0",
-  "source": "The Wall Street Journal",
-  "link": "https://www.wsj.com/finance/stocks/u-s-stocks-fall-as-ai-war-worries-return-fe9a0384?mod=rss_markets_main",
-  "title_uk": "Акції США знизилися через повернення тривог щодо ШІ та Ормузької протоки",
-  "summary_uk": "Американський фондовий ринок завершив день падінням: інвестори знову занепокоїлися перспективами штучного інтелекту та ризиками навколо Ормузької протоки. Це стримало зростання, яке ринок показував останніми днями.",
-  "category": "markets",
-  "published": "2026-12-22T21:39:00+00:00",
-  "added": "2026-12-23T00:29:59+00:00"
- },
- {
-  "id": "1df00ec8a538",
-  "source": "Financial Times",
-  "link": "https://www.ft.com/content/fed7d6e2-1430-43e2-ad55-8d33a3ba6c0a?syn-25a6b1a6=1",
-  "title_uk": "Суд в Іспанії зобов'язав Santander виплатити Андреа Орселю €41 млн",
-  "summary_uk": "Іспанський суд підтримав позов італійського банкіра Андреа Орселя до банку Santander і зобов'язав кредитора виплатити йому €41 млн. Рішення завершує судову суперечку, що тривала сім років.",
-  "category": "banks",
-  "published": "2026-12-22T15:08:52+00:00",
-  "added": "2026-12-22T20:30:04+00:00"
- },
- {
-  "id": "866f6dd407da",
-  "source": "Bloomberg",
-  "link": "https://www.bloomberg.com/news/newsletters/2026-12-22/aluminum-s-50-day-squeeze-puts-lme-under-growing-pressure",
-  "title_uk": "50-денне «стискання» на ринку алюмінію посилює тиск на Лондонську біржу металів",
-  "summary_uk": "«Стискання» на ринку алюмінію триває вже 50 днів, а витрати на хеджування для промисловців стали обтяжливими. Виробники попереджають про можливе закриття заводів і скорочення робочих місць та закликають Лондонську біржу металів (LME) втрутитися рішучіше.",
-  "category": "markets",
-  "published": "2026-12-22T12:22:31+00:00",
-  "added": "2026-12-22T20:30:04+00:00"
- },
- {
-  "id": "d6095aca08b6",
-  "source": "Bloomberg",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-22/paschi-s-biggest-investor-tenders-its-stake-in-intesa-tender-bid",
-  "title_uk": "Найбільший акціонер Monte dei Paschi приєднався до тендерної пропозиції Intesa Sanpaolo",
-  "summary_uk": "Компанія Delfin, найбільший акціонер італійського банку Monte dei Paschi di Siena, передала весь свій пакет акцій у межах пропозиції Intesa Sanpaolo про поглинання. Це суттєво наближає Intesa та її гендиректора Карло Мессіну до успішного завершення угоди.",
-  "category": "banks",
-  "published": "2026-12-22T16:25:33+00:00",
-  "added": "2026-12-22T20:30:04+00:00"
- },
- {
-  "id": "14f98fa2db19",
-  "source": "The Wall Street Journal",
-  "link": "https://www.wsj.com/business/energy-oil/shell-to-sell-stake-in-silicon-ranch-to-apollo-for-1-46-billion-4a69f35d?mod=rss_markets_main",
-  "title_uk": "Shell продає Apollo частку в сонячній компанії Silicon Ranch за $1,46 млрд",
-  "summary_uk": "Нафтогазовий гігант Shell погодився продати свою частку в американському розробнику сонячних електростанцій Silicon Ranch інвестфонду Apollo. У компанії пояснюють угоду переорієнтацією капіталу на напрями з вищою дохідністю, зокрема на мережу АЗС і магазинів у США.",
-  "category": "energy",
-  "published": "2026-12-22T13:35:00+00:00",
-  "added": "2026-12-22T20:30:04+00:00"
  }
 ]
