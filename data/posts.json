@@ -1,5 +1,36 @@
 [
  {
+  "id": "digest-2026-12-27",
+  "kind": "digest",
+  "category": "digest",
+  "title_uk": "Ранковий дайджест: 27 грудня",
+  "summary_uk": "Три головні події фінансового світу за минулу добу.",
+  "source": "Fuzion Societe",
+  "link": "https://t.me/fuzionsoc",
+  "items": [
+   {
+    "title_uk": "Танкери з російським СПГ поспішають до ЄС, поки не почала діяти заборона",
+    "summary_uk": "Судна із російським зрідженим газом намагаються встигнути до портів ЄС до Нового року, коли запрацює заборона на морський імпорт цього палива.",
+    "source": "Bloomberg",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-26/russian-lng-rushes-to-make-it-to-eu-before-looming-import-ban"
+   },
+   {
+    "title_uk": "Після завершення перемир'я Росія завдала ракетних ударів по Україні",
+    "summary_uk": "Унаслідок атаки щонайменше одна людина загинула, 13 поранено, а частина Києва залишилася без електропостачання та води.",
+    "source": "Financial Times",
+    "link": "https://www.ft.com/content/5ae852fa-4c64-4db0-a5c4-2fde23e9162e"
+   },
+   {
+    "title_uk": "Реальні ціни на житло у світі падають найдовше з 2008 року",
+    "summary_uk": "Вищі процентні ставки та напружені бюджети домогосподарств тиснуть на ринки нерухомості в багатьох економіках світу.",
+    "source": "Financial Times",
+    "link": "https://www.ft.com/content/0ab543a7-7afb-4aa5-b743-95408def1759?syn-25a6b1a6=1"
+   }
+  ],
+  "published": "2026-12-27T05:45:31+00:00",
+  "added": "2026-12-27T05:45:31+00:00"
+ },
+ {
   "id": "729776b57a0f",
   "source": "Bloomberg",
   "link": "https://www.bloomberg.com/news/articles/2026-12-26/colombia-s-de-la-espriella-targets-40-government-spending-cut",
@@ -1272,15 +1303,5 @@
   "category": "ukraine",
   "published": "2026-12-22T11:56:00+00:00",
   "added": "2026-12-22T16:30:09+00:00"
- },
- {
-  "id": "26c9ccaa1ce8",
-  "source": "The Wall Street Journal",
-  "link": "https://www.wsj.com/finance/commodities-futures/oil-futures-mixed-as-markets-face-escalating-geopolitical-risks-6703af7f?mod=rss_markets_main",
-  "title_uk": "Ціни на нафту без єдиного напрямку на тлі ризиків для постачання з Близького Сходу",
-  "summary_uk": "Ф'ючерси на нафту торгуються різноспрямовано. Аналітики XS.com, на яких посилається WSJ, вказують на зростання загроз для безпеки постачання з Близького Сходу. Ціни на нафту впливають і на вартість пального в Україні.",
-  "category": "energy",
-  "published": "2026-12-22T01:58:00+00:00",
-  "added": "2026-12-22T12:30:04+00:00"
  }
 ]
