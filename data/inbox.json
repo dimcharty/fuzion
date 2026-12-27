@@ -1,5 +1,93 @@
 [
  {
+  "id": "d526a06d3619",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Botswana Minister on De Beers and Diamond Outlook",
+  "teaser": "Botswana is seeking to increase its stake in De Beers as the natural diamond industry faces structural changes and growing competition from cheaper lab-grown alternatives. Minerals and Energy Minister Bogolo Joy Kenewendo says the government recognizes that the diamond market…",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-27/botswana-minister-on-de-beers-and-diamond-outlook",
+  "published": "2026-12-27T05:00:32+00:00",
+  "seen": "2026-12-27T05:45:50+00:00"
+ },
+ {
+  "id": "45f133fc388a",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Wall Street’s value stocks beat growth by widest margin in decades",
+  "teaser": "Stocks seen as protection against downturns have soared as AI rally has unwound",
+  "link": "https://www.ft.com/content/688da54d-66e7-4abe-8309-915ecbc58cbc?syn-25a6b1a6=1",
+  "published": "2026-12-27T05:00:20+00:00",
+  "seen": "2026-12-27T05:45:50+00:00"
+ },
+ {
+  "id": "d2ef3a2bfe5a",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Can a bit more discipline liberate me in 2027?",
+  "teaser": "In the age of AI, GLP-1 drugs and endless distraction, doing difficult things can set us free",
+  "link": "https://www.ft.com/content/ef5e73f0-06ce-4eda-b3c8-7f2d0a279f43?syn-25a6b1a6=1",
+  "published": "2026-12-27T05:00:20+00:00",
+  "seen": "2026-12-27T05:45:50+00:00"
+ },
+ {
+  "id": "ee785e174991",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "New ECB president faces ‘baptism of fire’ over public debt and inflation",
+  "teaser": "Economists polled by the FT cite a potential sovereign debt crisis among Pablo Hernández de Cos’s biggest challenges when he takes the helm in February",
+  "link": "https://www.ft.com/content/b309b210-a415-445e-aaf2-13923d47ec46?syn-25a6b1a6=1",
+  "published": "2026-12-27T05:00:20+00:00",
+  "seen": "2026-12-27T05:45:50+00:00"
+ },
+ {
+  "id": "51a85a6b6279",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Inside Ukraine’s $12bn scam call centre industry",
+  "teaser": "In a country at war, Dmytro found work in an ‘office’ with all the trappings of an ordinary corporate job. But he had walked into a criminal underworld",
+  "link": "https://www.ft.com/content/7d3612fb-a1e5-4bb0-bb82-91c6a6107d0b?syn-25a6b1a6=1",
+  "published": "2026-12-27T05:00:11+00:00",
+  "seen": "2026-12-27T05:45:50+00:00"
+ },
+ {
+  "id": "169b765b766b",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Gazans repay loans for destroyed homes",
+  "teaser": "Palestinian banks are deducting payments for assets that often no longer exist",
+  "link": "https://www.ft.com/content/3dd84a97-024b-432b-8898-f6f4cbd0a6d6?syn-25a6b1a6=1",
+  "published": "2026-12-27T05:00:11+00:00",
+  "seen": "2026-12-27T05:45:50+00:00"
+ },
+ {
+  "id": "e722deaadacd",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Top trader raises alarm on ‘Balkanisation’ of food supply",
+  "teaser": "New American and Chinese trading blocs reshape global food market, says Olam Agri boss",
+  "link": "https://www.ft.com/content/c33093f5-6156-467f-97ab-842d99cb154c?syn-25a6b1a6=1",
+  "published": "2026-12-27T05:00:11+00:00",
+  "seen": "2026-12-27T05:45:50+00:00"
+ },
+ {
+  "id": "37bef4b1b59e",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "China’s Stock Market Group Calls for Coordinated Support: Report",
+  "teaser": "A report by China’s securities industry group is proposing closer coordination between state-backed stabilization funds and central bank liquidity facilities to stabilize the stock market during periods of abnormal volatility, Securities Times said Sunday.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-27/china-s-stock-market-group-calls-for-coordinated-support-report",
+  "published": "2026-12-27T04:15:02+00:00",
+  "seen": "2026-12-27T05:45:50+00:00"
+ },
+ {
   "id": "a19d9b16aa41",
   "source": "Financial Times",
   "lang": "en",
@@ -2728,6 +2816,17 @@
   "seen": "2026-12-23T20:30:25+00:00"
  },
  {
+  "id": "54dc6b2de292",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "Tech, Media & Telecom Roundup: Market Talk",
+  "teaser": "Find insight on Anthropic, Nvidia and more in the latest Market Talks covering Technology, Media and Telecom.",
+  "link": "https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-14c6c6a1?mod=rss_markets_main",
+  "published": "2026-12-23T17:26:00+00:00",
+  "seen": "2026-12-27T05:45:50+00:00"
+ },
+ {
   "id": "1918cdd88ff4",
   "source": "Bloomberg",
   "lang": "en",
@@ -3198,105 +3297,6 @@
   "teaser": "Bloomberg's Morwenna Coniam speaks with Anna Edwards and Tom Mackenzie on what to expect from the US PCE report. She speaks on Bloomberg's \"The Opening Trade.\" (Source: Bloomberg)",
   "link": "https://www.bloomberg.com/news/videos/2026-12-23/us-inflation-data-key-for-fed-bets-dollar-video",
   "published": "2026-12-23T12:11:08+00:00",
-  "seen": "2026-12-23T12:30:13+00:00"
- },
- {
-  "id": "4e4426d2637f",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Dangote Refinery Weighs Free-Float Boost to Meet New Bourse Rule",
-  "teaser": "Dangote Petroleum Refinery and Petrochemicals FZE is weighing how to increase the number of shares in public hands to comply with tighter listing requirements that Nigeria’s bourse will introduce next month.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-23/dangote-refinery-weighs-free-float-boost-to-meet-new-bourse-rule",
-  "published": "2026-12-23T12:06:05+00:00",
-  "seen": "2026-12-23T12:30:13+00:00"
- },
- {
-  "id": "90d1da48ddc2",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "The S&P 500 winning streak was snapped. Here’s why 309 stocks tell a different story.",
-  "teaser": "Plus, how China could respond to U.S. chip curbs, three undervalued dividend stocks and what’s next for Moderna after its stock saw a 745% rise in 2026 so far.",
-  "link": "https://www.marketwatch.com/story/the-s-p-500-winning-streak-was-snapped-heres-why-309-stocks-tell-a-different-story-152b2b96?mod=mw_rss_topstories",
-  "published": "2026-12-23T12:05:00+00:00",
-  "seen": "2026-12-23T12:30:13+00:00"
- },
- {
-  "id": "873f9f7a4ed9",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Saudi Arabia Set to Sell Stakes in Al Ittihad, Al Riyadh Football Clubs",
-  "teaser": "Saudi Arabia is moving closer to selling stakes in two more domestic football clubs, according to Asharq Bloomberg, advancing efforts to draw investors as the kingdom refocuses its spending priorities.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-23/saudi-arabia-set-to-sell-stakes-in-al-ittihad-al-riyadh-football-clubs",
-  "published": "2026-12-23T12:04:58+00:00",
-  "seen": "2026-12-23T12:30:13+00:00"
- },
- {
-  "id": "1fb87dd91266",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Apollo Nears Deal to Become Chelsea FC’s Main Lender",
-  "teaser": "Apollo Global Management Inc., one of the world’s largest private capital providers, is nearing a deal to become the main lender to Chelsea Football Club, people with knowledge of the matter said.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-23/apollo-nears-deal-to-become-chelsea-fc-s-main-lender",
-  "published": "2026-12-23T12:01:25+00:00",
-  "seen": "2026-12-23T12:30:13+00:00"
- },
- {
-  "id": "d57d732c2969",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Oil prices to fall in 2027 as Middle East exports return, Wall Street banks forecast",
-  "teaser": "Analysts expect greater supplies of crude but a continuing shortage of refining capacity",
-  "link": "https://www.ft.com/content/a7d09468-8f83-47f5-993c-4f0d947a2294?syn-25a6b1a6=1",
-  "published": "2026-12-23T12:00:07+00:00",
-  "seen": "2026-12-23T12:30:13+00:00"
- },
- {
-  "id": "c2ea13156323",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "Auto & Transport Roundup: Market Talk",
-  "teaser": "Find insight on MDA Space and more in the latest Market Talks covering Auto and Transport.",
-  "link": "https://www.wsj.com/business/auto-transport-roundup-market-talk-afb330de?mod=rss_markets_main",
-  "published": "2026-12-23T11:55:00+00:00",
-  "seen": "2026-12-23T12:30:13+00:00"
- },
- {
-  "id": "1913cc1948bb",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Rising Cost of ECB Cash Signals Return to Pre-Covid Normality",
-  "teaser": "Banks seeking the most euros in a decade from the European Central Bank is a sign of normality returning to the region’s money markets as pandemic-era stimulus is unwound, according to Commerzbank AG and Royal Bank of Canada Capital Markets.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-23/rising-cost-of-ecb-cash-signals-return-to-pre-covid-normality",
-  "published": "2026-12-23T11:53:07+00:00",
-  "seen": "2026-12-23T12:30:13+00:00"
- },
- {
-  "id": "b052d57cb38a",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "Largest U.S. grid operator misses power target again as AI demand outpaces new supply 2-to-1",
-  "teaser": "PJM Interconnection’s capacity auction for 2029 to 2030 came 16.3 gigawatts below its target for the period.",
-  "link": "https://www.marketwatch.com/story/largest-u-s-grid-operator-misses-power-target-again-as-ai-demand-outpaces-new-supply-2-to-1-e491d5d5?mod=mw_rss_topstories",
-  "published": "2026-12-23T11:52:00+00:00",
-  "seen": "2026-12-23T12:30:13+00:00"
- },
- {
-  "id": "2714926f6b0e",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "Basic Materials Roundup: Market Talk",
-  "teaser": "Find insight on Gold, palm oil and more in the latest Market Talks covering Basic Materials.",
-  "link": "https://www.wsj.com/business/basic-materials-roundup-market-talk-26f0a423?mod=rss_markets_main",
-  "published": "2026-12-23T11:40:00+00:00",
   "seen": "2026-12-23T12:30:13+00:00"
  }
 ]
