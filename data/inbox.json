@@ -1,5 +1,82 @@
 [
  {
+  "id": "d5b01f691aed",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "US builds up military presence near Cuba as speculation of strike mounts",
+  "teaser": "Trump administration escalates rhetoric against island’s communist regime but says deployments are for training exercises",
+  "link": "https://www.ft.com/content/8f813d2c-bb30-4ab0-8cae-f117cefe6dbb?syn-25a6b1a6=1",
+  "published": "2026-12-27T20:13:52+00:00",
+  "seen": "2026-12-27T20:30:26+00:00"
+ },
+ {
+  "id": "95a2cb33ed5d",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Top US litigation boutiques hand rank-and-file lawyers $320,000 in bonuses",
+  "teaser": "Basic salaries for senior associates and counsel to rise as high as $455,000 in 2027 as private credit woes drive demand",
+  "link": "https://www.ft.com/content/e161edcc-b46d-4325-9cbe-17329f9a5bc6?syn-25a6b1a6=1",
+  "published": "2026-12-27T19:00:00+00:00",
+  "seen": "2026-12-27T20:30:26+00:00"
+ },
+ {
+  "id": "8017b1d6586c",
+  "source": "MarketWatch",
+  "lang": "en",
+  "weight": 6,
+  "title": "The stock market hasn’t bottomed yet. Here’s why I’m buying anyway.",
+  "teaser": "Why I buy stocks when the VIX spikes above 30, even when the warning signs suggest more downside ahead",
+  "link": "https://www.marketwatch.com/story/the-stock-market-hasnt-bottomed-yet-heres-why-im-buying-anyway-aa98ac39?mod=mw_rss_topstories",
+  "published": "2026-12-27T18:29:00+00:00",
+  "seen": "2026-12-27T20:30:26+00:00"
+ },
+ {
+  "id": "bc773dc41f84",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "AI debt insurance cost surges to record level",
+  "teaser": "The cost of credit default swaps has risen throughout the year, reaching new highs in recent weeks",
+  "link": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de?syn-25a6b1a6=1",
+  "published": "2026-12-27T17:00:00+00:00",
+  "seen": "2026-12-27T20:30:26+00:00"
+ },
+ {
+  "id": "057fb998bc15",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "Megacap Tech Stocks Are Back on Top. Just Don’t Call Them the Magnificent Seven.",
+  "teaser": "Plus, Democrats’ immigration dilemma and the clue that links a chain of European disasters to sabotage",
+  "link": "https://www.wsj.com/articles/megacap-tech-stocks-are-back-on-top-just-dont-call-them-the-magnificent-seven-3b40554e?mod=rss_markets_main",
+  "published": "2026-12-27T16:49:00+00:00",
+  "seen": "2026-12-27T20:30:26+00:00"
+ },
+ {
+  "id": "9a8b624de199",
+  "source": "MarketWatch",
+  "lang": "en",
+  "weight": 6,
+  "title": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
+  "teaser": "“I have $164,000 in equity in my home and own a piece of land valued at $60,000.”",
+  "link": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
+  "published": "2026-12-27T16:45:00+00:00",
+  "seen": "2026-12-27T20:30:26+00:00"
+ },
+ {
+  "id": "5920ebd68076",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Christmas Sunday Special",
+  "teaser": "The news doesn’t stop when markets close. Hosts David Gura, Christina Ruffini and Lisa Mateo bring clarity, context and a bit of humor to the weekend’s biggest headlines, LIVE from New York. Joined by “Embargo” Author & Journalist Philip Delves Broughton and Banana Ball…",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-27/bloomberg-this-weekend-12-27-2026-video",
+  "published": "2026-12-27T16:44:22+00:00",
+  "seen": "2026-12-27T20:30:26+00:00"
+ },
+ {
   "id": "6d8f48c8eb99",
   "source": "MarketWatch",
   "lang": "en",
@@ -3221,82 +3298,5 @@
   "link": "https://www.marketwatch.com/story/ai-is-hungry-for-energy-and-debt-and-individual-investors-could-help-feed-it-in-2027-fb6291e3?mod=mw_rss_topstories",
   "published": "2026-12-23T16:55:00+00:00",
   "seen": "2026-12-23T17:22:13+00:00"
- },
- {
-  "id": "420bc7e9aff4",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "The AI investment boom drove the economy in 2026. Is it running out of steam?",
-  "teaser": "AI skepticism has pummeled the stock market in the past month.",
-  "link": "https://www.marketwatch.com/story/the-ai-investment-boom-drove-the-economy-in-2026-is-it-running-out-of-steam-c8f7725c?mod=mw_rss_topstories",
-  "published": "2026-12-23T16:35:00+00:00",
-  "seen": "2026-12-23T17:22:13+00:00"
- },
- {
-  "id": "3a0a8f3f7a49",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "‘Should I retire to become a babysitting grandma?’ was our most popular retirement question this year",
-  "teaser": "One woman’s daughter asked her to leave her job to take on a caregiving role for a future grandchild.",
-  "link": "https://www.marketwatch.com/story/should-i-retire-to-become-a-babysitting-grandma-was-our-most-popular-retirement-question-this-year-40f5587e?mod=mw_rss_topstories",
-  "published": "2026-12-23T16:23:00+00:00",
-  "seen": "2026-12-23T16:30:38+00:00"
- },
- {
-  "id": "a3a9ac314234",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "U.S. Crude Oil Supplies Post Weekly Increase",
-  "teaser": "U.S. crude oil inventories rose last week as imports increased and exports fell, while product stocks extended builds with refineries running near full capacity, according to data from the U.S. Energy Information Administration.",
-  "link": "https://www.wsj.com/business/energy-oil/u-s-crude-oil-supplies-post-weekly-increase-c4ad62f8?mod=rss_markets_main",
-  "published": "2026-12-23T16:18:00+00:00",
-  "seen": "2026-12-23T16:30:38+00:00"
- },
- {
-  "id": "5e8e94eca7d6",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Insurer Santa Lucía is Said in Talks to Buy Elliott’s Medvida",
-  "teaser": "Spanish insurer Santa Lucía is in talks to acquire smaller rival Medvida Partners from Elliott Investment Management LP, according to people familiar with the matter.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-23/insurer-santa-lucia-is-said-in-talks-to-buy-elliott-s-medvida",
-  "published": "2026-12-23T16:11:46+00:00",
-  "seen": "2026-12-23T17:22:13+00:00"
- },
- {
-  "id": "e597d4496a8f",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Private Credit Lenders Brace for More Defaults",
-  "teaser": "Global private placement issuance reached a record $220 billion in 2026 through the end of November, more than double the $105.8 billion raised in 2023. Emily Graffeo has more on the state of the private credit market. (Source: Bloomberg)",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-23/private-credit-lenders-brace-for-more-defaults-video",
-  "published": "2026-12-23T16:05:38+00:00",
-  "seen": "2026-12-23T16:30:38+00:00"
- },
- {
-  "id": "3737a1b75696",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "College Sports: Who Makes the Rules Now, the NCAA or the Courts?",
-  "teaser": "For decades, courts gave the NCAA broad latitude to decide who could compete and what athletes could receive. Then a series of court challenges and state laws opened the door to sponsorship deals, and a settlement cleared the way for colleges to pay athletes directly. In this…",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-23/ncaa-fights-courts-for-more-control-over-athletes-video",
-  "published": "2026-12-23T16:00:10+00:00",
-  "seen": "2026-12-23T16:30:38+00:00"
- },
- {
-  "id": "246d810d92eb",
-  "source": "CNBC",
-  "lang": "en",
-  "weight": 6,
-  "title": "'Not a glass-half-empty market': Pimco sees fixed income ETFs as key tool for fighting volatility",
-  "teaser": "High-yield fixed income exchange-traded funds are a strategic way for investors to navigate the turbulent stock market, according to Pimco's Jerome Schneider.",
-  "link": "https://www.cnbc.com/2026/12/12/pimcos-playbook-for-fighting-market-volatility-includes-bond-etfs.html",
-  "published": "2026-12-23T15:56:31+00:00",
-  "seen": "2026-12-23T16:30:38+00:00"
  }
 ]
