@@ -1,5 +1,45 @@
 [
  {
+  "id": "057fb998bc15",
+  "source": "The Wall Street Journal",
+  "link": "https://www.wsj.com/articles/megacap-tech-stocks-are-back-on-top-just-dont-call-them-the-magnificent-seven-3b40554e?mod=rss_markets_main",
+  "title_uk": "Акції найбільших технологічних компаній знову лідирують на Wall Street",
+  "summary_uk": "Акції мегакапіталізованих технологічних компаній повернулися на вершину ринку, пише The Wall Street Journal, хоча називати їх «чудовою сімкою», за версією видання, вже не варто. Подробиці — в оригінальному матеріалі.",
+  "category": "markets",
+  "published": "2026-12-27T16:49:00+00:00",
+  "added": "2026-12-28T00:30:21+00:00"
+ },
+ {
+  "id": "d5b01f691aed",
+  "source": "Financial Times",
+  "link": "https://www.ft.com/content/8f813d2c-bb30-4ab0-8cae-f117cefe6dbb?syn-25a6b1a6=1",
+  "title_uk": "США нарощують військову присутність біля Куби на тлі чуток про можливий удар",
+  "summary_uk": "Адміністрація Трампа посилює риторику щодо комуністичного уряду Куби, водночас пояснюючи переміщення військ навчаннями. Тим часом зростають припущення щодо можливого удару, повідомляє Financial Times.",
+  "category": "world",
+  "published": "2026-12-27T20:13:52+00:00",
+  "added": "2026-12-28T00:30:21+00:00"
+ },
+ {
+  "id": "bc773dc41f84",
+  "source": "Financial Times",
+  "link": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de?syn-25a6b1a6=1",
+  "title_uk": "Вартість страхування боргів ШІ-компаній від дефолту сягнула рекорду",
+  "summary_uk": "Ціна кредитних дефолтних свопів на борги, пов'язані зі штучним інтелектом, зростала впродовж усього року й останніми тижнями оновила максимуми. Це означає, що інвестори дедалі дорожче платять за захист від ризику неплатежів у секторі. Про це пише Financial Times.",
+  "category": "markets",
+  "published": "2026-12-27T17:00:00+00:00",
+  "added": "2026-12-28T00:30:21+00:00"
+ },
+ {
+  "id": "32a633329a91",
+  "source": "Економічна правда",
+  "link": "https://epravda.com.ua/energetika/zelenskiy-nazvav-regioni-z-naygirshoyu-situaciyeyu-z-energetikoyu-829129/",
+  "title_uk": "Зеленський назвав регіони з найважчою ситуацією в енергетиці",
+  "summary_uk": "За словами президента Володимира Зеленського, найскладніше зі світлом, водою та теплом зараз у Києві, на Дніпропетровщині та в Запоріжжі. Ці регіони найбільше потерпають від перебоїв в енергопостачанні.",
+  "category": "ukraine",
+  "published": "2026-12-27T13:40:00+00:00",
+  "added": "2026-12-28T00:30:21+00:00"
+ },
+ {
   "id": "fa68fb9ec7a0",
   "source": "MarketWatch",
   "link": "https://www.marketwatch.com/story/dont-worry-too-much-about-a-broad-stock-market-crash-but-these-two-hot-sectors-are-another-story-8d6a9507?mod=mw_rss_topstories",
@@ -1263,45 +1303,5 @@
   ],
   "published": "2026-12-23T05:45:28+00:00",
   "added": "2026-12-23T05:45:28+00:00"
- },
- {
-  "id": "ba8630aac8d5",
-  "source": "Bloomberg",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-22/woodside-ships-first-lng-from-12-5-billion-scarborough-project",
-  "title_uk": "Woodside відвантажила перший СПГ із проєкту Scarborough вартістю $12,5 млрд",
-  "summary_uk": "Австралійська Woodside Energy відправила першу партію зрідженого природного газу з проєкту Scarborough. Цей проєкт є ключовою частиною планів компанії збільшити обсяги продажів приблизно на третину до 2032 року.",
-  "category": "energy",
-  "published": "2026-12-22T23:20:13+00:00",
-  "added": "2026-12-23T04:30:12+00:00"
- },
- {
-  "id": "8abe7de08075",
-  "source": "Financial Times",
-  "link": "https://www.ft.com/content/f5970bd7-1b66-427c-8b71-086f508b6278?syn-25a6b1a6=1",
-  "title_uk": "Керівники PwC намагаються обмежити наслідки бухгалтерського скандалу з японською Nidec",
-  "summary_uk": "Міжнародне керівництво PwC, однієї з аудиторських фірм «великої четвірки», поспіхом працює над тим, щоб обмежити шкоду від справи про бухгалтерське шахрайство в Японії. Фірма неодноразово відмовлялася підтвердити фінансові результати японської компанії Nidec.",
-  "category": "companies",
-  "published": "2026-12-23T01:07:43+00:00",
-  "added": "2026-12-23T04:30:12+00:00"
- },
- {
-  "id": "d493cc5a5ae4",
-  "source": "Bloomberg",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-22/gold-holds-three-day-drop-as-higher-oil-fans-inflation-risks",
-  "title_uk": "Золото втримується після триденного падіння через інфляційні ризики від дорожчої нафти",
-  "summary_uk": "Ціна золота залишається поблизу рівнів, досягнутих після трьох днів зниження. Інвесторів непокоїть подорожчання нафти, яке посилює інфляційні ризики, а також можливість подальшого підвищення ставок Федеральною резервною системою США.",
-  "category": "markets",
-  "published": "2026-12-22T23:55:51+00:00",
-  "added": "2026-12-23T04:30:12+00:00"
- },
- {
-  "id": "a002b9e1d9eb",
-  "source": "The Wall Street Journal",
-  "link": "https://www.wsj.com/finance/stocks/asian-stocks-mixed-as-trump-expresses-skepticism-on-chip-restrictions-2bdadd9d?mod=rss_markets_main",
-  "title_uk": "Азійські акції торгуються змішано після скепсису Трампа щодо обмежень на чипи",
-  "summary_uk": "Фондові ринки Азії не мають спільного напрямку. Президент США Дональд Трамп заявив, що законопроєкт про обмеження у сфері чипів може зашкодити американській напівпровідниковій галузі, якщо стане законом.",
-  "category": "markets",
-  "published": "2026-12-23T01:57:00+00:00",
-  "added": "2026-12-23T04:30:12+00:00"
  }
 ]
