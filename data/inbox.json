@@ -1,5 +1,38 @@
 [
  {
+  "id": "477a8ba0e33a",
+  "source": "MarketWatch",
+  "lang": "en",
+  "weight": 6,
+  "title": "The ‘Dogs of the Dow’ have lagged the S&P 500 for years. This blue-chip strategy does better.",
+  "teaser": "When picking dividend stocks, look beyond simply the yield",
+  "link": "https://www.marketwatch.com/story/the-dogs-of-the-dow-have-lagged-the-s-p-500-for-years-this-blue-chip-strategy-does-better-61c5a65b?mod=mw_rss_topstories",
+  "published": "2026-12-28T19:31:00+00:00",
+  "seen": "2026-12-28T20:30:25+00:00"
+ },
+ {
+  "id": "08a02b8bd985",
+  "source": "MarketWatch",
+  "lang": "en",
+  "weight": 6,
+  "title": "Medicare Advantage to cut back on drugstore freebies, from bandages to vitamins — what’s next?",
+  "teaser": "Coverage for first aid and safety supplies dropped the most, followed by eyewear",
+  "link": "https://www.marketwatch.com/story/medicare-advantage-to-cut-back-on-drugstore-freebies-from-bandages-to-vitamins-whats-next-3e0ce678?mod=mw_rss_topstories",
+  "published": "2026-12-28T19:15:00+00:00",
+  "seen": "2026-12-28T20:30:25+00:00"
+ },
+ {
+  "id": "f96a34368836",
+  "source": "MarketWatch",
+  "lang": "en",
+  "weight": 6,
+  "title": "This map shows why the strike on Cuba is rattling the natural-gas market",
+  "teaser": "Oil and liquefied natural gas that are shipped from the Gulf of Mexico, also known as the Gulf of America, have to run past Cuba to reach the world.",
+  "link": "https://www.marketwatch.com/story/this-map-shows-why-the-strike-on-cuba-is-rattling-the-natural-gas-market-700f55bd?mod=mw_rss_topstories",
+  "published": "2026-12-28T19:10:00+00:00",
+  "seen": "2026-12-28T20:30:25+00:00"
+ },
+ {
   "id": "aebed95e0a7d",
   "source": "Bloomberg",
   "lang": "en",
@@ -20,6 +53,17 @@
   "link": "https://www.ft.com/content/3ad9198c-65d8-4c74-ae08-66cd4f5e2e10?syn-25a6b1a6=1",
   "published": "2026-12-28T18:48:58+00:00",
   "seen": "2026-12-28T19:06:46+00:00"
+ },
+ {
+  "id": "ea384c90da5b",
+  "source": "The Economist",
+  "lang": "en",
+  "weight": 9,
+  "title": "AI is making recruiters return to old talent-hunting ways",
+  "teaser": "Bot-generated CVs are eroding the value of digital applications",
+  "link": "https://www.economist.com/finance-and-economics/2026/12/28/ai-is-making-recruiters-return-to-old-talent-hunting-ways",
+  "published": "2026-12-28T18:44:36+00:00",
+  "seen": "2026-12-28T20:30:25+00:00"
  },
  {
   "id": "bffd23a71c5f",
@@ -3253,50 +3297,6 @@
   "teaser": "Компанія \"НІБУЛОН\" розпочинає новий етап реструктуризації кредитів із залученням FinPoint і Dragon Capital, щоб забезпечити як інтереси кредиторів, так і фінансову стійкість компанії.",
   "link": "https://epravda.com.ua/biznes/nibulon-rozpochav-noviy-etap-restrukturizaciji-borgiv-829077/",
   "published": "2026-12-24T13:46:00+00:00",
-  "seen": "2026-12-24T16:30:41+00:00"
- },
- {
-  "id": "b35ff5226477",
-  "source": "Економічна правда",
-  "lang": "uk",
-  "weight": 7,
-  "title": "Україна отримала ще 1,2 мільярда доларів від Світового банку під гарантії Британії",
-  "teaser": "Україна отримала близько 1,2 мільярда доларів від Світового банку під гарантії Уряду Великої Британії.",
-  "link": "https://epravda.com.ua/finances/ukrajina-otrimala-1-2-milyarda-dolariv-vid-svitovogo-banku-829075/",
-  "published": "2026-12-24T13:31:00+00:00",
-  "seen": "2026-12-24T16:30:41+00:00"
- },
- {
-  "id": "d0b610db2db8",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Chip Curbs Halt Year-End Rally, ASML Warns on Shortage Risk",
-  "teaser": "US stock futures fell as a selloff in chipmakers put a drag on global equities in anticipation of tougher US curbs on semiconductor exports to China, interrupting a recovery in the run-up to Christmas. ASML warned that new US restrictions on exports of chipmaking equipment to…",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-24/chip-curbs-halt-year-end-rally-asml-warns-on-shortage-risk",
-  "published": "2026-12-24T13:23:26+00:00",
-  "seen": "2026-12-24T16:30:41+00:00"
- },
- {
-  "id": "4d2139f49097",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Ares Fund to Acquire Green Energy Investor XPLR for $1 Billion",
-  "teaser": "Affiliates of an Ares Infrastructure Equity fund agreed to buy XPLR Infrastructure LP, an owner of renewable energy assets across the US, for about $1 billion.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-24/ares-fund-to-acquire-green-energy-investor-xplr-for-1-billion",
-  "published": "2026-12-24T13:04:22+00:00",
-  "seen": "2026-12-24T16:30:41+00:00"
- },
- {
-  "id": "dae29d04e055",
-  "source": "Економічна правда",
-  "lang": "uk",
-  "weight": 7,
-  "title": "Уряд затвердив виплату \"зимової тисячі\" для 8,8 мільйона громадян",
-  "teaser": "Кабінет Міністрів затвердив параметри програми додаткових виплат незахищеним верствам населення, ініційованої президентом Володимиром Зеленським.",
-  "link": "https://epravda.com.ua/power/derzhavna-adresna-dopomoga-uryad-zatverdiv-parametri-dodatkovih-viplat-829073/",
-  "published": "2026-12-24T13:04:00+00:00",
   "seen": "2026-12-24T16:30:41+00:00"
  }
 ]
