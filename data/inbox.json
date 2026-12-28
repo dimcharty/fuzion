@@ -1,5 +1,27 @@
 [
  {
+  "id": "8ac5270a1db9",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Japan’s Education Minister Quits in Fresh Blow to Takaichi",
+  "teaser": "Japan’s scandal-hit education minister submitted his resignation to Prime Minister Sanae Takaichi, he told reporters, becoming the second minister to step down in her year-old administration.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-28/japan-s-education-minister-quits-in-fresh-blow-to-takaichi",
+  "published": "2026-12-28T00:41:46+00:00",
+  "seen": "2026-12-28T01:10:54+00:00"
+ },
+ {
+  "id": "3853bf3d0948",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "Nikkei Declines 0.3% as Investors Weigh U.S. Chip-Export Legislation",
+  "teaser": "Japan’s Nikkei Stock Average declined 0.3% early Monday amid year-end-holiday-thinned trade.",
+  "link": "https://www.wsj.com/finance/stocks/nikkei-declines-0-3-as-investors-weigh-u-s-chip-export-legislation-b2a93cea?mod=rss_markets_main",
+  "published": "2026-12-28T00:29:00+00:00",
+  "seen": "2026-12-28T01:10:54+00:00"
+ },
+ {
   "id": "a84f35ba83c4",
   "source": "MarketWatch",
   "lang": "en",
@@ -3275,28 +3297,6 @@
   "teaser": "Online retailers have used digital cookies to follow shoppers from click to click for years. Now, retail chains are patenting ways to do the exact same thing physically in your local produce aisle.",
   "link": "https://www.marketwatch.com/story/retailers-are-patenting-tech-that-could-use-your-data-to-set-in-store-prices-and-takes-it-further-online-de179efa?mod=mw_rss_topstories",
   "published": "2026-12-23T20:21:00+00:00",
-  "seen": "2026-12-23T20:30:25+00:00"
- },
- {
-  "id": "57dcba40366e",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "MUFG Sees US Two-Year Yield at 3.75% in 2027 on Fed Rate Cuts",
-  "teaser": "Mitsubishi UFJ Financial Group Inc. predicts the two-year US Treasury yield will fall to 3.75% by the end of next year as the Federal Reserve is forced to cut interest rates.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-23/mufg-sees-us-two-year-yield-at-3-75-in-2027-on-fed-rate-cuts",
-  "published": "2026-12-23T20:19:34+00:00",
-  "seen": "2026-12-23T20:30:25+00:00"
- },
- {
-  "id": "a9cbdd14e7fd",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Pension Funds Warn Cyber Spending Will Eat Into Company Profits",
-  "teaser": "Top Australian pension fund investment bosses say the surge in global cyberattacks will force companies to take an earnings hit as they ramp up spending on digital defenses.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-23/pension-funds-warn-cyber-spending-will-eat-into-company-profits",
-  "published": "2026-12-23T20:00:00+00:00",
   "seen": "2026-12-23T20:30:25+00:00"
  }
 ]
