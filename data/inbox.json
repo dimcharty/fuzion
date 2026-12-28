@@ -1,5 +1,60 @@
 [
  {
+  "id": "6c9d53900495",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Trump says US has launched ‘precision strike’ on Cuba",
+  "teaser": "Attack targeted drone and missile programme following days of military build-up",
+  "link": "https://www.ft.com/content/ea06101e-e5c6-45a7-847b-5936f5a9525e?syn-25a6b1a6=1",
+  "published": "2026-12-28T07:17:41+00:00",
+  "seen": "2026-12-28T08:12:23+00:00"
+ },
+ {
+  "id": "e0feca089bae",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Yen Slides Toward 163 Per Dollar In Thin Trading, Cuba Strike",
+  "teaser": "The yen slid to its weakest level since July, when Japanese and US authorities stepped in to support the currency, as thin year-end liquidity exacerbated moves in the foreign-exchange market and investors stayed on alert for official intervention.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-28/japanese-yen-slides-to-weakest-since-july-thin-holiday-trading",
+  "published": "2026-12-28T07:02:37+00:00",
+  "seen": "2026-12-28T08:12:23+00:00"
+ },
+ {
+  "id": "617584a00ae2",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Bangladesh’s Sheikh Hasina arrives at Indian border in attempted return",
+  "teaser": "Former prime minister has vowed to go back despite having been sentenced to death in absentia",
+  "link": "https://www.ft.com/content/ce88ac63-65c9-454a-8104-867a8dd953ef?syn-25a6b1a6=1",
+  "published": "2026-12-28T06:37:16+00:00",
+  "seen": "2026-12-28T08:12:23+00:00"
+ },
+ {
+  "id": "22805becd76b",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Singapore charges Megaspeed over Nvidia chip transfers",
+  "teaser": "Indictment marks first criminal action against cloud computing group suspected of aiding smuggling to China",
+  "link": "https://www.ft.com/content/505f737a-3daa-4140-83c4-b9749207d811?syn-25a6b1a6=1",
+  "published": "2026-12-28T05:54:20+00:00",
+  "seen": "2026-12-28T08:12:23+00:00"
+ },
+ {
+  "id": "9ab07781474c",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Asia Refiners in Talks to Bolster Oil-Supply Deals as 2027 Looms",
+  "teaser": "Some Asian refiners are seeking better protections in term-supply deals with Middle Eastern producers for 2027 after the US-Iran war roiled the market, as talks continue in the final days before year-end.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-28/asia-refiners-oil-supply-deals-2027-wti-brent-crude",
+  "published": "2026-12-28T05:36:29+00:00",
+  "seen": "2026-12-28T08:12:23+00:00"
+ },
+ {
   "id": "e3ae255b24b6",
   "source": "Financial Times",
   "lang": "en",
@@ -3243,60 +3298,5 @@
   "link": "https://www.ft.com/content/2a73cf6b-2f9b-48c8-ac48-8da87cbc6e11?syn-25a6b1a6=1",
   "published": "2026-12-24T01:00:07+00:00",
   "seen": "2026-12-24T03:19:04+00:00"
- },
- {
-  "id": "0f90ddafc502",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Tokyo’s dying nightlife",
-  "teaser": "Inflation and growing abstinence among salarymen are forcing many ‘izakaya’ to close",
-  "link": "https://www.ft.com/content/fd97e9af-dd0b-497a-a5ed-28dc792d672e?syn-25a6b1a6=1",
-  "published": "2026-12-24T01:00:07+00:00",
-  "seen": "2026-12-24T03:19:04+00:00"
- },
- {
-  "id": "d9b979a54966",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "Nikkei Rises 1.1%, Led by Chip-Related Stocks",
-  "teaser": "Japanese stocks were higher thanks to eased concerns about energy prices and following overnight gains in U.S. technology shares.",
-  "link": "https://www.wsj.com/finance/stocks/nikkei-rises-1-1-led-by-chip-related-stocks-d43a1f8a?mod=rss_markets_main",
-  "published": "2026-12-24T00:58:00+00:00",
-  "seen": "2026-12-24T03:19:04+00:00"
- },
- {
-  "id": "e085e6e53d7c",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "US and China Agree to Extend Trade Truce",
-  "teaser": "The US and China agreed to extend their trade truce by six more months, giving the two sides additional time to negotiate disagreements over tariffs. It comes as the ongoing Nvidia scandal and a move from Congress to impose new export controls threaten to inflame tensions anew.…",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-24/us-and-china-agree-to-extend-trade-truce-video",
-  "published": "2026-12-24T00:49:59+00:00",
-  "seen": "2026-12-24T03:19:04+00:00"
- },
- {
-  "id": "425e86ff2a9e",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Gold Holds Gain as Inflation Data Offers Clues to Fed Rate Path",
-  "teaser": "Gold held a modest gain, as traders assessed the Federal Reserve’s interest-rate path after US consumer spending picked up in November.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-24/gold-holds-gain-as-inflation-data-offers-clues-to-fed-rate-path",
-  "published": "2026-12-24T00:06:52+00:00",
-  "seen": "2026-12-24T00:30:36+00:00"
- },
- {
-  "id": "5086b8a2ae7b",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "SpaceX confirms it slowed satellite communication system in Ukraine",
-  "teaser": "Elon Musk’s group acknowledges for the first time that it restricted the war-torn country’s use of its Starshield system",
-  "link": "https://www.ft.com/content/c4f5faf4-5e77-45b3-b4d5-8db4944d8f69?syn-25a6b1a6=1",
-  "published": "2026-12-23T23:40:38+00:00",
-  "seen": "2026-12-24T00:30:36+00:00"
  }
 ]
