@@ -1,5 +1,49 @@
 [
  {
+  "id": "e3ae255b24b6",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "The silent epidemic unleashed by heat",
+  "teaser": "With 2027 set to be the hottest year on record, scientists are beginning to grasp the toll on the body",
+  "link": "https://www.ft.com/content/5266486a-b26c-4ea6-8478-fa89359d4866?syn-25a6b1a6=1",
+  "published": "2026-12-28T05:00:12+00:00",
+  "seen": "2026-12-28T05:45:47+00:00"
+ },
+ {
+  "id": "0d4f76d68233",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "America the unexceptional",
+  "teaser": "The things that made the country unique are slowly but surely changing",
+  "link": "https://www.ft.com/content/6015468c-ddd6-43ee-bc3d-a8e295a094fa?syn-25a6b1a6=1",
+  "published": "2026-12-28T05:00:12+00:00",
+  "seen": "2026-12-28T05:45:47+00:00"
+ },
+ {
+  "id": "d0eee6c40ce4",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "China puts brakes on infrastructure spending splurge",
+  "teaser": "Slowdown in public investment leaves the world’s second-largest economy dependent on exports for growth",
+  "link": "https://www.ft.com/content/992fce09-dec7-4c4d-83ca-2202b2c031af?syn-25a6b1a6=1",
+  "published": "2026-12-28T05:00:02+00:00",
+  "seen": "2026-12-28T05:45:47+00:00"
+ },
+ {
+  "id": "52c23e9ee4f9",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Ericsson boss urges consolidation in face of threat from Musk’s Starlink",
+  "teaser": "Per Narvinger says European telecoms groups should merge to compete with larger rivals",
+  "link": "https://www.ft.com/content/75d813af-7af2-445d-8a3c-dae4c7a0477a",
+  "published": "2026-12-28T05:00:02+00:00",
+  "seen": "2026-12-28T05:45:47+00:00"
+ },
+ {
   "id": "fca10f702bef",
   "source": "Bloomberg",
   "lang": "en",
@@ -9,6 +53,17 @@
   "link": "https://www.bloomberg.com/news/videos/2026-12-28/megaspeed-has-until-february-on-criminal-charges-video",
   "published": "2026-12-28T04:16:21+00:00",
   "seen": "2026-12-28T04:30:21+00:00"
+ },
+ {
+  "id": "e7f3fa3abf69",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Why sleep is a leadership superpower",
+  "teaser": "Expensive coaching and courses often overlook the simplest way to boost health and judgment: more rest",
+  "link": "https://www.ft.com/content/5fde4b2c-3ccf-4a11-9dc5-293219dd1b50?syn-25a6b1a6=1",
+  "published": "2026-12-28T04:00:01+00:00",
+  "seen": "2026-12-28T05:45:47+00:00"
  },
  {
   "id": "1810d3ce8913",
@@ -108,6 +163,17 @@
   "link": "https://www.bloomberg.com/news/articles/2026-12-28/japan-s-education-minister-quits-in-fresh-blow-to-takaichi",
   "published": "2026-12-28T00:41:46+00:00",
   "seen": "2026-12-28T01:10:54+00:00"
+ },
+ {
+  "id": "b5613691af47",
+  "source": "MarketWatch",
+  "lang": "en",
+  "weight": 6,
+  "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+  "teaser": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
+  "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+  "published": "2026-12-28T00:30:00+00:00",
+  "seen": "2026-12-28T05:45:47+00:00"
  },
  {
   "id": "3853bf3d0948",
@@ -2200,6 +2266,17 @@
   "seen": "2026-12-24T16:30:41+00:00"
  },
  {
+  "id": "f72c7bd9e0f0",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "‘If You’re Reading This, I Must Be Dead.’ What People Put in Their ‘Death Boxes’",
+  "teaser": "Jokes, games and drive-by property visits lighten up the task of preparing heirs for estate administration.",
+  "link": "https://www.wsj.com/personal-finance/if-youre-reading-this-i-must-be-dead-what-people-put-in-their-death-boxes-772c95e2?mod=rss_markets_main",
+  "published": "2026-12-24T14:58:00+00:00",
+  "seen": "2026-12-28T05:45:47+00:00"
+ },
+ {
   "id": "1edbf3d62ad5",
   "source": "Bloomberg",
   "lang": "en",
@@ -3221,82 +3298,5 @@
   "link": "https://www.ft.com/content/c4f5faf4-5e77-45b3-b4d5-8db4944d8f69?syn-25a6b1a6=1",
   "published": "2026-12-23T23:40:38+00:00",
   "seen": "2026-12-24T00:30:36+00:00"
- },
- {
-  "id": "c314f392a038",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Latest Oil Market News and Analysis for Dec. 24",
-  "teaser": "Oil steadied — following a slump of almost 4% on Wednesday — as traders assessed threats to shipping in the Middle East.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-23/latest-oil-market-news-and-analysis-for-dec-24",
-  "published": "2026-12-23T23:10:41+00:00",
-  "seen": "2026-12-24T00:30:36+00:00"
- },
- {
-  "id": "b108d5a61681",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Fortescue Strikes Deal to End Iron Ore Standoff With China",
-  "teaser": "Fortescue Ltd. has struck a supply deal with China’s state-backed iron ore buyer, ending a monthslong standoff between the fourth-largest miner of the steelmaking staple and the biggest consumer.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-23/fortescue-concludes-iron-ore-sales-negotiations-with-china",
-  "published": "2026-12-23T22:24:15+00:00",
-  "seen": "2026-12-24T03:19:04+00:00"
- },
- {
-  "id": "3fa41258d9ce",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Asian Stocks to Rise on Trade Truce, Tech Rebound: Markets Wrap",
-  "teaser": "Asian stocks were poised to open higher on Thursday after a rally in US tech shares and a six-month extension of the US-China trade truce outweighed concerns over tighter chip export curbs.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-23/stock-market-today-dow-s-p-live-updates",
-  "published": "2026-12-23T22:23:07+00:00",
-  "seen": "2026-12-23T22:59:59+00:00"
- },
- {
-  "id": "74faf0fcba52",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Stocks to End 2027 Up Significantly, Morgan Stanley's Entwistle Predicts",
-  "teaser": "Morgan Stanley Private Wealth Adviser Kathy Entwistle says the stock market is resetting and predicts the S&P 500 Index will end 2027 at 8,700. (Source: Bloomberg)",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-23/stocks-to-end-2027-up-significantly-morgan-stanley-video",
-  "published": "2026-12-23T22:16:06+00:00",
-  "seen": "2026-12-23T22:59:59+00:00"
- },
- {
-  "id": "018842a54501",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
-  "teaser": "“He’s promised to pay me back in full by the end of March.”",
-  "link": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
-  "published": "2026-12-23T22:00:00+00:00",
-  "seen": "2026-12-23T22:59:59+00:00"
- },
- {
-  "id": "2714926f6b0e",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "Basic Materials Roundup: Market Talk",
-  "teaser": "Find insight on gold futures, palm oil and more in the latest Market Talks covering Basic Materials.",
-  "link": "https://www.wsj.com/business/basic-materials-roundup-market-talk-26f0a423?mod=rss_markets_main",
-  "published": "2026-12-23T22:00:00+00:00",
-  "seen": "2026-12-27T08:30:36+00:00"
- },
- {
-  "id": "6b4727ad7b9b",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "U.S. Stocks Rise as AI Optimism Returns",
-  "teaser": "U.S. stocks rose as traders shrugged off interest-rate and inflation concerns and jumped back into artificial-intelligence bets.",
-  "link": "https://www.wsj.com/finance/stocks/u-s-stocks-rise-as-ai-optimism-returns-ab1765dd?mod=rss_markets_main",
-  "published": "2026-12-23T21:56:00+00:00",
-  "seen": "2026-12-23T22:59:59+00:00"
  }
 ]
