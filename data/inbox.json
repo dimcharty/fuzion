@@ -1,5 +1,170 @@
 [
  {
+  "id": "a84f35ba83c4",
+  "source": "MarketWatch",
+  "lang": "en",
+  "weight": 6,
+  "title": "‘I’m tired of being gouged’: Buying an SUV could break my ‘rate lock’ and double my $1,700 car insurance. What can I do?",
+  "teaser": "“We have been under a rate lock with a major car-insurance company for a couple of years.”",
+  "link": "https://www.marketwatch.com/story/im-tired-of-being-gouged-buying-an-suv-could-break-my-rate-lock-and-double-my-1-700-car-insurance-what-can-i-do-1638e5f8?mod=mw_rss_topstories",
+  "published": "2026-12-28T00:15:00+00:00",
+  "seen": "2026-12-28T00:30:36+00:00"
+ },
+ {
+  "id": "7650b5a1d487",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Gold Edges Lower as Investors Assess Rising Mideast Tensions",
+  "teaser": "Gold edged lower at the start of a holiday-shortened week as investors tracked renewed clashes in the Middle East.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-28/gold-edges-lower-as-investors-assess-rising-mideast-tensions",
+  "published": "2026-12-28T00:06:55+00:00",
+  "seen": "2026-12-28T00:30:36+00:00"
+ },
+ {
+  "id": "83da19c9cf02",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "Oil Falls Amid Holiday-Thinned Trade, But May Be Supported by Mideast Tensions",
+  "teaser": "Oil fell amid year-end-holiday-thinned trade, but may be supported by tensions in the Middle East.",
+  "link": "https://www.wsj.com/finance/commodities-futures/oil-falls-amid-holiday-thinned-trade-but-may-be-supported-by-mideast-tensions-1971b7ff?mod=rss_markets_main",
+  "published": "2026-12-27T23:55:00+00:00",
+  "seen": "2026-12-28T00:30:36+00:00"
+ },
+ {
+  "id": "e843ac425c9b",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Trump says China export controls bill will become law without his signature",
+  "teaser": "President reverses pledge to sign legislation on the grounds that it is ‘bad and dangerous’ for the US",
+  "link": "https://www.ft.com/content/120bf049-ffde-40fb-bb4c-41c19b6a989d?syn-25a6b1a6=1",
+  "published": "2026-12-27T23:35:47+00:00",
+  "seen": "2026-12-28T00:30:36+00:00"
+ },
+ {
+  "id": "675b678a0bf3",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Japan’s SBI Leapfrogs Wall Street Giants to No. 2 Spot in IPOs",
+  "teaser": "A relatively minor player in the Japan equity deals space is set to become the nation’s second-biggest underwriter of initial public offerings for 2026, beating Wall Street heavyweights like Goldman Sachs Group Inc. and Morgan Stanley, after a tough year for large deals.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-27/japan-s-sbi-leapfrogs-wall-street-giants-to-no-2-spot-in-ipos",
+  "published": "2026-12-27T23:27:04+00:00",
+  "seen": "2026-12-28T00:30:36+00:00"
+ },
+ {
+  "id": "2ca9f6666fcf",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Latest Oil Market News and Analysis for Dec. 28",
+  "teaser": "Oil fell as the US-Iran war entered its 11th month, with President Donald Trump saying he was focused on the economic impact of the conflict against the Islamic Republic even as tanker attacks continued.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-27/latest-oil-market-news-and-analysis-for-dec-28",
+  "published": "2026-12-27T23:05:58+00:00",
+  "seen": "2026-12-28T00:30:36+00:00"
+ },
+ {
+  "id": "ab7123b6d451",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Malaysia PM Anwar Faces Coalition Turmoil as Zahid Pushes for Early Elections",
+  "teaser": "Malaysia is heading into another week of political uncertainty as a breakdown in relations between Prime Minister Anwar Ibrahim and one-time ally Ahmad Zahid Hamidi strains the ruling coalition, with a push to bring forward national elections adding to the pressure.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-27/malaysia-pm-anwar-faces-coalition-turmoil-as-zahid-pushes-for-early-elections",
+  "published": "2026-12-27T23:00:00+00:00",
+  "seen": "2026-12-28T00:30:36+00:00"
+ },
+ {
+  "id": "f632f58e1b73",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Bangladesh Calls in Army as Violence Flares, Hasina Vows Return",
+  "teaser": "Bangladesh ordered troops into the border district of Jashore amid mounting unrest as the party of ousted leader Sheikh Hasina said she will return from exile in India.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-27/bangladesh-calls-in-army-as-violence-flares-hasina-vows-return",
+  "published": "2026-12-27T22:59:02+00:00",
+  "seen": "2026-12-28T00:30:36+00:00"
+ },
+ {
+  "id": "cd576ba723ac",
+  "source": "MarketWatch",
+  "lang": "en",
+  "weight": 6,
+  "title": "Ready to retire? Answer these 5 questions to make sure your life after work is a happy one.",
+  "teaser": "For decades, the paycheck got you out of bed. Now, you need a new reason.",
+  "link": "https://www.marketwatch.com/story/ready-to-retire-answer-these-5-questions-to-make-sure-your-life-after-work-is-a-happy-one-ad372f87?mod=mw_rss_topstories",
+  "published": "2026-12-27T22:56:00+00:00",
+  "seen": "2026-12-28T00:30:36+00:00"
+ },
+ {
+  "id": "c20741431472",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Asian Stocks, Nasdaq Futures Slip on Chip Concerns: Markets Wrap",
+  "teaser": "Asian shares slipped alongside US equity-index futures as concerns over chip-export restrictions damped sentiment at the start of the year’s final trading week. Crude oil also declined.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-27/asian-stocks-set-for-cautious-start-bitcoin-gains-markets-wrap",
+  "published": "2026-12-27T22:04:48+00:00",
+  "seen": "2026-12-28T00:30:36+00:00"
+ },
+ {
+  "id": "222a3ab58fe1",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "Opinion | A Judicial Power Grab Threatens Companies Everywhere",
+  "teaser": "A South Carolina state judge usurps the authority of a British company’s board.",
+  "link": "https://www.wsj.com/opinion/a-judicial-power-grab-threatens-companies-everywhere-f5054913?mod=rss_markets_main",
+  "published": "2026-12-27T21:42:00+00:00",
+  "seen": "2026-12-28T00:30:36+00:00"
+ },
+ {
+  "id": "f472980da749",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "Opinion | How Founder CEOs Avoid Accountability",
+  "teaser": "Institutional investors can take three steps to assert the power of shareholders to govern companies.",
+  "link": "https://www.wsj.com/opinion/how-founder-ceos-avoid-accountability-f875de54?mod=rss_markets_main",
+  "published": "2026-12-27T21:38:00+00:00",
+  "seen": "2026-12-28T00:30:36+00:00"
+ },
+ {
+  "id": "354838d7e6a6",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "12 Defining Market Trades of 2026: Iran War Bets, AI Riches, Polymarket Profit",
+  "teaser": "The story of a tumultuous year in global markets, from record-breaking IPOs and the capitulation of longtime Treasury bulls to a soldier’s prediction-market windfall.",
+  "link": "https://www.bloomberg.com/news/features/2026-12-27/12-defining-market-trades-of-2026-iran-war-bets-ai-riches-polymarket-profit",
+  "published": "2026-12-27T21:00:27+00:00",
+  "seen": "2026-12-28T00:30:36+00:00"
+ },
+ {
+  "id": "7a6157351003",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Japan Life Insurers Revamp Products in Battle for Savings",
+  "teaser": "Japan’s life insurers are revamping their product offerings as rising interest rates and the growing popularity of tax-free investment accounts intensify competition for household savings.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-27/japan-life-insurers-revamp-products-in-battle-for-savings",
+  "published": "2026-12-27T21:00:00+00:00",
+  "seen": "2026-12-28T00:30:36+00:00"
+ },
+ {
+  "id": "188c93ab0850",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "Opinion | A Proxy Adviser Conflict Exposed",
+  "teaser": "A new House report reveals how ISS exploits its market power.",
+  "link": "https://www.wsj.com/opinion/a-proxy-adviser-conflict-exposed-1d67ff08?mod=rss_markets_main",
+  "published": "2026-12-27T20:45:00+00:00",
+  "seen": "2026-12-28T00:30:36+00:00"
+ },
+ {
   "id": "6a3ea3ceddca",
   "source": "The Wall Street Journal",
   "lang": "en",
@@ -20,6 +185,17 @@
   "link": "https://www.ft.com/content/8f813d2c-bb30-4ab0-8cae-f117cefe6dbb?syn-25a6b1a6=1",
   "published": "2026-12-27T20:13:52+00:00",
   "seen": "2026-12-27T20:30:26+00:00"
+ },
+ {
+  "id": "c2013765687c",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "US Bond Market Focus Turns to Fed Minutes in Last Week of Year",
+  "teaser": "The US Treasury market’s focus in the final days of the year will turn toward the minutes of the Federal Reserve’s latest policy meeting, as trading winds down in a holiday-shortened week.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-27/us-bond-market-focus-turns-to-fed-minutes-in-last-week-of-year",
+  "published": "2026-12-27T20:00:00+00:00",
+  "seen": "2026-12-28T00:30:36+00:00"
  },
  {
   "id": "95a2cb33ed5d",
@@ -3122,181 +3298,5 @@
   "link": "https://www.bloomberg.com/news/articles/2026-12-23/pension-funds-warn-cyber-spending-will-eat-into-company-profits",
   "published": "2026-12-23T20:00:00+00:00",
   "seen": "2026-12-23T20:30:25+00:00"
- },
- {
-  "id": "307009db6e4b",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "Meta headlines Citi’s list of top tech picks for 2027 — alongside these under-the-radar stocks",
-  "teaser": "Carvana, Airbnb and a little-known manufacturing marketplace are among favored internet picks.",
-  "link": "https://www.marketwatch.com/story/meta-headlines-citis-list-of-top-tech-picks-for-2027-alongside-these-under-the-radar-stocks-5a0ed194?mod=mw_rss_topstories",
-  "published": "2026-12-23T19:51:00+00:00",
-  "seen": "2026-12-23T20:30:25+00:00"
- },
- {
-  "id": "cf060582571d",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Investors backed by powerful UAE royal divest from Trump crypto firm",
-  "teaser": "Abu Dhabi braces for greater scrutiny over deals with US president and his affiliates as Democrats circle",
-  "link": "https://www.ft.com/content/8d630fc6-82a7-46a0-a423-4555eec0fc28?syn-25a6b1a6=1",
-  "published": "2026-12-23T19:28:30+00:00",
-  "seen": "2026-12-23T20:30:25+00:00"
- },
- {
-  "id": "ac149c4de77d",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Anglo Chile Mine Faces Open-Ended Halt Over Safety Failings",
-  "teaser": "Chile’s mining regulator is ordering an Anglo American Plc copper mine to remain shut until it implements corrective measures needed to ensure safe operations, escalating the government’s response to an environmental crisis that has contaminated waterways supplying Santiago.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-23/anglo-s-chile-mine-faces-open-ended-halt-over-safety-failings",
-  "published": "2026-12-23T18:53:05+00:00",
-  "seen": "2026-12-23T20:30:25+00:00"
- },
- {
-  "id": "2fb28737d22f",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "A Stunning Report About How Anthropic Really Works",
-  "teaser": "Is this what it takes to win?",
-  "link": "https://www.bloomberg.com/news/newsletters/2026-12-23/a-stunning-report-about-how-anthropic-really-works",
-  "published": "2026-12-23T18:35:34+00:00",
-  "seen": "2026-12-23T20:30:25+00:00"
- },
- {
-  "id": "fa2687e80668",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "Anthropic’s stock jumps 10% as analysts chart a path to more gains in 2027",
-  "teaser": "Anthropic’s fiery rally puts a $2 trillion market cap back into view.",
-  "link": "https://www.marketwatch.com/story/anthropics-stock-jumps-10-as-analysts-chart-a-path-to-more-gains-in-2027-5713d15e?mod=mw_rss_topstories",
-  "published": "2026-12-23T18:16:00+00:00",
-  "seen": "2026-12-23T20:30:25+00:00"
- },
- {
-  "id": "56cc57101dcd",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "As Trump signs farm bill into law, there’s a boost in it for grocery stocks",
-  "teaser": "President Donald Trump is expected to sign the farm bill at an event at around 4 p.m. Eastern time today.",
-  "link": "https://www.marketwatch.com/story/as-trump-signs-farm-bill-into-law-theres-a-boost-in-it-for-grocery-stocks-f131e2ac?mod=mw_rss_topstories",
-  "published": "2026-12-23T18:08:00+00:00",
-  "seen": "2026-12-23T20:30:25+00:00"
- },
- {
-  "id": "2edc6a9a5adc",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Pepper International CEO Sees Bumpy Ride for Markets",
-  "teaser": "The uncertain path for interest rates is among the biggest risks facing investors heading into 2027. Pepper International CEO Carol Pepper joins Bloomberg TV and Radio to discuss the risk of further rate hikes and a potential correction in tech stocks. (Source: Bloomberg)",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-23/pepper-international-ceo-sees-bumpy-ride-for-markets-video",
-  "published": "2026-12-23T17:53:56+00:00",
-  "seen": "2026-12-23T20:30:25+00:00"
- },
- {
-  "id": "f49b2b6b19a5",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "How AI helped us plan our 55th anniversary trip to Italy",
-  "teaser": "Artificial intelligence helped us hammer out accommodations, transportation, activities, tours and restaurants",
-  "link": "https://www.marketwatch.com/story/how-ai-helped-us-plan-a-trip-to-italy-on-our-social-security-budget-and-save-hundreds-of-dollars-e9d73e0d?mod=mw_rss_topstories",
-  "published": "2026-12-23T17:44:00+00:00",
-  "seen": "2026-12-23T20:30:25+00:00"
- },
- {
-  "id": "c2ea13156323",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "Auto & Transport Roundup: Market Talk",
-  "teaser": "Find insight on J&T Express, Japanese production and more in the latest Market Talks covering Auto and Transport.",
-  "link": "https://www.wsj.com/business/auto-transport-roundup-market-talk-afb330de?mod=rss_markets_main",
-  "published": "2026-12-23T17:31:00+00:00",
-  "seen": "2026-12-27T08:30:36+00:00"
- },
- {
-  "id": "54dc6b2de292",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "Tech, Media & Telecom Roundup: Market Talk",
-  "teaser": "Find insight on Anthropic, Nvidia and more in the latest Market Talks covering Technology, Media and Telecom.",
-  "link": "https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-14c6c6a1?mod=rss_markets_main",
-  "published": "2026-12-23T17:26:00+00:00",
-  "seen": "2026-12-27T05:45:50+00:00"
- },
- {
-  "id": "1918cdd88ff4",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Lennar Eyes Worst Year Since 2008 as Housing Recovery Stalls",
-  "teaser": "Lennar Corp. stock is on pace for its worst year since 2008 as elevated borrowing costs and inflation have kept prospective homebuyers on the sidelines.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-23/lennar-eyes-worst-year-since-2008-as-housing-recovery-stalls",
-  "published": "2026-12-23T17:24:55+00:00",
-  "seen": "2026-12-23T20:30:25+00:00"
- },
- {
-  "id": "37b732e3fac7",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Russian Gasoline Price Rise Slows on Repairs to Some Refineries",
-  "teaser": "Russia’s gasoline pump prices rose at the slowest pace in five weeks as fewer Ukrainian attacks on the country’s oil refineries allowed them to restore processing.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-23/russian-gasoline-price-rise-slows-on-repairs-to-some-refineries",
-  "published": "2026-12-23T17:21:47+00:00",
-  "seen": "2026-12-23T20:30:25+00:00"
- },
- {
-  "id": "a30c76d420c7",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "Software engineers are having an identity crisis: ‘No one here is writing code anymore’",
-  "teaser": "Some software engineers dread babysitting AI agents all day. Others like the challenge of delving deeper into product design.",
-  "link": "https://www.marketwatch.com/story/software-engineers-are-having-an-identity-crisis-no-one-here-is-writing-code-anymore-023ed473?mod=mw_rss_topstories",
-  "published": "2026-12-23T17:12:00+00:00",
-  "seen": "2026-12-23T17:22:13+00:00"
- },
- {
-  "id": "62124f4c58e7",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Oaktree Braces for the Biggest Junk Maturity Wall It’s Ever Seen",
-  "teaser": "US junk-rated companies will face mounting strains over the next three years as $1.7 trillion in debt comes due and funding costs stay elevated, according to Oaktree Capital Management.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-23/oaktree-braces-for-the-biggest-junk-maturity-wall-it-s-ever-seen",
-  "published": "2026-12-23T17:10:02+00:00",
-  "seen": "2026-12-23T17:22:13+00:00"
- },
- {
-  "id": "627a10e09e79",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "What Makes A \"Nollywood\" Film?",
-  "teaser": "What’s makes a Nollywood film? On Bloomberg This Weekend, David Gura and Christina Ruffini sat down with the Esiri brothers to talk about how the industry is growing (Source: Bloomberg)",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-23/what-makes-a-nollywood-film-video",
-  "published": "2026-12-23T17:09:52+00:00",
-  "seen": "2026-12-23T17:22:13+00:00"
- },
- {
-  "id": "a0be0a94dd94",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "Rare-earth stocks surge as China weighs banning critical-mineral exports, threatening new U.S. trade war",
-  "teaser": "China is reportedly threatening to curb its rare-earth sales in the wake of Washington’s move to restrict chip exports.",
-  "link": "https://www.marketwatch.com/story/rare-earth-stocks-surge-as-china-weighs-banning-critical-mineral-exports-threatening-new-u-s-trade-war-fe6a5c3f?mod=mw_rss_topstories",
-  "published": "2026-12-23T16:59:00+00:00",
-  "seen": "2026-12-23T17:22:13+00:00"
  }
 ]
