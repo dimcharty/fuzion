@@ -1,5 +1,104 @@
 [
  {
+  "id": "fca10f702bef",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Megaspeed Has Until February on Criminal Charges",
+  "teaser": "Singapore brought criminal charges against Megaspeed and granted the company’s request for an eight-week extension before the next court hearing. Avril Hong reports. (Source: Bloomberg)",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-28/megaspeed-has-until-february-on-criminal-charges-video",
+  "published": "2026-12-28T04:16:21+00:00",
+  "seen": "2026-12-28T04:30:21+00:00"
+ },
+ {
+  "id": "1810d3ce8913",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "Gold Falls Amid Expectations for More Rate Hikes",
+  "teaser": "Gold fell amid expectations for more rate hikes by the Federal Reserve and a strong U.S. dollar.",
+  "link": "https://www.wsj.com/finance/commodities-futures/gold-falls-amid-expectations-for-more-rate-hikes-58a9f59c?mod=rss_markets_main",
+  "published": "2026-12-28T02:52:00+00:00",
+  "seen": "2026-12-28T04:30:21+00:00"
+ },
+ {
+  "id": "c8941de0ebe3",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Trump Signals He’ll Allow China Chip Curbs to Become Law",
+  "teaser": "Donald Trump signaled he’ll allow legislation that restricts China’s ability to access artificial intelligence chips to become law but won’t sign it, as it’s ‘hostile and insulting’ to China. Bloomberg’s Avril Hong reports. (Source: Bloomberg)",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-28/trump-signals-he-ll-allow-china-chip-curbs-to-become-law-video",
+  "published": "2026-12-28T02:45:57+00:00",
+  "seen": "2026-12-28T04:30:21+00:00"
+ },
+ {
+  "id": "139d934e56ff",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "India Nifty Seeks to Defy History for 11th Straight Year of Gains",
+  "teaser": "The gauge has shed more than 3% in December, undoing some of the gains from its stellar November rally.",
+  "link": "https://www.bloomberg.com/news/newsletters/2026-12-28/india-nifty-seeks-to-defy-history-for-11th-straight-year-of-gains",
+  "published": "2026-12-28T02:43:06+00:00",
+  "seen": "2026-12-28T04:30:21+00:00"
+ },
+ {
+  "id": "61f97f930f8c",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "Singapore Dollar Weakens Slightly Amid Risk-Off Sentiment",
+  "teaser": "The Singapore dollar weakened slightly against its U.S. counterpart in the Asian session amid risk-off sentiment.",
+  "link": "https://www.wsj.com/finance/currencies/yen-consolidates-vs-dollar-but-wide-u-s-japan-rate-differential-may-weigh-d08defed?mod=rss_markets_main",
+  "published": "2026-12-28T02:32:00+00:00",
+  "seen": "2026-12-28T04:30:21+00:00"
+ },
+ {
+  "id": "3c7ecbbeb993",
+  "source": "CNBC",
+  "lang": "en",
+  "weight": 6,
+  "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
+  "teaser": "\"The Federal Reserve, not China, Russia, or anyone else, is our Country's biggest and most dangerous enemy\": Trump",
+  "link": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
+  "published": "2026-12-28T02:29:02+00:00",
+  "seen": "2026-12-28T04:30:21+00:00"
+ },
+ {
+  "id": "2ce7d3671665",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "Asian Equities Slip Amid Renewed Concerns Over U.S. Chip-Export Curbs",
+  "teaser": "Asian equities declined, after President Trump said that he would allow proposed restrictions on the export of advanced chips to U.S. adversaries to become law.",
+  "link": "https://www.wsj.com/finance/stocks/asian-equities-slip-amid-renewed-concerns-over-u-s-chip-export-curbs-97fa03a0?mod=rss_markets_main",
+  "published": "2026-12-28T02:20:00+00:00",
+  "seen": "2026-12-28T04:30:21+00:00"
+ },
+ {
+  "id": "ec0b532027d6",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "HSBC cracks down on property loans in Hong Kong",
+  "teaser": "Bank pursues winding-up petitions against Chinese developers and a spate of mortgage litigation against individuals",
+  "link": "https://www.ft.com/content/4cc65452-7b63-4437-a2aa-cdaa52fc8145?syn-25a6b1a6=1",
+  "published": "2026-12-28T01:31:51+00:00",
+  "seen": "2026-12-28T04:30:21+00:00"
+ },
+ {
+  "id": "b7d03229b0b6",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "India’s Decade-Long Stock Winning Run at Risk as AI Hedge Fades",
+  "teaser": "One of the longest winning streaks in global equities needs a late rescue to survive, as Indian equities falter in their push to wipe out annual losses.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-28/india-s-decade-long-stock-winning-run-at-risk-as-ai-hedge-fades",
+  "published": "2026-12-28T01:30:00+00:00",
+  "seen": "2026-12-28T04:30:21+00:00"
+ },
+ {
   "id": "8ac5270a1db9",
   "source": "Bloomberg",
   "lang": "en",
@@ -3199,104 +3298,5 @@
   "link": "https://www.wsj.com/finance/stocks/u-s-stocks-rise-as-ai-optimism-returns-ab1765dd?mod=rss_markets_main",
   "published": "2026-12-23T21:56:00+00:00",
   "seen": "2026-12-23T22:59:59+00:00"
- },
- {
-  "id": "b5613691af47",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-  "teaser": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
-  "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-  "published": "2026-12-23T21:30:00+00:00",
-  "seen": "2026-12-23T22:59:59+00:00"
- },
- {
-  "id": "c86b4dab1546",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "US and China agree 6-month extension to trade truce",
-  "teaser": "Treasury secretary Scott Bessent says the two nations agree to move Busan Agreement expiration to July",
-  "link": "https://www.ft.com/content/07d20f82-4e8e-45da-98a8-cd3a722f23c5?syn-25a6b1a6=1",
-  "published": "2026-12-23T21:28:25+00:00",
-  "seen": "2026-12-23T22:59:59+00:00"
- },
- {
-  "id": "8d8d6fa46c69",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "Chip Stocks Swing On Trump Question",
-  "teaser": "Plus, Treasurys shrug off inflation data and SpaceX gains",
-  "link": "https://www.wsj.com/finance/stocks/chip-stocks-swing-on-trump-question-dcbce004?mod=rss_markets_main",
-  "published": "2026-12-23T21:26:00+00:00",
-  "seen": "2026-12-23T22:59:59+00:00"
- },
- {
-  "id": "bd8592ec1d0c",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Massachusetts Opts Into Trump School Choice Program on a Lag",
-  "teaser": "Massachusetts Gov. Maura Healey agreed to participate in President Donald Trump’s divisive federal school choice program but will delay her state’s entry until 2028.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-23/massachusetts-opts-into-trump-s-school-choice-program-on-a-lag",
-  "published": "2026-12-23T21:25:59+00:00",
-  "seen": "2026-12-23T22:59:59+00:00"
- },
- {
-  "id": "0e5f33dd6de8",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "Does the stock market close early tomorrow for Christmas Eve? What’s open on Christmas Day?",
-  "teaser": "The U.S. stock market will close early at 1 p.m. ET on Thursday, and stay closed Friday for Christmas Day. Banks and mail delivery will also be affected.",
-  "link": "https://www.marketwatch.com/story/does-the-stock-market-close-early-tomorrow-for-christmas-eve-whats-open-on-christmas-day-cb31faa4?mod=mw_rss_topstories",
-  "published": "2026-12-23T21:22:00+00:00",
-  "seen": "2026-12-23T22:59:59+00:00"
- },
- {
-  "id": "257b4ccb2190",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "I don’t want to exchange holiday gifts with my friends anymore. How can I get out of it?",
-  "teaser": "‘One friend is a terrible gift giver, choosing cheap items from Amazon that I would feel bad giving anyone’",
-  "link": "https://www.marketwatch.com/story/i-dont-want-to-exchange-holiday-gifts-with-my-friends-anymore-how-can-i-get-out-of-it-cf36030a?mod=mw_rss_topstories",
-  "published": "2026-12-23T21:04:00+00:00",
-  "seen": "2026-12-23T22:59:59+00:00"
- },
- {
-  "id": "7d6654d682de",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "It pays to book your spring-break flight now — yes, during the holidays — if you use this travel hack",
-  "teaser": "Locking in a spring 2027 flight now might feel premature, but peak routes can get pricier fast. Here’s how to protect yourself if airfares drop.",
-  "link": "https://www.marketwatch.com/story/it-pays-to-book-your-spring-break-flight-now-yes-during-the-holidays-if-you-use-this-travel-hack-b4ee5961?mod=mw_rss_topstories",
-  "published": "2026-12-23T20:54:00+00:00",
-  "seen": "2026-12-23T22:59:59+00:00"
- },
- {
-  "id": "9080b3d75793",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "Oil Futures Retreat on Trump Comments, U.S. Stock Build",
-  "teaser": "Crude futures gave back the previous day’s gains after President Trump ruled out any imminent military action against Iran, lowering risk premium, while the EIA reported a weekly increase in U.S. crude and product stocks.",
-  "link": "https://www.wsj.com/finance/commodities-futures/oil-prices-mixed-supply-surplus-likely-to-limit-gains-in-2027-d4f9f77a?mod=rss_markets_main",
-  "published": "2026-12-23T20:38:00+00:00",
-  "seen": "2026-12-25T13:53:25+00:00"
- },
- {
-  "id": "50e316d6a2c6",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "Retailers are patenting tech that could use your data to set in-store prices — and takes it further online",
-  "teaser": "Online retailers have used digital cookies to follow shoppers from click to click for years. Now, retail chains are patenting ways to do the exact same thing physically in your local produce aisle.",
-  "link": "https://www.marketwatch.com/story/retailers-are-patenting-tech-that-could-use-your-data-to-set-in-store-prices-and-takes-it-further-online-de179efa?mod=mw_rss_topstories",
-  "published": "2026-12-23T20:21:00+00:00",
-  "seen": "2026-12-23T20:30:25+00:00"
  }
 ]
