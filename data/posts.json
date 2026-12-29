@@ -1,5 +1,36 @@
 [
  {
+  "id": "digest-2026-12-29",
+  "kind": "digest",
+  "category": "digest",
+  "title_uk": "Ранковий дайджест: 29 грудня",
+  "summary_uk": "Три головні події фінансового світу за минулу добу.",
+  "source": "Fuzion Societe",
+  "link": "https://t.me/fuzionsoc",
+  "items": [
+   {
+    "title_uk": "Удар США по Кубі підштовхнув долар угору, а ф'ючерси на акції вниз",
+    "summary_uk": "Після «точкового» авіаудару США по Кубі інвестори кинулися в захисні активи: долар подорожчав, а ф'ючерси на американські індекси знизилися.",
+    "source": "Bloomberg",
+    "link": "https://www.bloomberg.com/news/newsletters/2026-12-28/us-strike-on-cuba-sends-dollar-higher-equity-futures-lower"
+   },
+   {
+    "title_uk": "Обмеження експорту ШІ-чипів до Китаю зачепили ширший ринок",
+    "summary_uk": "Слова Трампа про законопроєкт щодо експорту ШІ-чипів обвалили акції оптичних компаній і розігнали рідкоземельні: ринок боїться відповіді Китаю.",
+    "source": "MarketWatch",
+    "link": "https://www.marketwatch.com/story/its-not-just-chips-how-new-controls-on-exports-to-china-could-hit-the-broader-ai-trade-7a982943?mod=mw_rss_topstories"
+   },
+   {
+    "title_uk": "Coinbase втратила близько $86 млн унаслідок різдвяного злому",
+    "summary_uk": "За словами директора з безпеки криптобіржі, через програмну помилку хакери вивели корпоративні кошти — збитки оцінюють у $86 млн.",
+    "source": "The Wall Street Journal",
+    "link": "https://www.wsj.com/business/coinbase-loses-estimated-86-million-in-christmas-day-hack-ba64ce06?mod=rss_markets_main"
+   }
+  ],
+  "published": "2026-12-29T05:45:34+00:00",
+  "added": "2026-12-29T05:45:34+00:00"
+ },
+ {
   "id": "fe264efaee22",
   "source": "Bloomberg",
   "link": "https://www.bloomberg.com/news/articles/2026-12-28/brazil-treasury-projects-rising-gross-debt-in-lula-s-fourth-term",
@@ -1271,16 +1302,6 @@
   "summary_uk": "Папери Nissan показали найбільше зростання більш ніж за рік після повідомлень, що автовиробник знову обговорює об'єднання з Honda. Також ідеться про пошук партнерства з Toyota щодо закупівлі двигунів.",
   "category": "companies",
   "published": "2026-12-24T05:05:55+00:00",
-  "added": "2026-12-24T08:30:16+00:00"
- },
- {
-  "id": "37b78b88e8f3",
-  "source": "Financial Times",
-  "link": "https://www.ft.com/content/3a95a04c-bdda-468f-ac54-5a979b1890d5",
-  "title_uk": "Викуп акцій компаніями США сягнув рекордних $1,2 трлн",
-  "summary_uk": "Обсяг зворотного викупу акцій американськими компаніями досяг рекорду попри масштабні витрати на штучний інтелект. За даними FT, великі технологічні гіганти-«гіперскейлери» скоротили викуп, але цю нішу заповнили виробники чипів і обладнання.",
-  "category": "markets",
-  "published": "2026-12-24T05:00:18+00:00",
   "added": "2026-12-24T08:30:16+00:00"
  }
 ]
