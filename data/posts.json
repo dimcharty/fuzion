@@ -1,5 +1,55 @@
 [
  {
+  "id": "b81e768dc0cc",
+  "source": "Bloomberg",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-28/sec-defends-ending-decades-old-rule-backed-by-citadel-securities",
+  "title_uk": "SEC обстоює скасування правила про найкращу ціну угод, яке підтримувала Citadel Securities",
+  "summary_uk": "Комісія з цінних паперів і бірж США захищає рішення відмінити давнє правило, що мало гарантувати виконання угод за найкращою виставленою на біржі ціною. Регулятор вважає, що норма застаріла і не відповідає сучасному устрою ринку.",
+  "category": "policy",
+  "published": "2026-12-28T17:42:15+00:00",
+  "added": "2026-12-29T00:30:02+00:00"
+ },
+ {
+  "id": "39a1b62b9a65",
+  "source": "MarketWatch",
+  "link": "https://www.marketwatch.com/story/its-not-just-chips-how-new-controls-on-exports-to-china-could-hit-the-broader-ai-trade-7a982943?mod=mw_rss_topstories",
+  "title_uk": "Нові обмеження на експорт чипів до Китаю зачіпають ширший ринок ШІ-акцій",
+  "summary_uk": "Після заяв Трампа щодо законопроєкту про обмеження експорту ШІ-чипів дешевшають акції виробників оптичного обладнання, натомість зростають компанії рідкісноземельних металів. Інвестори побоюються відповідних заходів з боку Китаю.",
+  "category": "markets",
+  "published": "2026-12-28T18:13:00+00:00",
+  "added": "2026-12-29T00:30:02+00:00"
+ },
+ {
+  "id": "e3cc5c5b2aa8",
+  "source": "MarketWatch",
+  "link": "https://www.marketwatch.com/story/two-fed-hikes-then-a-surprise-cut-heres-goldman-sachss-new-2027-playbook-06ca0f1c?mod=mw_rss_topstories",
+  "title_uk": "Goldman Sachs очікує від ФРС двох підвищень ставки у 2027 році, а потім зниження",
+  "summary_uk": "За новим прогнозом Goldman Sachs, Федрезерв до кінця 2027 року встигне знизити ставку після двох підвищень. Водночас банк стриманіше оцінює перспективи ринку праці та житла в США.",
+  "category": "economy",
+  "published": "2026-12-28T15:01:00+00:00",
+  "added": "2026-12-29T00:30:02+00:00"
+ },
+ {
+  "id": "9cd4671dfd5f",
+  "source": "Bloomberg",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-28/worst-december-since-1981-hits-munis-as-investors-yank-cash",
+  "title_uk": "Ринок муніципальних облігацій США переживає найгірший грудень із 1981 року",
+  "summary_uk": "Американський ринок муніципальних облігацій обсягом $4,6 трлн зазнає у грудні найбільших втрат за понад чотири десятиліття. Інвестори масово виводять кошти з цього сегмента.",
+  "category": "markets",
+  "published": "2026-12-28T18:13:39+00:00",
+  "added": "2026-12-29T00:30:02+00:00"
+ },
+ {
+  "id": "1e6948e962f5",
+  "source": "Financial Times",
+  "link": "https://www.ft.com/content/3ad9198c-65d8-4c74-ae08-66cd4f5e2e10?syn-25a6b1a6=1",
+  "title_uk": "Трамп дав Кубі «короткий» час на переговори після ударів США",
+  "summary_uk": "Президент США не уточнив, чого саме вимагає від Гавани, але пригрозив новими військовими діями, якщо кубинська влада не погодиться на переговори. Ескалація навколо Куби вже позначилася на настроях на ринках нафти, газу та акцій.",
+  "category": "world",
+  "published": "2026-12-28T18:48:58+00:00",
+  "added": "2026-12-29T00:30:02+00:00"
+ },
+ {
   "id": "1f04f081b221",
   "source": "The Wall Street Journal",
   "link": "https://www.wsj.com/finance/commodities-futures/in-a-weird-2026-gold-often-traded-more-like-a-stock-than-a-safe-haven-34a7342f?mod=rss_markets_main",
@@ -1253,55 +1303,5 @@
   "category": "markets",
   "published": "2026-12-23T17:10:02+00:00",
   "added": "2026-12-24T04:30:06+00:00"
- },
- {
-  "id": "b108d5a61681",
-  "source": "Bloomberg",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-23/fortescue-concludes-iron-ore-sales-negotiations-with-china",
-  "title_uk": "Fortescue уклала угоду з Китаєм і завершила багатомісячне протистояння щодо залізної руди",
-  "summary_uk": "Австралійська Fortescue, четвертий за величиною видобувник залізної руди у світі, домовилася про постачання з китайським державним закупівельником сировини. Угода завершує багатомісячний конфлікт між компанією та найбільшим споживачем руди для виробництва сталі.",
-  "category": "companies",
-  "published": "2026-12-23T22:24:15+00:00",
-  "added": "2026-12-24T04:30:06+00:00"
- },
- {
-  "id": "cf060582571d",
-  "source": "Financial Times",
-  "link": "https://www.ft.com/content/8d630fc6-82a7-46a0-a423-4555eec0fc28?syn-25a6b1a6=1",
-  "title_uk": "FT: інвестори, пов'язані з членом королівської родини ОАЕ, виходять із криптофірми Трампа",
-  "summary_uk": "Інвестори, за якими стоїть впливовий представник королівської родини ОАЕ, позбуваються частки в криптокомпанії, пов'язаній з президентом США. За даними Financial Times, Абу-Дабі готується до посиленої уваги до своїх угод із Трампом та його оточенням з боку демократів.",
-  "category": "crypto",
-  "published": "2026-12-23T19:28:30+00:00",
-  "added": "2026-12-24T04:30:06+00:00"
- },
- {
-  "id": "5086b8a2ae7b",
-  "source": "Financial Times",
-  "link": "https://www.ft.com/content/c4f5faf4-5e77-45b3-b4d5-8db4944d8f69?syn-25a6b1a6=1",
-  "title_uk": "SpaceX визнала, що обмежувала роботу системи зв'язку Starshield в Україні",
-  "summary_uk": "Компанія Ілона Маска вперше публічно підтвердила, що сповільнювала використання Україною своєї супутникової системи Starshield, повідомляє Financial Times. Для України, яка покладається на супутниковий зв'язок у війні, це питання надійності ключової інфраструктури.",
-  "category": "ukraine",
-  "published": "2026-12-23T23:40:38+00:00",
-  "added": "2026-12-24T04:30:06+00:00"
- },
- {
-  "id": "a0be0a94dd94",
-  "source": "MarketWatch",
-  "link": "https://www.marketwatch.com/story/rare-earth-stocks-surge-as-china-weighs-banning-critical-mineral-exports-threatening-new-u-s-trade-war-fe6a5c3f?mod=mw_rss_topstories",
-  "title_uk": "Акції видобувників рідкісноземельних металів злетіли через можливу заборону експорту з Китаю",
-  "summary_uk": "За повідомленнями, Китай розглядає обмеження продажу рідкісноземельних металів і критичної сировини у відповідь на нові американські обмеження експорту чипів. На цьому тлі акції компаній галузі різко зросли, а ринок побоюється нового раунду торговельної війни між США та Китаєм.",
-  "category": "markets",
-  "published": "2026-12-23T16:59:00+00:00",
-  "added": "2026-12-24T00:30:20+00:00"
- },
- {
-  "id": "24317ed06b88",
-  "source": "Bloomberg",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-23/us-new-home-sales-slump-to-slowest-pace-since-september-2022",
-  "title_uk": "Продажі нових будинків у США впали до мінімуму з вересня 2022 року",
-  "summary_uk": "У листопаді продажі новозбудованого житла в США скоротилися сильніше, ніж очікували аналітики, і опустилися до найнижчого рівня з вересня 2022 року. Потенційних покупців стримують стабільно високі ставки за іпотекою.",
-  "category": "economy",
-  "published": "2026-12-23T15:03:27+00:00",
-  "added": "2026-12-24T00:30:20+00:00"
  }
 ]
