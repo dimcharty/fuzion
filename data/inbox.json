@@ -1,5 +1,60 @@
 [
  {
+  "id": "821fb3ebd752",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Saudi Prince Alwaleed’s Firm Sells $2 Billion of Global Stocks",
+  "teaser": "Saudi Prince Alwaleed bin Talal’s Kingdom Holding Co. said it sold part of its stakes in more than ten of its international investments for more than $2 billion, as it continues to reshape its investment portfolio.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-29/saudi-prince-alwaleed-s-firm-sells-2-billion-of-global-stocks",
+  "published": "2026-12-29T05:24:21+00:00",
+  "seen": "2026-12-29T05:45:58+00:00"
+ },
+ {
+  "id": "77af2c0e8dc7",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "European IPOs buck global trend to shrink in 2026",
+  "teaser": "Many candidates shifted plans due to volatile geopolitics and turmoil in key sectors such as software and defence",
+  "link": "https://www.ft.com/content/5325fdfe-333f-47cc-89df-28e8b371a901?syn-25a6b1a6=1",
+  "published": "2026-12-29T05:00:12+00:00",
+  "seen": "2026-12-29T05:45:58+00:00"
+ },
+ {
+  "id": "0bc945617e13",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Tanker profits soar as freight rates hit records amid conflicts and droughts",
+  "teaser": "Industry players seeing historic levels of wealth generation as attacks on vessels and bad weather hit key shipping routes",
+  "link": "https://www.ft.com/content/72d3fbd6-3511-476d-9477-6d137de86b6b?syn-25a6b1a6=1",
+  "published": "2026-12-29T05:00:04+00:00",
+  "seen": "2026-12-29T05:45:58+00:00"
+ },
+ {
+  "id": "ad1f3fcf23d6",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "China Property Tycoon’s Tax Bill Is Worth More Than Her Company",
+  "teaser": "Zhang Xin rose to prominence as the co-founder of Soho China Ltd. before setting her sights on Manhattan real estate. Now she’s confronting a tax bill that eclipses what she still owns in the Chinese developer.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-29/china-property-tycoon-s-tax-bill-is-worth-more-than-her-company",
+  "published": "2026-12-29T04:48:13+00:00",
+  "seen": "2026-12-29T05:45:58+00:00"
+ },
+ {
+  "id": "b741a9fb5a4e",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "China States Opposition to US Strikes on Cuba",
+  "teaser": "Global leaders have condemned US airstrikes on Cuba with governments from China to Brazil calling for an immediate end to military action. China called the US move a violation of international law. (Source: Bloomberg)",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-29/china-states-opposition-to-us-strikes-on-cuba-video",
+  "published": "2026-12-29T04:32:57+00:00",
+  "seen": "2026-12-29T05:45:58+00:00"
+ },
+ {
   "id": "77438f9b13b8",
   "source": "Bloomberg",
   "lang": "en",
@@ -3243,60 +3298,5 @@
   "link": "https://epravda.com.ua/infrastruktura/zaliznichni-perevezennya-zerna-eksport-za-gruden-skorotivsya-na-39-829090/",
   "published": "2026-12-24T17:20:00+00:00",
   "seen": "2026-12-25T00:30:47+00:00"
- },
- {
-  "id": "3781b29ab5b6",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "Opinion | A Blue Wave, French Riots, Yen and a Year to Remember",
-  "teaser": "A recap on my 2026 predictions, where I missed and where I was right on the money.",
-  "link": "https://www.wsj.com/opinion/a-blue-wave-french-riots-yen-and-a-year-to-remember-1511bbcc?mod=rss_markets_main",
-  "published": "2026-12-24T16:50:00+00:00",
-  "seen": "2026-12-24T18:47:04+00:00"
- },
- {
-  "id": "c9d5cb86b720",
-  "source": "Економічна правда",
-  "lang": "uk",
-  "weight": 7,
-  "title": "Фонд енергоефективності відновив прийом заявок за програмою \"Енергодім\"",
-  "teaser": "Фонд енергоефективності відновив прийом заявок на держпідтримку з енергомодернізації будинків та відновлення пошкодженого житла.",
-  "link": "https://epravda.com.ua/biznes/fond-energoefektivnosti-vidnoviv-priyom-zayavok-za-programoyu-energodim-829089/",
-  "published": "2026-12-24T16:50:00+00:00",
-  "seen": "2026-12-25T00:30:47+00:00"
- },
- {
-  "id": "6faff7b8cf3b",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "Is it fair to ask a family member for a loan right before Christmas?",
-  "teaser": "“I participate in a 12-step program and enabling is something we don’t do.”",
-  "link": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
-  "published": "2026-12-24T16:46:00+00:00",
-  "seen": "2026-12-24T18:47:04+00:00"
- },
- {
-  "id": "c5400f589b49",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "Cyberattacks are driving the next big AI trade",
-  "teaser": "Also in Weekend Reads: How AI affects mortgage borrowers, stocks with heavy insider buying, a present to brighten your child’s financial future and the Moneyist’s year-end roundup.",
-  "link": "https://www.marketwatch.com/story/cyberattacks-are-driving-the-next-big-ai-trade-c839e3c0?mod=mw_rss_topstories",
-  "published": "2026-12-24T16:45:00+00:00",
-  "seen": "2026-12-24T18:47:04+00:00"
- },
- {
-  "id": "649b25d295bd",
-  "source": "CNBC",
-  "lang": "en",
-  "weight": 6,
-  "title": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
-  "teaser": "FirstMark Capital founder and partner Rick Heitzmann says he's aggressively investing in cybersecurity names due to the meteoric rise in AI-driven attacks.",
-  "link": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
-  "published": "2026-12-24T16:34:28+00:00",
-  "seen": "2026-12-24T18:47:04+00:00"
  }
 ]
