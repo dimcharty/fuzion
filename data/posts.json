@@ -1,5 +1,55 @@
 [
  {
+  "id": "fe264efaee22",
+  "source": "Bloomberg",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-28/brazil-treasury-projects-rising-gross-debt-in-lula-s-fourth-term",
+  "title_uk": "Мінфін Бразилії прогнозує зростання держборгу до 92% ВВП",
+  "summary_uk": "Казначейство Бразилії очікує, що до кінця четвертого терміну президента Лули да Сілви валовий державний борг сягне 92% ВВП, навіть якщо уряд виконає фіскальні цілі. Це ускладнює завдання для нового міністра фінансів.",
+  "category": "economy",
+  "published": "2026-12-28T20:21:17+00:00",
+  "added": "2026-12-29T04:29:59+00:00"
+ },
+ {
+  "id": "847469a58ccd",
+  "source": "Bloomberg",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-29/strategists-downplay-intervention-threat-despite-yen-weakness",
+  "title_uk": "Стратеги не чекають швидкої інтервенції Японії попри слабкість єни",
+  "summary_uk": "Після понеділкового падіння єна наблизилася до рівнів, на яких улітку Японія та США проводили валютні інтервенції. Утім, на думку стратегів, японська влада, імовірно, дочекається подальшого послаблення валюти, перш ніж втручатися.",
+  "category": "world",
+  "published": "2026-12-29T02:14:44+00:00",
+  "added": "2026-12-29T04:29:59+00:00"
+ },
+ {
+  "id": "ee7f01b08f93",
+  "source": "The Wall Street Journal",
+  "link": "https://www.wsj.com/finance/commodities-futures/oil-rises-amid-diminished-prospects-of-u-s-iran-talks-to-end-conflict-d03b22ff?mod=rss_markets_main",
+  "title_uk": "Нафта дорожчає після відмови Ірану від прямих переговорів зі США",
+  "summary_uk": "Ціни на нафту зросли під час азійської сесії. Іран відкинув ініціативу віцепрезидента США Джей Ді Венса щодо прямих переговорів про завершення конфлікту на Близькому Сході, тож шанси на деескалацію зменшилися.",
+  "category": "energy",
+  "published": "2026-12-29T01:53:00+00:00",
+  "added": "2026-12-29T04:29:59+00:00"
+ },
+ {
+  "id": "c3b20587dc18",
+  "source": "The Wall Street Journal",
+  "link": "https://www.wsj.com/finance/stocks/asian-equities-rise-amid-hopes-u-s-attack-on-cuba-will-not-escalate-1cae5c3b?mod=rss_markets_main",
+  "title_uk": "Азійські акції зросли на сподіваннях, що конфлікт довкола Куби не розгориться",
+  "summary_uk": "У вівторок вранці фондові ринки Азії йшли вгору. Інвестори розраховують, що атака США на Кубу не переросте в ширший збройний конфлікт, і поступово повертаються до ризикових активів.",
+  "category": "markets",
+  "published": "2026-12-29T02:09:00+00:00",
+  "added": "2026-12-29T04:29:59+00:00"
+ },
+ {
+  "id": "a6c5c613fa65",
+  "source": "Financial Times",
+  "link": "https://www.ft.com/content/170875c3-557b-4b06-a8a9-0150c325d6c0?syn-25a6b1a6=1",
+  "title_uk": "Китайські акції у 2026 році постраждали від масового розпродажу техносектору",
+  "summary_uk": "Індекс CSI 300 прямує до найбільшого річного падіння з часів пандемії. Причина — різкий розпродаж акцій технологічних компаній, який Financial Times у заголовку характеризує як «абсолютно жорсткий».",
+  "category": "markets",
+  "published": "2026-12-29T01:00:01+00:00",
+  "added": "2026-12-29T04:29:59+00:00"
+ },
+ {
   "id": "b81e768dc0cc",
   "source": "Bloomberg",
   "link": "https://www.bloomberg.com/news/articles/2026-12-28/sec-defends-ending-decades-old-rule-backed-by-citadel-securities",
@@ -1232,76 +1282,5 @@
   "category": "markets",
   "published": "2026-12-24T05:00:18+00:00",
   "added": "2026-12-24T08:30:16+00:00"
- },
- {
-  "id": "c24e50de3a86",
-  "source": "Financial Times",
-  "link": "https://www.ft.com/content/dc06fb37-a001-4710-bc43-ad726bc495ae?syn-25a6b1a6=1",
-  "title_uk": "США розраховують заробити $45 млрд на заборону ЄС імпортувати російський СПГ",
-  "summary_uk": "Посол США в Бельгії Білл Вайт сказав FT, що відмова Євросоюзу від російського зрідженого газу залишить на ринку велику прогалину, яку мають намір заповнити американські постачальники. Йдеться про потенційні доходи близько $45 млрд. Для України це ще один крок до скорочення енергетичних прибутків Росії.",
-  "category": "energy",
-  "published": "2026-12-24T05:00:27+00:00",
-  "added": "2026-12-24T08:30:16+00:00"
- },
- {
-  "id": "digest-2026-12-24",
-  "kind": "digest",
-  "category": "digest",
-  "title_uk": "Ранковий дайджест: 24 грудня",
-  "summary_uk": "Три головні події фінансового світу за минулу добу.",
-  "source": "Fuzion Societe",
-  "link": "https://t.me/fuzionsoc",
-  "items": [
-   {
-    "title_uk": "США і Китай продовжили торговельне перемир'я ще на пів року",
-    "summary_uk": "За словами міністра фінансів США Скотта Бессента, строк дії Пусанської угоди між двома країнами перенесено на липень.",
-    "source": "Financial Times",
-    "link": "https://www.ft.com/content/07d20f82-4e8e-45da-98a8-cd3a722f23c5?syn-25a6b1a6=1"
-   },
-   {
-    "title_uk": "Азійські акції зросли на сподіваннях на вето Трампа щодо чипового закону",
-    "summary_uk": "Інвестори в Азії розраховують, що президент США заблокує законопроєкт про обмеження експорту чипів, і чекають сезонного «різдвяного ралі».",
-    "source": "The Wall Street Journal",
-    "link": "https://www.wsj.com/finance/stocks/asian-equities-rise-on-hopes-for-trump-veto-of-u-s-chip-export-bill-e4089fc7?mod=rss_markets_main"
-   },
-   {
-    "title_uk": "Бензин у Росії дорожчає найповільніше за п'ять тижнів",
-    "summary_uk": "Українські удари по російських НПЗ стали рідшими, тож частина заводів після ремонту відновила переробку, і подорожчання пального сповільнилося.",
-    "source": "Bloomberg",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-23/russian-gasoline-price-rise-slows-on-repairs-to-some-refineries"
-   }
-  ],
-  "published": "2026-12-24T05:45:29+00:00",
-  "added": "2026-12-24T05:45:29+00:00"
- },
- {
-  "id": "653e9b1d0439",
-  "source": "The Wall Street Journal",
-  "link": "https://www.wsj.com/finance/commodities-futures/gold-falls-prices-may-remain-weighed-by-elevated-yields-caa2030b?mod=rss_markets_main",
-  "title_uk": "Золото дешевшає в тихих передсвяткових торгах",
-  "summary_uk": "Ціна золота трохи знизилася за малої активності перед святами. Аналітики, на яких посилається The Wall Street Journal, вважають, що жорсткіша монетарна політика провідних економік може втримувати дохідності облігацій високими, що робить процентні активи привабливішими за золото.",
-  "category": "markets",
-  "published": "2026-12-24T02:29:00+00:00",
-  "added": "2026-12-24T04:30:06+00:00"
- },
- {
-  "id": "65d379b86153",
-  "source": "The Wall Street Journal",
-  "link": "https://www.wsj.com/finance/commodities-futures/oil-mixed-as-u-s-signals-no-immediate-action-on-iran-a5928132?mod=rss_markets_main",
-  "title_uk": "Нафта торгується неоднозначно після сигналів США щодо Ірану",
-  "summary_uk": "Ціни на нафту рухалися в різні боки на тлі тонких передсвяткових торгів. Котирування знижувалися після того, як президент Трамп дав зрозуміти, що США не планують загострювати конфлікт з Іраном, пише The Wall Street Journal з посиланням на аналітиків.",
-  "category": "energy",
-  "published": "2026-12-24T01:58:00+00:00",
-  "added": "2026-12-24T04:30:06+00:00"
- },
- {
-  "id": "62124f4c58e7",
-  "source": "Bloomberg",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-23/oaktree-braces-for-the-biggest-junk-maturity-wall-it-s-ever-seen",
-  "title_uk": "Oaktree: американські компанії з рейтингом «сміттєвого» рівня чекає рекордна хвиля погашень",
-  "summary_uk": "За оцінкою Oaktree Capital Management, протягом наступних трьох років у компаній США з високоризиковим рейтингом настає строк погашення боргів на $1,7 трлн. Оскільки вартість фінансування лишається високою, тиск на таких позичальників, на думку інвесторів, зростатиме.",
-  "category": "markets",
-  "published": "2026-12-23T17:10:02+00:00",
-  "added": "2026-12-24T04:30:06+00:00"
  }
 ]
