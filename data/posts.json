@@ -1,5 +1,45 @@
 [
  {
+  "id": "14bdcb6194ba",
+  "source": "Financial Times",
+  "link": "https://www.ft.com/content/900ee9d3-0862-4a01-aced-cdbc61050030?syn-25a6b1a6=1",
+  "title_uk": "США отримали рекордну частку нових коштів у фонди приватного капіталу",
+  "summary_uk": "У 2026 році понад три п'ятих нових грошей, спрямованих у приватний капітал, отримали фонди зі США. Як пише Financial Times, американські фонди наростили свою частку, попри політичну турбулентність за президентства Трампа.",
+  "category": "markets",
+  "published": "2026-12-29T11:00:02+00:00",
+  "added": "2026-12-29T16:30:01+00:00"
+ },
+ {
+  "id": "ffef7669d0ba",
+  "source": "The Wall Street Journal",
+  "link": "https://www.wsj.com/finance/stocks/nasdaq-futures-follow-asia-europe-higher-72318904?mod=rss_markets_main",
+  "title_uk": "Ф'ючерси на Nasdaq зростають услід за ринками Азії та Європи",
+  "summary_uk": "Ф'ючерси на індекс Nasdaq пішли вгору, повторивши рух азійських і європейських майданчиків. Напередодні американські акції завершили торги зниженням після удару США по Кубі.",
+  "category": "markets",
+  "published": "2026-12-29T09:17:00+00:00",
+  "added": "2026-12-29T16:30:01+00:00"
+ },
+ {
+  "id": "98b4a1edee03",
+  "source": "Bloomberg",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-29/banxico-loses-its-biggest-hawk-as-credibility-concerns-mount",
+  "title_uk": "Центробанк Мексики втрачає найжорсткішого прихильника стримування інфляції",
+  "summary_uk": "Зі складу керівництва Банку Мексики (Banxico) йде член ради, який найпослідовніше виступав за жорстку монетарну політику. Це відбувається тоді, коли інвестори дедалі більше сумніваються, що регулятор налаштований повернути інфляцію до цільового рівня.",
+  "category": "banks",
+  "published": "2026-12-29T12:10:29+00:00",
+  "added": "2026-12-29T16:30:01+00:00"
+ },
+ {
+  "id": "88afb44bb5f5",
+  "source": "Bloomberg",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-29/oil-s-slide-pushes-some-russian-crude-prices-below-50-a-barrel",
+  "title_uk": "Деякі сорти російської нафти подешевшали до менш ніж $50 за барель",
+  "summary_uk": "Російська нафта продається з рекордною знижкою до світових еталонів, а окремі партії — дешевше за $50 за барель. За даними Bloomberg, тиск на ціни посилили великі поставки з Близького Сходу. Для України це важливо, бо нафтовий експорт лишається одним із головних джерел доходів російського бюджету.",
+  "category": "energy",
+  "published": "2026-12-29T11:57:18+00:00",
+  "added": "2026-12-29T16:30:01+00:00"
+ },
+ {
   "id": "c27381a9179d",
   "source": "The Wall Street Journal",
   "link": "https://www.wsj.com/finance/investing/the-wall-street-capital-bonanza-is-about-to-get-more-intense-b6ff3cb6?mod=rss_markets_main",
@@ -1263,45 +1303,5 @@
   "category": "ukraine",
   "published": "2026-12-24T16:25:00+00:00",
   "added": "2026-12-24T20:29:52+00:00"
- },
- {
-  "id": "b35ff5226477",
-  "source": "Економічна правда",
-  "link": "https://epravda.com.ua/finances/ukrajina-otrimala-1-2-milyarda-dolariv-vid-svitovogo-banku-829075/",
-  "title_uk": "Україна отримала ще близько $1,2 млрд від Світового банку під гарантії Британії",
-  "summary_uk": "Світовий банк перерахував Україні приблизно 1,2 млрд доларів, забезпечених гарантіями уряду Великої Британії. Це ще один транш зовнішнього фінансування, яке допомагає покривати бюджетні потреби країни під час війни.",
-  "category": "ukraine",
-  "published": "2026-12-24T13:31:00+00:00",
-  "added": "2026-12-24T20:29:52+00:00"
- },
- {
-  "id": "4a331f6d0fee",
-  "source": "MarketWatch",
-  "link": "https://www.marketwatch.com/story/a-record-64-billion-flowed-into-derivative-income-etfs-this-year-now-investors-are-getting-a-reality-check-8923e604?mod=mw_rss_topstories",
-  "title_uk": "У ETF з доходом від деривативів цього року надійшли рекордні $64 млрд",
-  "summary_uk": "Інвестори, шукаючи альтернативні джерела доходу, вклали рекордну суму в біржові фонди, що генерують виплати за допомогою деривативів. Тепер, за оцінкою MarketWatch, ці складні продукти стикаються з перевіркою реальністю.",
-  "category": "markets",
-  "published": "2026-12-24T12:00:00+00:00",
-  "added": "2026-12-24T16:30:05+00:00"
- },
- {
-  "id": "1b25399ba943",
-  "source": "Bloomberg",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-24/bitcoin-climbs-above-48-000-as-oil-drops-quantum-concerns-ease",
-  "title_uk": "Біткоїн піднявся вище $48 000 на тлі здешевлення нафти",
-  "summary_uk": "Біткоїн подорожчав, коли нафта відступила, а технологічні акції відновилися, що підживило апетит до ризику. Так криптовалюта продовжила помірне відновлення після розпродажу, викликаного побоюваннями щодо її довгострокової безпеки, зокрема через квантові обчислення.",
-  "category": "crypto",
-  "published": "2026-12-24T11:13:44+00:00",
-  "added": "2026-12-24T16:30:05+00:00"
- },
- {
-  "id": "9a46dd1e2f3b",
-  "source": "Financial Times",
-  "link": "https://www.ft.com/content/a7a10082-3669-4037-9181-2cedf0919c1b?syn-25a6b1a6=1",
-  "title_uk": "Рада Imperial Brands схиляється підтримати пропозицію про поглинання на £30 млрд",
-  "summary_uk": "Британський виробник тютюнових виробів Imperial Brands повідомив, що схильний рекомендувати акціонерам останню пропозицію Altria та Japan Tobacco — £40 за акцію. Угода оцінюється приблизно в £30 млрд.",
-  "category": "companies",
-  "published": "2026-12-24T07:17:24+00:00",
-  "added": "2026-12-24T16:30:05+00:00"
  }
 ]
