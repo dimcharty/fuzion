@@ -1,5 +1,49 @@
 [
  {
+  "id": "39663d5b101b",
+  "source": "MarketWatch",
+  "lang": "en",
+  "weight": 6,
+  "title": "Dow and S&P 500 are on track for their first ‘death crosses’ since April 2025",
+  "teaser": "The ‘death cross’ is more often than not a lagging indicator. But it is still worth watching, analysts say.",
+  "link": "https://www.marketwatch.com/story/dow-and-s-p-500-are-on-track-for-their-first-death-crosses-since-april-2025-6021fc3f?mod=mw_rss_topstories",
+  "published": "2026-12-29T19:41:00+00:00",
+  "seen": "2026-12-29T20:30:19+00:00"
+ },
+ {
+  "id": "18ff1262d2f0",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Top luxury customers ‘must have some kind of illness’, Kering chief says at Gucci event",
+  "teaser": "Remarks by Luca de Meo could increase pressure on the company as it battles to win back wealthy shoppers",
+  "link": "https://www.ft.com/content/eac99125-9dc8-45e6-86ef-34589685a4b7?syn-25a6b1a6=1",
+  "published": "2026-12-29T19:28:17+00:00",
+  "seen": "2026-12-29T20:30:19+00:00"
+ },
+ {
+  "id": "158d5572a308",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "FBI investigates theft of Google’s state of the art AI model",
+  "teaser": "A hacker stole code from the Gemini 4 Carbon model, with advanced capabilities in cyber security, coding and scientific reasoning",
+  "link": "https://www.ft.com/content/85a8f4da-e83f-4b60-8903-e438df930d54?syn-25a6b1a6=1",
+  "published": "2026-12-29T19:11:29+00:00",
+  "seen": "2026-12-29T20:30:19+00:00"
+ },
+ {
+  "id": "e94e2af9cdba",
+  "source": "Federal Reserve",
+  "lang": "en",
+  "weight": 8,
+  "title": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
+  "teaser": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
+  "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm",
+  "published": "2026-12-29T19:00:00+00:00",
+  "seen": "2026-12-29T20:30:19+00:00"
+ },
+ {
   "id": "c897bc79aad0",
   "source": "MarketWatch",
   "lang": "en",
@@ -3253,50 +3297,6 @@
   "teaser": "We must protect these soft-bellied days as the last refuge of the value of doing as little as possible",
   "link": "https://www.ft.com/content/fb024cb9-e264-4503-aa32-9ee89e0f63e3",
   "published": "2026-12-26T05:00:20+00:00",
-  "seen": "2026-12-26T05:45:59+00:00"
- },
- {
-  "id": "89fd8afa9a24",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "German winemakers go teetotal as drinkers shy away from alcohol",
-  "teaser": "Alcohol-free wine is a rare success story in a centuries-old industry hit by surging costs and falling demand",
-  "link": "https://www.ft.com/content/3e47a7c6-3589-4a17-94bb-ffaef8096e51?syn-25a6b1a6=1",
-  "published": "2026-12-26T05:00:20+00:00",
-  "seen": "2026-12-26T05:45:59+00:00"
- },
- {
-  "id": "b284b56aec68",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Saab: the Swedish defence champion riding Europe’s rearmament wave",
-  "teaser": "The Gripen jet has made Sweden the envy of Europe as fellow Nato members try to build next-generation fighters",
-  "link": "https://www.ft.com/content/ea3b5169-6bbb-448d-a143-76088743c921?syn-25a6b1a6=1",
-  "published": "2026-12-26T05:00:20+00:00",
-  "seen": "2026-12-26T05:45:59+00:00"
- },
- {
-  "id": "a1db49a2dc17",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Amazon falls further behind Starlink in satellite internet race",
-  "teaser": "Cloud giant remains heavily dependent on the fortunes of founder Jeff Bezos’s Blue Origin",
-  "link": "https://www.ft.com/content/0a46674e-284c-41e4-8e62-940ac12d5900?syn-25a6b1a6=1",
-  "published": "2026-12-26T05:00:10+00:00",
-  "seen": "2026-12-26T05:45:59+00:00"
- },
- {
-  "id": "6d3aabe69761",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Luxury yachts prove no safe harbour from cyber attack",
-  "teaser": "Lawyers and advisers warn of rising number of incidents ranging from outsiders taking control of onboard technology to CCTV hacks used for blackmail",
-  "link": "https://www.ft.com/content/39e2236b-b402-4c71-9476-c1bde3c6e13c?syn-25a6b1a6=1",
-  "published": "2026-12-26T05:00:10+00:00",
   "seen": "2026-12-26T05:45:59+00:00"
  }
 ]
