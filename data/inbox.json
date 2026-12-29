@@ -1,5 +1,104 @@
 [
  {
+  "id": "224d4cf8e94c",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Cuban President Warns of Being Dragged Into War",
+  "teaser": "President Trump in a news conference has threatened further action if Havana responded militarily to the US airstrikes, which targeted what the administration said were drone and weapons facilities. Cuban President Miguel Díaz-Canel has called the attack “unjustified,” and…",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-29/cuban-president-warns-of-being-dragged-into-war-video",
+  "published": "2026-12-29T02:19:31+00:00",
+  "seen": "2026-12-29T02:26:46+00:00"
+ },
+ {
+  "id": "847469a58ccd",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Strategists Downplay Intervention Threat Despite Yen Weakness",
+  "teaser": "Japanese authorities will likely wait for the yen to weaken further before stepping in to support it, according to strategists, even after Monday’s slide brought the currency close to levels that prompted intervention by Japan and the US over the summer.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-29/strategists-downplay-intervention-threat-despite-yen-weakness",
+  "published": "2026-12-29T02:14:44+00:00",
+  "seen": "2026-12-29T02:26:46+00:00"
+ },
+ {
+  "id": "c3b20587dc18",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "Asian Equities Rise Amid Hopes U.S. Attack on Cuba Will Not Escalate",
+  "teaser": "Asian equities rose Tuesday morning amid hopes that the U.S. attack on Cuba will not escalate into a broader conflict.",
+  "link": "https://www.wsj.com/finance/stocks/asian-equities-rise-amid-hopes-u-s-attack-on-cuba-will-not-escalate-1cae5c3b?mod=rss_markets_main",
+  "published": "2026-12-29T02:09:00+00:00",
+  "seen": "2026-12-29T02:26:46+00:00"
+ },
+ {
+  "id": "ee7f01b08f93",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "Oil Rises Amid Diminished Prospects of U.S.-Iran Talks to End Conflict",
+  "teaser": "Oil rose in the Asian session. Iran has dismissed a diplomatic effort launched by U.S. Vice President JD Vance earlier this month to start direct negotiations to end the conflict in the Middle East.",
+  "link": "https://www.wsj.com/finance/commodities-futures/oil-rises-amid-diminished-prospects-of-u-s-iran-talks-to-end-conflict-d03b22ff?mod=rss_markets_main",
+  "published": "2026-12-29T01:53:00+00:00",
+  "seen": "2026-12-29T02:26:46+00:00"
+ },
+ {
+  "id": "1352bf51d07c",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "Gold Rises; Market Attention Turns to Fed Minutes",
+  "teaser": "Gold gained in Asian trade. While gold has been recently weak, retail demand in India and global gold-backed exchange-traded funds inflows could support prices, said ICM MENA.",
+  "link": "https://www.wsj.com/finance/commodities-futures/gold-rises-market-attention-turns-to-fed-minutes-599f0e2f?mod=rss_markets_main",
+  "published": "2026-12-29T01:44:00+00:00",
+  "seen": "2026-12-29T02:26:46+00:00"
+ },
+ {
+  "id": "2395f1777a1d",
+  "source": "MarketWatch",
+  "lang": "en",
+  "weight": 6,
+  "title": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
+  "teaser": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
+  "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+  "published": "2026-12-29T01:30:00+00:00",
+  "seen": "2026-12-29T02:26:46+00:00"
+ },
+ {
+  "id": "dd5edb4a72e6",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "Asian Currencies Consolidate as Traders Assess U.S. Strike on Cuba",
+  "teaser": "Asian currencies consolidated against the dollar as traders assess the U.S. strike on Cuba.",
+  "link": "https://www.wsj.com/finance/currencies/asian-currencies-consolidate-as-traders-assess-u-s-strike-on-cuba-0079af17?mod=rss_markets_main",
+  "published": "2026-12-29T01:27:00+00:00",
+  "seen": "2026-12-29T02:26:46+00:00"
+ },
+ {
+  "id": "36bb55155a60",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "Nikkei Rises 0.7% on Hopes U.S. Strike on Cuba Won’t Escalate",
+  "teaser": "The Nikkei Stock Average rose 0.7% in early trade on hopes that the U.S. strike on Cuba won’t escalate into a larger conflict.",
+  "link": "https://www.wsj.com/finance/stocks/nikkei-rises-0-7-on-hopes-u-s-strike-on-cuba-wont-escalate-e04bfe24?mod=rss_markets_main",
+  "published": "2026-12-29T01:24:00+00:00",
+  "seen": "2026-12-29T02:26:46+00:00"
+ },
+ {
+  "id": "a6c5c613fa65",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Chinese stock markets hit by ‘absolutely brutal’ tech sell-off in 2026",
+  "teaser": "CSI 300 index on track for its biggest annual slide since the pandemic",
+  "link": "https://www.ft.com/content/170875c3-557b-4b06-a8a9-0150c325d6c0?syn-25a6b1a6=1",
+  "published": "2026-12-29T01:00:01+00:00",
+  "seen": "2026-12-29T02:26:46+00:00"
+ },
+ {
   "id": "4d434954fd42",
   "source": "Bloomberg",
   "lang": "en",
@@ -3198,105 +3297,6 @@
   "teaser": "Our home of 30 years isn’t meant for aging in place, but we can’t afford to leave it.",
   "link": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
   "published": "2026-12-24T15:45:00+00:00",
-  "seen": "2026-12-24T16:30:41+00:00"
- },
- {
-  "id": "4f5ced1ddde7",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "XPLR Infrastructure Soars, SK Hynix Down | Stock Movers",
-  "teaser": "On this episode of Stock Movers: - Affiliates of an Ares Infrastructure Equity fund agreed to buy XPLR Infrastructure (XIFR)for $11 per unit in cash. XPLR Infrastructure shares surged around 95% premarket after a brief trading halt. - SK Hynix (000600 KS) will commit 13.4t won…",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-24/xplr-infrastructure-soars-sk-hynix-down-stock-movers-video",
-  "published": "2026-12-24T15:41:47+00:00",
-  "seen": "2026-12-24T16:30:41+00:00"
- },
- {
-  "id": "bcd7558f4d55",
-  "source": "Економічна правда",
-  "lang": "uk",
-  "weight": 7,
-  "title": "Нацбанк показав курс валют на Різдво",
-  "teaser": "",
-  "link": "https://epravda.com.ua/finances/kurs-valyut-oficiyni-kotiruvannya-yevro-ta-dolara-do-grivni-na-25-grudnya-829086/",
-  "published": "2026-12-24T15:35:00+00:00",
-  "seen": "2026-12-24T16:30:41+00:00"
- },
- {
-  "id": "6e5681010aa1",
-  "source": "Економічна правда",
-  "lang": "uk",
-  "weight": 7,
-  "title": "Fozzy Group змінює модель управління бізнесом",
-  "teaser": "Fozzy Group впроваджує нову модель управління: формує керуючу компанію, яка координуватиме роботу 40 бізнесів групи.",
-  "link": "https://epravda.com.ua/biznes/fozzy-group-zminyuye-model-upravlinnya-biznesom-829084/",
-  "published": "2026-12-24T15:35:00+00:00",
-  "seen": "2026-12-24T16:30:41+00:00"
- },
- {
-  "id": "5377a6e301d3",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "National Sovereignty for Sale",
-  "teaser": "Citizenship by investment and the dream of “Monaco-Dubai of the Caribbean.”",
-  "link": "https://www.bloomberg.com/news/newsletters/2026-12-24/national-sovereignty-for-sale",
-  "published": "2026-12-24T15:30:01+00:00",
-  "seen": "2026-12-24T16:30:41+00:00"
- },
- {
-  "id": "6a27c486a91c",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Quest Global Files for $1.2 Billion India IPO Backed by Carlyle Group",
-  "teaser": "Carlyle Group Inc.-backed Quest Global Ltd. has filed its documents to raise as much as 107.66 billion rupees ($1.2 billion) in an Indian initial public offering.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-24/carlyle-backed-quest-global-files-for-1-2-billion-india-ipo",
-  "published": "2026-12-24T15:28:18+00:00",
-  "seen": "2026-12-24T16:30:41+00:00"
- },
- {
-  "id": "fc190f5e9194",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "LME Makes Fourth Aluminum Market Intervention to Ease Crunch",
-  "teaser": "The London Metal Exchange made a fourth intervention in the trading of aluminum as a protracted market squeeze continues to expose producers and traders to potential losses.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-24/lme-caps-key-aluminum-spread-further-to-ease-historic-squeeze",
-  "published": "2026-12-24T15:18:18+00:00",
-  "seen": "2026-12-24T16:30:41+00:00"
- },
- {
-  "id": "5e6d51faa037",
-  "source": "Економічна правда",
-  "lang": "uk",
-  "weight": 7,
-  "title": "Криптогаманець Trustee Plus блокує гроші користувачів? Що насправді показує статистика",
-  "teaser": "",
-  "link": "https://epravda.com.ua/finances/kriptogamanec-trustee-plus-blokuye-groshi-koristuvachiv-shcho-naspravdi-pokazuye-statistika-829063/",
-  "published": "2026-12-24T15:15:00+00:00",
-  "seen": "2026-12-24T16:30:41+00:00"
- },
- {
-  "id": "2c4cdd65a76c",
-  "source": "Економічна правда",
-  "lang": "uk",
-  "weight": 7,
-  "title": "НАБУ розкрила деталі мільярдної схеми на захисті енергетики Київщини, де фігурує Олійник",
-  "teaser": "За даними слідства Національного антикорупційного бюро, посадовець Київської обласної військової адміністрації та представники бізнесу налагодили корупційну схему на будівництві захисних споруд для електропідстанцій Київщини.",
-  "link": "https://epravda.com.ua/power/nabu-rozkrila-detali-milyardnoji-shemi-na-zahisti-energetiki-kijivshchini-de-figuruye-oliynik-829083/",
-  "published": "2026-12-24T15:10:00+00:00",
-  "seen": "2026-12-24T16:30:41+00:00"
- },
- {
-  "id": "09806c3bbf61",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "Are you wealthy for your age? Here’s the net worth that puts you in the top 10% for your age group.",
-  "teaser": "The economy is difficult for many young Americans right now, but they can still move up the net-worth ladder over time.",
-  "link": "https://www.marketwatch.com/story/are-you-wealthy-for-your-age-heres-the-net-worth-that-puts-you-in-the-top-10-for-your-age-group-f1526928?mod=mw_rss_topstories",
-  "published": "2026-12-24T15:08:00+00:00",
   "seen": "2026-12-24T16:30:41+00:00"
  }
 ]
