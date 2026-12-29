@@ -1,5 +1,148 @@
 [
  {
+  "id": "8511c78ad36c",
+  "source": "MarketWatch",
+  "lang": "en",
+  "weight": 6,
+  "title": "Wall Street took the Cuba strikes in stride. What would it take for a market shock to tip the U.S. into recession?",
+  "teaser": "With the 10-year Treasury yield above 5%, economist Mark Zandi puts a number on how much more the economy can take. Plus, how Google got Gemini back in the AI race.",
+  "link": "https://www.marketwatch.com/story/wall-street-took-the-cuba-strikes-in-stride-what-would-it-take-for-a-market-shock-to-tip-the-u-s-into-recession-1e13546a?mod=mw_rss_topstories",
+  "published": "2026-12-29T12:28:00+00:00",
+  "seen": "2026-12-29T12:30:33+00:00"
+ },
+ {
+  "id": "bedfe668c641",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Oil Analyst Sen Says Shorting Crude Is ‘Dangerous Trade’",
+  "teaser": "Amrita Sen, founder and director of market intelligence at Energy Aspects, warns against shorting crude in the year ahead as she expects “similar, choppy trends” to continue into the first half of 2027. She speaks on “Bloomberg Surveillance.” (Source: Bloomberg)",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-29/oil-analyst-sen-says-shorting-crude-is-dangerous-trade-video",
+  "published": "2026-12-29T12:22:48+00:00",
+  "seen": "2026-12-29T12:30:33+00:00"
+ },
+ {
+  "id": "98b4a1edee03",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Banxico Loses Its Biggest Hawk as Credibility Concerns Mount",
+  "teaser": "Mexico’s central bank is losing its most outspoken hawk at a time when investors are questioning policymakers’ commitment to bringing inflation back to target.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-29/banxico-loses-its-biggest-hawk-as-credibility-concerns-mount",
+  "published": "2026-12-29T12:10:29+00:00",
+  "seen": "2026-12-29T12:30:33+00:00"
+ },
+ {
+  "id": "443c63637a80",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "US, Europe Look Beyond AI, Oil as Earnings Growth Diversifies",
+  "teaser": "The earnings theme for 2027 looks to be one of diversification, as technology and energy giants retreat from their 2026 highs and make way for consumer firms and industrials to shine.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-29/us-europe-look-beyond-ai-oil-as-earnings-growth-diversifies",
+  "published": "2026-12-29T12:00:01+00:00",
+  "seen": "2026-12-29T12:30:33+00:00"
+ },
+ {
+  "id": "3d00cd1da1e1",
+  "source": "MarketWatch",
+  "lang": "en",
+  "weight": 6,
+  "title": "The race to build self-improving AI has an unconventional contender",
+  "teaser": "Ben Goertzel, who helped popularize the concept of artificial general intelligence, believes the next major AI breakthrough could come from outside Big Tech.",
+  "link": "https://www.marketwatch.com/story/the-race-to-build-self-improving-ai-has-an-unconventional-contender-85829861?mod=mw_rss_topstories",
+  "published": "2026-12-29T12:00:00+00:00",
+  "seen": "2026-12-29T12:30:33+00:00"
+ },
+ {
+  "id": "88afb44bb5f5",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Oil’s Slide Pushes Some Russian Crude Prices Below $50 a Barrel",
+  "teaser": "Russian oil sold at a record discount to global benchmarks, with some trading for less than $50 a barrel, as robust Middle East shipments boosted alternative supplies and dragged down international prices.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-29/oil-s-slide-pushes-some-russian-crude-prices-below-50-a-barrel",
+  "published": "2026-12-29T11:57:18+00:00",
+  "seen": "2026-12-29T12:30:33+00:00"
+ },
+ {
+  "id": "340d53a720db",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Fortress-Owned Poundstretcher Insolvency Filing Risks UK Jobs",
+  "teaser": "Thousands of jobs at Poundstretcher are at risk after the UK-based discount retailer began insolvency proceedings following a surge in costs over the past year.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-29/fortress-owned-poundstretcher-insolvency-filing-risks-uk-jobs",
+  "published": "2026-12-29T11:54:17+00:00",
+  "seen": "2026-12-29T12:30:33+00:00"
+ },
+ {
+  "id": "d5c489f6a156",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "Wall Street Puts Megacap Tech Stocks Back on Top",
+  "teaser": "Some of the best analysis and insight on investing, the wealth-management business and more.",
+  "link": "https://www.wsj.com/finance/investing/wall-street-puts-megacap-tech-stocks-back-on-top-a7627eb4?mod=rss_markets_main",
+  "published": "2026-12-29T11:50:00+00:00",
+  "seen": "2026-12-29T12:30:33+00:00"
+ },
+ {
+  "id": "a8e44bedba74",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Cuba — and Trump’s craving to appear strong",
+  "teaser": "The world should be on notice about the US president’s escalating bias for chaos",
+  "link": "https://www.ft.com/content/d8df3b47-31d2-483b-aa80-14a75e08e8b0?syn-25a6b1a6=1",
+  "published": "2026-12-29T11:41:24+00:00",
+  "seen": "2026-12-29T12:30:33+00:00"
+ },
+ {
+  "id": "617367530570",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Subway, Wendy’s, Outback Steakhouse Franchisees File for Bankruptcy in 2026",
+  "teaser": "Growing expenses, debt costs and menu promotions have tipped restaurant franchise owners including Wendy’s and Subway into bankruptcy across the US.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-29/subway-wendy-s-outback-steakhouse-franchisees-file-for-bankruptcy-in-2026",
+  "published": "2026-12-29T11:30:00+00:00",
+  "seen": "2026-12-29T12:30:33+00:00"
+ },
+ {
+  "id": "ef995aae8017",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Pakistan Sees Deadliest Year of Violence Since 2012, Data Show",
+  "teaser": "Pakistan is facing its deadliest year of violence since 2012, as deteriorating relations with neighboring Afghanistan and an intensifying separatist insurgency in the southwestern province of Balochistan deepen the country’s security crisis.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-29/pakistan-sees-deadliest-year-of-violence-since-2012-data-show",
+  "published": "2026-12-29T11:22:59+00:00",
+  "seen": "2026-12-29T12:30:33+00:00"
+ },
+ {
+  "id": "0e6d715274c7",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Global Warming Has Lombard Odier Urging Clients to Look at Water",
+  "teaser": "Lombard Odier tells wealthy clients to seek opportunities in water infrastructure.",
+  "link": "https://www.bloomberg.com/news/newsletters/2026-12-29/global-warming-has-lombard-odier-urging-clients-to-look-at-water",
+  "published": "2026-12-29T11:21:20+00:00",
+  "seen": "2026-12-29T12:30:33+00:00"
+ },
+ {
+  "id": "6b169c4b1250",
+  "source": "MarketWatch",
+  "lang": "en",
+  "weight": 6,
+  "title": "My brother left 70% of his estate to charities. Can I challenge these beneficiary designations?",
+  "teaser": "“Both of my brothers have struggled with mental illness throughout their lives.”",
+  "link": "https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3?mod=mw_rss_topstories",
+  "published": "2026-12-29T11:15:00+00:00",
+  "seen": "2026-12-29T12:30:33+00:00"
+ },
+ {
   "id": "4c7489d50f8b",
   "source": "The Wall Street Journal",
   "lang": "en",
@@ -9,6 +152,17 @@
   "link": "https://www.wsj.com/world/how-trump-landed-on-a-warning-shot-for-cuba-4e3d938f?mod=rss_markets_main",
   "published": "2026-12-29T11:02:00+00:00",
   "seen": "2026-12-29T11:04:29+00:00"
+ },
+ {
+  "id": "14bdcb6194ba",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "US takes record share of private capital fundraising despite Trump turbulence",
+  "teaser": "Funds based in the US received more than three-fifths of new cash allocated to private capital in 2026",
+  "link": "https://www.ft.com/content/900ee9d3-0862-4a01-aced-cdbc61050030?syn-25a6b1a6=1",
+  "published": "2026-12-29T11:00:02+00:00",
+  "seen": "2026-12-29T12:30:33+00:00"
  },
  {
   "id": "615642b5978f",
@@ -427,6 +581,17 @@
   "link": "https://www.ft.com/content/170875c3-557b-4b06-a8a9-0150c325d6c0?syn-25a6b1a6=1",
   "published": "2026-12-29T01:00:01+00:00",
   "seen": "2026-12-29T02:26:46+00:00"
+ },
+ {
+  "id": "9c639e95d2e9",
+  "source": "MarketWatch",
+  "lang": "en",
+  "weight": 6,
+  "title": "Sound smart this holiday season with these conversation starters around AI, wealth and more",
+  "teaser": "Worried about awkward silence? Make small talk with the best of MarketWatch.",
+  "link": "https://www.marketwatch.com/story/sound-smart-at-your-holiday-table-with-these-conversation-starters-around-ai-wealth-and-more-0300d163?mod=mw_rss_topstories",
+  "published": "2026-12-29T00:50:00+00:00",
+  "seen": "2026-12-29T12:30:33+00:00"
  },
  {
   "id": "4d434954fd42",
@@ -3133,170 +3298,5 @@
   "link": "https://www.ft.com/content/338a835d-8787-47e4-a572-646c9b0bd20d?syn-25a6b1a6=1",
   "published": "2026-12-25T05:00:18+00:00",
   "seen": "2026-12-25T08:30:42+00:00"
- },
- {
-  "id": "ea62bd695318",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Can Oxford’s great library adapt to the AI era?",
-  "teaser": "As technology reshapes learning, the Bodleian remains committed to the benefits of paper, silence and scholarly community",
-  "link": "https://www.ft.com/content/1e5a58b7-654c-4abc-931c-a4e69424f444?syn-25a6b1a6=1",
-  "published": "2026-12-25T05:00:09+00:00",
-  "seen": "2026-12-25T06:07:11+00:00"
- },
- {
-  "id": "7d337ad54e9c",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "How the Gulf conflict reshaped the global airline map",
-  "teaser": "Airspace closures and rerouted flights have led to carriers adding millions of extra miles and billions to their costs",
-  "link": "https://www.ft.com/content/c2af9c85-6309-4352-8c4b-81d9dcb165a7?syn-25a6b1a6=1",
-  "published": "2026-12-25T05:00:09+00:00",
-  "seen": "2026-12-25T06:07:11+00:00"
- },
- {
-  "id": "882b89926d8e",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Suite spot: how 5-star hotels are bucking luxury downturn",
-  "teaser": "Prices at world’s most opulent destinations soar even as high-end fashion labels struggle with weaker demand",
-  "link": "https://www.ft.com/content/3dbeb85c-6d1f-43d0-bca5-5f2704f2e2ab?syn-25a6b1a6=1",
-  "published": "2026-12-25T05:00:09+00:00",
-  "seen": "2026-12-25T06:07:11+00:00"
- },
- {
-  "id": "709ba108a71b",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Japan to Cut 2-Year Sales, Boost Retail Bonds For FY 2027",
-  "teaser": "Japan aims to reduce issuance of two-year bonds, ramp up retail bond sales and boost sales of discount bills under a finance ministry plan for the next fiscal year starting April.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-25/japan-to-cut-2-year-sales-boost-retail-bonds-for-fiscal-2027",
-  "published": "2026-12-25T00:22:02+00:00",
-  "seen": "2026-12-25T04:30:20+00:00"
- },
- {
-  "id": "3e3c8aaf1a2a",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Japan Stock Foreign Inflows Set for 13-Year High in 2026",
-  "teaser": "Foreign investors this year are on track to buy the most Japanese stocks since 2013, and some strategists are expecting the trend to continue next year as the global AI rally loses momentum.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-24/japan-stock-foreign-inflows-set-for-13-year-high-in-2026",
-  "published": "2026-12-24T23:31:33+00:00",
-  "seen": "2026-12-25T00:30:47+00:00"
- },
- {
-  "id": "00539f235795",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Mexico’s Utility Grants Approval To 46 Renewable Energy Projects",
-  "teaser": "Mexico’s state power utility Comision Federal de Electricidad granted approval to 46 renewable energy projects under its public-private partnership plan, paving the way for more clean energy generation to be added to the country’s strained grid.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-24/mexico-s-utility-grants-approval-to-46-renewable-energy-projects",
-  "published": "2026-12-24T22:48:39+00:00",
-  "seen": "2026-12-24T23:28:52+00:00"
- },
- {
-  "id": "e5395af65b32",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Trump set to impose export controls on AI chips to China",
-  "teaser": "President says he will not veto the legislation even though it will ‘cause lots of problems’ amid fragile trade truce",
-  "link": "https://www.ft.com/content/a1c420b6-a0a0-48f5-8b28-5b22ade35aa2?syn-25a6b1a6=1",
-  "published": "2026-12-24T22:09:34+00:00",
-  "seen": "2026-12-24T23:28:52+00:00"
- },
- {
-  "id": "f1188d791892",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "U.S. Dollar Little Changed",
-  "teaser": "The dollar was little changed against a basket of global currencies after strengthening in the last session.",
-  "link": "https://www.wsj.com/finance/currencies/asian-currencies-consolidate-but-fed-rate-hike-prospects-may-weigh-88f7c4f2?mod=rss_markets_main",
-  "published": "2026-12-24T20:36:00+00:00",
-  "seen": "2026-12-28T16:30:30+00:00"
- },
- {
-  "id": "437d1477ae41",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
-  "teaser": "“If they can afford a $1,000 dog, they don’t need my help.”",
-  "link": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
-  "published": "2026-12-24T20:30:00+00:00",
-  "seen": "2026-12-25T12:30:32+00:00"
- },
- {
-  "id": "8f266dcfa962",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Bloomberg News Now",
-  "teaser": "Bloomberg News Now -Wall Street Closes Higher on Christmas Eve -East Coast Braces for Heavy Rain and Strong Winds -High Winds Trigger Ground Stops and Flight Disruptions -US Signals Signing of Chip Export Bill Amid China Truce -Crude Oil and Diesel Prices Pull Back -Ukraine…",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-24/bloomberg-news-now-video-my1zl6as",
-  "published": "2026-12-24T20:00:49+00:00",
-  "seen": "2026-12-24T20:30:10+00:00"
- },
- {
-  "id": "4718b0985066",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
-  "teaser": "“My father has diabetes, my mother has arthritis, and neither has long-term-care insurance.”",
-  "link": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
-  "published": "2026-12-24T19:30:00+00:00",
-  "seen": "2026-12-25T04:30:20+00:00"
- },
- {
-  "id": "a4706cb61cce",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "SpaceX stands to be the biggest contributor to the AI buildout — and these stocks could benefit",
-  "teaser": "SpaceX’s big spending is key to revving power stocks once more, according to Jefferies analysts.",
-  "link": "https://www.marketwatch.com/story/spacex-stands-to-be-the-biggest-contributor-to-the-ai-buildout-and-these-stocks-could-benefit-1d919c16?mod=mw_rss_topstories",
-  "published": "2026-12-24T19:08:00+00:00",
-  "seen": "2026-12-24T20:30:10+00:00"
- },
- {
-  "id": "2b007fc69638",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Strong, Unusually Warm Storm Lashes Northeastern US",
-  "teaser": "A strong, unusually warm storm system is lashing the Northeastern US with rain and high winds on Christmas Eve, disrupting holiday air travel on one of the busiest days of the year. (Source: Bloomberg)",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-24/strong-unusually-warm-storm-lashes-northeastern-us-video",
-  "published": "2026-12-24T19:06:12+00:00",
-  "seen": "2026-12-24T20:30:10+00:00"
- },
- {
-  "id": "033d6d53bccb",
-  "source": "Економічна правда",
-  "lang": "uk",
-  "weight": 7,
-  "title": "Новини 24 грудня: зимова тисяча, гроші Світового банку та борги \"Нібулону\"",
-  "teaser": "",
-  "link": "https://epravda.com.ua/finances/novini-24-grudnya-zimovi-viplati-svitoviy-bank-i-borgi-nibulonu-829095/",
-  "published": "2026-12-24T19:00:00+00:00",
-  "seen": "2026-12-25T00:30:47+00:00"
- },
- {
-  "id": "f83de22b59d2",
-  "source": "Економічна правда",
-  "lang": "uk",
-  "weight": 7,
-  "title": "Кабмін хоче зайти у 2027 рік \"у кредит\"",
-  "teaser": "",
-  "link": "https://epravda.com.ua/finances/derzhavniy-byudzhet-minfin-zaluchit-do-25-mlrd-grn-ponadplanovih-pozik-829094/",
-  "published": "2026-12-24T18:45:00+00:00",
-  "seen": "2026-12-25T00:30:47+00:00"
  }
 ]
