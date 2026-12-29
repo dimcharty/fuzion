@@ -1,5 +1,27 @@
 [
  {
+  "id": "d042e6a42c43",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Trump’s Cuba Strikes Test US Primacy",
+  "teaser": "President Donald Trump launched predawn airstrikes against a Cuban naval shipyard on Monday and threatened further attacks if talks with Havana stall, even as defense experts questioned his claim that the island’s fledgling drone program posed a serious danger to the US.…",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-29/trump-s-cuba-strikes-test-us-primacy-video",
+  "published": "2026-12-29T06:48:51+00:00",
+  "seen": "2026-12-29T08:30:23+00:00"
+ },
+ {
+  "id": "6068a3641974",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Iraq Tests Hormuz Workaround With Second Oil Cargo Through Syria",
+  "teaser": "Iraq has exported its second cargo of crude from Syria in the space of a few weeks, using an overland route to bypass the Persian Gulf, where regular attacks on vessels threaten a meaningful recovery in shipments from the region.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-29/iraq-tests-hormuz-workaround-with-second-oil-cargo-through-syria",
+  "published": "2026-12-29T06:47:40+00:00",
+  "seen": "2026-12-29T08:30:23+00:00"
+ },
+ {
   "id": "821fb3ebd752",
   "source": "Bloomberg",
   "lang": "en",
@@ -11,6 +33,17 @@
   "seen": "2026-12-29T05:45:58+00:00"
  },
  {
+  "id": "941a297d3ae6",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "The ‘Netanyahu Intifada’",
+  "teaser": "Gadi Eisenkot’s new Israeli government is facing a domestic crisis spurred on by former premier Benjamin Netanyahu",
+  "link": "https://www.ft.com/content/7215d45b-7f17-4ace-9317-7b24581d9b2d",
+  "published": "2026-12-29T05:00:21+00:00",
+  "seen": "2026-12-29T08:30:23+00:00"
+ },
+ {
   "id": "77af2c0e8dc7",
   "source": "Financial Times",
   "lang": "en",
@@ -20,6 +53,17 @@
   "link": "https://www.ft.com/content/5325fdfe-333f-47cc-89df-28e8b371a901?syn-25a6b1a6=1",
   "published": "2026-12-29T05:00:12+00:00",
   "seen": "2026-12-29T05:45:58+00:00"
+ },
+ {
+  "id": "ecd9b544e221",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Gibraltar’s new leader refuses to negotiate sovereignty with Spain",
+  "teaser": "The Rock’s British status is a visceral issue for many on the Spanish right",
+  "link": "https://www.ft.com/content/d321217d-99f2-4c7c-a071-36e114930b6c?syn-25a6b1a6=1",
+  "published": "2026-12-29T05:00:12+00:00",
+  "seen": "2026-12-29T08:30:23+00:00"
  },
  {
   "id": "0bc945617e13",
@@ -3254,49 +3298,5 @@
   "link": "https://www.marketwatch.com/story/diesel-drops-below-5-a-gallon-for-the-first-time-since-the-summer-easing-inflation-fears-f2ba2f20?mod=mw_rss_topstories",
   "published": "2026-12-24T17:59:00+00:00",
   "seen": "2026-12-24T18:47:04+00:00"
- },
- {
-  "id": "3e0f8e9be826",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "‘Dunesday’ Boosts Holiday Box Office",
-  "teaser": "Hollywood’s box office has topped $10 billion for the first time since 2019, marking a major milestone in the industry’s comeback. \"Avengers: Doomsday\" and \"Dune: Part Three\" fueled the highest-grossing domestic weekend in Hollywood history. Daniel Loria, senior vice president…",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-24/-dunesday-boosts-holiday-box-office-video",
-  "published": "2026-12-24T17:54:07+00:00",
-  "seen": "2026-12-24T18:47:04+00:00"
- },
- {
-  "id": "89e842554fca",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "Mortgage rates inch higher above 7%, offering no help for home buyers limping into 2027",
-  "teaser": "Rates have been stuck in a narrow range and above 7% for several months.",
-  "link": "https://www.marketwatch.com/story/mortgage-rates-inch-higher-offering-no-help-for-home-buyers-limping-into-2027-736a25ec?mod=mw_rss_topstories",
-  "published": "2026-12-24T17:53:00+00:00",
-  "seen": "2026-12-24T18:47:04+00:00"
- },
- {
-  "id": "460af726d9c3",
-  "source": "Економічна правда",
-  "lang": "uk",
-  "weight": 7,
-  "title": "Графіки відключень будуть і на Різдво: які обсяги",
-  "teaser": "",
-  "link": "https://epravda.com.ua/energetika/energetika-ukrajini-pogodinni-vidklyuchennya-elektroenergiji-25-grudnya-829091/",
-  "published": "2026-12-24T17:50:00+00:00",
-  "seen": "2026-12-25T00:30:47+00:00"
- },
- {
-  "id": "ac9c0985ce2f",
-  "source": "Економічна правда",
-  "lang": "uk",
-  "weight": 7,
-  "title": "Укрзалізниця у грудні недорахувалася майже 40% торішнього експорту зерна",
-  "teaser": "",
-  "link": "https://epravda.com.ua/infrastruktura/zaliznichni-perevezennya-zerna-eksport-za-gruden-skorotivsya-na-39-829090/",
-  "published": "2026-12-24T17:20:00+00:00",
-  "seen": "2026-12-25T00:30:47+00:00"
  }
 ]
