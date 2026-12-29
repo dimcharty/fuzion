@@ -1,5 +1,104 @@
 [
  {
+  "id": "77438f9b13b8",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Treasuries Fall as Attack on Cuba Fuels Fiscal, Inflation Fears",
+  "teaser": "Treasuries declined across the curve as the US attack on Cuba added to concerns over America’s fiscal health and inflation.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-29/treasuries-fall-as-attack-on-cuba-fuels-fiscal-inflation-fears",
+  "published": "2026-12-29T03:58:23+00:00",
+  "seen": "2026-12-29T04:30:19+00:00"
+ },
+ {
+  "id": "052eb9352442",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "India Boosts Duty-Free Sugar Imports After Global Prices Slump",
+  "teaser": "Indian sugar millers and refiners are increasingly turning to imports after a drop in global prices, as concerns mount over the outlook for the domestic crop.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-29/india-boosts-duty-free-sugar-imports-after-global-prices-slump",
+  "published": "2026-12-29T03:29:04+00:00",
+  "seen": "2026-12-29T04:30:19+00:00"
+ },
+ {
+  "id": "238b0932a2a1",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Soybeans Edge up on Strong US Exports and Brazil Weather Woes",
+  "teaser": "Soybeans edged higher in Chicago, as strong US export inspections and unstable weather in top competitor Brazil supported prices.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-29/soybeans-edge-up-on-strong-us-exports-and-brazil-weather-woes",
+  "published": "2026-12-29T03:19:56+00:00",
+  "seen": "2026-12-29T04:30:19+00:00"
+ },
+ {
+  "id": "4996af6fb810",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "A New Breed of Firms Is Encroaching on Private Equity’s Turf",
+  "teaser": "Unexpected players have led a string of buyouts and are pledging “permanent capital” to speed up AI adoption at old-school companies.",
+  "link": "https://www.wsj.com/finance/investing/a-new-breed-of-firms-is-encroaching-on-private-equitys-turf-03bdcbac?mod=rss_markets_main",
+  "published": "2026-12-29T03:00:00+00:00",
+  "seen": "2026-12-29T04:30:19+00:00"
+ },
+ {
+  "id": "d4f30d5bc132",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Aluminum Falls in Metals Selloff as US Strikes on Cuba Weigh",
+  "teaser": "Aluminum slumped alongside other industrial metals as trading resumed in London after the Christmas break, with US military strikes on Cuba adding to investor caution.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-29/aluminum-falls-in-metals-selloff-as-us-strikes-on-cuba-weigh",
+  "published": "2026-12-29T02:46:48+00:00",
+  "seen": "2026-12-29T04:30:19+00:00"
+ },
+ {
+  "id": "b53704957f5c",
+  "source": "MarketWatch",
+  "lang": "en",
+  "weight": 6,
+  "title": "We fear our 401(k) will run out — so why do we treat our paychecks as infinite?",
+  "teaser": "“It’s far easier to live off a pile of money than to wonder if you will even earn that pile.”",
+  "link": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
+  "published": "2026-12-29T02:39:00+00:00",
+  "seen": "2026-12-29T04:30:19+00:00"
+ },
+ {
+  "id": "0247ea01c064",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Hong Kong’s MTR Seeks $2.2 Billion in Debut Panda Bond Offering",
+  "teaser": "Hong Kong railway operator MTR Corp. is considering seeking about 15 billion yuan ($2.2 billion) in what would be its first sale of panda bonds, according to people familiar with the matter, joining a growing list of offshore borrowers tapping China’s debt market for cheaper…",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-29/hong-kong-s-mtr-seeks-2-2-billion-in-debut-panda-bond-offering",
+  "published": "2026-12-29T02:37:28+00:00",
+  "seen": "2026-12-29T04:30:19+00:00"
+ },
+ {
+  "id": "26ce30f7a25f",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Nifty Likely to be Sideways Till March, Emkay Says",
+  "teaser": "Renewed weakness in the rupee could add to the pressure.",
+  "link": "https://www.bloomberg.com/news/newsletters/2026-12-29/nifty-likely-to-be-sideways-till-march-emkay-says",
+  "published": "2026-12-29T02:32:37+00:00",
+  "seen": "2026-12-29T04:30:19+00:00"
+ },
+ {
+  "id": "a315afa397f5",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "The six leaders running Cuba",
+  "teaser": "Communist regime’s complex power structure has hampered negotiations with the US",
+  "link": "https://www.ft.com/content/5153bebc-6f3d-48c0-adc4-ad0711c36b72?syn-25a6b1a6=1",
+  "published": "2026-12-29T02:22:58+00:00",
+  "seen": "2026-12-29T04:30:19+00:00"
+ },
+ {
   "id": "224d4cf8e94c",
   "source": "Bloomberg",
   "lang": "en",
@@ -3199,104 +3298,5 @@
   "link": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
   "published": "2026-12-24T16:34:28+00:00",
   "seen": "2026-12-24T18:47:04+00:00"
- },
- {
-  "id": "0453648ed02d",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Democrats say they will oppose any US military action in Cuba",
-  "teaser": "Donald Trump has escalated the rhetoric against the communist island and weighed launching strikes",
-  "link": "https://www.ft.com/content/dac1d333-9042-486a-9dfe-6a31e3aacdf1?syn-25a6b1a6=1",
-  "published": "2026-12-24T16:33:57+00:00",
-  "seen": "2026-12-24T18:47:04+00:00"
- },
- {
-  "id": "40b44e93fd58",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Former BP boss lined up as chair of trading house Mercuria",
-  "teaser": "Murray Auchincloss was replaced as CEO of oil major in December 2025",
-  "link": "https://www.ft.com/content/8c38d7f5-a25e-48e8-bc9b-d7db1e73fbb1?syn-25a6b1a6=1",
-  "published": "2026-12-24T16:27:17+00:00",
-  "seen": "2026-12-24T23:28:52+00:00"
- },
- {
-  "id": "b553df799d4d",
-  "source": "Економічна правда",
-  "lang": "uk",
-  "weight": 7,
-  "title": "Марокко слугує лазівкою для експорту європейського бензину Росії – ЗМІ",
-  "teaser": "Частину бензину, який Росія імпортувала для покриття внутрішнього дефіциту пального, могли виробити на європейських нафтопереробних заводах і доправити до країни через Марокко,",
-  "link": "https://epravda.com.ua/biznes/marokko-sluguye-lazivkoyu-dlya-eksportu-yevropeyskogo-benzinu-rosiji-zmi-829088/",
-  "published": "2026-12-24T16:25:00+00:00",
-  "seen": "2026-12-24T16:30:41+00:00"
- },
- {
-  "id": "7a7f8f7f9a5f",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Stocks edge higher following US-China trade truce extension",
-  "teaser": "Jonathan Ferro, Lisa Abramowicz and Annmarie Hordern speak daily with leaders and decision makers from Wall Street to Washington and beyond. No other program better positions investors and executives for the trading day than \"Bloomberg Surveillance.\" (Source: Bloomberg)",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-24/bloomberg-surveillance-12-24-2026-video",
-  "published": "2026-12-24T16:16:58+00:00",
-  "seen": "2026-12-24T18:47:04+00:00"
- },
- {
-  "id": "eec545d8b845",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
-  "teaser": "“Her employer does not offer any retirement plan.”",
-  "link": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
-  "published": "2026-12-24T16:15:00+00:00",
-  "seen": "2026-12-24T18:47:04+00:00"
- },
- {
-  "id": "cf261ea76ad9",
-  "source": "Економічна правда",
-  "lang": "uk",
-  "weight": 7,
-  "title": "Виробники Marlboro та Winston знайшли ціну, за яку зможуть поділити конкурента",
-  "teaser": "",
-  "link": "https://epravda.com.ua/svit/poglinannya-imperial-brands-propoziciya-altria-ta-japan-tobacco-na-38-5-mlrd-829087/",
-  "published": "2026-12-24T16:10:00+00:00",
-  "seen": "2026-12-24T16:30:41+00:00"
- },
- {
-  "id": "4ef9a4ec8c4b",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Chelsea Clock Company Bets on Market For Heritage Pieces",
-  "teaser": "Arthur Steinert, president of Chelsea Clock at Chelsea Holdings Group, said that there is still a market for the timepieces including with the US government and military and that it is still a 'premium American gift' even in the age of smartwatches and AI. Steinert said that…",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-24/chelsea-clock-company-bets-on-market-for-heritage-pieces-video",
-  "published": "2026-12-24T15:54:45+00:00",
-  "seen": "2026-12-24T16:30:41+00:00"
- },
- {
-  "id": "10655720cdb5",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
-  "teaser": "“All he does is grunt and groan, and give people side-eye and the silent treatment.”",
-  "link": "https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories",
-  "published": "2026-12-24T15:50:00+00:00",
-  "seen": "2026-12-24T16:30:41+00:00"
- },
- {
-  "id": "d03fdc5c998c",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
-  "teaser": "Our home of 30 years isn’t meant for aging in place, but we can’t afford to leave it.",
-  "link": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
-  "published": "2026-12-24T15:45:00+00:00",
-  "seen": "2026-12-24T16:30:41+00:00"
  }
 ]
