@@ -1,5 +1,60 @@
 [
  {
+  "id": "5cdc83649f8d",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "U.S. Stocks Extend Losses as Hopes of Year-End Rally Fade",
+  "teaser": "U.S. stocks fell sharply after the Federal Reserve’s latest meeting minutes confirmed expectations of more interest rate hikes in the new year.",
+  "link": "https://www.wsj.com/finance/investing/u-s-stocks-extend-losses-as-hopes-of-year-end-rally-fade-b7d1531b?mod=rss_markets_main",
+  "published": "2026-12-30T22:01:00+00:00",
+  "seen": "2026-12-30T22:08:46+00:00"
+ },
+ {
+  "id": "41e504b8633e",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "Energy & Utilities Roundup: Market Talk",
+  "teaser": "Find insight on oil futures and Seatrium in the latest Market Talks covering energy and utilities.",
+  "link": "https://www.wsj.com/business/energy-utilities-roundup-market-talk-70a1be12?mod=rss_markets_main",
+  "published": "2026-12-30T21:54:00+00:00",
+  "seen": "2026-12-30T22:08:46+00:00"
+ },
+ {
+  "id": "d78b56e21145",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "US Stocks Fall For Third Day as Tech Drops on Mounting AI Worry",
+  "teaser": "US stocks fell for a third day on Wednesday, pulled lower by declining tech heavy-weights like Nvidia Corp. and Meta Platforms Inc. Volume was light in a holiday-shortened week. Oil prices slid with rising supplies, signaling potential inflation relief ahead. The Nasdaq 100…",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-30/us-stocks-fall-for-third-day-as-tech-drops-video",
+  "published": "2026-12-30T21:20:50+00:00",
+  "seen": "2026-12-30T22:08:46+00:00"
+ },
+ {
+  "id": "e7ca551bd892",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "US stocks slip after Fed minutes hint at further rate rises",
+  "teaser": "Tech shares come under selling pressure as worries over high borrowing costs prevail in thin year-end trading",
+  "link": "https://www.ft.com/content/f68a9c97-3391-4b6b-9108-01383187b6bf?syn-25a6b1a6=1",
+  "published": "2026-12-30T21:14:13+00:00",
+  "seen": "2026-12-30T22:08:46+00:00"
+ },
+ {
+  "id": "24827e535125",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Fed Minutes Show All Officials Supported December Rate Hike",
+  "teaser": "All Federal Reserve officials supported raising interest rates at their December policy meeting, and almost all agreed that additional increases would be necessary in their base-case outlooks. “Almost all participants judged that further increases in the target range for the…",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-30/fed-minutes-show-all-officials-supported-dec-rate-hike-video",
+  "published": "2026-12-30T20:42:12+00:00",
+  "seen": "2026-12-30T22:08:46+00:00"
+ },
+ {
   "id": "4aec915a3e03",
   "source": "MarketWatch",
   "lang": "en",
@@ -130,6 +185,17 @@
   "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
   "published": "2026-12-30T19:30:00+00:00",
   "seen": "2026-12-30T20:30:22+00:00"
+ },
+ {
+  "id": "bda923660859",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Ex-WilmerHale Lawyer Probed Over Chinese Espionage Allegation",
+  "teaser": "Federal prosecutors are investigating a former WilmerHale lawyer for an alleged role in Chinese espionage efforts targeting US officials, according to a person briefed on the case.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-30/ex-wilmerhale-lawyer-probed-over-chinese-espionage-allegation",
+  "published": "2026-12-30T19:29:36+00:00",
+  "seen": "2026-12-30T22:08:46+00:00"
  },
  {
   "id": "e3432ddfc44a",
@@ -2244,6 +2310,17 @@
   "seen": "2026-12-29T11:04:29+00:00"
  },
  {
+  "id": "8ffc5d6e07b9",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "Businesses Face Rising Prices for Cyber Insurance in 2027",
+  "teaser": "Mounting claims from a barrage of hacks and a tightening reinsurance market are squeezing insurers.",
+  "link": "https://www.wsj.com/pro/cybersecurity/businesses-face-rising-prices-for-cyber-insurance-in-2027-ab730918?mod=rss_markets_main",
+  "published": "2026-12-29T10:30:00+00:00",
+  "seen": "2026-12-30T22:08:46+00:00"
+ },
+ {
   "id": "06bcd9e6ba16",
   "source": "MarketWatch",
   "lang": "en",
@@ -3220,83 +3297,6 @@
   "teaser": "On this episode of Stock Movers: - Lockheed Martin (LMT) is higher this morning along with other defense stocks amid the US precision strike on Cuba. - Nvidia (NDVA) shares are falling after President Trump signaled that he will allow proposed curbs on Chinese access to chips to…",
   "link": "https://www.bloomberg.com/news/videos/2026-12-28/defense-stocks-move-on-cuba-strike-nvidia-falls-video",
   "published": "2026-12-28T14:28:30+00:00",
-  "seen": "2026-12-28T16:30:30+00:00"
- },
- {
-  "id": "dd6055f24485",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "U.S. Natural Gas Futures Fall on Warmer Weather Forecasts",
-  "teaser": "U.S. natural gas futures were sharply lower after short-term and longer-range weather forecasts turned warmer over the holiday weekend, reducing heating demand expectations.",
-  "link": "https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-fall-on-warmer-weather-forecasts-4a8aef25?mod=rss_markets_main",
-  "published": "2026-12-28T14:28:00+00:00",
-  "seen": "2026-12-28T16:30:30+00:00"
- },
- {
-  "id": "6978f3112f21",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "U.S. Treasury Yields Higher as Investors Seek Safer Assets",
-  "teaser": "U.S. Treasury yields were higher amid a shortened holiday week and a light calendar for economic indicators.",
-  "link": "https://www.wsj.com/finance/jgbs-consolidate-amid-year-end-holiday-thinned-trade-a2044180?mod=rss_markets_main",
-  "published": "2026-12-28T14:15:00+00:00",
-  "seen": "2026-12-28T16:30:30+00:00"
- },
- {
-  "id": "dafe0ce7fcdb",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Miami’s Little Havana Reacts to US Strikes on Cuba",
-  "teaser": "Residents of Little Havana in Miami, Florida gather together in the streets following US airstrikes on military sites in Cuba. (Source: Bloomberg)",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-28/miami-s-little-havana-reacts-to-us-strikes-on-cuba-video-my7cfu3p",
-  "published": "2026-12-28T13:59:26+00:00",
-  "seen": "2026-12-28T16:30:30+00:00"
- },
- {
-  "id": "4e5b539ec3b3",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "US Stock Futures Today: Alphabet, Coinbase, Lockheed Martin, Nvidia",
-  "teaser": "US equity-index futures fall after the US launched a “precision strike” against Cuba and President Donald Trump said he won’t block new semiconductor export controls. Contracts on the S&P 500 Index are down 0.6% at 7:43 a.m. in New York.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-28/us-stock-futures-today-alphabet-coinbase-lockheed-martin-nvidia",
-  "published": "2026-12-28T12:48:12+00:00",
-  "seen": "2026-12-28T16:30:30+00:00"
- },
- {
-  "id": "d5615909c45e",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "US Strike on Cuba Likely a ‘One-Off Case,’ CSIS’s Roule Says",
-  "teaser": "Norman Roule, Transitional Threats Project senior adviser (non-resident) at CSIS and former senior US intelligence official, says Cuba does not have the ability to retaliate after the US launched airstrikes on a Cuban naval shipyard. He speaks on “Bloomberg Surveillance.”…",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-28/us-strike-on-cuba-likely-a-one-off-case-csis-s-roule-video",
-  "published": "2026-12-28T12:45:31+00:00",
-  "seen": "2026-12-28T16:30:30+00:00"
- },
- {
-  "id": "cf4585a7d3f9",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Trump’s Cuban fireworks are a gamble",
-  "teaser": "Will the leadership in Havana retaliate or dig in?",
-  "link": "https://www.ft.com/content/320edbf6-935d-4817-ae8b-ada666cb03d5?syn-25a6b1a6=1",
-  "published": "2026-12-28T12:39:45+00:00",
-  "seen": "2026-12-28T16:30:30+00:00"
- },
- {
-  "id": "8d8b897cc887",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "US Launches ‘Precision Strike’ on Cuban Shipyard",
-  "teaser": "The US launched airstrikes on a Cuban naval shipyard that officials said was producing attack drones. President Donald Trump said in a social media post the US had destroyed a facility in Havana and warned of a further attack if Cuba makes any move against the US. Tyler Kendall…",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-28/us-launches-precision-strike-on-cuban-shipyard-video",
-  "published": "2026-12-28T12:38:51+00:00",
   "seen": "2026-12-28T16:30:30+00:00"
  }
 ]
