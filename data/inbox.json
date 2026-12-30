@@ -1,5 +1,181 @@
 [
  {
+  "id": "6febcbb83440",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Trump Suggests Iran May Be Source of Cuba Weapons Tech",
+  "teaser": "President Trump has suggested that Iran may have provided Cuba with new weapons technology. Trump made the comments at a gathering of representatives from the Shield of the Americas, a US-led alliance to bolster security cooperation. (Source: Bloomberg)",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-30/trump-suggests-iran-may-be-source-of-cuba-weapons-tech",
+  "published": "2026-12-30T04:22:38+00:00",
+  "seen": "2026-12-30T04:30:32+00:00"
+ },
+ {
+  "id": "74ea941b7ed4",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Оренда – не більше 30% зарплати. Що таке соціальне житло і де його будують в Україні",
+  "teaser": "Держава запускає ринок соціальної оренди житла. Хто зможе знімати квартиру за пільговою вартістю?",
+  "link": "https://epravda.com.ua/infrastruktura/zhitlova-politika-ukrajini-programi-socialnogo-zhitla-ta-finansuvannya-829221/",
+  "published": "2026-12-30T04:00:00+00:00",
+  "seen": "2026-12-30T04:30:32+00:00"
+ },
+ {
+  "id": "c25bd2c2e912",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "Oil Markets Shift Focus to Supply Disruptions",
+  "teaser": "Oil prices were lower in Asia. Oil markets were shifting their attention to actual supply disruptions from political rhetoric, Phillip Nova said.",
+  "link": "https://www.wsj.com/finance/commodities-futures/oil-declines-as-supply-recovery-offsets-diplomacy-stall-2b6c9c42?mod=rss_markets_main",
+  "published": "2026-12-30T03:56:00+00:00",
+  "seen": "2026-12-30T04:30:32+00:00"
+ },
+ {
+  "id": "fa226343ae40",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Chinese Chip Suppliers Pop More Than 100% in Hong Kong Debuts",
+  "teaser": "Two Chinese chip suppliers capped Hong Kong’s biggest year for initial public offerings since 2010 with blockbuster trading debuts.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-30/chinese-chip-suppliers-pop-more-than-100-in-hong-kong-debuts",
+  "published": "2026-12-30T03:41:36+00:00",
+  "seen": "2026-12-30T04:30:32+00:00"
+ },
+ {
+  "id": "34ced1ba06d0",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Hong Kong Tech Stocks Tumble as Year-Old IPO Lockups Expire",
+  "teaser": "A wave of lockup expirations triggered steep selloffs in three Hong Kong-listed technology stocks on Tuesday, when early backers gained the right to cash out roughly a year after their initial public offerings.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-30/hong-kong-tech-stocks-tumble-as-year-old-ipo-lockups-expire",
+  "published": "2026-12-30T03:31:19+00:00",
+  "seen": "2026-12-30T04:30:32+00:00"
+ },
+ {
+  "id": "523f52221df3",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "Dollar’s Gains Vs Yen Has Been Capped This Year",
+  "teaser": "The U.S.-Japan joint yen-buying intervention in the summer has capped the dollar’s gains against the yen through the end of this year, SMBC Nikko Securities said.",
+  "link": "https://www.wsj.com/finance/currencies/bearish-bets-add-to-pressure-on-euro-195afec0?mod=rss_markets_main",
+  "published": "2026-12-30T03:15:00+00:00",
+  "seen": "2026-12-30T04:30:32+00:00"
+ },
+ {
+  "id": "ad01d9d91321",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Samsung Shares Poised for Worst Quarter in 26 Years on AI Doubts",
+  "teaser": "Samsung Electronics Co. shares are on course for their worst quarter since 2000, as deteriorating sentiment on artificial intelligence clouds the outlook for memory-chip profits.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-30/samsung-shares-poised-for-worst-quarter-in-26-years-on-ai-doubts",
+  "published": "2026-12-30T03:03:43+00:00",
+  "seen": "2026-12-30T04:30:32+00:00"
+ },
+ {
+  "id": "8b5d95830e27",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "This Analyst Nailed the Iran War’s Impact on Oil. Here’s What She Thinks Is Next.",
+  "teaser": "Crude has kept moving through the Strait of Hormuz—and surpluses are projected next year.",
+  "link": "https://www.wsj.com/business/energy-oil/this-analyst-nailed-the-iran-wars-impact-on-oil-heres-what-she-thinks-is-next-2b162c8f?mod=rss_markets_main",
+  "published": "2026-12-30T03:00:00+00:00",
+  "seen": "2026-12-30T04:30:32+00:00"
+ },
+ {
+  "id": "a533ff95c871",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Pharma Leads India’s 2026 Winners as IT Takes a Hit",
+  "teaser": "Reliance Industries is headed for its worst year since 2011, shedding more than 20%.",
+  "link": "https://www.bloomberg.com/news/newsletters/2026-12-30/pharma-leads-india-s-2026-winners-as-it-takes-a-hit",
+  "published": "2026-12-30T02:30:58+00:00",
+  "seen": "2026-12-30T04:30:32+00:00"
+ },
+ {
+  "id": "a75c54724786",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "Asian Stocks Mixed Amid Light Trading Ahead of Fed Minutes",
+  "teaser": "Asian stocks were mixed early Wednesday in holiday-thinned trade as investors awaited the Federal Reserve’s latest meeting minutes for hints about its next move.",
+  "link": "https://www.wsj.com/finance/stocks/asian-stocks-mixed-amid-light-trading-ahead-of-fed-minutes-9a8e16c3?mod=rss_markets_main",
+  "published": "2026-12-30T02:12:00+00:00",
+  "seen": "2026-12-30T04:30:32+00:00"
+ },
+ {
+  "id": "26fdbe07a8c6",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Trump says US in ‘extremely good talks’ with Cuba",
+  "teaser": "President gathers Latin American allies in a show of defiance against global criticism of air strikes",
+  "link": "https://www.ft.com/content/028b0142-28f4-4926-862e-090b3958622e?syn-25a6b1a6=1",
+  "published": "2026-12-30T02:07:42+00:00",
+  "seen": "2026-12-30T04:30:32+00:00"
+ },
+ {
+  "id": "efd400bd3df6",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "Inside the ‘Truth Machine’— What Kalshi Doesn’t Tell You",
+  "teaser": "As the startup soared, it quietly handed market-makers tools to avoid sharp bettors—and stretched the definition of its Wall Street clientele.",
+  "link": "https://www.wsj.com/finance/inside-the-truth-machine-what-kalshi-doesnt-tell-you-65d5ec67?mod=rss_markets_main",
+  "published": "2026-12-30T02:00:00+00:00",
+  "seen": "2026-12-30T04:30:32+00:00"
+ },
+ {
+  "id": "1214c806dceb",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Japanese stock market suffers worst year for listings in over a decade",
+  "teaser": "No companies went public on Tokyo Stock Exchange’s top tier, with the lowest overall total since 2013",
+  "link": "https://www.ft.com/content/0cda034c-f23b-4298-8b4f-45b21b93f6de?syn-25a6b1a6=1",
+  "published": "2026-12-30T01:36:40+00:00",
+  "seen": "2026-12-30T04:30:32+00:00"
+ },
+ {
+  "id": "6bd489b2a8c7",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "Gold Muted; Market Appears Unmoved by U.S. Strike on Cuba",
+  "teaser": "Gold was steady. The yellow metal appears to be unable to attract significant safe-haven flows despite news that the U.S. carried out a strike on a Cuban naval facility, said XM.",
+  "link": "https://www.wsj.com/finance/commodities-futures/gold-muted-market-appears-unmoved-by-u-s-strike-on-cuba-de7d2ee0?mod=rss_markets_main",
+  "published": "2026-12-30T01:11:00+00:00",
+  "seen": "2026-12-30T04:30:32+00:00"
+ },
+ {
+  "id": "4b51ee8e75c0",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "Nikkei Falls 0.2%, Dragged by Chip Stocks",
+  "teaser": "The Nikkei Stock Average was down 0.2% in early trade as declines in chip-related shares offset gains in auto stocks.",
+  "link": "https://www.wsj.com/finance/stocks/nikkei-falls-0-2-dragged-by-chip-stocks-49aff768?mod=rss_markets_main",
+  "published": "2026-12-30T01:07:00+00:00",
+  "seen": "2026-12-30T04:30:32+00:00"
+ },
+ {
+  "id": "109b5742ff54",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Modi’s Political Comeback Faces a Crucial Electoral Test in 2027",
+  "teaser": "Indian Prime Minister Narendra Modi is entering 2027 with a political resurgence that seemed unlikely just a few months ago.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-30/modi-s-political-comeback-faces-a-crucial-electoral-test-in-2027",
+  "published": "2026-12-30T01:00:00+00:00",
+  "seen": "2026-12-30T04:30:32+00:00"
+ },
+ {
   "id": "9ca0edcb8af1",
   "source": "Bloomberg",
   "lang": "en",
@@ -143,6 +319,17 @@
   "seen": "2026-12-29T20:30:19+00:00"
  },
  {
+  "id": "907478301e21",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Новини 23 грудня: блекаут в Києві, справа Жеваго у суді",
+  "teaser": "Про що всі говорили сьогодні?",
+  "link": "https://epravda.com.ua/energetika/novini-23-grudnya-blekaut-v-kiyevi-sprava-zhevago-u-sudi-829226/",
+  "published": "2026-12-29T19:00:00+00:00",
+  "seen": "2026-12-30T04:30:32+00:00"
+ },
+ {
   "id": "c897bc79aad0",
   "source": "MarketWatch",
   "lang": "en",
@@ -152,6 +339,17 @@
   "link": "https://www.marketwatch.com/story/net-zero-economy-gdp-could-show-no-growth-at-the-end-of-2026-but-dont-be-fooled-19fd449b?mod=mw_rss_topstories",
   "published": "2026-12-29T18:43:00+00:00",
   "seen": "2026-12-29T18:52:25+00:00"
+ },
+ {
+  "id": "d99c1e16531c",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "\"Пантеру\" з плівок щодо корупції на захисті енергетики Київщини взяли під варту",
+  "teaser": "Слідчий суддя Вищого антикорупційного суду (ВАКС) 29 грудня 2026 року частково задовольнив клопотання НАБУ та застосував до фігурантки плівок щодо корупції на захисті енергетики Київщини запобіжний захід у вигляді тримання під вартою строком на 60 днів з альтернативою внесення…",
+  "link": "https://epravda.com.ua/energetika/shche-odnu-figurantku-plivok-nabu-shchodo-korupciji-na-zahisti-energetiki-vzyali-pid-vartu-829224/",
+  "published": "2026-12-29T18:32:00+00:00",
+  "seen": "2026-12-30T04:30:32+00:00"
  },
  {
   "id": "63248e25fe39",
@@ -185,6 +383,17 @@
   "link": "https://www.marketwatch.com/story/what-if-theres-no-santa-claus-rally-again-this-year-why-investors-shouldnt-panic-about-2027-1f10b623?mod=mw_rss_topstories",
   "published": "2026-12-29T18:05:00+00:00",
   "seen": "2026-12-29T18:52:25+00:00"
+ },
+ {
+  "id": "dcab505ad251",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "США заарештували пов'язаного з Мадуро бізнесмена",
+  "teaser": "Міністерство юстиції США повідомило у вівторок, що оперативна група Міністерства внутрішньої безпеки заарештувала венесуельського бізнесмена, пов'язаного з урядом поваленого президента Венесуели Ніколаса Мадуро, за звинуваченням у відмиванні грошей, пов'язаному з венесуельськими…",
+  "link": "https://epravda.com.ua/svit/ssha-areshtuvali-pov-yazanogo-z-maduro-biznesmena-829223/",
+  "published": "2026-12-29T18:01:00+00:00",
+  "seen": "2026-12-30T04:30:32+00:00"
  },
  {
   "id": "d22c32c047fb",
@@ -286,6 +495,17 @@
   "seen": "2026-12-29T18:52:25+00:00"
  },
  {
+  "id": "8ab73a7eed34",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Nvidia втрачає позиції на ринку ШІ після скандалу з Хуангом",
+  "teaser": "Через місяць після раптового відходу та повернення Дженсена Хуанга на посаду генерального директора Nvidia, виробник мікросхем стикається зі зростаючою конкуренцією з боку деяких своїх найбільших клієнтів, оскільки його багаторічний керівник бореться з дедалі серйознішими…",
+  "link": "https://epravda.com.ua/svit/vpliv-nvidia-na-rinku-shi-slabshaye-na-tli-problem-huanga-829222/",
+  "published": "2026-12-29T17:26:00+00:00",
+  "seen": "2026-12-30T04:30:32+00:00"
+ },
+ {
   "id": "5325f321934b",
   "source": "The Wall Street Journal",
   "lang": "en",
@@ -339,6 +559,17 @@
   "link": "https://www.wsj.com/business/retail/cheap-swiss-watches-are-having-a-moment-dont-bet-it-will-last-6ef7330f?mod=rss_markets_main",
   "published": "2026-12-29T16:50:00+00:00",
   "seen": "2026-12-29T18:52:25+00:00"
+ },
+ {
+  "id": "d729e17028dc",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Google повідомляє, що хакери викрали код двох моделей ШІ Gemini",
+  "teaser": "Компанія Google, що належить Alphabet заявила у вівторок, що хакер викрав копії коду двох її загальнодоступних моделей штучного інтелекту — Gemini 4 Hydrogen та Gemini 4 Carbon. Це один із перших випадків викрадення технологій штучного інтелекту, про який стало відомо, з великої…",
+  "link": "https://epravda.com.ua/svit/hakeri-vikrali-kod-dvoh-modeley-gemini-829219/",
+  "published": "2026-12-29T16:41:00+00:00",
+  "seen": "2026-12-30T04:30:32+00:00"
  },
  {
   "id": "0e20ac7572e1",
@@ -407,6 +638,17 @@
   "seen": "2026-12-29T16:30:24+00:00"
  },
  {
+  "id": "9c502d4d198d",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Інфляція у Росії вдвічі перевищила прогнози, зроблені на початку року – ЗМІ",
+  "teaser": "Російська економіка входить у 2027 рік з інфляцією, вдвічі вищою за початкові прогнози російського Центрального банку.",
+  "link": "https://epravda.com.ua/biznes/inflyaciya-u-rosiji-vdvichi-perevishchila-prognozi-zrobleni-na-pochatku-roku-829217/",
+  "published": "2026-12-29T16:15:00+00:00",
+  "seen": "2026-12-30T04:30:32+00:00"
+ },
+ {
   "id": "67c9c30aef3d",
   "source": "The Wall Street Journal",
   "lang": "en",
@@ -451,6 +693,17 @@
   "seen": "2026-12-29T16:30:24+00:00"
  },
  {
+  "id": "18aad543f2a5",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Укрзалізниця отримала останні вагони з цьогорічної партії",
+  "teaser": "Укрзалізниця отримала останні два вагони з цьогорічної партії: тепер усі 60 нових купейних вагонів, збудовані за держзамовленням, поповнили парк залізниці.",
+  "link": "https://epravda.com.ua/biznes/ukrzaliznicya-otrimala-ostanni-vagoni-z-cogorichnoji-partiji-829218/",
+  "published": "2026-12-29T16:00:00+00:00",
+  "seen": "2026-12-30T04:30:32+00:00"
+ },
+ {
   "id": "c4bf10097f9f",
   "source": "Bloomberg",
   "lang": "en",
@@ -460,6 +713,39 @@
   "link": "https://www.bloomberg.com/news/videos/2026-12-29/bloomberg-surveillance-12-29-2026-video",
   "published": "2026-12-29T15:55:50+00:00",
   "seen": "2026-12-29T18:52:25+00:00"
+ },
+ {
+  "id": "28fb75b1dffa",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Литва затримала 5 осіб за підозрою у постачанні обладнання війську РФ",
+  "teaser": "Литва затримала п'ятьох осіб, серед яких кілька росіян, за підозрою в організації постачання обладнання російським військовим, повідомила у вівторок Служба розслідування фінансових злочинів країни.",
+  "link": "https://epravda.com.ua/svit/litva-zatrimala-lyudey-yakih-pidozryuyut-u-postachanni-obladnannya-rf-829215/",
+  "published": "2026-12-29T15:51:00+00:00",
+  "seen": "2026-12-30T04:30:32+00:00"
+ },
+ {
+  "id": "0dbd6319e109",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "ДТЕК: на Київщині у чотирьох районах – особливо складна ситуація зі світлом",
+  "teaser": "Через масштабні пошкодження енергосистеми після обстрілів у Київській області продовжують діяти екстрені відключення, за день обсяги відключень збільшилися.",
+  "link": "https://epravda.com.ua/biznes/dtek-na-kijivshchini-u-chotiroh-rayonah-osoblivo-skladna-situaciya-zi-svitlom-829216/",
+  "published": "2026-12-29T15:30:00+00:00",
+  "seen": "2026-12-30T04:30:32+00:00"
+ },
+ {
+  "id": "e1713df9b46f",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "МінАПК: аграрії Херсонщини отримали рукави для зберігання 92 тисяч тонн зерна",
+  "teaser": "Агропідприємства Херсонщини 462 полімерні зернові рукави, які дозволяють тимчасового зберігати 92,4 тисячі тонн урожаю.",
+  "link": "https://epravda.com.ua/biznes/agrariji-hersonshchini-otrimali-rukavi-dlya-zberigannya-92-tisyach-tonn-zerna-829214/",
+  "published": "2026-12-29T15:15:00+00:00",
+  "seen": "2026-12-30T04:30:32+00:00"
  },
  {
   "id": "7d6654d682de",
@@ -517,6 +803,28 @@
   "seen": "2026-12-29T16:30:24+00:00"
  },
  {
+  "id": "224b75bebf18",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Поблизу Ормузької протоки атакували два нафтові танкери",
+  "teaser": "У вівторок невідомий снаряд вибухнув поблизу танкера за 42 морські милі на південь від іракського міста Аль-Фау, а в понеділок в Ормузькій протоці біля міста Хасаб (Оман) невідомий снаряд влучив у танкер, що виходив з порту.",
+  "link": "https://epravda.com.ua/svit/poblizu-ormuzkoji-protoki-atakuvali-dva-tankeri-reuters-829213/",
+  "published": "2026-12-29T14:45:00+00:00",
+  "seen": "2026-12-30T04:30:32+00:00"
+ },
+ {
+  "id": "50abee8a8545",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Стартував конкурс на передачу в концесію паромного комплексу у Чорноморську",
+  "teaser": "В Україні розпочали конкурс на передачу в концесію мультимодального морського терміналу у порту \"Чорноморськ\", який спеціалізується на обробці залізничних поромів та суден, які перевозять автомобілі.",
+  "link": "https://epravda.com.ua/biznes/startuvav-konkurs-na-peredachu-v-koncesiyu-paromnogo-kompleksu-u-chornomorsku-829212/",
+  "published": "2026-12-29T14:24:00+00:00",
+  "seen": "2026-12-30T04:30:32+00:00"
+ },
+ {
   "id": "ebb4c497507c",
   "source": "Financial Times",
   "lang": "en",
@@ -559,6 +867,17 @@
   "link": "https://www.bloomberg.com/news/articles/2026-12-29/credit-traders-to-traverse-a-minefield-of-imperiled-debt-in-2027",
   "published": "2026-12-29T13:45:00+00:00",
   "seen": "2026-12-29T16:30:24+00:00"
+ },
+ {
+  "id": "e95ef58d8178",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Уряд оголосив конкурс на посаду голови PlayCity",
+  "teaser": "Кабінет міністрів оголосив конкурс на посаду голови PlayCity – державного агентства, яке регулює ринок азартних ігор та лотерей.",
+  "link": "https://epravda.com.ua/power/uryad-ogolosiv-konkurs-na-posadu-golovi-agentstva-playcity-829211/",
+  "published": "2026-12-29T13:45:00+00:00",
+  "seen": "2026-12-30T04:30:32+00:00"
  },
  {
   "id": "36c59d882c74",
@@ -2979,324 +3298,5 @@
   "link": "https://www.ft.com/content/9d0b3304-8b2e-4b7b-ba77-d8d7afdf9363",
   "published": "2026-12-27T07:49:28+00:00",
   "seen": "2026-12-27T08:30:36+00:00"
- },
- {
-  "id": "9805718d0a2a",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
-  "teaser": "“I have no other income beyond Social Security, which I started receiving at 62.”",
-  "link": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
-  "published": "2026-12-27T06:27:00+00:00",
-  "seen": "2026-12-27T08:30:36+00:00"
- },
- {
-  "id": "d526a06d3619",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Botswana Minister on De Beers and Diamond Outlook",
-  "teaser": "Botswana is seeking to increase its stake in De Beers as the natural diamond industry faces structural changes and growing competition from cheaper lab-grown alternatives. Minerals and Energy Minister Bogolo Joy Kenewendo says the government recognizes that the diamond market…",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-27/botswana-minister-on-de-beers-and-diamond-outlook",
-  "published": "2026-12-27T05:00:32+00:00",
-  "seen": "2026-12-27T05:45:50+00:00"
- },
- {
-  "id": "45f133fc388a",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Wall Street’s value stocks beat growth by widest margin in decades",
-  "teaser": "Stocks seen as protection against downturns have soared as AI rally has unwound",
-  "link": "https://www.ft.com/content/688da54d-66e7-4abe-8309-915ecbc58cbc?syn-25a6b1a6=1",
-  "published": "2026-12-27T05:00:20+00:00",
-  "seen": "2026-12-27T05:45:50+00:00"
- },
- {
-  "id": "d2ef3a2bfe5a",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Can a bit more discipline liberate me in 2027?",
-  "teaser": "In the age of AI, GLP-1 drugs and endless distraction, doing difficult things can set us free",
-  "link": "https://www.ft.com/content/ef5e73f0-06ce-4eda-b3c8-7f2d0a279f43?syn-25a6b1a6=1",
-  "published": "2026-12-27T05:00:20+00:00",
-  "seen": "2026-12-27T05:45:50+00:00"
- },
- {
-  "id": "ee785e174991",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "New ECB president faces ‘baptism of fire’ over public debt and inflation",
-  "teaser": "Economists polled by the FT cite a potential sovereign debt crisis among Pablo Hernández de Cos’s biggest challenges when he takes the helm in February",
-  "link": "https://www.ft.com/content/b309b210-a415-445e-aaf2-13923d47ec46?syn-25a6b1a6=1",
-  "published": "2026-12-27T05:00:20+00:00",
-  "seen": "2026-12-27T05:45:50+00:00"
- },
- {
-  "id": "51a85a6b6279",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Inside Ukraine’s $12bn scam call centre industry",
-  "teaser": "In a country at war, Dmytro found work in an ‘office’ with all the trappings of an ordinary corporate job. But he had walked into a criminal underworld",
-  "link": "https://www.ft.com/content/7d3612fb-a1e5-4bb0-bb82-91c6a6107d0b?syn-25a6b1a6=1",
-  "published": "2026-12-27T05:00:11+00:00",
-  "seen": "2026-12-27T05:45:50+00:00"
- },
- {
-  "id": "169b765b766b",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Gazans repay loans for destroyed homes",
-  "teaser": "Palestinian banks are deducting payments for assets that often no longer exist",
-  "link": "https://www.ft.com/content/3dd84a97-024b-432b-8898-f6f4cbd0a6d6?syn-25a6b1a6=1",
-  "published": "2026-12-27T05:00:11+00:00",
-  "seen": "2026-12-27T05:45:50+00:00"
- },
- {
-  "id": "e722deaadacd",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Top trader raises alarm on ‘Balkanisation’ of food supply",
-  "teaser": "New American and Chinese trading blocs reshape global food market, says Olam Agri boss",
-  "link": "https://www.ft.com/content/c33093f5-6156-467f-97ab-842d99cb154c?syn-25a6b1a6=1",
-  "published": "2026-12-27T05:00:11+00:00",
-  "seen": "2026-12-27T05:45:50+00:00"
- },
- {
-  "id": "37bef4b1b59e",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "China’s Stock Market Group Calls for Coordinated Support: Report",
-  "teaser": "A report by China’s securities industry group is proposing closer coordination between state-backed stabilization funds and central bank liquidity facilities to stabilize the stock market during periods of abnormal volatility, Securities Times said Sunday.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-27/china-s-stock-market-group-calls-for-coordinated-support-report",
-  "published": "2026-12-27T04:15:02+00:00",
-  "seen": "2026-12-27T05:45:50+00:00"
- },
- {
-  "id": "a19d9b16aa41",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Japan’s infrastructure ‘time bombs’",
-  "teaser": "A spending squeeze and labour shortages are making it harder to maintain ageing networks",
-  "link": "https://www.ft.com/content/4ee0ae66-0dd9-4b87-8f64-02e814e9a583?syn-25a6b1a6=1",
-  "published": "2026-12-27T02:00:10+00:00",
-  "seen": "2026-12-27T04:30:23+00:00"
- },
- {
-  "id": "e1e5087d1b38",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Forget humanoids for routine factory work, says Japanese robotics boss",
-  "teaser": "Robots’ ability to shake up manufacturing is far from certain, says Kawasaki Heavy Industries chief",
-  "link": "https://www.ft.com/content/b60effa4-4885-4f2b-856d-54e16a80b160?syn-25a6b1a6=1",
-  "published": "2026-12-27T02:00:10+00:00",
-  "seen": "2026-12-27T04:30:23+00:00"
- },
- {
-  "id": "1386440e23f7",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "Your Home Insurance Claim Was Denied. Here’s What to Do Next.",
-  "teaser": "Homeowners and insurance experts share strategies on how to get claims paid—and at a sum commensurate with the damage.",
-  "link": "https://www.wsj.com/finance/your-home-insurance-claim-was-denied-heres-what-to-do-next-9dd5ce40?mod=rss_markets_main",
-  "published": "2026-12-27T02:00:00+00:00",
-  "seen": "2026-12-27T04:30:23+00:00"
- },
- {
-  "id": "c09e4cec32ab",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "Forget the Magnificent Seven. Wall Street Crowns AI Giants as Tech’s 2027 Champs.",
-  "teaser": "Big tech is back on top, with a twist. Stock analysts are betting on Amazon and Alphabet, but also SpaceX and Oracle.",
-  "link": "https://www.wsj.com/finance/stocks/forget-the-magnificent-seven-wall-street-crowns-ai-giants-as-techs-2027-champs-c7199826?mod=rss_markets_main",
-  "published": "2026-12-27T02:00:00+00:00",
-  "seen": "2026-12-27T04:30:23+00:00"
- },
- {
-  "id": "729776b57a0f",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Colombia’s De la Espriella Targets 40% Government Spending Cut",
-  "teaser": "Colombian President Abelardo de la Espriella notified ministers of his intention to start cutting bureaucratic costs by 40%, following the approval of his economic rescue package earlier this month.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-26/colombia-s-de-la-espriella-targets-40-government-spending-cut",
-  "published": "2026-12-26T23:56:56+00:00",
-  "seen": "2026-12-27T00:30:36+00:00"
- },
- {
-  "id": "2031527f4f63",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
-  "teaser": "“I cannot get my head around spending.”",
-  "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
-  "published": "2026-12-26T19:15:00+00:00",
-  "seen": "2026-12-26T20:30:02+00:00"
- },
- {
-  "id": "f0c5592b8e9c",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "My friend of 35 years is obsessed with other people’s mortgages and homes. Should I end the friendship?",
-  "teaser": "“We’re both married, and over the decades we’ve raised children.”",
-  "link": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories",
-  "published": "2026-12-26T18:30:00+00:00",
-  "seen": "2026-12-26T20:30:02+00:00"
- },
- {
-  "id": "3f52678ee10d",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?",
-  "teaser": "“She makes $40,000 a year, and I make close to $150,000.”",
-  "link": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories",
-  "published": "2026-12-26T18:12:00+00:00",
-  "seen": "2026-12-26T20:30:02+00:00"
- },
- {
-  "id": "aede747aabda",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Christmas Saturday Special",
-  "teaser": "The news doesn’t stop when markets close. Hosts David Gura, Christina Ruffini and Lisa Mateo bring clarity, context and a bit of humor to the weekend’s biggest headlines, LIVE from New York. Joined by “American Pope” Author & NPR Host Scott Detrow, Nobel Prize-winning Economist…",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-26/bloomberg-this-weekend-12-26-2026-video",
-  "published": "2026-12-26T17:51:31+00:00",
-  "seen": "2026-12-26T20:30:02+00:00"
- },
- {
-  "id": "4c3a6dec5441",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "3 reasons this is a great time to buy stocks — and 3 stocks that insiders love",
-  "teaser": "Corporate insiders are unusually bullish, and that’s a good sign for everyday investors.",
-  "link": "https://www.marketwatch.com/story/3-reasons-why-this-is-a-great-time-to-buy-stocks-and-3-stocks-that-insiders-love-e597b053?mod=mw_rss_topstories",
-  "published": "2026-12-26T17:10:00+00:00",
-  "seen": "2026-12-26T18:07:48+00:00"
- },
- {
-  "id": "200d2a455112",
-  "source": "Економічна правда",
-  "lang": "uk",
-  "weight": 7,
-  "title": "РФ атакувала три підстанції \"Укрзалізниці\" та залізничні мости",
-  "teaser": "",
-  "link": "https://epravda.com.ua/infrastruktura/rosiya-atakuvala-tri-pidstanciji-ukrzaliznici-ta-mosti-829120/",
-  "published": "2026-12-26T16:00:00+00:00",
-  "seen": "2026-12-26T21:53:56+00:00"
- },
- {
-  "id": "44c6f158d750",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "More Than Dozen Air Force Tankers Land in Florida: Miami Herald",
-  "teaser": "More than a dozen US Air Force aerial-refueling tankers flew to Florida on Friday and Saturday, Miami Herald reports, citing open-source flight-tracking data.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-26/more-than-dozen-air-force-tankers-land-in-florida-miami-herald",
-  "published": "2026-12-26T15:56:42+00:00",
-  "seen": "2026-12-26T18:07:48+00:00"
- },
- {
-  "id": "e0a3fb74eb0e",
-  "source": "Економічна правда",
-  "lang": "uk",
-  "weight": 7,
-  "title": "АЗС помітно скинули ціни на бензин, дизель і газ",
-  "teaser": "",
-  "link": "https://epravda.com.ua/finances/cini-na-palne-v-ukrajini-25-grudnya-dinamika-benzinu-dizelya-i-avtogazu-829119/",
-  "published": "2026-12-26T15:00:00+00:00",
-  "seen": "2026-12-26T21:53:56+00:00"
- },
- {
-  "id": "e0a3d7caf381",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "MLB Labor Dispute Threatens 2027 Baseball Season",
-  "teaser": "Bloomberg Sports Reporters Randall Williams and Vanessa Perdomo join Bloomberg This Weekend to discuss how Major League Baseball’s lockout and dispute over a proposed salary cap could jeopardize the 2027 season while creating opportunities for women’s sports to attract new fans.…",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-26/mlb-labor-dispute-threatens-2027-baseball-season-video",
-  "published": "2026-12-26T14:43:11+00:00",
-  "seen": "2026-12-26T16:30:20+00:00"
- },
- {
-  "id": "44cda916c5e8",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Global real house prices suffer longest losing streak since 2008",
-  "teaser": "Rises in interest rates and strains on household budgets have put pressure on property markets in many economies",
-  "link": "https://www.ft.com/content/0ab543a7-7afb-4aa5-b743-95408def1759?syn-25a6b1a6=1",
-  "published": "2026-12-26T14:00:09+00:00",
-  "seen": "2026-12-26T16:30:20+00:00"
- },
- {
-  "id": "72937b21492a",
-  "source": "Економічна правда",
-  "lang": "uk",
-  "weight": 7,
-  "title": "Уряд розглядає викуп зерна через загрозу зриву посівної",
-  "teaser": "",
-  "link": "https://epravda.com.ua/biznes/uryad-rozglyadaye-vikup-zerna-dlya-pidtrimki-posivnoji-829118/",
-  "published": "2026-12-26T14:00:00+00:00",
-  "seen": "2026-12-26T21:53:56+00:00"
- },
- {
-  "id": "524f570d8867",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Russian LNG Rushes to Make It to EU Before Looming Import Ban",
-  "teaser": "Tankers carrying Russian liquefied natural gas are rushing to make it to the European Union by New Year’s Eve, as the region’s ban on seaborne supplies from the country looms.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-26/russian-lng-rushes-to-make-it-to-eu-before-looming-import-ban",
-  "published": "2026-12-26T13:49:43+00:00",
-  "seen": "2026-12-26T16:30:20+00:00"
- },
- {
-  "id": "9b02f2a2492d",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "The S&P 500’s earnings growth runs through Nvidia and Micron — for now",
-  "teaser": "Nvidia and Micron are poised to lift S&P 500 profit growth for one more year. Then come the tough questions.",
-  "link": "https://www.marketwatch.com/story/the-s-p-500s-earnings-growth-runs-through-nvidia-and-micron-for-now-4d483bc0?mod=mw_rss_topstories",
-  "published": "2026-12-26T13:01:00+00:00",
-  "seen": "2026-12-26T13:11:33+00:00"
- },
- {
-  "id": "fcf12e4f55c3",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Petroecuador Halts Output at Key Refinery After El Niño Floods",
-  "teaser": "Petroecuador suspended operations at Ecuador’s largest oil refinery on Friday and activated emergency protocol as a result of flooding from El Niño, the company said in a statement on X.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-26/petroecuador-halts-output-at-key-refinery-after-el-nino-floods",
-  "published": "2026-12-26T12:50:24+00:00",
-  "seen": "2026-12-26T16:30:20+00:00"
- },
- {
-  "id": "d978e39c87bd",
-  "source": "Економічна правда",
-  "lang": "uk",
-  "weight": 7,
-  "title": "Укренерго програло суд на 6 мільярдів за неоплачену електроенергію",
-  "teaser": "",
-  "link": "https://epravda.com.ua/energetika/sud-zobov-yazav-ukrenergo-splatiti-ukrgidroenergo-ponad-6-12-mlrd-grn-829117/",
-  "published": "2026-12-26T12:50:00+00:00",
-  "seen": "2026-12-26T21:53:56+00:00"
  }
 ]
