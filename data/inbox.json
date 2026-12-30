@@ -1,5 +1,60 @@
 [
  {
+  "id": "4ec2ede5deee",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Why Japan Is on Investors’ Radar for 2027 (Video)",
+  "teaser": "",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-30/why-japan-is-on-investors-radar-for-2027-video",
+  "published": "2026-12-30T07:55:39+00:00",
+  "seen": "2026-12-30T07:57:09+00:00"
+ },
+ {
+  "id": "a8d504dd8357",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "South Africa Needs Another $715 Million for Student Funding",
+  "teaser": "South Africa’s government needs to find 12.8 billion rand ($715 million) in its budget to finance the state student-funding program for 2027.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-30/south-africa-needs-another-715-million-for-student-funding",
+  "published": "2026-12-30T07:25:48+00:00",
+  "seen": "2026-12-30T07:57:09+00:00"
+ },
+ {
+  "id": "10265627eee8",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Cupid Stock Plunges 26% as India Derivatives Debut Spurs Bearish Bets",
+  "teaser": "Cupid Ltd., an Indian maker of condoms and other sexual wellness products, lost more than a quarter of its market value as the launch of derivatives gave traders a new way to bet against one of the world’s best-performing healthcare stocks.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-30/cupid-stock-plunges-26-as-india-derivatives-debut-spurs-bearish-bets",
+  "published": "2026-12-30T07:19:51+00:00",
+  "seen": "2026-12-30T07:57:09+00:00"
+ },
+ {
+  "id": "df993353c87c",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Top India State Refiners Shift All Dollar Buying to Open Market",
+  "teaser": "India’s two biggest state-run refiners — Indian Oil Corp. and Bharat Petroleum Corp. — are now sourcing all the dollars they need for crude purchases from the open market, according to people familiar with the matter.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-30/top-india-state-refiners-shift-all-dollar-buying-to-open-market",
+  "published": "2026-12-30T06:28:58+00:00",
+  "seen": "2026-12-30T07:57:09+00:00"
+ },
+ {
+  "id": "10b6425b45ca",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "War, Extreme Weather Put Crops on Track for Best Year Since 2021",
+  "teaser": "Crop prices are set to end 2026 with their biggest annual rally in five years as geopolitical tensions and extreme weather disrupted supplies, raising the risk of faster food inflation in the new year.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-30/war-extreme-weather-put-crops-on-track-for-best-year-since-2021",
+  "published": "2026-12-30T06:00:00+00:00",
+  "seen": "2026-12-30T07:57:09+00:00"
+ },
+ {
   "id": "af9060d844eb",
   "source": "Bloomberg",
   "lang": "en",
@@ -3242,61 +3297,6 @@
   "teaser": "Bloomberg Pursuits Food Editor Kate Krader joins Bloomberg This Weekend to discuss the food and dining trends expected to shape 2027, including growing demand for protein, fiber and wellness-focused products. Speaking with David Gura, Christina Ruffini and Lisa Mateo, Krader…",
   "link": "https://www.bloomberg.com/news/videos/2026-12-27/food-and-dining-trends-to-watch-in-2027-video",
   "published": "2026-12-27T13:59:22+00:00",
-  "seen": "2026-12-27T16:14:56+00:00"
- },
- {
-  "id": "32a633329a91",
-  "source": "Економічна правда",
-  "lang": "uk",
-  "weight": 7,
-  "title": "Президент розповів, де найгірша ситуація з енергетикою",
-  "teaser": "Найскладніша ситуація зі світлом, водою та теплом – у Києві, на Дніпропетровщині та в Запоріжжі.",
-  "link": "https://epravda.com.ua/energetika/zelenskiy-nazvav-regioni-z-naygirshoyu-situaciyeyu-z-energetikoyu-829129/",
-  "published": "2026-12-27T13:40:00+00:00",
-  "seen": "2026-12-27T16:14:56+00:00"
- },
- {
-  "id": "fa68fb9ec7a0",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "Don’t worry too much about a broad stock-market crash. But these two hot sectors are another story.",
-  "teaser": "Oil and gold industries look particularly vulnerable to crashing, according to this research",
-  "link": "https://www.marketwatch.com/story/dont-worry-too-much-about-a-broad-stock-market-crash-but-these-two-hot-sectors-are-another-story-8d6a9507?mod=mw_rss_topstories",
-  "published": "2026-12-27T13:15:00+00:00",
-  "seen": "2026-12-27T16:14:56+00:00"
- },
- {
-  "id": "5675be58f3c0",
-  "source": "Економічна правда",
-  "lang": "uk",
-  "weight": 7,
-  "title": "Останні танкери з російським газом незабаром прибудуть до ЄС",
-  "teaser": "Танкери, що перевозять російський скраплений природний газ (СПГ), поспішають дістатися до ЄС до Нового року, оскільки з 1 січня блок забороняє ввезення російського СПГ.",
-  "link": "https://epravda.com.ua/svit/ostanni-tankeri-z-rosiyskim-spg-pryamuyut-do-yes-do-embargo-829125/",
-  "published": "2026-12-27T12:50:00+00:00",
-  "seen": "2026-12-27T16:14:56+00:00"
- },
- {
-  "id": "6b5ccaaee369",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "An Affordable Youth Sport Becomes a Gold Rush for Private Equity",
-  "teaser": "Plus, immigration is already dividing Democrats ahead of 2028, and China’s navy is extending its reach in the Pacific.",
-  "link": "https://www.wsj.com/business/an-affordable-youth-sport-becomes-a-gold-rush-for-private-equity-4637a10b?mod=rss_markets_main",
-  "published": "2026-12-27T12:18:00+00:00",
-  "seen": "2026-12-27T12:30:24+00:00"
- },
- {
-  "id": "220d85baf533",
-  "source": "Економічна правда",
-  "lang": "uk",
-  "weight": 7,
-  "title": "У столиці дозволили рух громадського транспорту Північним мостом",
-  "teaser": "Північним мостом у Києві дозволили рух громадського транспорту в обох напрямках у реверсивному режимі.",
-  "link": "https://epravda.com.ua/infrastruktura/u-kiyevi-vidkrili-pivnichniy-mist-dlya-gromadskogo-transportu-829127/",
-  "published": "2026-12-27T11:50:00+00:00",
   "seen": "2026-12-27T16:14:56+00:00"
  }
 ]
