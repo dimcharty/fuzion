@@ -1,5 +1,55 @@
 [
  {
+  "id": "11126527adf3",
+  "source": "The Wall Street Journal",
+  "link": "https://www.wsj.com/business/deals/sk-hynix-to-buy-about-7-billion-of-equipment-from-asml-ce538762?mod=rss_markets_main",
+  "title_uk": "SK Hynix придбає в ASML обладнання майже на $7 млрд",
+  "summary_uk": "Південнокорейський виробник чипів пам'яті SK Hynix повідомив, що планує закупити в нідерландської ASML обладнання майже на $7 млрд. Нові машини потрібні для підтримки виробництва мікросхем пам'яті.",
+  "category": "companies",
+  "published": "2026-12-30T09:31:00+00:00",
+  "added": "2026-12-30T16:30:24+00:00"
+ },
+ {
+  "id": "0abf342a73b0",
+  "source": "Financial Times",
+  "link": "https://www.ft.com/content/ff4d3c82-e08a-4ffb-958d-26a6047f9a55?syn-25a6b1a6=1",
+  "title_uk": "П'ять техгігантів можуть інвестувати більше, ніж решта компаній S&P 500 разом",
+  "summary_uk": "Сукупні капітальні витрати Amazon, Alphabet, Meta, Microsoft і Oracle у 2027 році, за очікуваннями, сягнуть $1,2 трлн. Через бум штучного інтелекту ці п'ять компаній вкладатимуть більше, ніж усі інші учасники індексу S&P 500 разом узяті.",
+  "category": "companies",
+  "published": "2026-12-30T05:00:13+00:00",
+  "added": "2026-12-30T16:30:24+00:00"
+ },
+ {
+  "id": "55fcf9792044",
+  "source": "Bloomberg",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-30/us-futures-steady-after-two-days-of-losses-spurred-death-cross",
+  "title_uk": "Акції США знизилися слідом за техсектором на тлі побоювань щодо ШІ",
+  "summary_uk": "Американські індекси втратили невеликий ранковий приріст під тиском великих технологічних компаній, зокрема Nvidia. Обсяги торгів були низькими через скорочений святковий тиждень. Нафта подешевшала через зростання пропозиції, що може послабити інфляційний тиск.",
+  "category": "markets",
+  "published": "2026-12-30T12:48:36+00:00",
+  "added": "2026-12-30T16:30:24+00:00"
+ },
+ {
+  "id": "582e96069b55",
+  "source": "Bloomberg",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-30/sumitomo-mitsui-to-take-control-of-yes-bank-in-5-7-billion-deal",
+  "title_uk": "Японська SMFG отримає контроль над індійським Yes Bank за $5,7 млрд",
+  "summary_uk": "Sumitomo Mitsui Financial Group погодилася придбати контрольний пакет індійського Yes Bank в угоді на $5,7 млрд. Це помітно розширює присутність японської банківської групи в Індії і стає найбільшою іноземною інвестицією у фінансовий сектор країни.",
+  "category": "banks",
+  "published": "2026-12-30T10:00:32+00:00",
+  "added": "2026-12-30T16:30:24+00:00"
+ },
+ {
+  "id": "e2488e085e97",
+  "source": "Financial Times",
+  "link": "https://www.ft.com/content/057767b7-7e3d-4bc8-ad5b-579c58d4658d?syn-25a6b1a6=1",
+  "title_uk": "Німеччина звинуватила Росію в підготовці підпалу на ключовому оборонному підприємстві",
+  "summary_uk": "Німецькі прокурори стверджують, що двоє громадян Латвії діяли за вказівкою Москви і мали розмістити вибухівку біля виробника компонентів для дронів. Спробу атаки зірвали на початку грудня. Йдеться про одного з ключових постачальників оборонної галузі Німеччини.",
+  "category": "world",
+  "published": "2026-12-30T11:51:18+00:00",
+  "added": "2026-12-30T16:30:24+00:00"
+ },
+ {
   "id": "a75c54724786",
   "source": "The Wall Street Journal",
   "link": "https://www.wsj.com/finance/stocks/asian-stocks-mixed-amid-light-trading-ahead-of-fed-minutes-9a8e16c3?mod=rss_markets_main",
@@ -1253,55 +1303,5 @@
   ],
   "published": "2026-12-26T05:45:32+00:00",
   "added": "2026-12-26T05:45:32+00:00"
- },
- {
-  "id": "d0a16328571d",
-  "source": "The Wall Street Journal",
-  "link": "https://www.wsj.com/finance/the-premium-card-war-is-coming-with-a-steep-price-tag-for-american-express-f94a3bf5?mod=rss_markets_main",
-  "title_uk": "Боротьба за преміальні картки може дорого обійтися American Express",
-  "summary_uk": "Емітенти платіжних карток у США активніше змагаються за клієнтів, готових платити від $500 на рік за обслуговування. Для American Express, яка давно спирається на цей сегмент, загострення конкуренції може означати значні витрати.",
-  "category": "companies",
-  "published": "2026-12-25T15:19:00+00:00",
-  "added": "2026-12-25T20:30:01+00:00"
- },
- {
-  "id": "4712050cd530",
-  "source": "Financial Times",
-  "link": "https://www.ft.com/content/785df7b2-734c-4cba-85da-c88e57dade7d?syn-25a6b1a6=1",
-  "title_uk": "Банки Уолл-стріт очікують відновлення золота у 2027 році після різкого падіння наприкінці року",
-  "summary_uk": "Великі банки Уолл-стріт вважають, що після різкого розпродажу в останні тижні року золото може знову подорожчати у 2027-му. Серед чинників вони називають пом'якшення монетарної політики США та стабільний попит з боку центробанків і біржових фондів (ETF).",
-  "category": "markets",
-  "published": "2026-12-25T14:00:08+00:00",
-  "added": "2026-12-25T20:30:01+00:00"
- },
- {
-  "id": "0924d77dfe3e",
-  "source": "The Wall Street Journal",
-  "link": "https://www.wsj.com/finance/investing/this-years-market-swings-were-so-wild-that-even-weatherproof-hedge-funds-were-hit-2ec096bf?mod=rss_markets_main",
-  "title_uk": "Різкі коливання ринків у 2026 році зачепили навіть мультименеджерські хедж-фонди",
-  "summary_uk": "Фонди з кількома командами управляючих, зокрема Balyasny, Hudson Bay і Walleye, виявилися не готовими до цьогорічних ринкових потрясінь. Вони запевняють інвесторів, що вже вживають заходів у відповідь.",
-  "category": "markets",
-  "published": "2026-12-25T10:30:00+00:00",
-  "added": "2026-12-25T16:30:08+00:00"
- },
- {
-  "id": "c0ba6f158abd",
-  "source": "Financial Times",
-  "link": "https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191?syn-25a6b1a6=1",
-  "title_uk": "Amazon допускає ШІ-асистентів для покупок, попри загрозу рекламним доходам",
-  "summary_uk": "Amazon почала співпрацю з ШІ-агентом Instinct, який рекомендуватиме товари з її платформи, а також обговорює подібні інтеграції з Meta та OpenAI. Компанія йде на цей крок, хоча він несе ризики для її рекламних доходів.",
-  "category": "companies",
-  "published": "2026-12-25T11:00:08+00:00",
-  "added": "2026-12-25T16:30:08+00:00"
- },
- {
-  "id": "43afb866fdc3",
-  "source": "Bloomberg",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-25/stubb-says-finland-shot-down-a-likely-russian-missile-this-week",
-  "title_uk": "Фінляндія: ракета, збита в її повітряному просторі 23 грудня, ймовірно, була російською",
-  "summary_uk": "Влада Фінляндії заявила, що ракета, яку її повітряні сили знищили над територією країни в середу, з високою ймовірністю була російською. Інцидент стосується безпеки на східному кордоні ЄС і НАТО.",
-  "category": "world",
-  "published": "2026-12-25T10:58:42+00:00",
-  "added": "2026-12-25T16:30:08+00:00"
  }
 ]
