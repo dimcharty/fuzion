@@ -1,5 +1,36 @@
 [
  {
+  "id": "digest-2026-12-30",
+  "kind": "digest",
+  "category": "digest",
+  "title_uk": "Ранковий дайджест: 30 грудня",
+  "summary_uk": "Три головні події фінансового світу за минулу добу.",
+  "source": "Fuzion Societe",
+  "link": "https://t.me/fuzionsoc",
+  "items": [
+   {
+    "title_uk": "Частина російської нафти подешевшала нижче $50 за барель",
+    "summary_uk": "Російська нафта продається з рекордною знижкою до світових еталонів: потужні поставки з Близького Сходу збільшили пропозицію й тиснуть на ціни.",
+    "source": "Bloomberg",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-29/oil-s-slide-pushes-some-russian-crude-prices-below-50-a-barrel"
+   },
+   {
+    "title_uk": "Дохідність облігацій США та Європи зросла на тлі геополітики",
+    "summary_uk": "Дохідність трежерис і європейських держоблігацій піднялася після нових атак на Близькому Сході та ударів США по Кубі.",
+    "source": "The Wall Street Journal",
+    "link": "https://www.wsj.com/finance/investing/treasury-and-european-bond-yields-climb-due-to-geopolitical-concerns-16b3a5d9?mod=rss_markets_main"
+   },
+   {
+    "title_uk": "Угоди у сфері ШІ підняли світовий ринок M&A понад $5 трлн",
+    "summary_uk": "Гонитва компаній за можливостями штучного інтелекту зробила цей рік другим в історії за обсягом злиттів і поглинань.",
+    "source": "Financial Times",
+    "link": "https://www.ft.com/content/42597b8f-3f5a-413d-ab12-3b95c2cda3ad?syn-25a6b1a6=1"
+   }
+  ],
+  "published": "2026-12-30T05:45:17+00:00",
+  "added": "2026-12-30T05:45:17+00:00"
+ },
+ {
   "id": "55efb187b659",
   "source": "Financial Times",
   "link": "https://www.ft.com/content/95cdc2e7-8a9b-42e8-a7fa-c4ef2da41c7c?syn-25a6b1a6=1",
@@ -1292,16 +1323,6 @@
   "summary_uk": "Кінопрокат у США вперше з 2019 року подолав позначку в $10 млрд, що свідчить про відновлення галузі. Фільми «Месники: Судний день» і «Дюна: Частина третя» забезпечили найкасовіші вихідні в історії внутрішнього прокату.",
   "category": "companies",
   "published": "2026-12-24T17:54:07+00:00",
-  "added": "2026-12-25T04:30:01+00:00"
- },
- {
-  "id": "00539f235795",
-  "source": "Bloomberg",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-24/mexico-s-utility-grants-approval-to-46-renewable-energy-projects",
-  "title_uk": "Мексиканська держкомпанія CFE схвалила 46 проєктів відновлюваної енергетики",
-  "summary_uk": "Державна енергетична компанія Мексики Comisión Federal de Electricidad дала згоду на 46 проєктів відновлюваної генерації в межах програми державно-приватного партнерства. Це має додати чистих потужностей до перевантаженої енергосистеми країни.",
-  "category": "energy",
-  "published": "2026-12-24T22:48:39+00:00",
   "added": "2026-12-25T04:30:01+00:00"
  }
 ]
