@@ -1,5 +1,27 @@
 [
  {
+  "id": "a5c5e4567438",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "U.S. Crude Oil Stockpiles Post Large Weekly Increase",
+  "teaser": "Commercial crude oil inventories rose by 5 million barrels, the EIA said. Crude inventories were expected to have fallen by 900,000 barrels, according to a Wall Street Journal survey of analysts.",
+  "link": "https://www.wsj.com/business/energy-oil/u-s-crude-oil-stockpiles-post-large-weekly-increase-d411da78?mod=rss_markets_main",
+  "published": "2026-12-30T16:11:00+00:00",
+  "seen": "2026-12-30T16:30:41+00:00"
+ },
+ {
+  "id": "1ee9f057a670",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Vast Network of Gulf Oil Transfers Shifts to Evade Iran Attacks",
+  "teaser": "Covert cargo transfers for Middle Eastern oil are finding homes further across the region, as the crucial operation to keep barrels moving expands despite some of the heaviest Iranian attacks on tankers this month.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-30/vast-network-of-gulf-oil-transfers-shifts-to-evade-iran-attacks",
+  "published": "2026-12-30T16:05:06+00:00",
+  "seen": "2026-12-30T16:30:41+00:00"
+ },
+ {
   "id": "d6f7c320febe",
   "source": "MarketWatch",
   "lang": "en",
@@ -9,6 +31,17 @@
   "link": "https://www.marketwatch.com/story/internet-access-is-an-essential-tool-for-life-but-the-cost-is-keeping-older-people-offline-and-putting-them-at-risk-a2c3bf86?mod=mw_rss_topstories",
   "published": "2026-12-30T16:04:00+00:00",
   "seen": "2026-12-30T16:10:15+00:00"
+ },
+ {
+  "id": "f42713c35bc4",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Record IPO Boom Masks Private Exit Crunch: Freidheim",
+  "teaser": "Isabelle Freidheim, founder and chief executive officer at Athena Capital, says record IPO proceeds mask a lack of liquidity across private markets, with 80% of proceeds concentrated in three companies. “Private investors do need real exits, not just paper value,” Freidheim says…",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-30/record-ipo-boom-masks-private-exit-crunch-freidheim-video",
+  "published": "2026-12-30T16:03:49+00:00",
+  "seen": "2026-12-30T16:30:41+00:00"
  },
  {
   "id": "1f61e42b9714",
@@ -2409,6 +2442,17 @@
   "seen": "2026-12-28T20:30:25+00:00"
  },
  {
+  "id": "61f97f930f8c",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "Dollar Strengthens After U.S. Attack on Cuba",
+  "teaser": "The dollar rose against other developed-market currencies due to safe-haven demand after President Trump said the U.S. attacked a Cuban naval shipyard in Havana.",
+  "link": "https://www.wsj.com/finance/currencies/yen-consolidates-vs-dollar-but-wide-u-s-japan-rate-differential-may-weigh-d08defed?mod=rss_markets_main",
+  "published": "2026-12-28T19:00:00+00:00",
+  "seen": "2026-12-30T16:30:41+00:00"
+ },
+ {
   "id": "aebed95e0a7d",
   "source": "Bloomberg",
   "lang": "en",
@@ -2838,6 +2882,17 @@
   "seen": "2026-12-28T19:06:46+00:00"
  },
  {
+  "id": "3c7ecbbeb993",
+  "source": "CNBC",
+  "lang": "en",
+  "weight": 6,
+  "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
+  "teaser": "\"The Federal Reserve, not China, Russia, or anyone else, is our Country's biggest and most dangerous enemy\": Trump",
+  "link": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
+  "published": "2026-12-28T14:33:25+00:00",
+  "seen": "2026-12-30T16:30:41+00:00"
+ },
+ {
   "id": "a2aec49a7435",
   "source": "Bloomberg",
   "lang": "en",
@@ -3243,60 +3298,5 @@
   "link": "https://www.bloomberg.com/news/articles/2026-12-28/mtn-to-pay-540-million-for-additional-spectrum-in-nigeria",
   "published": "2026-12-28T08:27:28+00:00",
   "seen": "2026-12-28T12:30:29+00:00"
- },
- {
-  "id": "6cdad6e7cb46",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Cuba says US attack ‘violates’ international law",
-  "teaser": "US said overnight strike destroyed military facility and naval shipyard in Havana",
-  "link": "https://www.ft.com/content/dd340af7-5b38-408c-b66c-db241ef2b1b5",
-  "published": "2026-12-28T08:22:18+00:00",
-  "seen": "2026-12-28T12:30:29+00:00"
- },
- {
-  "id": "6c9d53900495",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Trump says US has launched ‘precision strike’ on Cuba",
-  "teaser": "Attack targeted drone and missile programme following days of military build-up",
-  "link": "https://www.ft.com/content/ea06101e-e5c6-45a7-847b-5936f5a9525e?syn-25a6b1a6=1",
-  "published": "2026-12-28T07:17:41+00:00",
-  "seen": "2026-12-28T08:12:23+00:00"
- },
- {
-  "id": "e0feca089bae",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Yen Slides Toward 163 Per Dollar In Thin Trading, Cuba Strike",
-  "teaser": "The yen slid to its weakest level since July, when Japanese and US authorities stepped in to support the currency, as thin year-end liquidity exacerbated moves in the foreign-exchange market and investors stayed on alert for official intervention.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-28/japanese-yen-slides-to-weakest-since-july-thin-holiday-trading",
-  "published": "2026-12-28T07:02:37+00:00",
-  "seen": "2026-12-28T08:12:23+00:00"
- },
- {
-  "id": "617584a00ae2",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Bangladesh’s Sheikh Hasina arrives at Indian border in attempted return",
-  "teaser": "Former prime minister has vowed to go back despite having been sentenced to death in absentia",
-  "link": "https://www.ft.com/content/ce88ac63-65c9-454a-8104-867a8dd953ef?syn-25a6b1a6=1",
-  "published": "2026-12-28T06:37:16+00:00",
-  "seen": "2026-12-28T08:12:23+00:00"
- },
- {
-  "id": "22805becd76b",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Singapore charges Megaspeed over Nvidia chip transfers",
-  "teaser": "Indictment marks first criminal action against cloud computing group suspected of aiding smuggling to China",
-  "link": "https://www.ft.com/content/505f737a-3daa-4140-83c4-b9749207d811?syn-25a6b1a6=1",
-  "published": "2026-12-28T05:54:20+00:00",
-  "seen": "2026-12-28T08:12:23+00:00"
  }
 ]
