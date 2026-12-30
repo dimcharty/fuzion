@@ -1,5 +1,49 @@
 [
  {
+  "id": "cab78f903e83",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Rupee Eyes Worst Run in 25 Years as Refiners Resume Dollar Buys",
+  "teaser": "India’s rupee is headed for its longest losing streak in 25 years as state-owned oil refiners return to the currency market and other importers step up dollar purchases toward year-end.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-30/rupee-eyes-worst-run-in-25-years-as-refiners-resume-dollar-buys",
+  "published": "2026-12-30T08:20:07+00:00",
+  "seen": "2026-12-30T08:30:34+00:00"
+ },
+ {
+  "id": "7dd0f9aaed05",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Vietnam Allows Local Cryptocurrency Trading After Tough Year for Digital Assets",
+  "teaser": "Vietnam will next week launch its first domestic cryptocurrency exchange, developing the market for digital assets despite a bruising year that has seen Bitcoin almost halve in value.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-30/vietnam-allows-local-cryptocurrency-trading-after-tough-year-for-digital-assets",
+  "published": "2026-12-30T08:16:22+00:00",
+  "seen": "2026-12-30T08:30:34+00:00"
+ },
+ {
+  "id": "abcce99b6499",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Reckitt Settles Most Baby Formula Claims for Up to $425 Million",
+  "teaser": "Reckitt Benckiser Group Plc will pay up to $425 million to settle most of the lawsuits against its specialized baby formula product, helping to pave the way for an eventual sale of the infant nutrition unit.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-30/reckitt-settles-most-baby-formula-claims-for-up-to-425-million",
+  "published": "2026-12-30T08:16:10+00:00",
+  "seen": "2026-12-30T08:30:34+00:00"
+ },
+ {
+  "id": "0f779d45f08b",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Turkey Tweaks Free-Float Rules to Appease MSCI, Protect Status",
+  "teaser": "Turkey’s market regulator introduced additional disclosure requirements for listed companies in a bid to address global index provider MSCI Inc.’s concerns over ownership transparency.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-30/turkey-tweaks-free-float-rules-to-appease-msci-protect-status",
+  "published": "2026-12-30T08:01:47+00:00",
+  "seen": "2026-12-30T08:30:34+00:00"
+ },
+ {
   "id": "4ec2ede5deee",
   "source": "Bloomberg",
   "lang": "en",
@@ -3253,50 +3297,6 @@
   "teaser": "Bloomberg’s Davey Alba joins Bloomberg This Weekend to discuss her reporting on how ChatGPT’s memory feature retains sensitive personal information, including details about users’ health and relationships, raising questions about privacy and data security. Speaking with hosts…",
   "link": "https://www.bloomberg.com/news/videos/2026-12-27/chatgpt-s-memory-feature-raises-privacy-concerns-video",
   "published": "2026-12-27T14:52:45+00:00",
-  "seen": "2026-12-27T16:14:56+00:00"
- },
- {
-  "id": "ff03c64e986a",
-  "source": "Економічна правда",
-  "lang": "uk",
-  "weight": 7,
-  "title": "Кличко каже, що ситуація не критична, але транспорту бракує – Зеленський про Київ",
-  "teaser": "Президент Володимир Зеленський заявив, що попри слова міського голови Віталія Кличка про відсутність критичної ситуації з транспортом у Києві, обсяг звернень від людей суттєвий, а реальна кількість машин на маршрутах недостатня.",
-  "link": "https://epravda.com.ua/infrastruktura/zelenskiy-pro-kijiv-transportu-brakuye-popri-slova-klichka-829128/",
-  "published": "2026-12-27T14:30:00+00:00",
-  "seen": "2026-12-27T16:14:56+00:00"
- },
- {
-  "id": "5c0dfba98b5e",
-  "source": "Економічна правда",
-  "lang": "uk",
-  "weight": 7,
-  "title": "Одеська компанія виграла суд проти Росії за знищену соняшникову олію",
-  "teaser": "Господарський суд Києва вирішив стягнути з Росії 26,32 млн грн на користь одеського ТОВ \"Холд Карго-Марін\" за знищену внаслідок ракетного обстрілу соняшникову олію.",
-  "link": "https://epravda.com.ua/biznes/vidshkoduvannya-zbitkiv-sud-zobov-yazav-rosiyu-splatiti-26-32-mln-grn-kompaniji-hold-kargo-marin-829130/",
-  "published": "2026-12-27T14:23:00+00:00",
-  "seen": "2026-12-27T16:14:56+00:00"
- },
- {
-  "id": "658d7a55f4e2",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "Wall Street’s big year-end worry: Will Santa skip town for the 4th year in a row?",
-  "teaser": "The concept of the Santa Claus rally has been a staple on Wall Street for decades. Will Santa deliver for investors this year?",
-  "link": "https://www.marketwatch.com/story/wall-streets-big-year-end-worry-will-santa-skip-town-for-the-4th-year-in-a-row-341b81b7?mod=mw_rss_topstories",
-  "published": "2026-12-27T14:00:00+00:00",
-  "seen": "2026-12-27T16:14:56+00:00"
- },
- {
-  "id": "a5935f4f467e",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Food and Dining Trends to Watch in 2027",
-  "teaser": "Bloomberg Pursuits Food Editor Kate Krader joins Bloomberg This Weekend to discuss the food and dining trends expected to shape 2027, including growing demand for protein, fiber and wellness-focused products. Speaking with David Gura, Christina Ruffini and Lisa Mateo, Krader…",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-27/food-and-dining-trends-to-watch-in-2027-video",
-  "published": "2026-12-27T13:59:22+00:00",
   "seen": "2026-12-27T16:14:56+00:00"
  }
 ]
