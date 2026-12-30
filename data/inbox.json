@@ -1,5 +1,104 @@
 [
  {
+  "id": "9ca0edcb8af1",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Dollar Caps Best Year Since 2024 as Investors Bet on More Gains",
+  "teaser": "The dollar is wrapping up its best year since 2024 and investors are positioned for more gains ahead on expectations of a hawkish Federal Reserve and strong economic growth.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-29/dollar-caps-best-year-since-2024-as-investors-bet-on-more-gains",
+  "published": "2026-12-29T23:57:14+00:00",
+  "seen": "2026-12-30T00:30:39+00:00"
+ },
+ {
+  "id": "4e17db8634f3",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Gold Holds Decline as Treasury Yields Climb on Inflation Risk",
+  "teaser": "Gold held a decline, after concerns over the fiscal and inflationary impact of US airstrikes against Cuba pushed Treasury yields higher.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-29/gold-holds-decline-as-treasury-yields-climb-on-inflation-risk",
+  "published": "2026-12-29T23:32:32+00:00",
+  "seen": "2026-12-30T00:30:39+00:00"
+ },
+ {
+  "id": "03ef585309ff",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Latest Oil Market News and Analysis for Dec. 30",
+  "teaser": "Oil steadied as traders tracked tensions in the Middle East, and an industry report showed a substantial rise in US stockpiles.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-29/latest-oil-market-news-and-analysis-for-dec-30",
+  "published": "2026-12-29T23:13:09+00:00",
+  "seen": "2026-12-30T00:30:39+00:00"
+ },
+ {
+  "id": "349674d7857b",
+  "source": "MarketWatch",
+  "lang": "en",
+  "weight": 6,
+  "title": "AI’s top CEOs to face off with new Democratic-led Congress. Why more safety rules could benefit Big Tech.",
+  "teaser": "Some experts see the coming hearings as just ‘political theater,’ while others say new AI safety regulations could actually help Big Tech by raising costs for their rivals.",
+  "link": "https://www.marketwatch.com/story/ais-top-ceos-to-face-off-with-new-democratic-led-congress-why-more-safety-rules-could-benefit-big-tech-4a8c995d?mod=mw_rss_topstories",
+  "published": "2026-12-29T23:11:00+00:00",
+  "seen": "2026-12-30T00:30:39+00:00"
+ },
+ {
+  "id": "f491e3990e26",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Selling fast access to Trump’s Truth Social posts probably unconstitutional, judge says",
+  "teaser": "Court says letting Wall Street firms pay $100,000 a month for preferential access to market-moving posts is probably against the law",
+  "link": "https://www.ft.com/content/6b075cd8-0712-4931-a827-9a994b77deb9?syn-25a6b1a6=1",
+  "published": "2026-12-29T23:02:55+00:00",
+  "seen": "2026-12-30T00:30:39+00:00"
+ },
+ {
+  "id": "68c08cb141cd",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Canadian miner with Trump-linked investor seeks to restart operations in Cuba",
+  "teaser": "Sherritt International’s interim chief executive says group is eyeing approval from the US Treasury ‘as soon as possible’",
+  "link": "https://www.ft.com/content/c4c3cae5-9b4b-4a4f-88e0-4d55421353e8?syn-25a6b1a6=1",
+  "published": "2026-12-29T22:53:18+00:00",
+  "seen": "2026-12-30T00:30:39+00:00"
+ },
+ {
+  "id": "f4f36ccff2fd",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Asian Equities Decline, Treasuries Hold Losses: Markets Wrap",
+  "teaser": "Asian stocks declined, tracking losses on Wall Street after the prospect of US curbs on artificial intelligence model developers to address cybersecurity risks revived doubts about the durability of one of the year’s hottest trades. Treasuries held their losses.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-29/stock-market-today-dow-s-p-live-updates",
+  "published": "2026-12-29T22:20:55+00:00",
+  "seen": "2026-12-30T00:30:39+00:00"
+ },
+ {
+  "id": "36afc4208762",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "U.S. Stocks Fall Amid Higher Treasury Yields, Light Trading",
+  "teaser": "U.S. stocks declined as Treasury yields rose and trading remained light in the final week of the year.",
+  "link": "https://www.wsj.com/finance/stocks/u-s-stocks-fall-amid-higher-treasury-yields-light-trading-5c830d1b?mod=rss_markets_main",
+  "published": "2026-12-29T21:35:00+00:00",
+  "seen": "2026-12-30T00:30:39+00:00"
+ },
+ {
+  "id": "44703eabc9ac",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Fed May Have to Push Rates Above Neutral, Fidelity's Timmer Says",
+  "teaser": "Jurrien Timmer, director of global macro at Fidelity, says inflation has remained above the Fed’s 2% target for years and appears entrenched around 3%, making it likely consumers will continue to face higher costs. Speaking on \"Bloomberg Markets,\" Timmer argues even two…",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-29/fed-may-have-to-push-rates-above-neutral-timmer-says-video",
+  "published": "2026-12-29T20:47:51+00:00",
+  "seen": "2026-12-30T00:30:39+00:00"
+ },
+ {
   "id": "39663d5b101b",
   "source": "MarketWatch",
   "lang": "en",
@@ -3199,104 +3298,5 @@
   "link": "https://epravda.com.ua/energetika/sud-zobov-yazav-ukrenergo-splatiti-ukrgidroenergo-ponad-6-12-mlrd-grn-829117/",
   "published": "2026-12-26T12:50:00+00:00",
   "seen": "2026-12-26T21:53:56+00:00"
- },
- {
-  "id": "09854c2506ee",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "These two professors say the unlikely solutions to America’s affordability crisis may come from the world’s poorest countries",
-  "teaser": "Vijay Govindarajan and Amos Winter, authors of ‘Global by Design,’ explain why products built for poor countries can disrupt rich ones",
-  "link": "https://www.marketwatch.com/story/these-two-professors-say-the-unlikely-solutions-to-americas-affordability-crisis-may-come-from-the-worlds-poorest-countries-effb44cb?mod=mw_rss_topstories",
-  "published": "2026-12-26T12:35:00+00:00",
-  "seen": "2026-12-26T13:11:33+00:00"
- },
- {
-  "id": "5f0c3e073037",
-  "source": "Економічна правда",
-  "lang": "uk",
-  "weight": 7,
-  "title": "Кличко допускає повернення оплати за проїзд для тих, хто хоче платити",
-  "teaser": "",
-  "link": "https://epravda.com.ua/infrastruktura/miski-perevezennya-kiyeva-mozhlivist-dobrovilnoji-oplati-pid-chas-bezkoshtovnogo-projizdu-829116/",
-  "published": "2026-12-26T11:40:00+00:00",
-  "seen": "2026-12-26T21:53:56+00:00"
- },
- {
-  "id": "ef8c7d497db7",
-  "source": "Економічна правда",
-  "lang": "uk",
-  "weight": 7,
-  "title": "Мільярди боргів перед військовими не потрапили у звітність Міноборони",
-  "teaser": "",
-  "link": "https://epravda.com.ua/finances/viyskovim-zatrimuvali-doplati-do-11-misyaciv-829115/",
-  "published": "2026-12-26T10:30:00+00:00",
-  "seen": "2026-12-26T21:53:56+00:00"
- },
- {
-  "id": "3df213b55e96",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Russia launches missile strikes on Ukraine as ceasefire ends",
-  "teaser": "At least one person killed and 13 injured as parts of Kyiv were left without power and water",
-  "link": "https://www.ft.com/content/5ae852fa-4c64-4db0-a5c4-2fde23e9162e",
-  "published": "2026-12-26T09:33:47+00:00",
-  "seen": "2026-12-26T13:11:33+00:00"
- },
- {
-  "id": "ae8e050d3fb1",
-  "source": "Економічна правда",
-  "lang": "uk",
-  "weight": 7,
-  "title": "Британія заборонить нелегальним гральним компаніям спонсорувати спортивні клуби",
-  "teaser": "",
-  "link": "https://epravda.com.ua/svit/obmezhennya-dlya-azartnih-kompaniy-u-britaniji-zaborona-sponsorstva-bez-licenziji-829113/",
-  "published": "2026-12-26T09:20:00+00:00",
-  "seen": "2026-12-26T21:53:56+00:00"
- },
- {
-  "id": "3d9127e5cd0a",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "EU’s Gas-Buffer Depletion Slows With Stocks Back at 2021 Levels",
-  "teaser": "Depletion of Europe’s natural gas buffers slowed this month, with inventories — which started winter at a historic low — inching back to 2021 levels.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-26/eu-s-gas-buffer-depletion-slows-with-stocks-back-at-2021-levels",
-  "published": "2026-12-26T08:46:02+00:00",
-  "seen": "2026-12-26T13:11:33+00:00"
- },
- {
-  "id": "7f59a8ee20e3",
-  "source": "Економічна правда",
-  "lang": "uk",
-  "weight": 7,
-  "title": "Російські удари залишили без світла частину Києва та трьох областей",
-  "teaser": "",
-  "link": "https://epravda.com.ua/energetika/rosiyski-ataki-znestrumili-chastinu-kiyeva-ta-troh-oblastey-829114/",
-  "published": "2026-12-26T08:10:00+00:00",
-  "seen": "2026-12-26T21:53:56+00:00"
- },
- {
-  "id": "5d072335471d",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "China on course for $300bn tax record after crackdown on wealthy",
-  "teaser": "Beijing has stepped up enforcement in 2026 to boost central government revenues",
-  "link": "https://www.ft.com/content/9e6def1b-13f7-42bb-899a-a4dd7c20beda?syn-25a6b1a6=1",
-  "published": "2026-12-26T05:00:20+00:00",
-  "seen": "2026-12-26T05:45:59+00:00"
- },
- {
-  "id": "d28068046bb9",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Stop checking your phone and embrace Twixtmas",
-  "teaser": "We must protect these soft-bellied days as the last refuge of the value of doing as little as possible",
-  "link": "https://www.ft.com/content/fb024cb9-e264-4503-aa32-9ee89e0f63e3",
-  "published": "2026-12-26T05:00:20+00:00",
-  "seen": "2026-12-26T05:45:59+00:00"
  }
 ]
