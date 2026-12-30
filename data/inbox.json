@@ -1,5 +1,126 @@
 [
  {
+  "id": "af9060d844eb",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Yen’s Sudden Spike Puts Traders on Alert for Intervention",
+  "teaser": "The yen spiked, strengthening briefly as much as 0.4% against the dollar in thin year-end trading on Wednesday, briefly fueling speculation that Japanese authorities had intervened to support the currency.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-30/yen-s-sudden-spike-puts-traders-on-alert-for-intervention",
+  "published": "2026-12-30T05:37:19+00:00",
+  "seen": "2026-12-30T05:45:40+00:00"
+ },
+ {
+  "id": "7a79562df5dc",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "China Curbs ‘Cash-for-Clunkers’ Subsidy, Showing Stimulus Limits",
+  "teaser": "China plans to scale back the range of goods covered by its flagship consumer subsidy program, underscoring the limits of the stimulus effort as its impact on economic growth wanes.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-30/china-curbs-cash-for-clunkers-subsidy-showing-stimulus-limits",
+  "published": "2026-12-30T05:12:39+00:00",
+  "seen": "2026-12-30T05:45:40+00:00"
+ },
+ {
+  "id": "c1bd872a1b4a",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Panama President Pushes Back on Trump's Canal Remark",
+  "teaser": "“The canal is Panamanian and will continue to be Panamanian.” Panama’s President José Raúl Mulino pushed back after Trump mused that the Latin American country had bought the Panama Canal for $1 and “made perhaps the greatest real estate deal in history.” (Source: Bloomberg)",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-30/panama-president-pushes-back-on-trump-s-canal-remark-video",
+  "published": "2026-12-30T05:08:10+00:00",
+  "seen": "2026-12-30T05:45:40+00:00"
+ },
+ {
+  "id": "8e37960c8313",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Trump is ravaging the Cuban economy — and making it more reliant on the US",
+  "teaser": "Washington pulls Havana more tightly into its own orbit while seeking to sever the island’s connections to other nations",
+  "link": "https://www.ft.com/content/7b119ea3-322b-4245-82ff-5978c5077f46?syn-25a6b1a6=1",
+  "published": "2026-12-30T05:00:24+00:00",
+  "seen": "2026-12-30T05:45:40+00:00"
+ },
+ {
+  "id": "b3ddfb610ddd",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Rubio and the political perils of Trump’s Cuba offensive",
+  "teaser": "The US secretary of state’s decades-long campaign against the regime could complicate a campaign for the presidency in 2028",
+  "link": "https://www.ft.com/content/6bab2bed-ee8f-43be-a235-b0e08339aef5?syn-25a6b1a6=1",
+  "published": "2026-12-30T05:00:23+00:00",
+  "seen": "2026-12-30T05:45:40+00:00"
+ },
+ {
+  "id": "4121ad386dee",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Biggest hedge funds thrive in banner fundraising year for sector",
+  "teaser": "Industry benefited from investor fatigue with the private equity sector after years of low distributions",
+  "link": "https://www.ft.com/content/78924e1b-5bf2-4922-8d6f-031efb6d3e99?syn-25a6b1a6=1",
+  "published": "2026-12-30T05:00:13+00:00",
+  "seen": "2026-12-30T05:45:40+00:00"
+ },
+ {
+  "id": "91426d623877",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Data centres are the Mundaneums of the modern age",
+  "teaser": "Then as now, cataloguing the world’s knowledge requires consent from local communities",
+  "link": "https://www.ft.com/content/a0bc9bc9-ec34-49d8-b9fa-d1bcb8903b89",
+  "published": "2026-12-30T05:00:04+00:00",
+  "seen": "2026-12-30T05:45:40+00:00"
+ },
+ {
+  "id": "26bf0659432a",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "How China’s illicit Nvidia chip trade intersects with its AI industry",
+  "teaser": "Corporate ties reveal how companies selling smuggled Nvidia chips are building legitimate technology businesses",
+  "link": "https://www.ft.com/content/57666aba-8ea5-4edf-ae60-21bf45c1bf31?syn-25a6b1a6=1",
+  "published": "2026-12-30T05:00:04+00:00",
+  "seen": "2026-12-30T05:45:40+00:00"
+ },
+ {
+  "id": "a6a0deb411ec",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Europe struggles to secure place at talks on Russia-Ukraine war",
+  "teaser": "EU member states balk at proposed Moscow venue and insist on choosing their own representatives",
+  "link": "https://www.ft.com/content/d119bced-b325-4cf8-be99-5f53151d0abd?syn-25a6b1a6=1",
+  "published": "2026-12-30T05:00:04+00:00",
+  "seen": "2026-12-30T05:45:40+00:00"
+ },
+ {
+  "id": "15a1b56590ec",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "A7’s route to becoming the Kremlin’s favourite money launderer",
+  "teaser": "Payments group plays a crucial part in funding Russia’s war in Ukraine and evading western sanctions",
+  "link": "https://www.ft.com/content/70e3d1df-0d74-40a1-848f-1680c4747a46?syn-25a6b1a6=1",
+  "published": "2026-12-30T05:00:04+00:00",
+  "seen": "2026-12-30T05:45:40+00:00"
+ },
+ {
+  "id": "0dc3b24278cb",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Aluminum Slumps to 18-Month Low on Glut Forecast and AI Jitters",
+  "teaser": "Aluminum fell to an 18-month low as the supply outlook continued to improve, just as renewed doubts about the artificial intelligence buildout dampened demand for industrial metals.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-30/aluminum-slumps-to-18-month-low-on-glut-forecast-and-ai-jitters",
+  "published": "2026-12-30T04:32:09+00:00",
+  "seen": "2026-12-30T05:45:40+00:00"
+ },
+ {
   "id": "6febcbb83440",
   "source": "Bloomberg",
   "lang": "en",
@@ -3177,126 +3298,5 @@
   "link": "https://epravda.com.ua/infrastruktura/u-kiyevi-vidkrili-pivnichniy-mist-dlya-gromadskogo-transportu-829127/",
   "published": "2026-12-27T11:50:00+00:00",
   "seen": "2026-12-27T16:14:56+00:00"
- },
- {
-  "id": "2083dd576712",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Serbs vote for president to succeed Vučić in new political era",
-  "teaser": "Grassroots student movement’s candidate Radomir Saičić is expected to win Sunday’s election in wake of deadly arms factory blast",
-  "link": "https://www.ft.com/content/d82db636-c3d5-4843-bea3-8707f2d64dda?syn-25a6b1a6=1",
-  "published": "2026-12-27T11:44:46+00:00",
-  "seen": "2026-12-27T12:30:24+00:00"
- },
- {
-  "id": "89487c9851a1",
-  "source": "Економічна правда",
-  "lang": "uk",
-  "weight": 7,
-  "title": "Дистриб’ютор польських світильників відсудив у РФ 50 мільйонів",
-  "teaser": "Господарський суд Києва вирішив стягнути з Росії 50,03 млн грн на користь дистриб'ютора польського виробника освітлення Nowodvorski Lighting.",
-  "link": "https://epravda.com.ua/biznes/vidshkoduvannya-zbitkiv-sud-zobov-yazav-rosiyu-splatiti-50-mln-grn-distrib-yutoru-nowodvorski-829126/",
-  "published": "2026-12-27T11:44:00+00:00",
-  "seen": "2026-12-27T16:14:56+00:00"
- },
- {
-  "id": "48be24f5777f",
-  "source": "Економічна правда",
-  "lang": "uk",
-  "weight": 7,
-  "title": "Київ повертається до графіків відключень – ДТЕК",
-  "teaser": "Енергетикам вдалося стабілізувати ситуацію в столиці, місто повертається до графіків.",
-  "link": "https://epravda.com.ua/energetika/kijiv-povertayetsya-do-grafikiv-vidklyuchen-elektriki-dtek-829124/",
-  "published": "2026-12-27T10:40:00+00:00",
-  "seen": "2026-12-27T16:14:56+00:00"
- },
- {
-  "id": "2212182c0de2",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "Luxury’s Hottest Growth Trend Is Off-Limits to Investors",
-  "teaser": "Demand for clothing and handbags from luxury brands’ old collections is stronger than for their new ones.",
-  "link": "https://www.wsj.com/finance/investing/luxurys-hottest-growth-trend-is-off-limits-to-investors-27da6fdb?mod=rss_markets_main",
-  "published": "2026-12-27T10:30:00+00:00",
-  "seen": "2026-12-27T12:30:24+00:00"
- },
- {
-  "id": "30433ac0d558",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "Private Credit Wants to Back Cult Movies, Garbage Trucks and Whiskey",
-  "teaser": "Asset-backed lending is private-credit’s recent growth engine and it’s putting these shadow banks in some obscure niche industries.",
-  "link": "https://www.wsj.com/finance/investing/private-credit-wants-to-back-cult-movies-garbage-trucks-and-whiskey-3c9d989e?mod=rss_markets_main",
-  "published": "2026-12-27T10:30:00+00:00",
-  "seen": "2026-12-27T12:30:24+00:00"
- },
- {
-  "id": "2d431269b03f",
-  "source": "Економічна правда",
-  "lang": "uk",
-  "weight": 7,
-  "title": "У всіх районах Києва відновили стабільне водопостачання",
-  "teaser": "По всій столиці відновили водопостачання та стабілізували тиск у системі.",
-  "link": "https://epravda.com.ua/infrastruktura/u-vsih-rayonah-kiyeva-vidnovili-stabilnu-podachu-vodi-v-budinki-829123/",
-  "published": "2026-12-27T09:35:00+00:00",
-  "seen": "2026-12-27T16:14:56+00:00"
- },
- {
-  "id": "af6b0c7c9884",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "China Completes Its US Trade-Barrier Investigations",
-  "teaser": "China said it has completed two sets of investigations into alleged US trade barriers and has reached final conclusions on them.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-27/china-completes-us-trade-barrier-probes-set-to-release-findings",
-  "published": "2026-12-27T09:31:17+00:00",
-  "seen": "2026-12-27T12:30:24+00:00"
- },
- {
-  "id": "ede3bc42a00e",
-  "source": "Економічна правда",
-  "lang": "uk",
-  "weight": 7,
-  "title": "Росіяни спричинили знеструмлення в Києві та п’яти областях",
-  "teaser": "Внаслідок російських атак на ранок знеструмлена частина споживачів у Києві, а також у Вінницькій, Дніпропетровській, Житомирській, Запорізькій та Хмельницькій областях.",
-  "link": "https://epravda.com.ua/energetika/ataki-rf-27-grudnya-znestrumlennya-v-kiyevi-ta-p-yati-oblastyah-829122/",
-  "published": "2026-12-27T08:45:00+00:00",
-  "seen": "2026-12-27T16:14:56+00:00"
- },
- {
-  "id": "ff021614f7f6",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Russia Struggles to Restore Heating and Water in Key Arctic Port",
-  "teaser": "Russia is struggling to fully restore heating and water supplies to the Arctic port city of Dudinka nearly a week after a major power failure disrupted essential services in freezing temperatures.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-27/russia-struggles-to-restore-heating-and-water-in-key-arctic-port",
-  "published": "2026-12-27T08:19:36+00:00",
-  "seen": "2026-12-27T12:30:24+00:00"
- },
- {
-  "id": "09e61c3d3a0d",
-  "source": "Економічна правда",
-  "lang": "uk",
-  "weight": 7,
-  "title": "У Кривому Розі – масштабний блекаут",
-  "teaser": "У ніч на 27 грудня росіяни двома хвилями реактивних безпілотників атакували об'єкт енергетичної інфраструктури Кривого Рогу, внаслідок чого значна частина міста залишилася без світла.",
-  "link": "https://epravda.com.ua/energetika/ataka-na-kriviy-rig-27-grudnya-znachna-chastina-mista-bez-svitla-829121/",
-  "published": "2026-12-27T08:00:00+00:00",
-  "seen": "2026-12-27T08:30:36+00:00"
- },
- {
-  "id": "cc8b0e2217c8",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Israel kills Hizbollah commander as protests flare against Eisenkot’s government",
-  "teaser": "Bilal Abu Issa targeted in air strike near Beirut while more than 120 are injured in clashes in Tel Aviv",
-  "link": "https://www.ft.com/content/9d0b3304-8b2e-4b7b-ba77-d8d7afdf9363",
-  "published": "2026-12-27T07:49:28+00:00",
-  "seen": "2026-12-27T08:30:36+00:00"
  }
 ]
