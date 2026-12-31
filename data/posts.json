@@ -1,5 +1,65 @@
 [
  {
+  "id": "0e73fac59785",
+  "source": "MarketWatch",
+  "link": "https://www.marketwatch.com/story/quantum-of-solace-bitcoins-year-end-rally-bursts-through-50-000-on-cryptography-hopes-3ee7dc6a?mod=mw_rss_topstories",
+  "title_uk": "Біткоїн наприкінці року піднявся вище $50 000",
+  "summary_uk": "Ціна біткоїна в четвер перевищила 50 тисяч доларів. За версією MarketWatch, зростанню могла сприяти домовленість розробників про спільний підхід до захисту від побоювань, що криптографію мережі можуть зламати.",
+  "category": "crypto",
+  "published": "2026-12-31T11:28:00+00:00",
+  "added": "2026-12-31T20:30:25+00:00"
+ },
+ {
+  "id": "34c2f2b61440",
+  "source": "Financial Times",
+  "link": "https://www.ft.com/content/bfea4dfb-cde1-4f41-bc6d-0b11f8a3391d?syn-25a6b1a6=1",
+  "title_uk": "Groq просить суд відхилити позов працівників щодо угоди з Nvidia на $20 млрд",
+  "summary_uk": "Чиповий стартап Groq домагається відхилення позову, пов'язаного з його ліцензійною угодою з Nvidia вартістю 20 млрд доларів. Компанія називає домовленість «acqui-hire», вигідною для працівників, і вважає, що звичайне право злиттів і поглинань до неї не застосовується.",
+  "category": "companies",
+  "published": "2026-12-31T17:32:38+00:00",
+  "added": "2026-12-31T20:30:25+00:00"
+ },
+ {
+  "id": "29fa3088b942",
+  "source": "MarketWatch",
+  "link": "https://www.marketwatch.com/story/u-s-layoffs-fell-in-2026-to-a-57-year-low-by-one-measure-theres-good-news-and-bad-news-d9f50c34?mod=mw_rss_topstories",
+  "title_uk": "Звільнення в США за одним із показників упали до мінімуму за 57 років",
+  "summary_uk": "Кількість заяв на допомогу з безробіття в США у 2026 році опустилася до рівня, якого не було з 1969 року. Водночас MarketWatch зауважує, що тоді населення країни було значно меншим, тож картина неоднозначна.",
+  "category": "economy",
+  "published": "2026-12-31T15:37:00+00:00",
+  "added": "2026-12-31T20:30:25+00:00"
+ },
+ {
+  "id": "6f4d79ab5395",
+  "source": "Bloomberg",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-31/europe-is-importing-lng-at-record-levels-to-ease-supply-concerns",
+  "title_uk": "Європа імпортує рекордні обсяги зрідженого газу",
+  "summary_uk": "Імпорт СПГ до Європи вже в грудні досяг місячного рекорду. Додаткові поставки підтримують пропозицію газу посеред опалювального сезону, який може виявитися напруженим.",
+  "category": "energy",
+  "published": "2026-12-31T09:59:34+00:00",
+  "added": "2026-12-31T20:30:25+00:00"
+ },
+ {
+  "id": "947fc88913ae",
+  "source": "Bloomberg",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-31/trump-signs-15-year-ban-on-chinese-cars-in-us-market-video",
+  "title_uk": "Трамп підписав закон про 15-річну заборону китайських автомобілів у США",
+  "summary_uk": "За даними Bloomberg із посиланням на обізнаних людей, президент США підписав закон Connected Vehicle Security Act. Він на 15 років забороняє ввезення, продаж і виробництво китайських автомобілів на території США.",
+  "category": "policy",
+  "published": "2026-12-31T13:50:23+00:00",
+  "added": "2026-12-31T20:30:25+00:00"
+ },
+ {
+  "id": "33c83305b26b",
+  "source": "Економічна правда",
+  "link": "https://epravda.com.ua/biznes/dodatkova-zimova-pidtrimka-vidbulisya-pershi-viplati-za-derzhprogramoyu-829283/",
+  "title_uk": "В Україні почалися виплати за програмою додаткової зимової підтримки",
+  "summary_uk": "Держава розпочала щомісячні виплати за програмою додаткової зимової підтримки для тих, хто найбільше її потребує. На перші виплати вже спрямовано 8,7 млрд грн.",
+  "category": "ukraine",
+  "published": "2026-12-31T10:02:00+00:00",
+  "added": "2026-12-31T20:30:25+00:00"
+ },
+ {
   "id": "207adc44ea1e",
   "source": "Економічна правда",
   "link": "https://epravda.com.ua/biznes/uryad-zatverdiv-programu-medgarantiy-na-2027-rik-shcho-peredbachaye-829292/",
@@ -1222,65 +1282,5 @@
   "category": "policy",
   "published": "2026-12-27T23:35:47+00:00",
   "added": "2026-12-28T04:29:58+00:00"
- },
- {
-  "id": "057fb998bc15",
-  "source": "The Wall Street Journal",
-  "link": "https://www.wsj.com/articles/megacap-tech-stocks-are-back-on-top-just-dont-call-them-the-magnificent-seven-3b40554e?mod=rss_markets_main",
-  "title_uk": "Акції найбільших технологічних компаній знову лідирують на Wall Street",
-  "summary_uk": "Акції мегакапіталізованих технологічних компаній повернулися на вершину ринку, пише The Wall Street Journal, хоча називати їх «чудовою сімкою», за версією видання, вже не варто. Подробиці — в оригінальному матеріалі.",
-  "category": "markets",
-  "published": "2026-12-27T16:49:00+00:00",
-  "added": "2026-12-28T00:30:21+00:00"
- },
- {
-  "id": "d5b01f691aed",
-  "source": "Financial Times",
-  "link": "https://www.ft.com/content/8f813d2c-bb30-4ab0-8cae-f117cefe6dbb?syn-25a6b1a6=1",
-  "title_uk": "США нарощують військову присутність біля Куби на тлі чуток про можливий удар",
-  "summary_uk": "Адміністрація Трампа посилює риторику щодо комуністичного уряду Куби, водночас пояснюючи переміщення військ навчаннями. Тим часом зростають припущення щодо можливого удару, повідомляє Financial Times.",
-  "category": "world",
-  "published": "2026-12-27T20:13:52+00:00",
-  "added": "2026-12-28T00:30:21+00:00"
- },
- {
-  "id": "bc773dc41f84",
-  "source": "Financial Times",
-  "link": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de?syn-25a6b1a6=1",
-  "title_uk": "Вартість страхування боргів ШІ-компаній від дефолту сягнула рекорду",
-  "summary_uk": "Ціна кредитних дефолтних свопів на борги, пов'язані зі штучним інтелектом, зростала впродовж усього року й останніми тижнями оновила максимуми. Це означає, що інвестори дедалі дорожче платять за захист від ризику неплатежів у секторі. Про це пише Financial Times.",
-  "category": "markets",
-  "published": "2026-12-27T17:00:00+00:00",
-  "added": "2026-12-28T00:30:21+00:00"
- },
- {
-  "id": "32a633329a91",
-  "source": "Економічна правда",
-  "link": "https://epravda.com.ua/energetika/zelenskiy-nazvav-regioni-z-naygirshoyu-situaciyeyu-z-energetikoyu-829129/",
-  "title_uk": "Зеленський назвав регіони з найважчою ситуацією в енергетиці",
-  "summary_uk": "За словами президента Володимира Зеленського, найскладніше зі світлом, водою та теплом зараз у Києві, на Дніпропетровщині та в Запоріжжі. Ці регіони найбільше потерпають від перебоїв в енергопостачанні.",
-  "category": "ukraine",
-  "published": "2026-12-27T13:40:00+00:00",
-  "added": "2026-12-28T00:30:21+00:00"
- },
- {
-  "id": "fa68fb9ec7a0",
-  "source": "MarketWatch",
-  "link": "https://www.marketwatch.com/story/dont-worry-too-much-about-a-broad-stock-market-crash-but-these-two-hot-sectors-are-another-story-8d6a9507?mod=mw_rss_topstories",
-  "title_uk": "Дослідження: нафтогазовий і золотодобувний сектори найвразливіші до обвалу",
-  "summary_uk": "За даними дослідження, на яке посилається MarketWatch, ризик загального краху фондового ринку не варто переоцінювати. Натомість дві галузі, що останнім часом активно зростали, — нафтова і золотодобувна — виглядають особливо вразливими до різкого падіння.",
-  "category": "markets",
-  "published": "2026-12-27T13:15:00+00:00",
-  "added": "2026-12-27T20:30:08+00:00"
- },
- {
-  "id": "2212182c0de2",
-  "source": "The Wall Street Journal",
-  "link": "https://www.wsj.com/finance/investing/luxurys-hottest-growth-trend-is-off-limits-to-investors-27da6fdb?mod=rss_markets_main",
-  "title_uk": "Попит на старі колекції люксових брендів перевищує попит на нові",
-  "summary_uk": "Одяг і сумки з минулих колекцій люксових будинків користуються сильнішим попитом, ніж їхні новинки. Проте, як зазначає The Wall Street Journal, інвесторам цей найшвидший напрям зростання у секторі розкоші майже недоступний.",
-  "category": "companies",
-  "published": "2026-12-27T10:30:00+00:00",
-  "added": "2026-12-27T20:30:08+00:00"
  }
 ]
