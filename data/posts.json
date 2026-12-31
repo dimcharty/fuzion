@@ -1,5 +1,36 @@
 [
  {
+  "id": "digest-2026-12-31",
+  "kind": "digest",
+  "category": "digest",
+  "title_uk": "Ранковий дайджест: 31 грудня",
+  "summary_uk": "Три головні події фінансового світу за минулу добу.",
+  "source": "Fuzion Societe",
+  "link": "https://t.me/fuzionsoc",
+  "items": [
+   {
+    "title_uk": "Протоколи ФРС натякнули на нові підвищення ставок, акції США знизилися",
+    "summary_uk": "Інвесторів непокоїть висока вартість запозичень, тож у млявих передноворічних торгах найбільше продавали акції технологічних компаній.",
+    "source": "Financial Times",
+    "link": "https://www.ft.com/content/f68a9c97-3391-4b6b-9108-01383187b6bf?syn-25a6b1a6=1"
+   },
+   {
+    "title_uk": "Мідь різко подорожчала після оголошення мит США на імпорт металу",
+    "summary_uk": "З 1 січня США запроваджують 15-відсоткове мито на ввезення рафінованої міді, і ціни на метал стрімко пішли вгору.",
+    "source": "Bloomberg",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-31/copper-spikes-after-us-announces-tariffs-on-imports-of-the-metal"
+   },
+   {
+    "title_uk": "ЄС із 1 січня 2027 року остаточно відмовляється від російського СПГ",
+    "summary_uk": "Євросоюз повністю припиняє закупівлі скрапленого газу з Росії; постає питання наслідків для Кремля і того, хто замінить ці поставки.",
+    "source": "Економічна правда",
+    "link": "https://epravda.com.ua/svit/import-spg-v-yes-zaborona-rosiyskogo-gazu-ta-zamishchennya-ssha-829275/"
+   }
+  ],
+  "published": "2026-12-31T05:45:25+00:00",
+  "added": "2026-12-31T05:45:25+00:00"
+ },
+ {
   "id": "39a8e8566cc3",
   "source": "The Wall Street Journal",
   "link": "https://www.wsj.com/tech/ai/u-s-urges-faster-exit-from-older-encryption-after-ai-finds-flaws-2cd3f98c?mod=rss_markets_main",
@@ -1272,15 +1303,5 @@
   ],
   "published": "2026-12-27T05:45:31+00:00",
   "added": "2026-12-27T05:45:31+00:00"
- },
- {
-  "id": "729776b57a0f",
-  "source": "Bloomberg",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-26/colombia-s-de-la-espriella-targets-40-government-spending-cut",
-  "title_uk": "Президент Колумбії де ла Еспрієлья хоче скоротити державні витрати на 40%",
-  "summary_uk": "Президент Колумбії Абелардо де ла Еспрієлья повідомив міністрам, що має намір урізати бюрократичні видатки уряду на 40%. Цей крок іде слідом за ухваленням його пакета заходів з порятунку економіки, затвердженого на початку грудня.",
-  "category": "world",
-  "published": "2026-12-26T23:56:56+00:00",
-  "added": "2026-12-27T04:30:02+00:00"
  }
 ]
