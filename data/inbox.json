@@ -1,5 +1,137 @@
 [
  {
+  "id": "b887955fe4eb",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Gold Set for Worst Year Since 2013 as War and Rate Hikes Bite",
+  "teaser": "Gold was heading for its biggest annual loss since 2013, capping a tumultuous year in which the US-Iran war, the unraveling of artificial intelligence bets and a global shift toward tighter monetary policy have fueled an extraordinary reversal for precious metals.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-31/gold-set-for-worst-year-since-2013-as-war-and-rate-hikes-bite",
+  "published": "2026-12-31T00:22:11+00:00",
+  "seen": "2026-12-31T00:30:45+00:00"
+ },
+ {
+  "id": "67d904d53144",
+  "source": "MarketWatch",
+  "lang": "en",
+  "weight": 6,
+  "title": "Kering CEO’s remarks about ‘crazy’ consumers show the luxury industry is losing its way",
+  "teaser": "Comments made by Luca de Meo, CEO of Gucci parent Kering, show the luxury-goods industry doesn’t care so much about its wealthiest customers.",
+  "link": "https://www.marketwatch.com/story/kering-ceos-remarks-about-crazy-consumers-show-the-luxury-industry-is-losing-its-way-2a858124?mod=mw_rss_topstories",
+  "published": "2026-12-31T00:22:00+00:00",
+  "seen": "2026-12-31T00:30:45+00:00"
+ },
+ {
+  "id": "5eaf1b81085c",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "Gold Drops as Fed Minutes Boost Rate Hike Expectations",
+  "teaser": "Gold dropped in the early Asian session. The latest Federal Reserve meeting minutes likely boosted expectations that the central bank would raise its rates.",
+  "link": "https://www.wsj.com/finance/commodities-futures/gold-drops-as-fed-minutes-boost-rate-hike-expectations-e0468748?mod=rss_markets_main",
+  "published": "2026-12-31T00:05:00+00:00",
+  "seen": "2026-12-31T00:30:45+00:00"
+ },
+ {
+  "id": "15d4fa8931d1",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Singapore Fines CIMB $1.7 Million for Anti-Laundering Lapses",
+  "teaser": "The Monetary Authority of Singapore has fined CIMB Bank Bhd’s Singapore branch S$2.2 million ($1.7 million) for breaching “anti-money laundering and countering the financing of terrorism” rules.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-31/singapore-fines-cimb-1-7-million-for-anti-laundering-lapses",
+  "published": "2026-12-31T00:01:17+00:00",
+  "seen": "2026-12-31T00:30:45+00:00"
+ },
+ {
+  "id": "dc5d837995fb",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Chinese Stocks Cap Bruising Year as AI Boom Fades, Spending Lags",
+  "teaser": "Chinese stocks are ending the year on a dour note, as early optimism fueled by AI-driven gains gave way to pressure from a sluggish economy, geopolitical concerns, and stiff competition from other Asian markets.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-31/chinese-stocks-cap-bruising-year-as-ai-boom-fades-spending-lags",
+  "published": "2026-12-31T00:00:00+00:00",
+  "seen": "2026-12-31T00:30:45+00:00"
+ },
+ {
+  "id": "343a9d57dd64",
+  "source": "CNBC",
+  "lang": "en",
+  "weight": 6,
+  "title": "This tiny Asian country is set to be the first to fly tourists in air taxis",
+  "teaser": "Chinese air taxi company Ehang on Wednesday received an air operator certificate from Sri Lanka, the first outside of China.",
+  "link": "https://www.cnbc.com/2026/12/31/sri-lanka-tourism-air-taxis-ehang-china.html",
+  "published": "2026-12-30T23:13:14+00:00",
+  "seen": "2026-12-31T00:30:45+00:00"
+ },
+ {
+  "id": "939d73f7c870",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Oil Market Braces for 2027 Surplus After a Year Beset by Crises",
+  "teaser": "As oil prices close out their biggest annual increase in five years, traders are bracing for a 2027 that threatens both oversupply and tumult in equal measure.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-30/oil-market-braces-for-2027-surplus-after-a-year-beset-by-crises",
+  "published": "2026-12-30T23:01:59+00:00",
+  "seen": "2026-12-31T00:30:45+00:00"
+ },
+ {
+  "id": "a6770e444279",
+  "source": "MarketWatch",
+  "lang": "en",
+  "weight": 6,
+  "title": "Cybersecurity stocks look poised to soar again in 2027 as recent AI-linked breaches could be the ‘tip of the iceberg’",
+  "teaser": "Stocks of Palo Alto and CrowdStrike have seen triple-digit percentage gains in 2026, and Okta shares have nearly tripled, as cyber threats accelerate much faster than expected",
+  "link": "https://www.marketwatch.com/story/cybersecurity-stocks-look-poised-to-soar-again-in-2027-as-recent-ai-linked-breaches-could-be-the-tip-of-the-iceberg-77e1454c?mod=mw_rss_topstories",
+  "published": "2026-12-30T22:42:00+00:00",
+  "seen": "2026-12-31T00:30:45+00:00"
+ },
+ {
+  "id": "96a1ad647023",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "US urges companies to accelerate efforts to upgrade encryption",
+  "teaser": "Latest National Security Agency warning highlights rising concerns that AI will crack technology underpinning internet security",
+  "link": "https://www.ft.com/content/6310144b-27b6-4157-816e-99761d277ee7?syn-25a6b1a6=1",
+  "published": "2026-12-30T22:27:46+00:00",
+  "seen": "2026-12-31T00:30:45+00:00"
+ },
+ {
+  "id": "5f23b79107bc",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "Opinion | Delaware May Give Companies Another Reason to Flee",
+  "teaser": "Draft legislation would give public pension funds more power to force left-wing shareholder votes.",
+  "link": "https://www.wsj.com/opinion/delaware-may-give-companies-another-reason-to-flee-af76d189?mod=rss_markets_main",
+  "published": "2026-12-30T22:26:00+00:00",
+  "seen": "2026-12-31T00:30:45+00:00"
+ },
+ {
+  "id": "f92707d28ef6",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Asian Stocks Dip in Thin Trading, Dollar Steadies: Markets Wrap",
+  "teaser": "Asian stocks slipped in holiday-thinned trading on the final day of the year, as minutes from the Federal Reserve’s latest meeting damped sentiment by signaling broad support for further interest-rate hikes. The dollar held a three-day gain.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-30/stock-market-today-dow-s-p-live-updates",
+  "published": "2026-12-30T22:16:28+00:00",
+  "seen": "2026-12-31T00:30:45+00:00"
+ },
+ {
+  "id": "9cdbb0bf6d17",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Optimizing Women's Portfolios for \"Wealth Care\": Masters in Business with Sylvia Kwan",
+  "teaser": "Barry speaks with Sylvia Kwan, CEO of Ellevest. They discuss her early career as a quant, the downsides of a mathematically-optimized portfolio, the great wealth transfer, and how women approach investing differently than men. (Source: Bloomberg)",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-30/masters-in-business-with-sylvia-kwan-video",
+  "published": "2026-12-30T22:01:05+00:00",
+  "seen": "2026-12-31T00:30:45+00:00"
+ },
+ {
   "id": "5cdc83649f8d",
   "source": "The Wall Street Journal",
   "lang": "en",
@@ -3165,138 +3297,6 @@
   "teaser": "New export controls on chips and a U.S. strike against Cuba rattled investors on Monday.",
   "link": "https://www.marketwatch.com/story/markets-face-two-new-threats-as-a-wild-year-draws-to-a-close-6f5c72ff?mod=mw_rss_topstories",
   "published": "2026-12-28T15:39:00+00:00",
-  "seen": "2026-12-28T16:30:30+00:00"
- },
- {
-  "id": "be0de9d00c06",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Trump Has ‘Obligation’ to Strike Cuba Over Weapons, Rubio Says",
-  "teaser": "Secretary of State Marco Rubio says it is “unacceptable” for Cuba to possess “sophisticated offensive drone capabilities” as he addresses the United States’ airstrike on a Cuban naval shipyard. (Source: Bloomberg)",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-28/trump-has-obligation-to-hit-cuba-over-weapons-rubio-video",
-  "published": "2026-12-28T15:29:00+00:00",
-  "seen": "2026-12-28T16:30:30+00:00"
- },
- {
-  "id": "0421a6d675a4",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Viktor Shvets on Investing in a World at War",
-  "teaser": "Chaos and fat tails are no longer anomalies but integral parts of the investment landscape.",
-  "link": "https://www.bloomberg.com/news/newsletters/2026-12-28/viktor-shvets-on-investing-in-a-world-at-war",
-  "published": "2026-12-28T15:15:02+00:00",
-  "seen": "2026-12-28T16:30:30+00:00"
- },
- {
-  "id": "5eb98f782d8a",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "These are the surprising, affordable places with strong job markets that young families are moving to as living costs climb",
-  "teaser": "Go West? Maybe. Go to a military town? Think about it.",
-  "link": "https://www.marketwatch.com/story/these-are-the-surprising-affordable-places-with-strong-job-markets-that-young-families-are-moving-to-as-living-costs-climb-7584188d?mod=mw_rss_topstories",
-  "published": "2026-12-28T15:15:00+00:00",
-  "seen": "2026-12-28T16:30:30+00:00"
- },
- {
-  "id": "0fbbbae27b70",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Trump claims Cuba had ‘unbelievably sophisticated’ weapons",
-  "teaser": "Assault on Havana’s drone and missile programme capped months-long pressure campaign",
-  "link": "https://www.ft.com/content/dd340af7-5b38-408c-b66c-db241ef2b1b5?syn-25a6b1a6=1",
-  "published": "2026-12-28T15:07:20+00:00",
-  "seen": "2026-12-28T16:30:30+00:00"
- },
- {
-  "id": "eba9cb477083",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Tata Trusts Face Jan. 15 Deadline to Resolve Internal Disputes",
-  "teaser": "A state charities regulator has asked Tata Trusts to resolve their disputes by Jan. 15, people familiar with the matter said, putting pressure on the largest shareholder of Tata Group’s holding company to find a breakthrough in the fierce power battle.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-28/tata-trusts-face-jan-15-deadline-to-resolve-internal-disputes",
-  "published": "2026-12-28T15:06:59+00:00",
-  "seen": "2026-12-28T16:30:30+00:00"
- },
- {
-  "id": "19a1998a9173",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "How Trump’s Cuba campaign unfolded",
-  "teaser": "US president has had the communist island in his sights since American forces captured Venezuela’s Maduro in January",
-  "link": "https://www.ft.com/content/ab3165d5-7e14-4d62-bdc1-68784546a44f?syn-25a6b1a6=1",
-  "published": "2026-12-28T15:03:34+00:00",
-  "seen": "2026-12-28T16:30:30+00:00"
- },
- {
-  "id": "e3cc5c5b2aa8",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "Two Fed hikes, then a surprise cut? Here’s Goldman Sachs’s new 2027 playbook.",
-  "teaser": "Goldman Sachs expects the Fed will squeeze in a rate cut by the end of 2027, but the bank is less cheery about the labor and housing markets.",
-  "link": "https://www.marketwatch.com/story/two-fed-hikes-then-a-surprise-cut-heres-goldman-sachss-new-2027-playbook-06ca0f1c?mod=mw_rss_topstories",
-  "published": "2026-12-28T15:01:00+00:00",
-  "seen": "2026-12-28T16:30:30+00:00"
- },
- {
-  "id": "c959419db0fd",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "Here are the amounts you need to save — by income level — in 2027 if you want to be wealthy",
-  "teaser": "The path starts with saving so much that it “hurts,” says one financial guru who retired at 34.",
-  "link": "https://www.marketwatch.com/story/here-are-the-painful-amounts-you-need-to-save-in-2027-if-you-really-want-to-be-wealthy-15-wont-cut-it-ba1ab0f4?mod=mw_rss_topstories",
-  "published": "2026-12-28T15:00:00+00:00",
-  "seen": "2026-12-28T16:30:30+00:00"
- },
- {
-  "id": "92735daf54f4",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "Trivest Partners Sells LineBridge Stake to Gryphon Investors as Part of $835 Million Deal",
-  "teaser": "The lower midmarket private-equity firm is exiting its stake after about four years.",
-  "link": "https://www.wsj.com/pro/private-equity/trivest-partners-sells-linebridge-stake-to-gryphon-investors-as-part-of-835-million-deal-7418f8c0?mod=rss_markets_main",
-  "published": "2026-12-28T15:00:00+00:00",
-  "seen": "2026-12-29T00:30:23+00:00"
- },
- {
-  "id": "617336ce392f",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "US Natural Gas Plunges by Most in Nearly a Year on Warm Weather",
-  "teaser": "US natural gas futures plunged by 15%, the biggest decline since early February as forecasts shifted to show substantially warmer weather in the coming weeks.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-28/us-natural-gas-plunges-by-most-in-10-months-on-warm-forecasts",
-  "published": "2026-12-28T14:58:45+00:00",
-  "seen": "2026-12-28T19:06:46+00:00"
- },
- {
-  "id": "3c7ecbbeb993",
-  "source": "CNBC",
-  "lang": "en",
-  "weight": 6,
-  "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
-  "teaser": "\"The Federal Reserve, not China, Russia, or anyone else, is our Country's biggest and most dangerous enemy\": Trump",
-  "link": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
-  "published": "2026-12-28T14:33:25+00:00",
-  "seen": "2026-12-30T16:30:41+00:00"
- },
- {
-  "id": "a2aec49a7435",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Defense Stocks Move on Cuba Strike; Nvidia Falls on Chip Curb News | Stock Movers",
-  "teaser": "On this episode of Stock Movers: - Lockheed Martin (LMT) is higher this morning along with other defense stocks amid the US precision strike on Cuba. - Nvidia (NDVA) shares are falling after President Trump signaled that he will allow proposed curbs on Chinese access to chips to…",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-28/defense-stocks-move-on-cuba-strike-nvidia-falls-video",
-  "published": "2026-12-28T14:28:30+00:00",
   "seen": "2026-12-28T16:30:30+00:00"
  }
 ]
