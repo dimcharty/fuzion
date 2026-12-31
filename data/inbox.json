@@ -1,5 +1,60 @@
 [
  {
+  "id": "d7cc66e43896",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "Asian Stocks Fall, Oil Gains as Trump Weighs Iran Strikes",
+  "teaser": "Stocks followed a downbeat lead from the U.S. overnight, as artificial-intelligence trades again lost ground and minutes from the Federal Reserve’s last meeting cemented expectations for more rate hikes ahead, dimming risk appetite.",
+  "link": "https://www.wsj.com/finance/stocks/asian-stocks-fall-oil-gains-as-trump-weighs-iran-strikes-92842447?mod=rss_markets_main",
+  "published": "2026-12-31T04:07:00+00:00",
+  "seen": "2026-12-31T04:30:27+00:00"
+ },
+ {
+  "id": "40c3c3d01f96",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "ЄС припиняє імпорт російського СПГ. Які наслідки для Кремля та хто його замінить?",
+  "teaser": "З 1 січня 2027 року Євросоюз остаточно припиняє імпорт російського скрапленого природного газу (СПГ). Як це вплине на європейців та яким буде удар по Кремлю?",
+  "link": "https://epravda.com.ua/svit/import-spg-v-yes-zaborona-rosiyskogo-gazu-ta-zamishchennya-ssha-829275/",
+  "published": "2026-12-31T04:00:00+00:00",
+  "seen": "2026-12-31T04:30:27+00:00"
+ },
+ {
+  "id": "f239b5c1a2fa",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "Tech Stocks Could Still Have a Strong Year in 2027",
+  "teaser": "Tech stocks could have a strong year in 2027 despite volatility, say Yorkville Ives",
+  "link": "https://www.wsj.com/finance/stocks/tech-stocks-could-still-have-a-strong-year-in-2027-49d1e3f0?mod=rss_markets_main",
+  "published": "2026-12-31T03:53:00+00:00",
+  "seen": "2026-12-31T04:30:27+00:00"
+ },
+ {
+  "id": "f4221f97ff6f",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "Hong Kong’s IPO Market Had Another Banner Year. A Repeat in 2027 Looks Harder",
+  "teaser": "The Asian financial hub faces headwinds from a tougher regulatory environment and heightened market volatility.",
+  "link": "https://www.wsj.com/finance/stocks/hong-kongs-ipo-market-had-another-banner-year-a-repeat-in-2027-looks-harder-b9a97784?mod=rss_markets_main",
+  "published": "2026-12-31T03:45:00+00:00",
+  "seen": "2026-12-31T04:30:27+00:00"
+ },
+ {
+  "id": "93b6852f07c4",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Copper Spikes After US Announces Tariffs on Imports of the Metal",
+  "teaser": "Copper surged after the US announced it will impose a 15% tariff on imports of the refined metal from Jan. 1.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-31/copper-spikes-after-us-announces-tariffs-on-imports-of-the-metal",
+  "published": "2026-12-31T02:52:22+00:00",
+  "seen": "2026-12-31T04:30:27+00:00"
+ },
+ {
   "id": "47e4a13aa478",
   "source": "The Wall Street Journal",
   "lang": "en",
@@ -473,6 +528,28 @@
   "seen": "2026-12-30T20:30:22+00:00"
  },
  {
+  "id": "ab1ca945c709",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Новини 30 грудня: масштабні знеструмлення, кінець нацкешбеку та зарплати лікарів",
+  "teaser": "",
+  "link": "https://epravda.com.ua/finances/novini-30-grudnya-vidklyuchennya-svitla-nackeshbek-i-zarplati-medikiv-829276/",
+  "published": "2026-12-30T19:00:00+00:00",
+  "seen": "2026-12-31T04:30:27+00:00"
+ },
+ {
+  "id": "d3ec0b8f2160",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Під Новий рік Кабмін взявся за пошук керівників одразу семи відомств",
+  "teaser": "",
+  "link": "https://epravda.com.ua/power/kabmin-ogolosiv-konkursi-na-goliv-podatkovoji-ta-pensiynogo-fondu-829274/",
+  "published": "2026-12-30T18:40:00+00:00",
+  "seen": "2026-12-31T04:30:27+00:00"
+ },
+ {
   "id": "b14889dc2743",
   "source": "The Wall Street Journal",
   "lang": "en",
@@ -504,6 +581,28 @@
   "link": "https://www.bloomberg.com/news/articles/2026-12-30/aclara-delays-rare-earth-production-in-chile-us-pending-funding",
   "published": "2026-12-30T18:24:16+00:00",
   "seen": "2026-12-30T20:30:22+00:00"
+ },
+ {
+  "id": "cb40cd2bd92b",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Запорізька АЕС вдруге за добу втратила зовнішнє живлення",
+  "teaser": "",
+  "link": "https://epravda.com.ua/energetika/zaes-vdruge-za-dobu-vtratila-zovnishnye-zhivlennya-30-grudnya-829273/",
+  "published": "2026-12-30T18:10:00+00:00",
+  "seen": "2026-12-31T04:30:27+00:00"
+ },
+ {
+  "id": "e648bb8e7348",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Нацбанк показав курс валют у переддень Нового року",
+  "teaser": "",
+  "link": "https://epravda.com.ua/finances/kursi-valyut-oficiyniy-kurs-yevro-ta-dolara-do-grivni-na-31-grudnya-829267/",
+  "published": "2026-12-30T17:40:00+00:00",
+  "seen": "2026-12-31T04:30:27+00:00"
  },
  {
   "id": "68fe26bb416e",
@@ -539,6 +638,17 @@
   "seen": "2026-12-30T20:30:22+00:00"
  },
  {
+  "id": "8d0ee931b95c",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "В Італії вдесятеро зросла кількість кібератак на критичну інфраструктуру",
+  "teaser": "В останньому кварталі 2026 року кількість кібератак в Італії зросла більш ніж удесятеро порівняно з аналогічним періодом 2025 року.",
+  "link": "https://epravda.com.ua/svit/v-italiji-vdesyatero-zrosla-kilkist-kiberatak-za-kvartal-829272/",
+  "published": "2026-12-30T17:10:00+00:00",
+  "seen": "2026-12-31T04:30:27+00:00"
+ },
+ {
   "id": "4ce299d75cff",
   "source": "Bloomberg",
   "lang": "en",
@@ -550,6 +660,17 @@
   "seen": "2026-12-30T20:30:22+00:00"
  },
  {
+  "id": "227c7777e15e",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Сім із десяти районів Києва залишилися без світла",
+  "teaser": "",
+  "link": "https://epravda.com.ua/energetika/masshtabne-znestrumlennya-kiyeva-30-grudnya-yaki-rayoni-bez-svitla-829270/",
+  "published": "2026-12-30T16:50:00+00:00",
+  "seen": "2026-12-31T04:30:27+00:00"
+ },
+ {
   "id": "3f0a8fc67135",
   "source": "Bloomberg",
   "lang": "en",
@@ -559,6 +680,17 @@
   "link": "https://www.bloomberg.com/news/videos/2026-12-30/gucci-parent-s-ceo-apologizes-for-remarks-on-customers-video",
   "published": "2026-12-30T16:45:08+00:00",
   "seen": "2026-12-30T20:30:22+00:00"
+ },
+ {
+  "id": "b3e7ba53192f",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "У Мінекономіки дали роз’яснення щодо подальшого функціонування \"Нацкешбеку\"",
+  "teaser": "З 1 січня 2027 року накопичення коштів за програмою \"Національний кешбек\" припиняється, але весь накопичений кешбек зберігається до виплати.",
+  "link": "https://epravda.com.ua/biznes/u-minekonomiki-dali-roz-yasnennya-shchodo-podalshogo-funkcionuvannya-nackeshbeku-829271/",
+  "published": "2026-12-30T16:43:00+00:00",
+  "seen": "2026-12-31T04:30:27+00:00"
  },
  {
   "id": "1f2313061813",
@@ -583,6 +715,17 @@
   "seen": "2026-12-30T20:30:22+00:00"
  },
  {
+  "id": "bed414fb60d5",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "\"До 50 тисяч гривень на місяць\": Зеленський анонсував підвищення зарплат лікарям",
+  "teaser": "",
+  "link": "https://epravda.com.ua/finances/zelenskiy-pidpisav-ukaz-shchodo-pidvishchennya-zarplat-medikam-u-2027-roci-829268/",
+  "published": "2026-12-30T16:25:00+00:00",
+  "seen": "2026-12-31T04:30:27+00:00"
+ },
+ {
   "id": "a682eaf77504",
   "source": "Bloomberg",
   "lang": "en",
@@ -592,6 +735,17 @@
   "link": "https://www.bloomberg.com/news/videos/2026-12-30/bloomberg-surveillance-12-30-2026-video",
   "published": "2026-12-30T16:18:29+00:00",
   "seen": "2026-12-30T20:30:22+00:00"
+ },
+ {
+  "id": "561d3bcad6da",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Укргазвидобування залучить партнерів для розробки чотирьох газових ділянок",
+  "teaser": "Укргазвидобування оголошує міжнародний конкурсний відбір партнерів для спільної розробки чотирьох ділянок.",
+  "link": "https://epravda.com.ua/biznes/ukrgazvidobuvannya-zaluchit-partneriv-dlya-rozrobki-chotiroh-gazovih-dilyanok-829269/",
+  "published": "2026-12-30T16:15:00+00:00",
+  "seen": "2026-12-31T04:30:27+00:00"
  },
  {
   "id": "a5c5e4567438",
@@ -638,6 +792,17 @@
   "seen": "2026-12-30T16:30:41+00:00"
  },
  {
+  "id": "022b915594b4",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Прокуратура відповіла на звинувачення Жеваго про \"6,5 секунди на сторінку\"",
+  "teaser": "В Офісі генпрокурора заявили, що сторона захисту в справі банку \"Фінанси та Кредит\" мала не 15 днів, а понад сім місяців для ознайомлення з матеріалами кримінального провадження.",
+  "link": "https://epravda.com.ua/biznes/ogp-vidpoviv-zhevago-shchodo-oznayomlennya-zi-spravoyu-banku-829266/",
+  "published": "2026-12-30T16:00:00+00:00",
+  "seen": "2026-12-31T04:30:27+00:00"
+ },
+ {
   "id": "1f61e42b9714",
   "source": "Bloomberg",
   "lang": "en",
@@ -647,6 +812,28 @@
   "link": "https://www.bloomberg.com/news/newsletters/2026-12-30/the-k-comes-for-corporate-america",
   "published": "2026-12-30T15:54:36+00:00",
   "seen": "2026-12-30T16:10:15+00:00"
+ },
+ {
+  "id": "2c0454c4f0c0",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Як змінилися пріоритети українського бізнесу у 2026 році — дослідження Київстар та Ringostat",
+  "teaser": "",
+  "link": "https://epravda.com.ua/biznes/yak-zminilisya-prioriteti-ukrajinskogo-biznesu-u-2026-roci-doslidzhennya-kijivstar-ta-ringostat-829262/",
+  "published": "2026-12-30T15:51:00+00:00",
+  "seen": "2026-12-31T04:30:27+00:00"
+ },
+ {
+  "id": "a118876d4d28",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "У Львові вдруге за пів року зросли тарифи на воду",
+  "teaser": "Виконавчий комітет Львівської міської ради вирішив з 1 січня 2027 року підвищити тарифи на водопостачання і водовідведення на 35,6%.",
+  "link": "https://epravda.com.ua/infrastruktura/u-lvovi-z-1-sichnya-2027-roku-znovu-zrostut-tarifi-na-vodu-829265/",
+  "published": "2026-12-30T15:40:00+00:00",
+  "seen": "2026-12-31T04:30:27+00:00"
  },
  {
   "id": "17135c31555e",
@@ -702,6 +889,17 @@
   "link": "https://www.ft.com/content/55277b24-a341-446d-aaf7-90c57b4c020e?syn-25a6b1a6=1",
   "published": "2026-12-30T15:27:47+00:00",
   "seen": "2026-12-30T16:10:15+00:00"
+ },
+ {
+  "id": "f8e4c0003d17",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "ОТП Банк подав позов до \"НІБУЛОНу\" і просить арештувати кошти",
+  "teaser": "Господарський суд відкрив провадження за позовом ОТП Банку до \"НІБУЛОНу\" та поручителя за кредитом: банк вимагає стягнути 13,66 мільйонів доларів та 2,93 мільона гривень заборгованості і просить арештувати кошти відповідачів.",
+  "link": "https://epravda.com.ua/biznes/otp-bank-podav-pozov-do-nibulonu-i-prosit-areshtuvati-koshti-829264/",
+  "published": "2026-12-30T15:25:00+00:00",
+  "seen": "2026-12-31T04:30:27+00:00"
  },
  {
   "id": "a2411a841a79",
@@ -3100,203 +3298,5 @@
   "link": "https://www.wsj.com/finance/currencies/yen-consolidates-vs-dollar-but-wide-u-s-japan-rate-differential-may-weigh-d08defed?mod=rss_markets_main",
   "published": "2026-12-28T19:00:00+00:00",
   "seen": "2026-12-30T16:30:41+00:00"
- },
- {
-  "id": "aebed95e0a7d",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Bokeh's Forrest Sees 'Rocky' Year Ahead for Stocks",
-  "teaser": "Kim Forrest, founder and chief investment officer at Bokeh Capital Partners, expects 2027 to be rocky, similar to the second half of 2026, with substantial market volatility. Still, she says a longer investment horizon may reveal bargains. (Source: Bloomberg)",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-28/bokeh-s-forrest-sees-rocky-year-ahead-for-stocks-video",
-  "published": "2026-12-28T18:58:41+00:00",
-  "seen": "2026-12-28T19:06:46+00:00"
- },
- {
-  "id": "1e6948e962f5",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Donald Trump gives Cuba a ‘short’ window to negotiate after US strikes",
-  "teaser": "President declines to set out his demands but says he will order further military action if Havana does not agree to talks",
-  "link": "https://www.ft.com/content/3ad9198c-65d8-4c74-ae08-66cd4f5e2e10?syn-25a6b1a6=1",
-  "published": "2026-12-28T18:48:58+00:00",
-  "seen": "2026-12-28T19:06:46+00:00"
- },
- {
-  "id": "ea384c90da5b",
-  "source": "The Economist",
-  "lang": "en",
-  "weight": 9,
-  "title": "AI is making recruiters return to old talent-hunting ways",
-  "teaser": "Bot-generated CVs are eroding the value of digital applications",
-  "link": "https://www.economist.com/finance-and-economics/2026/12/28/ai-is-making-recruiters-return-to-old-talent-hunting-ways",
-  "published": "2026-12-28T18:44:36+00:00",
-  "seen": "2026-12-28T20:30:25+00:00"
- },
- {
-  "id": "bffd23a71c5f",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Odd Lots: Why We’re Still Learning From Perry Mehrling",
-  "teaser": "Economist, historian and professor Perry Mehrling was a friend of Odd Lots. As both a teacher to many and a longtime guest of the show, he changed the way we and others think about money and its central role in our world. Sadly, Perry passed away unexpectedly in October. This…",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-28/odd-lots-why-we-re-still-learning-from-perry-mehrling-video",
-  "published": "2026-12-28T18:34:01+00:00",
-  "seen": "2026-12-28T19:06:46+00:00"
- },
- {
-  "id": "2d02949712c7",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "Trump to Appoint Puerto Rico Board Members as Utility Bankruptcy Lingers",
-  "teaser": "The president is expected to make appointments to the U.S. territory’s financial oversight board before Democrats take control of Congress.",
-  "link": "https://www.wsj.com/pro/bankruptcy/trump-to-appoint-puerto-rico-board-members-as-utility-bankruptcy-lingers-9afb3321?mod=rss_markets_main",
-  "published": "2026-12-28T18:31:00+00:00",
-  "seen": "2026-12-29T00:30:23+00:00"
- },
- {
-  "id": "9cd4671dfd5f",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Muni Losses Mark Worst December Since ‘81 as Investors Yank Cash",
-  "teaser": "It’s a December to forget for the $4.6 trillion US municipal bond market.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-28/worst-december-since-1981-hits-munis-as-investors-yank-cash",
-  "published": "2026-12-28T18:13:39+00:00",
-  "seen": "2026-12-28T19:06:46+00:00"
- },
- {
-  "id": "39a1b62b9a65",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "It’s not just chips — how new controls on exports to China could hit the broader AI trade",
-  "teaser": "Optical stocks are falling and rare earth stocks are rallying as Trump’s comments about the bill to restrict AI chip exports could spark retaliation from China.",
-  "link": "https://www.marketwatch.com/story/its-not-just-chips-how-new-controls-on-exports-to-china-could-hit-the-broader-ai-trade-7a982943?mod=mw_rss_topstories",
-  "published": "2026-12-28T18:13:00+00:00",
-  "seen": "2026-12-28T19:06:46+00:00"
- },
- {
-  "id": "e6b92449ec15",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Strikes on Cuba draw outrage from US lawmakers",
-  "teaser": "US president’s latest foreign military action condemned in Washington and global capitals",
-  "link": "https://www.ft.com/content/bc6be68d-48d0-4ad6-973d-47a06588ab17?syn-25a6b1a6=1",
-  "published": "2026-12-28T17:49:54+00:00",
-  "seen": "2026-12-28T19:06:46+00:00"
- },
- {
-  "id": "6b7f8817b79a",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "Gifting $19,000 tax-free sounds simple — until family expectations and strings attached get in the way",
-  "teaser": "Giving annual cash gifts is a common part of retirement planning, but proceed with caution.",
-  "link": "https://www.marketwatch.com/story/gifting-19-000-tax-free-sounds-simple-until-family-expectations-and-strings-attached-get-in-the-way-fc0ad235?mod=mw_rss_topstories",
-  "published": "2026-12-28T17:45:00+00:00",
-  "seen": "2026-12-28T19:06:46+00:00"
- },
- {
-  "id": "b2a9489131e2",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Cuba Always Posed a National Security Threat, Gen. Wesley Clark Says",
-  "teaser": "General Wesley Clark (Ret.), former US Southern Command commander-in-chief, discusses the history of Cuba’s national security threat to the United States and examines the state of US foreign policy under the Trump administration. (Source: Bloomberg)",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-28/cuba-always-posed-a-national-security-threat-gen-clark-video",
-  "published": "2026-12-28T17:44:00+00:00",
-  "seen": "2026-12-28T19:06:46+00:00"
- },
- {
-  "id": "6e3a32a482df",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Operational Questions Emerge on Cuba Strike",
-  "teaser": "The US launched airstrikes on a Cuban naval shipyard that officials said was producing attack drones, a major escalation in the Trump administration’s push to weaken — and potentially topple — the country’s Communist regime. Gen. Wesley Clark (Ret.), former commander-in-chief of…",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-28/operational-questions-emerge-on-cuba-strike-video",
-  "published": "2026-12-28T17:42:45+00:00",
-  "seen": "2026-12-28T19:06:46+00:00"
- },
- {
-  "id": "b81e768dc0cc",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "SEC Defends Ending Decades-Old Rule Backed by Citadel Securities",
-  "teaser": "The Securities and Exchange Commission is defending the rescission of a rule intended to ensure trades were executed at the best displayed price on an exchange, saying the measure has not kept up with market developments and deserved to fall by the wayside.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-28/sec-defends-ending-decades-old-rule-backed-by-citadel-securities",
-  "published": "2026-12-28T17:42:15+00:00",
-  "seen": "2026-12-28T19:06:46+00:00"
- },
- {
-  "id": "e62f44fb55ea",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Putin admits Russian missile strayed into Finnish airspace",
-  "teaser": "Projectile supposedly bound for Ukraine entered deep into Finland and Nato territory on December 23",
-  "link": "https://www.ft.com/content/7b66a3f1-dd5a-4e67-9bec-3a2a1e0963ed?syn-25a6b1a6=1",
-  "published": "2026-12-28T17:37:09+00:00",
-  "seen": "2026-12-28T19:06:46+00:00"
- },
- {
-  "id": "0e531d118f90",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "Coinbase Loses Estimated $86 Million in Christmas Day Hack",
-  "teaser": "Coinbase’s chief security officer said a bug allowed hackers to siphon corporate cash from the cryptocurrency exchange.",
-  "link": "https://www.wsj.com/business/coinbase-loses-estimated-86-million-in-christmas-day-hack-ba64ce06?mod=rss_markets_main",
-  "published": "2026-12-28T17:31:00+00:00",
-  "seen": "2026-12-28T19:06:46+00:00"
- },
- {
-  "id": "4daf0c8ea70d",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "LIV golf star to write off $15mn bankruptcy claim to boost vendor payouts",
-  "teaser": "Bryson DeChambeau is expected to be among several players to decline recoveries in league shutdown",
-  "link": "https://www.ft.com/content/49049785-db1c-48c2-b9b2-7051bf2b2efb?syn-25a6b1a6=1",
-  "published": "2026-12-28T17:30:29+00:00",
-  "seen": "2026-12-28T19:06:46+00:00"
- },
- {
-  "id": "5b9d20f5d3a3",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "Basic Materials Roundup: Market Talk",
-  "teaser": "Gain insight on precious metals, palm oil and more in the latest Market Talks covering basic materials.",
-  "link": "https://www.wsj.com/finance/commodities-futures/basic-materials-roundup-market-talk-dd293bd7?mod=rss_markets_main",
-  "published": "2026-12-28T17:28:00+00:00",
-  "seen": "2026-12-28T19:06:46+00:00"
- },
- {
-  "id": "1f04f081b221",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "In a Weird 2026, Gold Often Traded More Like a Stock Than a Safe Haven",
-  "teaser": "The precious metal usually fell with the S&P 500 since September.",
-  "link": "https://www.wsj.com/finance/commodities-futures/in-a-weird-2026-gold-often-traded-more-like-a-stock-than-a-safe-haven-34a7342f?mod=rss_markets_main",
-  "published": "2026-12-28T17:23:00+00:00",
-  "seen": "2026-12-28T19:06:46+00:00"
- },
- {
-  "id": "d11fc8014f32",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Hedge Funds Privately Meet Trump Officials While Betting on Deals",
-  "teaser": "In offices around Washington in October, senior US officials welcomed a select group of Wall Street investors who place big bets on which corporate deals the government might block or bless.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-28/hedge-funds-privately-meet-trump-officials-while-betting-on-deals",
-  "published": "2026-12-28T17:10:19+00:00",
-  "seen": "2026-12-28T19:06:46+00:00"
  }
 ]
