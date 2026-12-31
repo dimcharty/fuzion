@@ -1,5 +1,49 @@
 [
  {
+  "id": "4c999753e326",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Trump Weighs Additional Iran Strikes",
+  "teaser": "President Donald Trump has repeatedly threatened to bomb Pickaxe Mountain, a heavily fortified underground complex in Iran suspected of housing nuclear-related facilities. While it’s not clear what the US or Israel might hit in the event of intensified hostilities, Pickaxe…",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-31/trump-weighs-additional-iran-strikes-video",
+  "published": "2026-12-31T19:30:40+00:00",
+  "seen": "2026-12-31T20:30:56+00:00"
+ },
+ {
+  "id": "b68b44ed08bd",
+  "source": "MarketWatch",
+  "lang": "en",
+  "weight": 6,
+  "title": "Mortgage rates stuck above 7% cap a tough year for home buyers. 2027 might not be much better.",
+  "teaser": "2026 was supposed to be a reset for the housing market. It wasn’t.",
+  "link": "https://www.marketwatch.com/story/mortgage-rates-stuck-above-7-cap-a-tough-year-for-home-buyers-2027-might-not-be-much-better-a3e0258a?mod=mw_rss_topstories",
+  "published": "2026-12-31T19:21:00+00:00",
+  "seen": "2026-12-31T20:30:56+00:00"
+ },
+ {
+  "id": "5ce67990a15b",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Are Hedge Funds a Growing Risk to the Financial System?",
+  "teaser": "Hedge funds are playing a bigger role in the US Treasury market, but does better risk management make the financial system safer? Lou Crandall, chief economist at Wrightson ICAP, joins Tracy Alloway and Joe Weisenthal to explain why transferring risk isn’t the same as reducing…",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-31/are-hedge-funds-a-growing-risk-to-the-financial-system-video",
+  "published": "2026-12-31T19:02:27+00:00",
+  "seen": "2026-12-31T20:30:56+00:00"
+ },
+ {
+  "id": "430648ecaf2b",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Dollar Extends Rally to Reach Highest Level Since March 2025",
+  "teaser": "The dollar extended its rally on the final day of the year to reach its highest level since March 2025, as a jump in oil prices fanned inflation concerns and cemented expectations for further Federal Reserve interest-rate increases.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-31/dollar-extends-rally-to-reach-highest-level-since-march-2025",
+  "published": "2026-12-31T18:54:30+00:00",
+  "seen": "2026-12-31T20:30:56+00:00"
+ },
+ {
   "id": "d4971d3afe8c",
   "source": "MarketWatch",
   "lang": "en",
@@ -42,6 +86,17 @@
   "link": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
   "published": "2026-12-31T18:15:00+00:00",
   "seen": "2026-12-31T18:48:49+00:00"
+ },
+ {
+  "id": "efd86905d83e",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Canada faces looming Trump tariff deadline",
+  "teaser": "New levies on the country’s auto industry are due to go into effect as the new year is rung in",
+  "link": "https://www.ft.com/content/84a0eb67-c37c-427c-9ffa-6889de124063?syn-25a6b1a6=1",
+  "published": "2026-12-31T18:05:18+00:00",
+  "seen": "2026-12-31T20:30:56+00:00"
  },
  {
   "id": "2395f1777a1d",
@@ -209,6 +264,17 @@
   "seen": "2026-12-31T18:48:49+00:00"
  },
  {
+  "id": "4cf03c393bc0",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Запорізький кінний завод відсудив у Росії 403 мільйони",
+  "teaser": "Господарський суд Запорізької області постановив стягнути з Росії 402,67 млн грн за пошкодження двох корівників.",
+  "link": "https://epravda.com.ua/biznes/sud-styagnuv-z-rosiji-402-67-mln-grn-na-korist-kinnogo-zavodu-kentavr-829300/",
+  "published": "2026-12-31T16:35:00+00:00",
+  "seen": "2026-12-31T20:30:56+00:00"
+ },
+ {
   "id": "0541e96c861d",
   "source": "Bloomberg",
   "lang": "en",
@@ -220,6 +286,17 @@
   "seen": "2026-12-31T18:48:49+00:00"
  },
  {
+  "id": "f38e7c8edff6",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Цього року закрилося менше ФОПів, ніж у 2025-му – дослідження",
+  "teaser": "За неповний 2026 рік (станом на 28 грудня) в Україні зафіксовано 278 597 реєстрацій ФОП та 204 331 припинення підприємницької діяльності ФОП.",
+  "link": "https://epravda.com.ua/biznes/cogo-roku-zakrilosya-menshe-fopiv-nizh-u-2025-mu-doslidzhennya-829299/",
+  "published": "2026-12-31T16:20:00+00:00",
+  "seen": "2026-12-31T20:30:56+00:00"
+ },
+ {
   "id": "3bcedbbdf33d",
   "source": "The Wall Street Journal",
   "lang": "en",
@@ -229,6 +306,28 @@
   "link": "https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-fall-ahead-of-storage-data-7a6b61e8?mod=rss_markets_main",
   "published": "2026-12-31T16:05:00+00:00",
   "seen": "2026-12-31T16:30:28+00:00"
+ },
+ {
+  "id": "cdcbfb1b38d1",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Енергетики зробили прогноз щодо відключень електроенергії на 1 січня",
+  "teaser": "У перший день нового року в частині регіонів України діятимуть обмеження споживання електроенергії.",
+  "link": "https://epravda.com.ua/biznes/energetiki-zrobili-prognoz-shchodo-vidklyuchen-elektroenergiji-na-1-sichnya-829303/",
+  "published": "2026-12-31T16:05:00+00:00",
+  "seen": "2026-12-31T20:30:56+00:00"
+ },
+ {
+  "id": "86a19ff488c3",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Податки й мито: Рада отримала підписані президентом закони",
+  "teaser": "Президент України Володимир Зеленський підписав низку законів, у тому числі – щодо ухиленню від сплати податків та митного законодавства.",
+  "link": "https://epravda.com.ua/biznes/podatki-y-mito-rada-otrimala-pidpisani-prezidentom-zakoni-829302/",
+  "published": "2026-12-31T15:58:00+00:00",
+  "seen": "2026-12-31T20:30:56+00:00"
  },
  {
   "id": "c6feb21db07e",
@@ -253,6 +352,17 @@
   "seen": "2026-12-31T16:30:28+00:00"
  },
  {
+  "id": "6a049a3d66eb",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "В Укренерго повідомили, де в Україні немає світла",
+  "teaser": "У столиці та чотирьох областях діють аварійні відключення електроенергії.",
+  "link": "https://epravda.com.ua/biznes/ukrenergo-povidomilo-de-v-ukrajini-nemaye-svitla-829301/",
+  "published": "2026-12-31T15:46:00+00:00",
+  "seen": "2026-12-31T20:30:56+00:00"
+ },
+ {
   "id": "29fa3088b942",
   "source": "MarketWatch",
   "lang": "en",
@@ -262,6 +372,17 @@
   "link": "https://www.marketwatch.com/story/u-s-layoffs-fell-in-2026-to-a-57-year-low-by-one-measure-theres-good-news-and-bad-news-d9f50c34?mod=mw_rss_topstories",
   "published": "2026-12-31T15:37:00+00:00",
   "seen": "2026-12-31T16:30:28+00:00"
+ },
+ {
+  "id": "34fa306f81d4",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Партнери збільшують внески до Фонду підтримки транспорту України",
+  "teaser": "Партнери України збільшують внески до Фонду підтримки транспорту України, при чому техніку за ці кошти закуповують швидко.",
+  "link": "https://epravda.com.ua/biznes/partneri-zbilshuyut-vneski-do-fondu-pidtrimki-transportu-ukrajini-829298/",
+  "published": "2026-12-31T15:34:00+00:00",
+  "seen": "2026-12-31T20:30:56+00:00"
  },
  {
   "id": "1dac7e9ffebe",
@@ -330,6 +451,17 @@
   "seen": "2026-12-31T16:30:28+00:00"
  },
  {
+  "id": "a0742cb3b1f9",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Уряд виділив додаткові чотири мільярда на доступні кредити",
+  "teaser": "Уряд виділив із резервного фонду державного бюджету додаткові чотири мільярда гривень на програму \"Доступні кредити 5–7–9%\".",
+  "link": "https://epravda.com.ua/biznes/uryad-vidiliv-dodatkovi-chotiri-milyarda-na-dostupni-krediti-829295/",
+  "published": "2026-12-31T14:58:00+00:00",
+  "seen": "2026-12-31T20:30:56+00:00"
+ },
+ {
   "id": "8658d32cb6f4",
   "source": "Bloomberg",
   "lang": "en",
@@ -361,6 +493,17 @@
   "link": "https://www.bloomberg.com/news/videos/2026-12-31/-still-in-early-innings-for-ai-says-maria-llerena-video",
   "published": "2026-12-31T14:41:16+00:00",
   "seen": "2026-12-31T16:30:28+00:00"
+ },
+ {
+  "id": "a5faa7b4e67f",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Податкова інформує про нові граничні обсяги доходу для ФОПів",
+  "teaser": "З 1 січня 2027 року для фізичних осіб – підприємців, які перебувають на спрощеній системі оподаткування, діятимуть нові граничні обсяги доходу. Їхні розміри залежать від групи платника єдиного податку та встановленої мінімальної заробітної плати.",
+  "link": "https://epravda.com.ua/biznes/podatkova-informuye-pro-novi-granichni-obsyagi-dohodu-dlya-fopiv-829294/",
+  "published": "2026-12-31T14:32:00+00:00",
+  "seen": "2026-12-31T20:30:56+00:00"
  },
  {
   "id": "3a0a8f3f7a49",
@@ -396,6 +539,17 @@
   "seen": "2026-12-31T16:30:28+00:00"
  },
  {
+  "id": "7a3785407e69",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Приватбанк зазнав однієї з найбільших кібератак",
+  "teaser": "Приватбанк зазнав однієї з найбільших кібератак цього року, наразі всі сервіси банку відновлено.",
+  "link": "https://epravda.com.ua/biznes/privatbank-zaznav-odniyeji-z-naybilshih-kiberatak-829297/",
+  "published": "2026-12-31T14:06:00+00:00",
+  "seen": "2026-12-31T20:30:56+00:00"
+ },
+ {
   "id": "7111988a819b",
   "source": "Bloomberg",
   "lang": "en",
@@ -418,6 +572,17 @@
   "seen": "2026-12-31T16:30:28+00:00"
  },
  {
+  "id": "23248689ef26",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Соціальні виплати, ПДВ та зарплата: що зміниться з 1 січня",
+  "teaser": "",
+  "link": "https://epravda.com.ua/pravula-gru/byudzhet-ukrajini-2027-minimalni-zarplati-viplati-viyskovim-socdopomoga-829293/",
+  "published": "2026-12-31T13:30:00+00:00",
+  "seen": "2026-12-31T20:30:56+00:00"
+ },
+ {
   "id": "658d4bc2d3ab",
   "source": "Bloomberg",
   "lang": "en",
@@ -429,6 +594,17 @@
   "seen": "2026-12-31T16:30:28+00:00"
  },
  {
+  "id": "f5484cf8f88c",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "За фігурантку справи \"Карфаген\" внесли заставу: вона вийшла з СІЗО",
+  "teaser": "За фігурантку справи \"Карфаген\" Єлизавету Івахненко внесено заставу, визначену судом як альтернативу триманню під вартою.",
+  "link": "https://epravda.com.ua/biznes/za-figurantku-spravi-karfagen-vnesli-zastavu-829296/",
+  "published": "2026-12-31T13:14:00+00:00",
+  "seen": "2026-12-31T20:30:56+00:00"
+ },
+ {
   "id": "6690bd8e1cc0",
   "source": "Financial Times",
   "lang": "en",
@@ -438,6 +614,17 @@
   "link": "https://www.ft.com/content/10bbd699-4882-493e-ab41-cad1e4869f1c",
   "published": "2026-12-31T13:00:07+00:00",
   "seen": "2026-12-31T16:30:28+00:00"
+ },
+ {
+  "id": "e78bd4fde08a",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Доплати за відновлення отримали 2,5 тисячі залізничників і комунальників",
+  "teaser": "У грудні 2 511 залізничників і працівників комунальних служб отримали по 30 тисяч гривень за відновлення інфраструктури після обстрілів.",
+  "link": "https://epravda.com.ua/biznes/doplati-za-vidnovlennya-otrimali-2-5-tisyachi-zaliznichnikiv-i-komunalnikiv-829285/",
+  "published": "2026-12-31T12:50:00+00:00",
+  "seen": "2026-12-31T20:30:56+00:00"
  },
  {
   "id": "aab2185aaea2",
@@ -625,6 +812,17 @@
   "link": "https://epravda.com.ua/biznes/chehiya-ta-slovachchina-peredali-ukrajini-dev-yat-elektrovoziv-829288/",
   "published": "2026-12-31T11:23:00+00:00",
   "seen": "2026-12-31T12:31:03+00:00"
+ },
+ {
+  "id": "ccf1f3c0c9fc",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Missing the cut: how Wall Street’s bid to revive LIV Golf unravelled",
+  "teaser": "BC Partners saw opportunity in Saudi Arabia’s $5bn misadventure but could not overcome the sport’s cauldron of rivalries",
+  "link": "https://www.ft.com/content/e127fbc7-1ce8-4d12-86cf-592f4e77b16e?syn-25a6b1a6=1",
+  "published": "2026-12-31T11:00:07+00:00",
+  "seen": "2026-12-31T20:30:56+00:00"
  },
  {
   "id": "10b3a3faf275",
@@ -3100,203 +3298,5 @@
   "link": "https://www.ft.com/content/eac99125-9dc8-45e6-86ef-34589685a4b7?syn-25a6b1a6=1",
   "published": "2026-12-29T19:28:17+00:00",
   "seen": "2026-12-29T20:30:19+00:00"
- },
- {
-  "id": "158d5572a308",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "FBI investigates theft of Google’s state of the art AI model",
-  "teaser": "A hacker stole code from the Gemini 4 Carbon model, with advanced capabilities in cyber security, coding and scientific reasoning",
-  "link": "https://www.ft.com/content/85a8f4da-e83f-4b60-8903-e438df930d54?syn-25a6b1a6=1",
-  "published": "2026-12-29T19:11:29+00:00",
-  "seen": "2026-12-29T20:30:19+00:00"
- },
- {
-  "id": "e94e2af9cdba",
-  "source": "Federal Reserve",
-  "lang": "en",
-  "weight": 8,
-  "title": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
-  "teaser": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
-  "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm",
-  "published": "2026-12-29T19:00:00+00:00",
-  "seen": "2026-12-29T20:30:19+00:00"
- },
- {
-  "id": "907478301e21",
-  "source": "Економічна правда",
-  "lang": "uk",
-  "weight": 7,
-  "title": "Новини 23 грудня: блекаут в Києві, справа Жеваго у суді",
-  "teaser": "Про що всі говорили сьогодні?",
-  "link": "https://epravda.com.ua/energetika/novini-23-grudnya-blekaut-v-kiyevi-sprava-zhevago-u-sudi-829226/",
-  "published": "2026-12-29T19:00:00+00:00",
-  "seen": "2026-12-30T04:30:32+00:00"
- },
- {
-  "id": "c897bc79aad0",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "Net-zero economy? GDP could show no growth at the end of 2026 — but don’t be fooled.",
-  "teaser": "After ripping off the fastest pace of growth in three years, the U.S. economy appears due for a big letdown in the waning months of 2026: potentially no growth at all.",
-  "link": "https://www.marketwatch.com/story/net-zero-economy-gdp-could-show-no-growth-at-the-end-of-2026-but-dont-be-fooled-19fd449b?mod=mw_rss_topstories",
-  "published": "2026-12-29T18:43:00+00:00",
-  "seen": "2026-12-29T18:52:25+00:00"
- },
- {
-  "id": "d99c1e16531c",
-  "source": "Економічна правда",
-  "lang": "uk",
-  "weight": 7,
-  "title": "\"Пантеру\" з плівок щодо корупції на захисті енергетики Київщини взяли під варту",
-  "teaser": "Слідчий суддя Вищого антикорупційного суду (ВАКС) 29 грудня 2026 року частково задовольнив клопотання НАБУ та застосував до фігурантки плівок щодо корупції на захисті енергетики Київщини запобіжний захід у вигляді тримання під вартою строком на 60 днів з альтернативою внесення…",
-  "link": "https://epravda.com.ua/energetika/shche-odnu-figurantku-plivok-nabu-shchodo-korupciji-na-zahisti-energetiki-vzyali-pid-vartu-829224/",
-  "published": "2026-12-29T18:32:00+00:00",
-  "seen": "2026-12-30T04:30:32+00:00"
- },
- {
-  "id": "63248e25fe39",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "US attack prompts Cuban clampdown on dissidents",
-  "teaser": "Prominent human rights defender detained and police patrols deployed as communist regime seeks show of strength",
-  "link": "https://www.ft.com/content/29bbd3e7-ae1a-48aa-b99d-6c1759280246?syn-25a6b1a6=1",
-  "published": "2026-12-29T18:23:10+00:00",
-  "seen": "2026-12-29T18:52:25+00:00"
- },
- {
-  "id": "55efb187b659",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Tech CEOs to testify in Democrats’ first big hearing on AI safety",
-  "teaser": "Elon Musk, Mark Zuckerberg and leaders of OpenAI, Anthropic and Google will appear before the new Congress on February 9",
-  "link": "https://www.ft.com/content/95cdc2e7-8a9b-42e8-a7fa-c4ef2da41c7c?syn-25a6b1a6=1",
-  "published": "2026-12-29T18:15:47+00:00",
-  "seen": "2026-12-29T18:52:25+00:00"
- },
- {
-  "id": "bf2cd7d08246",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "What if there’s no ‘Santa Claus rally’ again this year? Why investors shouldn’t panic about 2027.",
-  "teaser": "Stock-market declines between Christmas and New Year’s aren’t the kiss of death",
-  "link": "https://www.marketwatch.com/story/what-if-theres-no-santa-claus-rally-again-this-year-why-investors-shouldnt-panic-about-2027-1f10b623?mod=mw_rss_topstories",
-  "published": "2026-12-29T18:05:00+00:00",
-  "seen": "2026-12-29T18:52:25+00:00"
- },
- {
-  "id": "dcab505ad251",
-  "source": "Економічна правда",
-  "lang": "uk",
-  "weight": 7,
-  "title": "США заарештували пов'язаного з Мадуро бізнесмена",
-  "teaser": "Міністерство юстиції США повідомило у вівторок, що оперативна група Міністерства внутрішньої безпеки заарештувала венесуельського бізнесмена, пов'язаного з урядом поваленого президента Венесуели Ніколаса Мадуро, за звинуваченням у відмиванні грошей, пов'язаному з венесуельськими…",
-  "link": "https://epravda.com.ua/svit/ssha-areshtuvali-pov-yazanogo-z-maduro-biznesmena-829223/",
-  "published": "2026-12-29T18:01:00+00:00",
-  "seen": "2026-12-30T04:30:32+00:00"
- },
- {
-  "id": "d22c32c047fb",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Democrats have limited options to quickly halt Trump’s Cuba campaign",
-  "teaser": "The incoming opposition majority in Congress has no sure-fire way to halt strikes until a budget showdown in mid-March, analysts say",
-  "link": "https://www.ft.com/content/1ad4101b-8270-4b7b-b359-288cb481b2c1?syn-25a6b1a6=1",
-  "published": "2026-12-29T18:00:09+00:00",
-  "seen": "2026-12-29T18:52:25+00:00"
- },
- {
-  "id": "5f90de0ab789",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Court Halts Single-Stock Perp Trading on Kalshi, Coinbase",
-  "teaser": "A New York federal judge temporarily blocked trading of single-stock “perpetual” futures on Kalshi Inc., Coinbase Global Inc. and Kraken-owned Bitnomial.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-29/court-halts-single-stock-perp-trading-on-kalshi-coinbase",
-  "published": "2026-12-29T17:58:09+00:00",
-  "seen": "2026-12-29T18:52:25+00:00"
- },
- {
-  "id": "ab113c7d5e6d",
-  "source": "The Economist",
-  "lang": "en",
-  "weight": 9,
-  "title": "Will the stock market crash at last in 2027?",
-  "teaser": "Not necessarily. But growth in profits looks unsustainably hot",
-  "link": "https://www.economist.com/finance-and-economics/2026/12/29/will-the-stock-market-crash-at-last-in-2027",
-  "published": "2026-12-29T17:53:05+00:00",
-  "seen": "2026-12-29T18:52:25+00:00"
- },
- {
-  "id": "28d25b5b2920",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "Want to work less but not ready to retire? Here’s how to make the shift.",
-  "teaser": "Author of “The Shift Playbook” and others who have made the switch share their advice on this big move.",
-  "link": "https://www.marketwatch.com/story/want-to-work-less-but-not-ready-to-retire-heres-how-to-make-the-shift-0001cdf7?mod=mw_rss_topstories",
-  "published": "2026-12-29T17:52:00+00:00",
-  "seen": "2026-12-29T18:52:25+00:00"
- },
- {
-  "id": "07021ec40c86",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Anthropic disables hidden Claude fraud test after spyware accusations",
-  "teaser": "The December trial tried to identify users who create fake accounts in bulk and resell to banned regions such as China",
-  "link": "https://www.ft.com/content/7cd8d8f7-c5e3-4e42-93fa-480dce840b23?syn-25a6b1a6=1",
-  "published": "2026-12-29T17:50:04+00:00",
-  "seen": "2026-12-29T18:52:25+00:00"
- },
- {
-  "id": "e0f0c718833d",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Treasury Options See Heavy Buying of Bullish Wagers for January",
-  "teaser": "The Treasury market this week has seen strong demand for bets on a rally in 10-year note futures using options that expire next month, including one on Tuesday for about $9.4 million.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-29/treasury-options-see-heavy-buying-of-bullish-wagers-for-january",
-  "published": "2026-12-29T17:42:24+00:00",
-  "seen": "2026-12-29T18:52:25+00:00"
- },
- {
-  "id": "b604f7ba50a6",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Trump’s reckless trifecta of wars of choice",
-  "teaser": "Attacks on Cuba breach international law and give cover to Moscow and Beijing",
-  "link": "https://www.ft.com/content/9888b46f-2f49-4f82-b2ef-042278aa6edc?syn-25a6b1a6=1",
-  "published": "2026-12-29T17:40:36+00:00",
-  "seen": "2026-12-29T18:52:25+00:00"
- },
- {
-  "id": "bdd0125eab30",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Soybeans Climb After China Scoops Up Cargoes to Near US Pledge",
-  "teaser": "Soybeans edged higher with top importer China reportedly snatching up US cargoes in the wake of an easing in prices Monday, bringing the Asia nation closer to meeting a commitment to buy 25 million tons of American supplies this year.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-29/soybeans-climb-after-china-scoops-up-cargoes-to-near-us-pledge",
-  "published": "2026-12-29T17:26:00+00:00",
-  "seen": "2026-12-29T18:52:25+00:00"
- },
- {
-  "id": "8ee65c6c4584",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "Aptiv investors get more bad news. Wall Street still thinks the stock can take off.",
-  "teaser": "Aptiv’s stock selloff this year just got it booted from the S&P 500 — it is going all the way down to the S&P SmallCap 600.",
-  "link": "https://www.marketwatch.com/story/aptiv-investors-get-more-bad-news-wall-street-still-thinks-the-stock-can-take-off-99089c4d?mod=mw_rss_topstories",
-  "published": "2026-12-29T17:26:00+00:00",
-  "seen": "2026-12-29T18:52:25+00:00"
  }
 ]
