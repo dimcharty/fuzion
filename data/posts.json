@@ -1,5 +1,55 @@
 [
  {
+  "id": "1433c71f1d72",
+  "source": "Financial Times",
+  "link": "https://www.ft.com/content/d48689bc-896b-49d0-af7d-1a6423838a2e?syn-25a6b1a6=1",
+  "title_uk": "Джордж Сорос передає контроль над сімейним офісом Open Society Foundations",
+  "summary_uk": "Мільярдер Джордж Сорос передає своїй фундації Open Society Foundations контроль над сімейним інвестиційним офісом. Він також планує перейменувати Soros Fund Management — це перша велика зміна в його організації за понад десять років.",
+  "category": "companies",
+  "published": "2026-12-30T14:00:03+00:00",
+  "added": "2026-12-31T00:30:28+00:00"
+ },
+ {
+  "id": "c0de5e11ebc5",
+  "source": "Bloomberg",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-30/lng-tankers-avoid-florida-straits-after-us-strikes-cuba-video",
+  "title_uk": "Танкери зі СПГ обходять Флоридську протоку після ударів США по Кубі",
+  "summary_uk": "Після ударів США по Кубі два газовози змінили курс: замість Флоридської протоки вони прямують через Юкатанську. Флоридська протока — один із головних маршрутів, яким США експортують зріджений природний газ.",
+  "category": "energy",
+  "published": "2026-12-30T13:12:30+00:00",
+  "added": "2026-12-31T00:30:28+00:00"
+ },
+ {
+  "id": "7992357fe121",
+  "source": "MarketWatch",
+  "link": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-on-track-to-finish-the-year-above-5-for-the-first-time-since-2001-heres-how-stocks-have-typically-performed-827c3ae4?mod=mw_rss_topstories",
+  "title_uk": "Дохідність 10-річних облігацій США може вперше з 2001 року завершити рік вище 5%",
+  "summary_uk": "Дохідність десятирічних казначейських облігацій США йде до того, щоб закрити рік вище 5% — уперше з 2001 року. Цього місяця дохідність 10- і 30-річних паперів зростала незвично довго. Ці облігації є орієнтиром для вартості запозичень у світі.",
+  "category": "markets",
+  "published": "2026-12-30T19:41:00+00:00",
+  "added": "2026-12-31T00:30:28+00:00"
+ },
+ {
+  "id": "5cdc83649f8d",
+  "source": "The Wall Street Journal",
+  "link": "https://www.wsj.com/finance/investing/u-s-stocks-extend-losses-as-hopes-of-year-end-rally-fade-b7d1531b?mod=rss_markets_main",
+  "title_uk": "Американські акції продовжили падіння після протоколу ФРС",
+  "summary_uk": "Фондовий ринок США помітно знизився після того, як протокол грудневого засідання ФРС підтвердив очікування нових підвищень ставок у наступному році. Надії на передноворічне зростання ринку слабшають.",
+  "category": "markets",
+  "published": "2026-12-30T22:01:00+00:00",
+  "added": "2026-12-31T00:30:28+00:00"
+ },
+ {
+  "id": "24827e535125",
+  "source": "Bloomberg",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-30/fed-minutes-show-all-officials-supported-dec-rate-hike-video",
+  "title_uk": "Протокол ФРС: усі посадовці підтримали грудневе підвищення ставки",
+  "summary_uk": "Протокол засідання 8–9 грудня показав, що рішення підняти ставку Федеральна резервна система ухвалила одностайно. Майже всі учасники також вважають, що в їхньому базовому сценарії ставку доведеться піднімати й далі.",
+  "category": "policy",
+  "published": "2026-12-30T20:42:12+00:00",
+  "added": "2026-12-31T00:30:28+00:00"
+ },
+ {
   "id": "28bb832ea212",
   "source": "The Economist",
   "link": "https://www.economist.com/finance-and-economics/2026/12/30/which-stock-markets-did-best-in-2026",
@@ -1232,55 +1282,5 @@
   "category": "economy",
   "published": "2026-12-26T14:00:09+00:00",
   "added": "2026-12-26T20:29:46+00:00"
- },
- {
-  "id": "524f570d8867",
-  "source": "Bloomberg",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-26/russian-lng-rushes-to-make-it-to-eu-before-looming-import-ban",
-  "title_uk": "Танкери з російським СПГ поспішають до ЄС перед набуттям чинності заборони на імпорт",
-  "summary_uk": "Судна з російським скрапленим природним газом намагаються встигнути розвантажитися в Євросоюзі до 31 грудня. Після цього в ЄС діятиме заборона на морські поставки газу з Росії — один із кроків блоку для скорочення енергетичних доходів Москви.",
-  "category": "energy",
-  "published": "2026-12-26T13:49:43+00:00",
-  "added": "2026-12-26T20:29:46+00:00"
- },
- {
-  "id": "3df213b55e96",
-  "source": "Financial Times",
-  "link": "https://www.ft.com/content/5ae852fa-4c64-4db0-a5c4-2fde23e9162e",
-  "title_uk": "Після завершення перемир'я Росія завдала ракетних ударів по Україні",
-  "summary_uk": "Із закінченням режиму припинення вогню Росія відновила ракетні атаки на Україну. Щонайменше одна людина загинула, 13 дістали поранення, а частина Києва залишилася без електрики та води. Удари знову ставлять під загрозу енергетичну інфраструктуру країни.",
-  "category": "ukraine",
-  "published": "2026-12-26T09:33:47+00:00",
-  "added": "2026-12-26T20:29:46+00:00"
- },
- {
-  "id": "89fd8afa9a24",
-  "source": "Financial Times",
-  "link": "https://www.ft.com/content/3e47a7c6-3589-4a17-94bb-ffaef8096e51?syn-25a6b1a6=1",
-  "title_uk": "Німецькі виноробні переходять на безалкогольне вино через падіння попиту",
-  "summary_uk": "Виробники вина в Німеччині дедалі частіше випускають безалкогольну продукцію, бо споживачі уникають алкоголю. За даними Financial Times, цей сегмент став рідкісною історією успіху для старої галузі, яка страждає від зростання витрат і скорочення попиту.",
-  "category": "companies",
-  "published": "2026-12-26T05:00:20+00:00",
-  "added": "2026-12-26T16:29:56+00:00"
- },
- {
-  "id": "a1db49a2dc17",
-  "source": "Financial Times",
-  "link": "https://www.ft.com/content/0a46674e-284c-41e4-8e62-940ac12d5900?syn-25a6b1a6=1",
-  "title_uk": "Amazon дедалі більше відстає від Starlink у перегонах супутникового інтернету",
-  "summary_uk": "Супутниковий проєкт Amazon поступається Starlink і розрив збільшується, пише Financial Times. Компанія значною мірою залежить від успіхів Blue Origin — ракетної компанії свого засновника Джеффа Безоса. Для України Starlink залишається ключовим засобом зв'язку.",
-  "category": "companies",
-  "published": "2026-12-26T05:00:10+00:00",
-  "added": "2026-12-26T16:29:56+00:00"
- },
- {
-  "id": "9b02f2a2492d",
-  "source": "MarketWatch",
-  "link": "https://www.marketwatch.com/story/the-s-p-500s-earnings-growth-runs-through-nvidia-and-micron-for-now-4d483bc0?mod=mw_rss_topstories",
-  "title_uk": "Зростання прибутків компаній S&P 500 тримається насамперед на Nvidia та Micron",
-  "summary_uk": "За оцінкою MarketWatch, Nvidia та Micron забезпечать зростання прибутків індексу S&P 500 ще впродовж одного року. Водночас видання зазначає, що після цього перед ринком постануть складніші питання щодо джерел подальшого зростання.",
-  "category": "markets",
-  "published": "2026-12-26T13:01:00+00:00",
-  "added": "2026-12-26T16:29:56+00:00"
  }
 ]
