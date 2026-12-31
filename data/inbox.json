@@ -1,5 +1,159 @@
 [
  {
+  "id": "e735df939eaf",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "US to Impose 15% Tariff on Refined Copper Imports",
+  "teaser": "The Trump administration will impose a 15% tariff on imports of refined copper from Jan. 1. The tariff, which includes copper alloys, is set to rise to 30% a year later on Jan. 1, 2028, the White House said in a fact sheet. (Source: Bloomberg)",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-31/us-to-impose-15-tariff-on-refined-copper-imports-video",
+  "published": "2026-12-31T05:40:29+00:00",
+  "seen": "2026-12-31T05:45:46+00:00"
+ },
+ {
+  "id": "6707d57fcc94",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "India Stocks Head for First Annual Loss Since 2015 After Decade of Gains",
+  "teaser": "Indian stocks are set to end a decade-long streak of annual gains, as a late-year recovery proves insufficient to negate the fallout from foreign capital flight, trade tensions and elevated oil prices.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-31/india-stocks-head-for-first-annual-loss-since-2015-after-decade-of-gains",
+  "published": "2026-12-31T05:30:56+00:00",
+  "seen": "2026-12-31T05:45:46+00:00"
+ },
+ {
+  "id": "bc4955d2d36e",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Wheat Set for First Annual Gain Since 2022 on War Disruptions",
+  "teaser": "Wheat prices were on track for the first annual rise since 2022, as conflicts in Europe and the Middle East disrupted supplies of the staple grain to buyers worldwide.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-31/wheat-set-for-first-annual-gain-since-2022-on-war-disruptions",
+  "published": "2026-12-31T05:06:41+00:00",
+  "seen": "2026-12-31T05:45:46+00:00"
+ },
+ {
+  "id": "73242332dcf0",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Japan’s SMFG to Get Control of Yes Bank in $5.7 Billion Deal",
+  "teaser": "Sumitomo Mitsui Financial Group Inc. agreed to acquire a controlling stake in Yes Bank Ltd. in a $5.7 billion deal, marking a major expansion of the Japanese lender’s presence in India and the biggest foreign investment in the country’s financial sector.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-31/japan-s-smfg-to-get-control-of-yes-bank-in-5-7-billion-deal",
+  "published": "2026-12-31T05:03:29+00:00",
+  "seen": "2026-12-31T05:45:46+00:00"
+ },
+ {
+  "id": "30a53bd1ad05",
+  "source": "MarketWatch",
+  "lang": "en",
+  "weight": 6,
+  "title": "Is the stock market open on New Year’s Eve and New Year’s Day?",
+  "teaser": "Wall Street enjoys another three-day holiday weekend this year as New Year’s Day falls on a Friday.",
+  "link": "https://www.marketwatch.com/story/is-the-stock-market-open-on-new-years-eve-and-new-years-day-8e83285c?mod=mw_rss_topstories",
+  "published": "2026-12-31T05:01:00+00:00",
+  "seen": "2026-12-31T05:45:46+00:00"
+ },
+ {
+  "id": "69d1c75b6ab5",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Communist Cuba isolated as Latin allies turn rightwing",
+  "teaser": "Traditional supporters in the region have given the island little more than warm words and rhetoric",
+  "link": "https://www.ft.com/content/b5eccd91-de6c-4454-9084-1755a6db3487?syn-25a6b1a6=1",
+  "published": "2026-12-31T05:00:36+00:00",
+  "seen": "2026-12-31T05:45:46+00:00"
+ },
+ {
+  "id": "b9e701972d11",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Companies quiz of the year",
+  "teaser": "It was a year for blockbuster IPOs, AI disruption and high energy prices. How much attention were you paying to some of the biggest corporate news stories?",
+  "link": "https://www.ft.com/content/c9b89682-58d8-47b9-90e5-efe8c043aca5?syn-25a6b1a6=1",
+  "published": "2026-12-31T05:00:28+00:00",
+  "seen": "2026-12-31T05:45:46+00:00"
+ },
+ {
+  "id": "4d28e24258ba",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "‘Beaten and exhausted’: hedge funds suffer in AI rout",
+  "teaser": "Managers are on track for their worst year since 2022 tech stock sell-off",
+  "link": "https://www.ft.com/content/90747535-c5b4-4a80-871f-792f4df55066?syn-25a6b1a6=1",
+  "published": "2026-12-31T05:00:27+00:00",
+  "seen": "2026-12-31T05:45:46+00:00"
+ },
+ {
+  "id": "95c1468feb88",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "The Democrats’ class warriors coming for Washington",
+  "teaser": "The party is striking a populist tone",
+  "link": "https://www.ft.com/content/a7465965-48c5-4b97-9a77-049198f990a1?syn-25a6b1a6=1",
+  "published": "2026-12-31T05:00:19+00:00",
+  "seen": "2026-12-31T05:45:46+00:00"
+ },
+ {
+  "id": "8a9e83671685",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Offshore wind developers threaten to cancel or delay European projects",
+  "teaser": "Companies including BP and TotalEnergies that previously won development rights are reviewing their projects after a surge in costs",
+  "link": "https://www.ft.com/content/59741e49-37ce-4e22-8287-28c6b276aa04?syn-25a6b1a6=1",
+  "published": "2026-12-31T05:00:19+00:00",
+  "seen": "2026-12-31T05:45:46+00:00"
+ },
+ {
+  "id": "5d1dc3ccd859",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Activist short sellers enjoy revival as AI trade unravels",
+  "teaser": "Biggest fall since 2022 in shares of companies targeted by campaigners",
+  "link": "https://www.ft.com/content/54b703a2-39d9-42c5-94cc-7222caf99e3a?syn-25a6b1a6=1",
+  "published": "2026-12-31T05:00:09+00:00",
+  "seen": "2026-12-31T05:45:46+00:00"
+ },
+ {
+  "id": "4aabc7464632",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "China Extends Tariff Relief on Canada Under Deal With Carney",
+  "teaser": "China extended tariff relief on some Canadian agricultural imports for another two years, following through on a November agreement aimed at promoting trade between the two nations.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-31/china-extends-tariff-relief-on-canada-under-deal-with-carney",
+  "published": "2026-12-31T04:52:25+00:00",
+  "seen": "2026-12-31T05:45:46+00:00"
+ },
+ {
+  "id": "19f65ede703a",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Oil rises on fears of fresh Iran attack",
+  "teaser": "Trump reported to be seriously weighing return to major military strikes",
+  "link": "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893",
+  "published": "2026-12-31T04:47:44+00:00",
+  "seen": "2026-12-31T05:45:46+00:00"
+ },
+ {
+  "id": "32265794e9a6",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Copper jumps after Trump imposes new tariff",
+  "teaser": "15% levy on refined metal to take effect in January",
+  "link": "https://www.ft.com/content/3550cf7d-9542-4ab7-ad07-83766778366b",
+  "published": "2026-12-31T04:26:46+00:00",
+  "seen": "2026-12-31T05:45:46+00:00"
+ },
+ {
   "id": "d7cc66e43896",
   "source": "The Wall Street Journal",
   "lang": "en",
@@ -537,6 +691,17 @@
   "link": "https://epravda.com.ua/finances/novini-30-grudnya-vidklyuchennya-svitla-nackeshbek-i-zarplati-medikiv-829276/",
   "published": "2026-12-30T19:00:00+00:00",
   "seen": "2026-12-31T04:30:27+00:00"
+ },
+ {
+  "id": "8aa3daffeac8",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Law firm fired lawyer accused of targeting US diplomats for China",
+  "teaser": "WilmerHale says it is co-operating with an official investigation",
+  "link": "https://www.ft.com/content/5b8c4e9c-73f3-4a28-a268-1627f53329ef?syn-25a6b1a6=1",
+  "published": "2026-12-30T18:43:56+00:00",
+  "seen": "2026-12-31T05:45:46+00:00"
  },
  {
   "id": "d3ec0b8f2160",
@@ -3133,170 +3298,5 @@
   "link": "https://www.wsj.com/finance/currencies/asian-currencies-consolidate-as-traders-assess-u-s-strike-on-cuba-0079af17?mod=rss_markets_main",
   "published": "2026-12-29T01:27:00+00:00",
   "seen": "2026-12-29T02:26:46+00:00"
- },
- {
-  "id": "36bb55155a60",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "Nikkei Rises 0.7% on Hopes U.S. Strike on Cuba Won’t Escalate",
-  "teaser": "The Nikkei Stock Average rose 0.7% in early trade on hopes that the U.S. strike on Cuba won’t escalate into a larger conflict.",
-  "link": "https://www.wsj.com/finance/stocks/nikkei-rises-0-7-on-hopes-u-s-strike-on-cuba-wont-escalate-e04bfe24?mod=rss_markets_main",
-  "published": "2026-12-29T01:24:00+00:00",
-  "seen": "2026-12-29T02:26:46+00:00"
- },
- {
-  "id": "a6c5c613fa65",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Chinese stock markets hit by ‘absolutely brutal’ tech sell-off in 2026",
-  "teaser": "CSI 300 index on track for its biggest annual slide since the pandemic",
-  "link": "https://www.ft.com/content/170875c3-557b-4b06-a8a9-0150c325d6c0?syn-25a6b1a6=1",
-  "published": "2026-12-29T01:00:01+00:00",
-  "seen": "2026-12-29T02:26:46+00:00"
- },
- {
-  "id": "9c639e95d2e9",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "Sound smart this holiday season with these conversation starters around AI, wealth and more",
-  "teaser": "Worried about awkward silence? Make small talk with the best of MarketWatch.",
-  "link": "https://www.marketwatch.com/story/sound-smart-at-your-holiday-table-with-these-conversation-starters-around-ai-wealth-and-more-0300d163?mod=mw_rss_topstories",
-  "published": "2026-12-29T00:50:00+00:00",
-  "seen": "2026-12-29T12:30:33+00:00"
- },
- {
-  "id": "4d434954fd42",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Gold Edges Higher as Traders Look Beyond US Airstrikes on Cuba",
-  "teaser": "Gold edged higher, as the dollar pared gains and investors shrugged off the impact of US strikes on Cuba.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-29/gold-edges-higher-as-traders-look-beyond-us-airstrikes-on-cuba",
-  "published": "2026-12-29T00:07:45+00:00",
-  "seen": "2026-12-29T00:30:23+00:00"
- },
- {
-  "id": "429fa7e5b920",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Latest Oil Market News and Analysis for Dec. 29",
-  "teaser": "Oil steadied as US-Iran diplomacy remained deadlocked against a backdrop of sustained attacks on shipping in the Middle East.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-28/latest-oil-market-news-and-analysis-for-dec-29",
-  "published": "2026-12-28T23:08:52+00:00",
-  "seen": "2026-12-29T00:30:23+00:00"
- },
- {
-  "id": "0d60d18baade",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Asian Stocks Advance as Concerns About Cuba Ease: Markets Wrap",
-  "teaser": "Asian shares rose as initial concerns over the fallout from US airstrikes on Cuba eased. The dollar steadied after gaining on haven demand.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-28/stock-market-today-dow-s-p-live-updates",
-  "published": "2026-12-28T22:17:00+00:00",
-  "seen": "2026-12-29T00:30:23+00:00"
- },
- {
-  "id": "a9b6e17966c0",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Trump Says “We’re Not Finished” After US Strikes",
-  "teaser": "President Donald Trump launched airstrikes against Cuba on Monday and threatened further military action if talks with Havana fail to yield results, marking a major escalation in the administration’s push to weaken — and potentially topple — the country’s Communist government.…",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-28/trump-says-we-re-not-finished-after-us-strikes-video",
-  "published": "2026-12-28T21:40:11+00:00",
-  "seen": "2026-12-29T00:30:23+00:00"
- },
- {
-  "id": "42e8c70d2992",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "U.S. Stocks Decline Slightly After Cuba Strike",
-  "teaser": "U.S. stocks ended modestly lower, as investors hope a U.S. strike on Cuba overnight won’t evolve into a bigger conflict.",
-  "link": "https://www.wsj.com/finance/stocks/u-s-stocks-decline-slightly-after-cuba-strike-2604b96a?mod=rss_markets_main",
-  "published": "2026-12-28T21:39:00+00:00",
-  "seen": "2026-12-29T00:30:23+00:00"
- },
- {
-  "id": "f3b43f834e19",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes.",
-  "teaser": "President Donald Trump says the biggest danger to the U.S. is the Federal Reserve. But is anyone listening? Wall Street has tuned out the president’s attacks, and Democrats are vowing to block any Trump moves to exert influence.",
-  "link": "https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories",
-  "published": "2026-12-28T20:59:00+00:00",
-  "seen": "2026-12-29T00:30:23+00:00"
- },
- {
-  "id": "7a8774f50534",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "World is in a transitional moment: NASDAQ’s Friedman",
-  "teaser": "As she marks ten years leading the NASDAQ, CEO Adena Friedman discusses the acquisitions and strategies that have grown the trading venue. She talks with Bloomberg’s Dani Burger about how she has led NASDAQ through change, her plans to navigate AI, and her thoughts on the years…",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-28/world-is-in-a-transitional-moment-nasdaq-s-friedman-video",
-  "published": "2026-12-28T20:39:35+00:00",
-  "seen": "2026-12-29T00:30:23+00:00"
- },
- {
-  "id": "fe264efaee22",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Brazil Treasury Projects Rising Gross Debt in Lula’s Fourth Term",
-  "teaser": "Brazil’s public debt is projected to reach 92% of gross domestic product by the end of President Luiz Inácio Lula da Silva’s fourth term even if his government meets its fiscal targets, underscoring the challenge facing his incoming finance minister.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-28/brazil-treasury-projects-rising-gross-debt-in-lula-s-fourth-term",
-  "published": "2026-12-28T20:21:17+00:00",
-  "seen": "2026-12-29T00:30:23+00:00"
- },
- {
-  "id": "477a8ba0e33a",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "The ‘Dogs of the Dow’ have lagged the S&P 500 for years. This blue-chip strategy does better.",
-  "teaser": "When picking dividend stocks, look beyond simply the yield",
-  "link": "https://www.marketwatch.com/story/the-dogs-of-the-dow-have-lagged-the-s-p-500-for-years-this-blue-chip-strategy-does-better-61c5a65b?mod=mw_rss_topstories",
-  "published": "2026-12-28T19:31:00+00:00",
-  "seen": "2026-12-28T20:30:25+00:00"
- },
- {
-  "id": "08a02b8bd985",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "Medicare Advantage to cut back on drugstore freebies, from bandages to vitamins — what’s next?",
-  "teaser": "Coverage for first aid and safety supplies dropped the most, followed by eyewear",
-  "link": "https://www.marketwatch.com/story/medicare-advantage-to-cut-back-on-drugstore-freebies-from-bandages-to-vitamins-whats-next-3e0ce678?mod=mw_rss_topstories",
-  "published": "2026-12-28T19:15:00+00:00",
-  "seen": "2026-12-28T20:30:25+00:00"
- },
- {
-  "id": "f96a34368836",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "This map shows why the strike on Cuba is rattling the natural-gas market",
-  "teaser": "Oil and liquefied natural gas that are shipped from the Gulf of Mexico, also known as the Gulf of America, have to run past Cuba to reach the world.",
-  "link": "https://www.marketwatch.com/story/this-map-shows-why-the-strike-on-cuba-is-rattling-the-natural-gas-market-700f55bd?mod=mw_rss_topstories",
-  "published": "2026-12-28T19:10:00+00:00",
-  "seen": "2026-12-28T20:30:25+00:00"
- },
- {
-  "id": "61f97f930f8c",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "Dollar Strengthens After U.S. Attack on Cuba",
-  "teaser": "The dollar rose against other developed-market currencies due to safe-haven demand after President Trump said the U.S. attacked a Cuban naval shipyard in Havana.",
-  "link": "https://www.wsj.com/finance/currencies/yen-consolidates-vs-dollar-but-wide-u-s-japan-rate-differential-may-weigh-d08defed?mod=rss_markets_main",
-  "published": "2026-12-28T19:00:00+00:00",
-  "seen": "2026-12-30T16:30:41+00:00"
  }
 ]
