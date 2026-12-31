@@ -1,5 +1,181 @@
 [
  {
+  "id": "10b3a3faf275",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Emerging Stocks Set for Fourth Year of Gains as Oil Heralds Risk",
+  "teaser": "Emerging-market stocks headed for a fourth straight annual gain as 2026 drew to a close, though surging oil prices signaled fresh risks ahead.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-31/emerging-stocks-set-for-fourth-year-of-gains-as-oil-heralds-risk",
+  "published": "2026-12-31T10:42:28+00:00",
+  "seen": "2026-12-31T11:01:30+00:00"
+ },
+ {
+  "id": "5fa2288b1b6a",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "Bitcoin Has Flunked Every Test",
+  "teaser": "A tough year for the cryptocurrency highlights that it has yet to deliver on its many promises.",
+  "link": "https://www.wsj.com/finance/currencies/bitcoin-has-flunked-every-test-a316eaee?mod=rss_markets_main",
+  "published": "2026-12-31T10:30:00+00:00",
+  "seen": "2026-12-31T11:01:30+00:00"
+ },
+ {
+  "id": "9cf9f6971d1f",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "This Simple Step Can Help You Avoid IRA and 401(k) Catastrophes",
+  "teaser": "Check your retirement-beneficiary forms to prevent costly mistakes.",
+  "link": "https://www.wsj.com/personal-finance/retirement/this-simple-step-can-help-you-avoid-ira-and-401-k-catastrophes-1d5b4f78?mod=rss_markets_main",
+  "published": "2026-12-31T10:30:00+00:00",
+  "seen": "2026-12-31T11:01:30+00:00"
+ },
+ {
+  "id": "04aebb652b6b",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "US 10-Year Treasury Yields Set to End Year Above 5% for First Time in 25 Years",
+  "teaser": "The 10-year yield is set to finish the year above 5% for the first time since 2001.",
+  "link": "https://www.bloomberg.com/news/newsletters/2026-12-31/us-10-year-treasury-yields-set-to-end-year-above-5-for-first-time-in-25-years",
+  "published": "2026-12-31T10:27:29+00:00",
+  "seen": "2026-12-31T11:01:30+00:00"
+ },
+ {
+  "id": "92bf4a5cb2b2",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "Stock Market Today: Trump Drives Markets With Oil and Copper Jump",
+  "teaser": "Stocks set to dip on final session of year",
+  "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-31-2026?mod=rss_markets_main",
+  "published": "2026-12-31T10:06:36+00:00",
+  "seen": "2026-12-31T11:01:30+00:00"
+ },
+ {
+  "id": "c371456ac87d",
+  "source": "MarketWatch",
+  "lang": "en",
+  "weight": 6,
+  "title": "7 celebrities who celebrated their success by buying homes for their parents",
+  "teaser": "For some of the world’s biggest celebrities, the most meaningful real estate purchases of their careers haven’t been the multimillion-dollar mansions they bought for themselves—but the properties they gifted to their parents.",
+  "link": "https://www.marketwatch.com/story/7-celebrities-who-celebrated-their-success-by-buying-homes-for-their-parents-0f94b6fc?mod=mw_rss_topstories",
+  "published": "2026-12-31T10:02:00+00:00",
+  "seen": "2026-12-31T11:01:30+00:00"
+ },
+ {
+  "id": "6f4d79ab5395",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Europe Is Importing LNG at Record Levels to Ease Supply Concerns",
+  "teaser": "Europe’s liquefied natural gas imports have reached a monthly record so far in December, boosting supply in the middle of a potentially stressed heating season.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-31/europe-is-importing-lng-at-record-levels-to-ease-supply-concerns",
+  "published": "2026-12-31T09:59:34+00:00",
+  "seen": "2026-12-31T11:01:30+00:00"
+ },
+ {
+  "id": "de9682ee3cf5",
+  "source": "MarketWatch",
+  "lang": "en",
+  "weight": 6,
+  "title": "Copper prices are surging. Here are the winners and losers from Trump’s latest tariff action.",
+  "teaser": "Copper miners rallied following the tariff announcement, while industries sensitive to the spike, including homebuilders, edged lower.",
+  "link": "https://www.marketwatch.com/story/copper-prices-are-surging-here-are-the-winners-and-losers-from-trumps-latest-tariff-action-0bbc7af1?mod=mw_rss_topstories",
+  "published": "2026-12-31T09:59:00+00:00",
+  "seen": "2026-12-31T11:01:30+00:00"
+ },
+ {
+  "id": "cceca2d2f881",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "Stock Futures and Treasurys Weaken as Oil Prices Climb on Last Day of 2026",
+  "teaser": "U.S. stocks looked set to end 2026 on a sour note, with futures for major indexes falling after a jump in oil prices.",
+  "link": "https://www.wsj.com/finance/commodities-futures/stock-futures-and-treasurys-weaken-as-oil-prices-climb-on-last-day-of-2026-8bb5f36e?mod=rss_markets_main",
+  "published": "2026-12-31T09:44:00+00:00",
+  "seen": "2026-12-31T11:01:30+00:00"
+ },
+ {
+  "id": "91d5aced642a",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "What Legendary Fed Watcher Lou Crandall Learned in His 44-Year Career",
+  "teaser": "An exit interview.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-31/what-legendary-fed-watcher-lou-crandall-learned-in-his-44-year-career",
+  "published": "2026-12-31T09:00:22+00:00",
+  "seen": "2026-12-31T11:01:30+00:00"
+ },
+ {
+  "id": "ed98a627749c",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Odd Lots: What Crandall Learned in His 44-Year Career (Podcast)",
+  "teaser": "For nearly half a century, Lou Crandall has published an enormously influential weekly newsletter called the Money Market Observer. In other words, for as long as modern money markets have existed, Crandall has been one of their most perceptive observers. Crandall, chief…",
+  "link": "https://www.bloomberg.com/news/audio/2026-12-31/odd-lots-what-crandall-learned-in-his-44-year-career-podcast",
+  "published": "2026-12-31T09:00:00+00:00",
+  "seen": "2026-12-31T11:01:30+00:00"
+ },
+ {
+  "id": "48faf0d2cb7c",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Malawi to Spend $90 Million on Corn Imports From Zambia",
+  "teaser": "Malawi plans to buy 230,000 tons of corn from Zambia for $90 million to curb food shortages, National Food Reserve Agency Chief Executive Officer Bruce Munthali said.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-31/malawi-to-spend-90-million-on-corn-imports-from-zambia",
+  "published": "2026-12-31T08:45:51+00:00",
+  "seen": "2026-12-31T11:01:30+00:00"
+ },
+ {
+  "id": "1d158fcc3a78",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "European Gas to End Turbulent Year With War Risks Still Dominant",
+  "teaser": "European natural gas prices are set to end 2026 at more than double the year-earlier level as a report that the US is weighing a fresh attack on Iran highlights the market’s continuing vulnerability to geopolitical shocks.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-31/european-gas-to-end-turbulent-year-with-war-risks-still-dominant",
+  "published": "2026-12-31T08:40:18+00:00",
+  "seen": "2026-12-31T11:01:30+00:00"
+ },
+ {
+  "id": "d70f2d52d073",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "UK Stocks Gain, French Shares Slide in Reduced European Trading",
+  "teaser": "UK stocks edged higher on Thursday, with miners rallying after the US announced tariffs on refined copper imports and oil majors climbed amid a jump in crude prices. Several European markets are already closed for the New Year holiday.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-31/uk-stocks-gain-french-shares-slide-in-reduced-european-trading",
+  "published": "2026-12-31T08:37:14+00:00",
+  "seen": "2026-12-31T11:01:30+00:00"
+ },
+ {
+  "id": "f030b6ffb093",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Nissan Weighs Equity Raise as Debt Wall Looms, Lenders Balk",
+  "teaser": "Nissan Motor Co. is considering selling stock to raise funds as banks scrutinize their relationship with the struggling carmaker, which has to find ways to repay more than $3 billion in bonds coming due in less than a year.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-31/nissan-weighs-equity-raise-as-wall-of-debt-looms-lenders-balk",
+  "published": "2026-12-31T08:30:23+00:00",
+  "seen": "2026-12-31T11:01:30+00:00"
+ },
+ {
+  "id": "cfbdbdc00ba2",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "South Korea Buys Record Dollars in Third Quarter as Won Surges",
+  "teaser": "South Korea’s foreign-exchange authorities snapped up a record amount of dollars in the third quarter to curb the won’s sharp rebound, reversing course just months after selling billions to defend their currency.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-31/south-korea-buys-record-dollars-in-third-quarter-as-won-surges",
+  "published": "2026-12-31T08:20:27+00:00",
+  "seen": "2026-12-31T11:01:30+00:00"
+ },
+ {
   "id": "c6880865d2ef",
   "source": "The Wall Street Journal",
   "lang": "en",
@@ -2134,6 +2310,17 @@
   "seen": "2026-12-30T00:30:39+00:00"
  },
  {
+  "id": "dd5edb4a72e6",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "WSJ Dollar Index Rises 0.19% to 100.78",
+  "teaser": "The WSJ Dollar Index rose 0.2%, up for two consecutive trading days.",
+  "link": "https://www.wsj.com/finance/currencies/asian-currencies-consolidate-as-traders-assess-u-s-strike-on-cuba-0079af17?mod=rss_markets_main",
+  "published": "2026-12-29T22:46:00+00:00",
+  "seen": "2026-12-31T11:01:30+00:00"
+ },
+ {
   "id": "f4f36ccff2fd",
   "source": "Bloomberg",
   "lang": "en",
@@ -3111,192 +3298,5 @@
   "link": "https://www.bloomberg.com/news/articles/2026-12-29/european-stocks-close-in-on-record-high-as-ai-sentiment-improves",
   "published": "2026-12-29T08:41:14+00:00",
   "seen": "2026-12-29T11:04:29+00:00"
- },
- {
-  "id": "d042e6a42c43",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Trump’s Cuba Strikes Test US Primacy",
-  "teaser": "President Donald Trump launched predawn airstrikes against a Cuban naval shipyard on Monday and threatened further attacks if talks with Havana stall, even as defense experts questioned his claim that the island’s fledgling drone program posed a serious danger to the US.…",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-29/trump-s-cuba-strikes-test-us-primacy-video",
-  "published": "2026-12-29T06:48:51+00:00",
-  "seen": "2026-12-29T08:30:23+00:00"
- },
- {
-  "id": "6068a3641974",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Iraq Tests Hormuz Workaround With Second Oil Cargo Through Syria",
-  "teaser": "Iraq has exported its second cargo of crude from Syria in the space of a few weeks, using an overland route to bypass the Persian Gulf, where regular attacks on vessels threaten a meaningful recovery in shipments from the region.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-29/iraq-tests-hormuz-workaround-with-second-oil-cargo-through-syria",
-  "published": "2026-12-29T06:47:40+00:00",
-  "seen": "2026-12-29T08:30:23+00:00"
- },
- {
-  "id": "821fb3ebd752",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Saudi Prince Alwaleed’s Firm Sells $2 Billion of Global Stocks",
-  "teaser": "Saudi Prince Alwaleed bin Talal’s Kingdom Holding Co. said it sold part of its stakes in more than ten of its international investments for more than $2 billion, as it continues to reshape its investment portfolio.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-29/saudi-prince-alwaleed-s-firm-sells-2-billion-of-global-stocks",
-  "published": "2026-12-29T05:24:21+00:00",
-  "seen": "2026-12-29T05:45:58+00:00"
- },
- {
-  "id": "941a297d3ae6",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "The ‘Netanyahu Intifada’",
-  "teaser": "Gadi Eisenkot’s new Israeli government is facing a domestic crisis spurred on by former premier Benjamin Netanyahu",
-  "link": "https://www.ft.com/content/7215d45b-7f17-4ace-9317-7b24581d9b2d",
-  "published": "2026-12-29T05:00:21+00:00",
-  "seen": "2026-12-29T08:30:23+00:00"
- },
- {
-  "id": "77af2c0e8dc7",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "European IPOs buck global trend to shrink in 2026",
-  "teaser": "Many candidates shifted plans due to volatile geopolitics and turmoil in key sectors such as software and defence",
-  "link": "https://www.ft.com/content/5325fdfe-333f-47cc-89df-28e8b371a901?syn-25a6b1a6=1",
-  "published": "2026-12-29T05:00:12+00:00",
-  "seen": "2026-12-29T05:45:58+00:00"
- },
- {
-  "id": "ecd9b544e221",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Gibraltar’s new leader refuses to negotiate sovereignty with Spain",
-  "teaser": "The Rock’s British status is a visceral issue for many on the Spanish right",
-  "link": "https://www.ft.com/content/d321217d-99f2-4c7c-a071-36e114930b6c?syn-25a6b1a6=1",
-  "published": "2026-12-29T05:00:12+00:00",
-  "seen": "2026-12-29T08:30:23+00:00"
- },
- {
-  "id": "9d6120b175cf",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "10 ‘grey swans’ for markets in 2027",
-  "teaser": "Some scenarios that might be underpriced by investors in the year ahead",
-  "link": "https://www.ft.com/content/2ec0916f-3e6b-42b9-9f41-86987fb46fc2?syn-25a6b1a6=1",
-  "published": "2026-12-29T05:00:12+00:00",
-  "seen": "2026-12-29T16:30:24+00:00"
- },
- {
-  "id": "0bc945617e13",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Tanker profits soar as freight rates hit records amid conflicts and droughts",
-  "teaser": "Industry players seeing historic levels of wealth generation as attacks on vessels and bad weather hit key shipping routes",
-  "link": "https://www.ft.com/content/72d3fbd6-3511-476d-9477-6d137de86b6b?syn-25a6b1a6=1",
-  "published": "2026-12-29T05:00:04+00:00",
-  "seen": "2026-12-29T05:45:58+00:00"
- },
- {
-  "id": "ad1f3fcf23d6",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "China Property Tycoon’s Tax Bill Is Worth More Than Her Company",
-  "teaser": "Zhang Xin rose to prominence as the co-founder of Soho China Ltd. before setting her sights on Manhattan real estate. Now she’s confronting a tax bill that eclipses what she still owns in the Chinese developer.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-29/china-property-tycoon-s-tax-bill-is-worth-more-than-her-company",
-  "published": "2026-12-29T04:48:13+00:00",
-  "seen": "2026-12-29T05:45:58+00:00"
- },
- {
-  "id": "b741a9fb5a4e",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "China States Opposition to US Strikes on Cuba",
-  "teaser": "Global leaders have condemned US airstrikes on Cuba with governments from China to Brazil calling for an immediate end to military action. China called the US move a violation of international law. (Source: Bloomberg)",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-29/china-states-opposition-to-us-strikes-on-cuba-video",
-  "published": "2026-12-29T04:32:57+00:00",
-  "seen": "2026-12-29T05:45:58+00:00"
- },
- {
-  "id": "77438f9b13b8",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Treasuries Fall as Attack on Cuba Fuels Fiscal, Inflation Fears",
-  "teaser": "Treasuries declined across the curve as the US attack on Cuba added to concerns over America’s fiscal health and inflation.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-29/treasuries-fall-as-attack-on-cuba-fuels-fiscal-inflation-fears",
-  "published": "2026-12-29T03:58:23+00:00",
-  "seen": "2026-12-29T04:30:19+00:00"
- },
- {
-  "id": "052eb9352442",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "India Boosts Duty-Free Sugar Imports After Global Prices Slump",
-  "teaser": "Indian sugar millers and refiners are increasingly turning to imports after a drop in global prices, as concerns mount over the outlook for the domestic crop.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-29/india-boosts-duty-free-sugar-imports-after-global-prices-slump",
-  "published": "2026-12-29T03:29:04+00:00",
-  "seen": "2026-12-29T04:30:19+00:00"
- },
- {
-  "id": "238b0932a2a1",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Soybeans Edge up on Strong US Exports and Brazil Weather Woes",
-  "teaser": "Soybeans edged higher in Chicago, as strong US export inspections and unstable weather in top competitor Brazil supported prices.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-29/soybeans-edge-up-on-strong-us-exports-and-brazil-weather-woes",
-  "published": "2026-12-29T03:19:56+00:00",
-  "seen": "2026-12-29T04:30:19+00:00"
- },
- {
-  "id": "4996af6fb810",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "A New Breed of Firms Is Encroaching on Private Equity’s Turf",
-  "teaser": "Unexpected players have led a string of buyouts and are pledging “permanent capital” to speed up AI adoption at old-school companies.",
-  "link": "https://www.wsj.com/finance/investing/a-new-breed-of-firms-is-encroaching-on-private-equitys-turf-03bdcbac?mod=rss_markets_main",
-  "published": "2026-12-29T03:00:00+00:00",
-  "seen": "2026-12-29T04:30:19+00:00"
- },
- {
-  "id": "d4f30d5bc132",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Aluminum Falls in Metals Selloff as US Strikes on Cuba Weigh",
-  "teaser": "Aluminum slumped alongside other industrial metals as trading resumed in London after the Christmas break, with US military strikes on Cuba adding to investor caution.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-29/aluminum-falls-in-metals-selloff-as-us-strikes-on-cuba-weigh",
-  "published": "2026-12-29T02:46:48+00:00",
-  "seen": "2026-12-29T04:30:19+00:00"
- },
- {
-  "id": "b53704957f5c",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "We fear our 401(k) will run out — so why do we treat our paychecks as infinite?",
-  "teaser": "“It’s far easier to live off a pile of money than to wonder if you will even earn that pile.”",
-  "link": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
-  "published": "2026-12-29T02:39:00+00:00",
-  "seen": "2026-12-29T04:30:19+00:00"
- },
- {
-  "id": "0247ea01c064",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Hong Kong’s MTR Seeks $2.2 Billion in Debut Panda Bond Offering",
-  "teaser": "Hong Kong railway operator MTR Corp. is considering seeking about 15 billion yuan ($2.2 billion) in what would be its first sale of panda bonds, according to people familiar with the matter, joining a growing list of offshore borrowers tapping China’s debt market for cheaper…",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-29/hong-kong-s-mtr-seeks-2-2-billion-in-debut-panda-bond-offering",
-  "published": "2026-12-29T02:37:28+00:00",
-  "seen": "2026-12-29T04:30:19+00:00"
  }
 ]
