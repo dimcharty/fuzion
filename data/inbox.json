@@ -1,5 +1,104 @@
 [
  {
+  "id": "c6880865d2ef",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "Treasury Yields Jump as Oil Prices Rise",
+  "teaser": "Treasury yields rose sharply in holiday-thinned trade as higher oil prices fuel inflationary concerns.",
+  "link": "https://www.wsj.com/articles/treasury-yields-jump-as-oil-prices-rise-73b94106?mod=rss_markets_main",
+  "published": "2026-12-31T08:13:00+00:00",
+  "seen": "2026-12-31T08:30:36+00:00"
+ },
+ {
+  "id": "c65347937e92",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "European Power Prices Ending Year at Highest Since Energy Crisis",
+  "teaser": "Europe is ending the year with the most expensive electricity since the energy crisis of 2022, as record solar and wind generation fail to break the region’s enduring reliance on gas.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-31/european-power-prices-ending-year-at-highest-since-energy-crisis",
+  "published": "2026-12-31T07:59:01+00:00",
+  "seen": "2026-12-31T08:30:36+00:00"
+ },
+ {
+  "id": "5417bb5ef10e",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "US Bonds Drop as Oil Jumps on Report Trump May Strike Iran Again",
+  "teaser": "Treasuries retreated across the curve as a report that President Donald Trump was weighing renewed military strikes on Iran lifted oil prices and reignited inflation concerns.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-31/us-bonds-drop-as-oil-jumps-on-report-trump-may-strike-iran-again",
+  "published": "2026-12-31T07:50:16+00:00",
+  "seen": "2026-12-31T08:30:36+00:00"
+ },
+ {
+  "id": "bb59d05f2477",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "Copper Jumps After U.S. Imposes New Tariff",
+  "teaser": "Prices jumped after the U.S. imposed a 15% tariff on imports of the refined metal.",
+  "link": "https://www.wsj.com/finance/commodities-futures/copper-jumps-after-u-s-imposes-new-tariff-ac47ca50?mod=rss_markets_main",
+  "published": "2026-12-31T07:37:00+00:00",
+  "seen": "2026-12-31T08:30:36+00:00"
+ },
+ {
+  "id": "d9d77a81198e",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Chinese Holdings of Overseas Debt Climb 7% to New All-Time High",
+  "teaser": "Chinese holdings of debt securities issued by overseas entities rose to another record high last quarter, signaling increased demand among local investors to diversify their assets.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-31/chinese-holdings-of-overseas-debt-climb-7-to-new-all-time-high",
+  "published": "2026-12-31T07:23:51+00:00",
+  "seen": "2026-12-31T08:30:36+00:00"
+ },
+ {
+  "id": "67d15c110f39",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "Bitcoin Stages Year-End Rally on Quantum Consensus Hopes",
+  "teaser": "The bellwether cryptocurrency was 6% higher, rising above $51,000 after signs of increased consensus among developers on quantum-proofing the technology emerged.",
+  "link": "https://www.wsj.com/finance/currencies/bitcoin-stages-year-end-rally-on-quantum-consensus-hopes-876a9993?mod=rss_markets_main",
+  "published": "2026-12-31T07:17:00+00:00",
+  "seen": "2026-12-31T08:30:36+00:00"
+ },
+ {
+  "id": "5ac8904d151c",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "West African Stocks Seen Cooling in 2027 After 19-Year Record",
+  "teaser": "A rally in West African stocks that delivered the regional market’s best annual performance in almost two decades is set to stall in 2027 as financial conditions tighten, according to analysts.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-31/west-african-stocks-seen-cooling-in-2027-after-19-year-record",
+  "published": "2026-12-31T07:00:00+00:00",
+  "seen": "2026-12-31T08:30:36+00:00"
+ },
+ {
+  "id": "084aff163059",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Copper surges after Trump imposes new tariff",
+  "teaser": "15% levy on refined metal to take effect in January",
+  "link": "https://www.ft.com/content/3550cf7d-9542-4ab7-ad07-83766778366b?syn-25a6b1a6=1",
+  "published": "2026-12-31T06:15:06+00:00",
+  "seen": "2026-12-31T08:30:36+00:00"
+ },
+ {
+  "id": "019bc2fac434",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Turbulent Year for European Stocks Hinged on Iran War and AI",
+  "teaser": "War in the Middle East and artificial intelligence-related spending drove a 12% gain for Europe’s benchmark index in 2026.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-31/turbulent-year-for-european-stocks-hinged-on-iran-war-and-ai",
+  "published": "2026-12-31T06:00:00+00:00",
+  "seen": "2026-12-31T08:30:36+00:00"
+ },
+ {
   "id": "e735df939eaf",
   "source": "Bloomberg",
   "lang": "en",
@@ -3199,104 +3298,5 @@
   "link": "https://www.bloomberg.com/news/articles/2026-12-29/hong-kong-s-mtr-seeks-2-2-billion-in-debut-panda-bond-offering",
   "published": "2026-12-29T02:37:28+00:00",
   "seen": "2026-12-29T04:30:19+00:00"
- },
- {
-  "id": "26ce30f7a25f",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Nifty Likely to be Sideways Till March, Emkay Says",
-  "teaser": "Renewed weakness in the rupee could add to the pressure.",
-  "link": "https://www.bloomberg.com/news/newsletters/2026-12-29/nifty-likely-to-be-sideways-till-march-emkay-says",
-  "published": "2026-12-29T02:32:37+00:00",
-  "seen": "2026-12-29T04:30:19+00:00"
- },
- {
-  "id": "a315afa397f5",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "The six leaders running Cuba",
-  "teaser": "Communist regime’s complex power structure has hampered negotiations with the US",
-  "link": "https://www.ft.com/content/5153bebc-6f3d-48c0-adc4-ad0711c36b72?syn-25a6b1a6=1",
-  "published": "2026-12-29T02:22:58+00:00",
-  "seen": "2026-12-29T04:30:19+00:00"
- },
- {
-  "id": "224d4cf8e94c",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Cuban President Warns of Being Dragged Into War",
-  "teaser": "President Trump in a news conference has threatened further action if Havana responded militarily to the US airstrikes, which targeted what the administration said were drone and weapons facilities. Cuban President Miguel Díaz-Canel has called the attack “unjustified,” and…",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-29/cuban-president-warns-of-being-dragged-into-war-video",
-  "published": "2026-12-29T02:19:31+00:00",
-  "seen": "2026-12-29T02:26:46+00:00"
- },
- {
-  "id": "847469a58ccd",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Strategists Downplay Intervention Threat Despite Yen Weakness",
-  "teaser": "Japanese authorities will likely wait for the yen to weaken further before stepping in to support it, according to strategists, even after Monday’s slide brought the currency close to levels that prompted intervention by Japan and the US over the summer.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-29/strategists-downplay-intervention-threat-despite-yen-weakness",
-  "published": "2026-12-29T02:14:44+00:00",
-  "seen": "2026-12-29T02:26:46+00:00"
- },
- {
-  "id": "c3b20587dc18",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "Asian Equities Rise Amid Hopes U.S. Attack on Cuba Will Not Escalate",
-  "teaser": "Asian equities rose Tuesday morning amid hopes that the U.S. attack on Cuba will not escalate into a broader conflict.",
-  "link": "https://www.wsj.com/finance/stocks/asian-equities-rise-amid-hopes-u-s-attack-on-cuba-will-not-escalate-1cae5c3b?mod=rss_markets_main",
-  "published": "2026-12-29T02:09:00+00:00",
-  "seen": "2026-12-29T02:26:46+00:00"
- },
- {
-  "id": "ee7f01b08f93",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "Oil Rises Amid Diminished Prospects of U.S.-Iran Talks to End Conflict",
-  "teaser": "Oil rose in the Asian session. Iran has dismissed a diplomatic effort launched by U.S. Vice President JD Vance earlier this month to start direct negotiations to end the conflict in the Middle East.",
-  "link": "https://www.wsj.com/finance/commodities-futures/oil-rises-amid-diminished-prospects-of-u-s-iran-talks-to-end-conflict-d03b22ff?mod=rss_markets_main",
-  "published": "2026-12-29T01:53:00+00:00",
-  "seen": "2026-12-29T02:26:46+00:00"
- },
- {
-  "id": "1352bf51d07c",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "Gold Rises; Market Attention Turns to Fed Minutes",
-  "teaser": "Gold gained in Asian trade. While gold has been recently weak, retail demand in India and global gold-backed exchange-traded funds inflows could support prices, said ICM MENA.",
-  "link": "https://www.wsj.com/finance/commodities-futures/gold-rises-market-attention-turns-to-fed-minutes-599f0e2f?mod=rss_markets_main",
-  "published": "2026-12-29T01:44:00+00:00",
-  "seen": "2026-12-29T02:26:46+00:00"
- },
- {
-  "id": "2395f1777a1d",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
-  "teaser": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
-  "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
-  "published": "2026-12-29T01:30:00+00:00",
-  "seen": "2026-12-29T02:26:46+00:00"
- },
- {
-  "id": "dd5edb4a72e6",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "Asian Currencies Consolidate as Traders Assess U.S. Strike on Cuba",
-  "teaser": "Asian currencies consolidated against the dollar as traders assess the U.S. strike on Cuba.",
-  "link": "https://www.wsj.com/finance/currencies/asian-currencies-consolidate-as-traders-assess-u-s-strike-on-cuba-0079af17?mod=rss_markets_main",
-  "published": "2026-12-29T01:27:00+00:00",
-  "seen": "2026-12-29T02:26:46+00:00"
  }
 ]
