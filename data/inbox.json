@@ -1,5 +1,49 @@
 [
  {
+  "id": "f3bfaa25a587",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "UK withdraws diplomats from Iran as fears rise of new US military strikes",
+  "teaser": "Donald Trump has been weighing renewed attacks against the Islamic republic",
+  "link": "https://www.ft.com/content/fa0f9e88-429f-482d-9386-7221529e1506?syn-25a6b1a6=1",
+  "published": "2027-01-01T18:47:19+00:00",
+  "seen": "2027-01-01T20:30:14+00:00"
+ },
+ {
+  "id": "72ffd718b676",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "US spy chiefs outline Cuban drone programme as Trump pressed to justify strikes",
+  "teaser": "Heads of US intelligence agencies say Havana’s accelerated drone development is partly defensive and lacks advanced components",
+  "link": "https://www.ft.com/content/7473531f-33d5-4d9e-a89d-22665fa9ad0d?syn-25a6b1a6=1",
+  "published": "2027-01-01T18:31:22+00:00",
+  "seen": "2027-01-01T20:30:14+00:00"
+ },
+ {
+  "id": "2b7d78c409ba",
+  "source": "MarketWatch",
+  "lang": "en",
+  "weight": 6,
+  "title": "My husband has two kids. Should they get a share of his $650,000 401(k)?",
+  "teaser": "“After we married, we both started saving for retirement.”",
+  "link": "https://www.marketwatch.com/story/my-husband-has-two-kids-should-they-get-a-share-of-his-650-000-401-k-faaa31fd?mod=mw_rss_topstories",
+  "published": "2027-01-01T18:04:00+00:00",
+  "seen": "2027-01-01T20:30:14+00:00"
+ },
+ {
+  "id": "58b4fca39bfe",
+  "source": "MarketWatch",
+  "lang": "en",
+  "weight": 6,
+  "title": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
+  "teaser": "“She had unmonitored access to their entire estate but denied taking anything.”",
+  "link": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
+  "published": "2027-01-01T18:00:00+00:00",
+  "seen": "2027-01-01T20:30:14+00:00"
+ },
+ {
   "id": "3629c79350d7",
   "source": "MarketWatch",
   "lang": "en",
@@ -97,6 +141,17 @@
   "link": "https://www.bloomberg.com/news/articles/2027-01-01/ghana-picks-chinese-firm-to-build-3-billion-expressway",
   "published": "2027-01-01T13:44:10+00:00",
   "seen": "2027-01-01T17:28:37+00:00"
+ },
+ {
+  "id": "26eab27f9c7a",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Actor Lesley Manville: ‘I don’t want to tiptoe into a role’",
+  "teaser": "The star of stage and screen on how Mike Leigh transformed her career — and the ‘gut and instinct’ behind her upcoming performance in ‘August: Osage County’",
+  "link": "https://www.ft.com/content/cad27cdd-30f8-4877-898c-bdc356647ca9?syn-25a6b1a6=1",
+  "published": "2027-01-01T12:30:09+00:00",
+  "seen": "2027-01-01T20:30:14+00:00"
  },
  {
   "id": "1d420d354729",
@@ -229,6 +284,17 @@
   "link": "https://www.ft.com/content/be786d1e-2ac9-4f7f-a899-f5fbe545ae13?syn-25a6b1a6=1",
   "published": "2027-01-01T05:00:19+00:00",
   "seen": "2027-01-01T05:45:49+00:00"
+ },
+ {
+  "id": "154761a0c53a",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Miami’s Cuban exiles fear another disappointment after Trump air strikes",
+  "teaser": "Military action against Havana revives hopes that the island’s communist government can be overthrown",
+  "link": "https://www.ft.com/content/bb1cc352-1e00-4351-9a54-f9c8a5e05555?syn-25a6b1a6=1",
+  "published": "2027-01-01T05:00:19+00:00",
+  "seen": "2027-01-01T20:30:14+00:00"
  },
  {
   "id": "639ce9ab99ab",
@@ -3232,71 +3298,5 @@
   "link": "https://www.bloomberg.com/news/articles/2026-12-30/south-africa-needs-another-715-million-for-student-funding",
   "published": "2026-12-30T07:25:48+00:00",
   "seen": "2026-12-30T07:57:09+00:00"
- },
- {
-  "id": "10265627eee8",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Cupid Stock Plunges 26% as India Derivatives Debut Spurs Bearish Bets",
-  "teaser": "Cupid Ltd., an Indian maker of condoms and other sexual wellness products, lost more than a quarter of its market value as the launch of derivatives gave traders a new way to bet against one of the world’s best-performing healthcare stocks.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-30/cupid-stock-plunges-26-as-india-derivatives-debut-spurs-bearish-bets",
-  "published": "2026-12-30T07:19:51+00:00",
-  "seen": "2026-12-30T07:57:09+00:00"
- },
- {
-  "id": "df993353c87c",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Top India State Refiners Shift All Dollar Buying to Open Market",
-  "teaser": "India’s two biggest state-run refiners — Indian Oil Corp. and Bharat Petroleum Corp. — are now sourcing all the dollars they need for crude purchases from the open market, according to people familiar with the matter.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-30/top-india-state-refiners-shift-all-dollar-buying-to-open-market",
-  "published": "2026-12-30T06:28:58+00:00",
-  "seen": "2026-12-30T07:57:09+00:00"
- },
- {
-  "id": "10b6425b45ca",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "War, Extreme Weather Put Crops on Track for Best Year Since 2021",
-  "teaser": "Crop prices are set to end 2026 with their biggest annual rally in five years as geopolitical tensions and extreme weather disrupted supplies, raising the risk of faster food inflation in the new year.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-30/war-extreme-weather-put-crops-on-track-for-best-year-since-2021",
-  "published": "2026-12-30T06:00:00+00:00",
-  "seen": "2026-12-30T07:57:09+00:00"
- },
- {
-  "id": "af9060d844eb",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Yen’s Sudden Spike Puts Traders on Alert for Intervention",
-  "teaser": "The yen spiked, strengthening briefly as much as 0.4% against the dollar in thin year-end trading on Wednesday, briefly fueling speculation that Japanese authorities had intervened to support the currency.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-30/yen-s-sudden-spike-puts-traders-on-alert-for-intervention",
-  "published": "2026-12-30T05:37:19+00:00",
-  "seen": "2026-12-30T05:45:40+00:00"
- },
- {
-  "id": "7a79562df5dc",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "China Curbs ‘Cash-for-Clunkers’ Subsidy, Showing Stimulus Limits",
-  "teaser": "China plans to scale back the range of goods covered by its flagship consumer subsidy program, underscoring the limits of the stimulus effort as its impact on economic growth wanes.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-30/china-curbs-cash-for-clunkers-subsidy-showing-stimulus-limits",
-  "published": "2026-12-30T05:12:39+00:00",
-  "seen": "2026-12-30T05:45:40+00:00"
- },
- {
-  "id": "c1bd872a1b4a",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Panama President Pushes Back on Trump's Canal Remark",
-  "teaser": "“The canal is Panamanian and will continue to be Panamanian.” Panama’s President José Raúl Mulino pushed back after Trump mused that the Latin American country had bought the Panama Canal for $1 and “made perhaps the greatest real estate deal in history.” (Source: Bloomberg)",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-30/panama-president-pushes-back-on-trump-s-canal-remark-video",
-  "published": "2026-12-30T05:08:10+00:00",
-  "seen": "2026-12-30T05:45:40+00:00"
  }
 ]
