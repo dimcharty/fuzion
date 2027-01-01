@@ -1,5 +1,60 @@
 [
  {
+  "id": "a8ba9b38e38f",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "RBI Chief Sees Limited Hit to India’s Growth From Rate Hike",
+  "teaser": "India’s economy is strong enough to withstand December’s jumbo interest-rate hike, Reserve Bank of India Governor Sanjay Malhotra said, downplaying concerns about a slowdown.",
+  "link": "https://www.bloomberg.com/news/articles/2027-01-01/rbi-chief-sees-limited-hit-to-india-s-growth-from-rate-hike",
+  "published": "2027-01-01T03:11:59+00:00",
+  "seen": "2027-01-01T04:30:20+00:00"
+ },
+ {
+  "id": "5e074ac047e1",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Trump says ‘nothing imminent’ on Iran",
+  "teaser": "Oil prices rose on Thursday on speculation that the US is planning fresh strikes",
+  "link": "https://www.ft.com/content/5f3fc329-58a8-4fd6-bba2-ca1a603dd800",
+  "published": "2027-01-01T02:55:23+00:00",
+  "seen": "2027-01-01T04:30:20+00:00"
+ },
+ {
+  "id": "489037bc4302",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "How the Global Economy Powered Right Through a Historic Oil Shock",
+  "teaser": "Decades of efficiency gains have cushioned companies and consumers from history’s biggest oil shock.",
+  "link": "https://www.wsj.com/business/energy-oil/how-the-global-economy-powered-right-through-a-historic-oil-shock-3108f10b?mod=rss_markets_main",
+  "published": "2027-01-01T02:00:00+00:00",
+  "seen": "2027-01-01T04:30:20+00:00"
+ },
+ {
+  "id": "cf4c31b1a707",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Ricardo Martinelli, Ex-President of Panama, Convicted in Odebrecht Graft Case",
+  "teaser": "A criminal court in Panama convicted former President Ricardo Martinelli of money laundering in a corruption case centered on a decade-old bribery scandal involving Brazilian construction company Odebrecht.",
+  "link": "https://www.bloomberg.com/news/articles/2027-01-01/ricardo-martinelli-ex-president-of-panama-convicted-odebrecht-graft-case",
+  "published": "2027-01-01T01:23:40+00:00",
+  "seen": "2027-01-01T04:30:20+00:00"
+ },
+ {
+  "id": "5427d288da25",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Why China is worried about AI’s encryption threat",
+  "teaser": "Alarm bells in Beijing follow unexpected strength in cryptographic research shown by MiniMax’s latest model",
+  "link": "https://www.ft.com/content/62a58427-9b1d-4b9e-b87a-68a6b61a485e?syn-25a6b1a6=1",
+  "published": "2027-01-01T01:00:17+00:00",
+  "seen": "2027-01-01T04:30:20+00:00"
+ },
+ {
   "id": "921d8fc170dc",
   "source": "Bloomberg",
   "lang": "en",
@@ -3243,60 +3298,5 @@
   "link": "https://www.wsj.com/finance/commodities-futures/gold-muted-market-appears-unmoved-by-u-s-strike-on-cuba-de7d2ee0?mod=rss_markets_main",
   "published": "2026-12-30T01:11:00+00:00",
   "seen": "2026-12-30T04:30:32+00:00"
- },
- {
-  "id": "4b51ee8e75c0",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "Nikkei Falls 0.2%, Dragged by Chip Stocks",
-  "teaser": "The Nikkei Stock Average was down 0.2% in early trade as declines in chip-related shares offset gains in auto stocks.",
-  "link": "https://www.wsj.com/finance/stocks/nikkei-falls-0-2-dragged-by-chip-stocks-49aff768?mod=rss_markets_main",
-  "published": "2026-12-30T01:07:00+00:00",
-  "seen": "2026-12-30T04:30:32+00:00"
- },
- {
-  "id": "109b5742ff54",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Modi’s Political Comeback Faces a Crucial Electoral Test in 2027",
-  "teaser": "Indian Prime Minister Narendra Modi is entering 2027 with a political resurgence that seemed unlikely just a few months ago.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-30/modi-s-political-comeback-faces-a-crucial-electoral-test-in-2027",
-  "published": "2026-12-30T01:00:00+00:00",
-  "seen": "2026-12-30T04:30:32+00:00"
- },
- {
-  "id": "f14e291fce5b",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "Is a $100,000-a-Year College Degree Worth It? How One Family Made the Decision",
-  "teaser": "Parents are focusing on return on investment, but many want to give their kids the last word.",
-  "link": "https://www.wsj.com/personal-finance/is-a-100-000-a-year-college-degree-worth-it-how-one-family-made-the-decision-96efc342?mod=rss_markets_main",
-  "published": "2026-12-30T00:00:00+00:00",
-  "seen": "2026-12-30T16:10:15+00:00"
- },
- {
-  "id": "9ca0edcb8af1",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Dollar Caps Best Year Since 2024 as Investors Bet on More Gains",
-  "teaser": "The dollar is wrapping up its best year since 2024 and investors are positioned for more gains ahead on expectations of a hawkish Federal Reserve and strong economic growth.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-29/dollar-caps-best-year-since-2024-as-investors-bet-on-more-gains",
-  "published": "2026-12-29T23:57:14+00:00",
-  "seen": "2026-12-30T00:30:39+00:00"
- },
- {
-  "id": "4e17db8634f3",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Gold Holds Decline as Treasury Yields Climb on Inflation Risk",
-  "teaser": "Gold held a decline, after concerns over the fiscal and inflationary impact of US airstrikes against Cuba pushed Treasury yields higher.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-29/gold-holds-decline-as-treasury-yields-climb-on-inflation-risk",
-  "published": "2026-12-29T23:32:32+00:00",
-  "seen": "2026-12-30T00:30:39+00:00"
  }
 ]
