@@ -1870,6 +1870,17 @@
   "seen": "2026-12-31T00:30:45+00:00"
  },
  {
+  "id": "523f52221df3",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "WSJ Dollar Index Rises 0.08% to 100.87",
+  "teaser": "The WSJ Dollar Index rose 0.1%, up for three consecutive trading days.",
+  "link": "https://www.wsj.com/finance/currencies/bearish-bets-add-to-pressure-on-euro-195afec0?mod=rss_markets_main",
+  "published": "2026-12-30T22:28:00+00:00",
+  "seen": "2027-01-01T08:30:35+00:00"
+ },
+ {
   "id": "96a1ad647023",
   "source": "Financial Times",
   "lang": "en",
@@ -3286,17 +3297,6 @@
   "teaser": "Two Chinese chip suppliers capped Hong Kong’s biggest year for initial public offerings since 2010 with blockbuster trading debuts.",
   "link": "https://www.bloomberg.com/news/articles/2026-12-30/chinese-chip-suppliers-pop-more-than-100-in-hong-kong-debuts",
   "published": "2026-12-30T03:41:36+00:00",
-  "seen": "2026-12-30T04:30:32+00:00"
- },
- {
-  "id": "34ced1ba06d0",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Hong Kong Tech Stocks Tumble as Year-Old IPO Lockups Expire",
-  "teaser": "A wave of lockup expirations triggered steep selloffs in three Hong Kong-listed technology stocks on Tuesday, when early backers gained the right to cash out roughly a year after their initial public offerings.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-30/hong-kong-tech-stocks-tumble-as-year-old-ipo-lockups-expire",
-  "published": "2026-12-30T03:31:19+00:00",
   "seen": "2026-12-30T04:30:32+00:00"
  }
 ]
