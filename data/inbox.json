@@ -1,5 +1,115 @@
 [
  {
+  "id": "921d8fc170dc",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "How the Stock Market Crash in ’87 Led to a Marriage Proposal",
+  "teaser": "Chief economist Lou Crandall recalls the day he saw the stock market crash in 1987 and how that led him to propose to his wife. Listen to his full conversation on this episode of Odd Lots with Tracy Alloway and Joe Wiesenthal. (Source: Bloomberg)",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-31/how-the-stock-market-crash-in-87-led-to-a-marriage-proposal",
+  "published": "2026-12-31T23:00:05+00:00",
+  "seen": "2027-01-01T00:30:20+00:00"
+ },
+ {
+  "id": "b38cb95eda65",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "Canada Advised Stashing Emergency Cash. Then Came a Record Dash to the Bank.",
+  "teaser": "Dollars in circulation surged after Ottawa advised keeping cash in case of AI-assisted cyberattacks on financial firms.",
+  "link": "https://www.wsj.com/finance/banking/canada-advised-stashing-emergency-cash-then-came-a-record-dash-to-the-bank-38d04fc8?mod=rss_markets_main",
+  "published": "2026-12-31T22:14:00+00:00",
+  "seen": "2027-01-01T00:30:20+00:00"
+ },
+ {
+  "id": "c850d674d4b8",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "Markets Cap a Tumultuous Year With a New Bout of Uncertainty",
+  "teaser": "Oil’s global benchmark price ends up 48% for the year, as Nasdaq closes more than 11% lower than its October high.",
+  "link": "https://www.wsj.com/finance/commodities-futures/markets-cap-a-tumultuous-year-with-a-new-bout-of-uncertainty-c137be26?mod=rss_markets_main",
+  "published": "2026-12-31T22:04:00+00:00",
+  "seen": "2027-01-01T00:30:20+00:00"
+ },
+ {
+  "id": "dc00a67b7826",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Spread-Your-Bets Investing Again Trails Stocks in Volatile Year",
+  "teaser": "The “bear market in diversification” continues to live up to its name.",
+  "link": "https://www.bloomberg.com/news/articles/2026-12-31/spread-your-bets-investing-again-trails-stocks-in-volatile-year",
+  "published": "2026-12-31T21:44:04+00:00",
+  "seen": "2027-01-01T00:30:20+00:00"
+ },
+ {
+  "id": "ec9d008453e7",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Stocks Slide as Oil Surges on Fresh War Worries",
+  "teaser": "US stocks and Treasuries tumbled as crude oil climbed on the last day of the year, with tensions in the Middle East, doubts over the technology sector and potential Federal Reserve interest-rate hikes clouding the outlook for 2027. The S&P 500 Index fell 0.9% to notch a…",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-31/stocks-slide-as-oil-surges-on-fresh-war-worries-video",
+  "published": "2026-12-31T21:42:53+00:00",
+  "seen": "2027-01-01T00:30:20+00:00"
+ },
+ {
+  "id": "205535be485b",
+  "source": "The Wall Street Journal",
+  "lang": "en",
+  "weight": 10,
+  "title": "U.S. Stocks Slide as Rising Iran Tensions End Year on Dour Note",
+  "teaser": "U.S. stocks fell on the final day of the year after news of potential new strikes on Iran pushed up oil prices and heightened concerns about more interest-rate hikes.",
+  "link": "https://www.wsj.com/finance/stocks/u-s-stocks-slide-as-rising-iran-tensions-end-year-on-dour-note-46cd863a?mod=rss_markets_main",
+  "published": "2026-12-31T21:26:00+00:00",
+  "seen": "2027-01-01T00:30:20+00:00"
+ },
+ {
+  "id": "ab2f5792efce",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "US stocks post slim gains in worst year since 2022",
+  "teaser": "Rising interest rates and worries over AI spending have brought a storming rally to a screeching halt",
+  "link": "https://www.ft.com/content/7c30454e-41ca-47d1-a855-e5093e6a6459?syn-25a6b1a6=1",
+  "published": "2026-12-31T21:03:17+00:00",
+  "seen": "2027-01-01T00:30:20+00:00"
+ },
+ {
+  "id": "25b09a2bd3ac",
+  "source": "MarketWatch",
+  "lang": "en",
+  "weight": 6,
+  "title": "Social Security’s future, Dolly Parton’s estate and college kids moving into retirement communities: Here are the most popular retirement stories of 2026",
+  "teaser": "Readers wanted to know about filing taxes and the issues bubbling with Medicare Advantage and Social Security",
+  "link": "https://www.marketwatch.com/story/social-securitys-future-dolly-partons-estate-and-college-kids-moving-into-retirement-communities-here-are-the-most-popular-retirement-stories-of-2026-f25492fd?mod=mw_rss_topstories",
+  "published": "2026-12-31T20:59:00+00:00",
+  "seen": "2027-01-01T00:30:20+00:00"
+ },
+ {
+  "id": "1c4d8612b13d",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "'Concerned' Over Trump's Pressure on AI Trade, says Gary Gensler",
+  "teaser": "The S&P 500 is on track for a historically weak year-end. The gauge was down about 1.5% month-to-date as of midday; if it closes out the month with a decline, it will be the first time the S&P 500 dropped in September, October, November and December in data back to 1941.…",
+  "link": "https://www.bloomberg.com/news/videos/2026-12-31/gary-gensler-concerned-about-trump-s-pressure-on-ai-video",
+  "published": "2026-12-31T20:43:19+00:00",
+  "seen": "2027-01-01T00:30:20+00:00"
+ },
+ {
+  "id": "02f2f3cc4469",
+  "source": "MarketWatch",
+  "lang": "en",
+  "weight": 6,
+  "title": "Nvidia’s stock just had its worst year since 2022. Why analysts are betting on a big 2027 comeback.",
+  "teaser": "The chip maker has been weighed down by concerns over competition and a national-security scandal — but Nvidia’s recent moves could be enough to turn the tide.",
+  "link": "https://www.marketwatch.com/story/nvidias-stock-is-having-its-worst-year-since-2022-why-analysts-are-betting-on-a-big-2027-comeback-74e95c28?mod=mw_rss_topstories",
+  "published": "2026-12-31T20:35:00+00:00",
+  "seen": "2027-01-01T00:30:20+00:00"
+ },
+ {
   "id": "4c999753e326",
   "source": "Bloomberg",
   "lang": "en",
@@ -3188,115 +3298,5 @@
   "link": "https://www.bloomberg.com/news/articles/2026-12-29/gold-holds-decline-as-treasury-yields-climb-on-inflation-risk",
   "published": "2026-12-29T23:32:32+00:00",
   "seen": "2026-12-30T00:30:39+00:00"
- },
- {
-  "id": "03ef585309ff",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Latest Oil Market News and Analysis for Dec. 30",
-  "teaser": "Oil steadied as traders tracked tensions in the Middle East, and an industry report showed a substantial rise in US stockpiles.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-29/latest-oil-market-news-and-analysis-for-dec-30",
-  "published": "2026-12-29T23:13:09+00:00",
-  "seen": "2026-12-30T00:30:39+00:00"
- },
- {
-  "id": "349674d7857b",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "AI’s top CEOs to face off with new Democratic-led Congress. Why more safety rules could benefit Big Tech.",
-  "teaser": "Some experts see the coming hearings as just ‘political theater,’ while others say new AI safety regulations could actually help Big Tech by raising costs for their rivals.",
-  "link": "https://www.marketwatch.com/story/ais-top-ceos-to-face-off-with-new-democratic-led-congress-why-more-safety-rules-could-benefit-big-tech-4a8c995d?mod=mw_rss_topstories",
-  "published": "2026-12-29T23:11:00+00:00",
-  "seen": "2026-12-30T00:30:39+00:00"
- },
- {
-  "id": "f491e3990e26",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Selling fast access to Trump’s Truth Social posts probably unconstitutional, judge says",
-  "teaser": "Court says letting Wall Street firms pay $100,000 a month for preferential access to market-moving posts is probably against the law",
-  "link": "https://www.ft.com/content/6b075cd8-0712-4931-a827-9a994b77deb9?syn-25a6b1a6=1",
-  "published": "2026-12-29T23:02:55+00:00",
-  "seen": "2026-12-30T00:30:39+00:00"
- },
- {
-  "id": "68c08cb141cd",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Canadian miner with Trump-linked investor seeks to restart operations in Cuba",
-  "teaser": "Sherritt International’s interim chief executive says group is eyeing approval from the US Treasury ‘as soon as possible’",
-  "link": "https://www.ft.com/content/c4c3cae5-9b4b-4a4f-88e0-4d55421353e8?syn-25a6b1a6=1",
-  "published": "2026-12-29T22:53:18+00:00",
-  "seen": "2026-12-30T00:30:39+00:00"
- },
- {
-  "id": "dd5edb4a72e6",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "WSJ Dollar Index Rises 0.19% to 100.78",
-  "teaser": "The WSJ Dollar Index rose 0.2%, up for two consecutive trading days.",
-  "link": "https://www.wsj.com/finance/currencies/asian-currencies-consolidate-as-traders-assess-u-s-strike-on-cuba-0079af17?mod=rss_markets_main",
-  "published": "2026-12-29T22:46:00+00:00",
-  "seen": "2026-12-31T11:01:30+00:00"
- },
- {
-  "id": "f4f36ccff2fd",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Asian Equities Decline, Treasuries Hold Losses: Markets Wrap",
-  "teaser": "Asian stocks declined, tracking losses on Wall Street after the prospect of US curbs on artificial intelligence model developers to address cybersecurity risks revived doubts about the durability of one of the year’s hottest trades. Treasuries held their losses.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-29/stock-market-today-dow-s-p-live-updates",
-  "published": "2026-12-29T22:20:55+00:00",
-  "seen": "2026-12-30T00:30:39+00:00"
- },
- {
-  "id": "36afc4208762",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "U.S. Stocks Fall Amid Higher Treasury Yields, Light Trading",
-  "teaser": "U.S. stocks declined as Treasury yields rose and trading remained light in the final week of the year.",
-  "link": "https://www.wsj.com/finance/stocks/u-s-stocks-fall-amid-higher-treasury-yields-light-trading-5c830d1b?mod=rss_markets_main",
-  "published": "2026-12-29T21:35:00+00:00",
-  "seen": "2026-12-30T00:30:39+00:00"
- },
- {
-  "id": "44703eabc9ac",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Fed May Have to Push Rates Above Neutral, Fidelity's Timmer Says",
-  "teaser": "Jurrien Timmer, director of global macro at Fidelity, says inflation has remained above the Fed’s 2% target for years and appears entrenched around 3%, making it likely consumers will continue to face higher costs. Speaking on \"Bloomberg Markets,\" Timmer argues even two…",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-29/fed-may-have-to-push-rates-above-neutral-timmer-says-video",
-  "published": "2026-12-29T20:47:51+00:00",
-  "seen": "2026-12-30T00:30:39+00:00"
- },
- {
-  "id": "39663d5b101b",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "Dow and S&P 500 are on track for their first ‘death crosses’ since April 2025",
-  "teaser": "The ‘death cross’ is more often than not a lagging indicator. But it is still worth watching, analysts say.",
-  "link": "https://www.marketwatch.com/story/dow-and-s-p-500-are-on-track-for-their-first-death-crosses-since-april-2025-6021fc3f?mod=mw_rss_topstories",
-  "published": "2026-12-29T19:41:00+00:00",
-  "seen": "2026-12-29T20:30:19+00:00"
- },
- {
-  "id": "18ff1262d2f0",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Top luxury customers ‘must have some kind of illness’, Kering chief says at Gucci event",
-  "teaser": "Remarks by Luca de Meo could increase pressure on the company as it battles to win back wealthy shoppers",
-  "link": "https://www.ft.com/content/eac99125-9dc8-45e6-86ef-34589685a4b7?syn-25a6b1a6=1",
-  "published": "2026-12-29T19:28:17+00:00",
-  "seen": "2026-12-29T20:30:19+00:00"
  }
 ]
