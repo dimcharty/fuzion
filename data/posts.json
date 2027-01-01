@@ -1,5 +1,36 @@
 [
  {
+  "id": "digest-2027-01-01",
+  "kind": "digest",
+  "category": "digest",
+  "title_uk": "Ранковий дайджест: 1 січня",
+  "summary_uk": "Три головні події фінансового світу за минулу добу.",
+  "source": "Fuzion Societe",
+  "link": "https://t.me/fuzionsoc",
+  "items": [
+   {
+    "title_uk": "Нафта дорожчає: Трамп розглядає нові удари по Ірану",
+    "summary_uk": "Ціни на нафту пішли вгору, бо президент США зважує військові дії проти Ірану, хоча остаточного рішення ще не ухвалив.",
+    "source": "Financial Times",
+    "link": "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893?syn-25a6b1a6=1"
+   },
+   {
+    "title_uk": "Мідь подорожчала після нового мита США",
+    "summary_uk": "Ціни на мідь стрибнули після того, як США запровадили 15-відсоткове мито на імпорт рафінованого металу.",
+    "source": "The Wall Street Journal",
+    "link": "https://www.wsj.com/finance/commodities-futures/copper-jumps-after-u-s-imposes-new-tariff-ac47ca50?mod=rss_markets_main"
+   },
+   {
+    "title_uk": "Дохідність 10-річних облігацій США вперше за 25 років вище 5%",
+    "summary_uk": "Дохідність десятирічних держоблігацій США, ймовірно, завершить рік вище 5% — уперше з 2001 року.",
+    "source": "Bloomberg",
+    "link": "https://www.bloomberg.com/news/newsletters/2026-12-31/us-10-year-treasury-yields-set-to-end-year-above-5-for-first-time-in-25-years"
+   }
+  ],
+  "published": "2027-01-01T05:45:27+00:00",
+  "added": "2027-01-01T05:45:27+00:00"
+ },
+ {
   "id": "4cf03c393bc0",
   "source": "Економічна правда",
   "link": "https://epravda.com.ua/biznes/sud-styagnuv-z-rosiji-402-67-mln-grn-na-korist-kinnogo-zavodu-kentavr-829300/",
@@ -1250,16 +1281,6 @@
   "summary_uk": "Частина нафтопереробників Азії веде переговори з близькосхідними виробниками про кращі гарантії в довгострокових контрактах на 2027 рік. Причина — потрясіння на ринку через війну США з Іраном; переговори тривають в останні дні перед кінцем року.",
   "category": "energy",
   "published": "2026-12-28T05:36:29+00:00",
-  "added": "2026-12-28T12:30:13+00:00"
- },
- {
-  "id": "22805becd76b",
-  "source": "Financial Times",
-  "link": "https://www.ft.com/content/505f737a-3daa-4140-83c4-b9749207d811?syn-25a6b1a6=1",
-  "title_uk": "Сінгапур висунув обвинувачення Megaspeed через передачу чипів Nvidia",
-  "summary_uk": "Влада Сінгапуру вперше порушила кримінальну справу проти хмарної компанії Megaspeed, яку підозрюють у сприянні контрабанді чипів Nvidia до Китаю. Суд надав компанії на її прохання вісім тижнів до наступного засідання, тож справа продовжиться в лютому.",
-  "category": "companies",
-  "published": "2026-12-28T05:54:20+00:00",
   "added": "2026-12-28T12:30:13+00:00"
  }
 ]
