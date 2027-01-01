@@ -1,5 +1,38 @@
 [
  {
+  "id": "e9fc06b78884",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "US launches new strikes on Iran",
+  "teaser": "Donald Trump says Washington has launched missile, aerial and drone attacks",
+  "link": "https://www.ft.com/content/374f9b50-d1ec-422e-ad4b-47c06352010b",
+  "published": "2027-01-01T23:14:46+00:00",
+  "seen": "2027-01-01T23:42:55+00:00"
+ },
+ {
+  "id": "aaa999f5e4c0",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "US Launches Missile and Drone Strikes in Iran, Trump Says",
+  "teaser": "The US launched missile and drone strikes against multiple targets in Iran in an attack “the likes of which has rarely been seen in the Modern Day Military Era,” President Donald Trump said Friday. Israel said it also participated in the strikes.",
+  "link": "https://www.bloomberg.com/news/articles/2027-01-01/us-israel-launch-major-strikes-against-iran-axios",
+  "published": "2027-01-01T22:49:36+00:00",
+  "seen": "2027-01-01T23:42:55+00:00"
+ },
+ {
+  "id": "33d0fcba0c0f",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Odd Lots: The Story of the Year That Was Overblown",
+  "teaser": "What’s the one story that was predicted to be the biggest headline of the year but fizzled out? Tracy Alloway and Joe Weisenthal weigh in on the annual Odd Lots AMA episode. Tune in wherever you get your podcasts (Source: Bloomberg)",
+  "link": "https://www.bloomberg.com/news/videos/2027-01-01/odd-lots-the-story-of-the-year-that-was-overblown",
+  "published": "2027-01-01T20:30:26+00:00",
+  "seen": "2027-01-01T23:42:55+00:00"
+ },
+ {
   "id": "f3bfaa25a587",
   "source": "Financial Times",
   "lang": "en",
@@ -3265,38 +3298,5 @@
   "link": "https://www.bloomberg.com/news/articles/2026-12-30/reckitt-settles-most-baby-formula-claims-for-up-to-425-million",
   "published": "2026-12-30T08:16:10+00:00",
   "seen": "2026-12-30T08:30:34+00:00"
- },
- {
-  "id": "0f779d45f08b",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Turkey Tweaks Free-Float Rules to Appease MSCI, Protect Status",
-  "teaser": "Turkey’s market regulator introduced additional disclosure requirements for listed companies in a bid to address global index provider MSCI Inc.’s concerns over ownership transparency.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-30/turkey-tweaks-free-float-rules-to-appease-msci-protect-status",
-  "published": "2026-12-30T08:01:47+00:00",
-  "seen": "2026-12-30T08:30:34+00:00"
- },
- {
-  "id": "4ec2ede5deee",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Why Japan Is on Investors’ Radar for 2027 (Video)",
-  "teaser": "",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-30/why-japan-is-on-investors-radar-for-2027-video",
-  "published": "2026-12-30T07:55:39+00:00",
-  "seen": "2026-12-30T07:57:09+00:00"
- },
- {
-  "id": "a8d504dd8357",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "South Africa Needs Another $715 Million for Student Funding",
-  "teaser": "South Africa’s government needs to find 12.8 billion rand ($715 million) in its budget to finance the state student-funding program for 2027.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-30/south-africa-needs-another-715-million-for-student-funding",
-  "published": "2026-12-30T07:25:48+00:00",
-  "seen": "2026-12-30T07:57:09+00:00"
  }
 ]
