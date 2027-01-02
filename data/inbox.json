@@ -1,5 +1,49 @@
 [
  {
+  "id": "a495198ebe8e",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "US, Israel Reignite Iran Conflict: What We Know So Far",
+  "teaser": "The US and Israel launched fresh airstrikes across Iran, plunging the region back into turmoil and reigniting a conflict that had failed to force the government in Tehran to capitulate after nearly a year. President Donald Trump said the US had hit Iran in a “missile, aerial,…",
+  "link": "https://www.bloomberg.com/news/videos/2027-01-02/us-israel-reignite-iran-conflict-what-we-know-so-far-video",
+  "published": "2027-01-02T05:54:27+00:00",
+  "seen": "2027-01-02T06:27:14+00:00"
+ },
+ {
+  "id": "04a6ef353626",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Indonesia’s Prabowo to Visit Ambani’s Refinery for Fuel Talks",
+  "teaser": "Indonesian President Prabowo Subianto plans to visit billionaire Mukesh Ambani’s refinery complex in western India this month as Southeast Asia’s largest economy seeks to secure fuel supplies and deepen economic ties with New Delhi, according to people familiar with the matter.",
+  "link": "https://www.bloomberg.com/news/articles/2027-01-02/indonesia-s-prabowo-to-visit-ambani-s-refinery-for-fuel-talks",
+  "published": "2027-01-02T05:54:12+00:00",
+  "seen": "2027-01-02T06:27:14+00:00"
+ },
+ {
+  "id": "2bad2e510d35",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "UAE Partially Closes Airspace as Fresh Iran Conflict Breaks Out",
+  "teaser": "The United Arab Emirates partially closed its airspace to commercial aircraft for the first time in several months after renewed US and Israel strikes across Iran overnight prompted retaliatory attacks by the Islamic republic.",
+  "link": "https://www.bloomberg.com/news/articles/2027-01-02/uae-partially-closes-airspace-as-fresh-iran-conflict-breaks-out",
+  "published": "2027-01-02T05:41:13+00:00",
+  "seen": "2027-01-02T06:27:14+00:00"
+ },
+ {
+  "id": "3f7900e3fffe",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Iran Threatens Gulf Oil Ports After Renewed US-Israel Attack",
+  "teaser": "Iran said it was banning oil tankers from loading in and around the Persian Gulf and would target ports that violate the directive, escalating the risk for shipping in the region following fresh airstrikes that plunged the region back into crisis.",
+  "link": "https://www.bloomberg.com/news/articles/2027-01-02/iran-says-will-target-gulf-oil-terminals-if-ship-dock-after-5pm",
+  "published": "2027-01-02T05:25:12+00:00",
+  "seen": "2027-01-02T06:27:14+00:00"
+ },
+ {
   "id": "c3e6632d9e81",
   "source": "Financial Times",
   "lang": "en",
@@ -3253,50 +3297,6 @@
   "teaser": "U.S. stock futures were little moved and longer-dated Treasury yields rose ahead of the publication of minutes from the Fed’s December policy meeting later Wednesday.",
   "link": "https://www.wsj.com/finance/stocks/stock-futures-steady-as-investors-look-to-fed-minutes-1e53561c?mod=rss_markets_main",
   "published": "2026-12-30T12:17:00+00:00",
-  "seen": "2026-12-30T12:30:29+00:00"
- },
- {
-  "id": "6497ee21e8c1",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "Wall Street faces two ‘death crosses.’ Can Santa Claus still deliver a rally?",
-  "teaser": "The S&P 500 and Dow saw their first ‘death crosses’ since April 2025 — but is an end-of-year rally out of reach? Plus, why Wall Street isn’t giving up on Aptiv.",
-  "link": "https://www.marketwatch.com/story/wall-street-faces-two-death-crosses-can-santa-claus-still-deliver-a-rally-9c23e60d?mod=mw_rss_topstories",
-  "published": "2026-12-30T12:01:00+00:00",
-  "seen": "2026-12-30T12:30:29+00:00"
- },
- {
-  "id": "719b42c8a754",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "The SpaceX ‘safety net’ is gone. Now Tesla has to turn hype into reality.",
-  "teaser": "In 2027, investors will be looking for Tesla to achieve milestones and not just bank on a nice “narrative.”",
-  "link": "https://www.marketwatch.com/story/the-spacex-safety-net-is-gone-now-tesla-has-to-turn-hype-into-reality-e88ab099?mod=mw_rss_topstories",
-  "published": "2026-12-30T12:00:00+00:00",
-  "seen": "2026-12-30T12:30:29+00:00"
- },
- {
-  "id": "e2488e085e97",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Germany blames Russia for foiled arson attack on key defence supplier",
-  "teaser": "Prosecutors say Moscow instructed two Latvian citizens to place explosives near a drone components manufacturer earlier this month",
-  "link": "https://www.ft.com/content/057767b7-7e3d-4bc8-ad5b-579c58d4658d?syn-25a6b1a6=1",
-  "published": "2026-12-30T11:51:18+00:00",
-  "seen": "2026-12-30T12:30:29+00:00"
- },
- {
-  "id": "95d7c0dba1f5",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "The Fed may be finished hiking sooner than markets think. Why this strategist sees a dovish pivot coming.",
-  "teaser": "Tom Lee forecast the Federal Reserve becoming neutral in 2027 before starting to loosen monetary policy.",
-  "link": "https://www.marketwatch.com/story/the-fed-may-be-finished-hiking-sooner-than-markets-think-why-this-strategist-sees-a-dovish-pivot-coming-ef6173a3?mod=mw_rss_topstories",
-  "published": "2026-12-30T11:47:00+00:00",
   "seen": "2026-12-30T12:30:29+00:00"
  }
 ]
