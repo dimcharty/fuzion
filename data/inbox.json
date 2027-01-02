@@ -1,5 +1,115 @@
 [
  {
+  "id": "c3e6632d9e81",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Trump’s $12bn critical minerals scheme struggles to land import deals",
+  "teaser": "Project Vault has had limited impact on metals markets despite worry over strategic supplies",
+  "link": "https://www.ft.com/content/bffc22de-4530-4c97-9213-6dac391d81a5?syn-25a6b1a6=1",
+  "published": "2027-01-02T05:00:21+00:00",
+  "seen": "2027-01-02T05:45:48+00:00"
+ },
+ {
+  "id": "906249336af3",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Penguin Random House owner targets AI earnings boost",
+  "teaser": "Bertelsmann’s outgoing CEO Thomas Rabe expects the technology to deliver huge cost savings",
+  "link": "https://www.ft.com/content/03e12bbd-3c16-4a2f-9e9b-d9ab84cca79f?syn-25a6b1a6=1",
+  "published": "2027-01-02T05:00:20+00:00",
+  "seen": "2027-01-02T05:45:48+00:00"
+ },
+ {
+  "id": "43386e39f9de",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Western brands confront new reality in China",
+  "teaser": "Multinationals grapple with rising domestic competition, a sluggish economy and far more discerning customers",
+  "link": "https://www.ft.com/content/c063dd3b-804a-4a0e-bfba-290677cf3e12?syn-25a6b1a6=1",
+  "published": "2027-01-02T05:00:10+00:00",
+  "seen": "2027-01-02T05:45:48+00:00"
+ },
+ {
+  "id": "d10beda0b88c",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Brussels set to shake up EU copyright laws for the age of AI",
+  "teaser": "The European Commission is planning a review of the bloc’s legislation to ensure publishers, musicians and other rights holders get a fair deal",
+  "link": "https://www.ft.com/content/cdfa4334-6bc9-40e4-bce1-748165357bf0?syn-25a6b1a6=1",
+  "published": "2027-01-02T05:00:10+00:00",
+  "seen": "2027-01-02T05:45:48+00:00"
+ },
+ {
+  "id": "8f07328f119d",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Trump pins legacy on revival of Iran war",
+  "teaser": "President defies public opposition to conflict with sweeping new offensive days before Democrats take power on Capitol Hill",
+  "link": "https://www.ft.com/content/b7d2e8a5-a02a-42ac-a1dd-1584455cd311?syn-25a6b1a6=1",
+  "published": "2027-01-02T04:08:13+00:00",
+  "seen": "2027-01-02T05:45:48+00:00"
+ },
+ {
+  "id": "8c16662357a9",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Asian Stocks to Face Pressure, Dollar May Gain on Iran: Analysts",
+  "teaser": "Asian stocks are expected to face a selloff when they open on Monday after the latest US-Israel attack on Iran, and the impact of the strike on the oil market is likely to determine the duration and intensity of the retreat, according to analysts.",
+  "link": "https://www.bloomberg.com/news/articles/2027-01-02/asian-stocks-to-face-pressure-dollar-may-gain-on-iran-analysts",
+  "published": "2027-01-02T04:07:10+00:00",
+  "seen": "2027-01-02T05:45:48+00:00"
+ },
+ {
+  "id": "9031d69a9f2d",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Congress vs Trump",
+  "teaser": "From Iran to impeachment: the looming disputes between the Democrats and the president",
+  "link": "https://www.ft.com/content/6bc16f2a-7ec0-4594-aae4-815ec422362e",
+  "published": "2027-01-02T03:53:24+00:00",
+  "seen": "2027-01-02T05:45:48+00:00"
+ },
+ {
+  "id": "e30523b51a17",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Indian Airlines Face Disruptions as Iran Conflict Flares Up",
+  "teaser": "India’s two largest carriers, IndiGo and Air India Ltd., said Saturday that airspace restrictions amid renewed conflict in the Middle East were disrupting some of their international flight operations.",
+  "link": "https://www.bloomberg.com/news/articles/2027-01-02/indian-airlines-face-disruptions-as-iran-conflict-flares-up",
+  "published": "2027-01-02T03:45:19+00:00",
+  "seen": "2027-01-02T05:45:48+00:00"
+ },
+ {
+  "id": "5178acfc957b",
+  "source": "MarketWatch",
+  "lang": "en",
+  "weight": 6,
+  "title": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran",
+  "teaser": "Crude prices spiked on offshore platforms like Hyperliquid, even though U.S. markets were closed for the New Year’s Day holiday.",
+  "link": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories",
+  "published": "2027-01-02T02:26:00+00:00",
+  "seen": "2027-01-02T05:45:48+00:00"
+ },
+ {
+  "id": "5e6062b5245f",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "US and Israel Reignite Iran Conflict",
+  "teaser": "The US and Israel launched fresh airstrikes across Iran, reigniting a conflict that had thrust the region into turmoil but failed to force the government in Tehran to capitulate after nearly a year. (Source: Bloomberg)",
+  "link": "https://www.bloomberg.com/news/videos/2027-01-02/us-and-israel-reignite-iran-conflict-video",
+  "published": "2027-01-02T02:18:57+00:00",
+  "seen": "2027-01-02T05:45:48+00:00"
+ },
+ {
   "id": "e9fc06b78884",
   "source": "Financial Times",
   "lang": "en",
@@ -121,6 +231,17 @@
   "seen": "2027-01-01T17:28:37+00:00"
  },
  {
+  "id": "017117f84d3a",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "У Києві знову підвищили тарифи на воду, але не для населення",
+  "teaser": "З 1 січня 2027 року в Києві діють оновлені тарифи на послуги з централізованого водопостачання та водовідведення для підприємств.",
+  "link": "https://epravda.com.ua/infrastruktura/u-kiyevi-z-1-sichnya-2027-roku-zrosli-tarifi-na-vodu-dlya-biznesu-829316/",
+  "published": "2027-01-01T16:00:00+00:00",
+  "seen": "2027-01-02T05:45:48+00:00"
+ },
+ {
   "id": "99320bbb4101",
   "source": "Financial Times",
   "lang": "en",
@@ -141,6 +262,17 @@
   "link": "https://www.bloomberg.com/news/articles/2027-01-01/d-e-shaw-s-multistrategy-hedge-funds-soar-up-to-35-5-in-2026",
   "published": "2027-01-01T15:16:47+00:00",
   "seen": "2027-01-01T17:28:37+00:00"
+ },
+ {
+  "id": "c08038896371",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "В останній день 2026 року нафта підскочила на 7%: що сталося",
+  "teaser": "Нафта завершила 2026 рік черговим стрибком цін: в останній торговий день вони підскочили на тлі повідомлення про те, що США можуть відновити атаки на Іран, через що ринок підготувався до нових геополітичних потрясінь.",
+  "link": "https://epravda.com.ua/svit/cini-na-naftu-peretnuli-90-dol-cherez-rizik-atak-na-iran-829315/",
+  "published": "2027-01-01T14:55:00+00:00",
+  "seen": "2027-01-02T05:45:48+00:00"
  },
  {
   "id": "9cc645f86878",
@@ -165,6 +297,17 @@
   "seen": "2027-01-01T17:28:37+00:00"
  },
  {
+  "id": "f2069bc72903",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Бізнес покращив свої ділові очікування до рекорду для грудня – НБУ",
+  "teaser": "У грудні 2026 року індекс очікувань ділової активності (ІОДА) Нацбанку підвищився до 49.6 з 47.2 у листопаді.",
+  "link": "https://epravda.com.ua/biznes/ochikuvannya-biznesu-v-grudni-onovili-rekord-misyacya-nacbank-829314/",
+  "published": "2027-01-01T13:50:00+00:00",
+  "seen": "2027-01-02T05:45:48+00:00"
+ },
+ {
   "id": "fcd3ba61a920",
   "source": "Bloomberg",
   "lang": "en",
@@ -174,6 +317,17 @@
   "link": "https://www.bloomberg.com/news/articles/2027-01-01/ghana-picks-chinese-firm-to-build-3-billion-expressway",
   "published": "2027-01-01T13:44:10+00:00",
   "seen": "2027-01-01T17:28:37+00:00"
+ },
+ {
+  "id": "be45ffc0ec52",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Росія за рік атакувала об’єкти Нафтогазу понад 500 разів",
+  "teaser": "У 2026 році Росія атакувала об'єкти Групи Нафтогаз 506 разів – це більш ніж удвічі більше порівняно з 2025 роком.",
+  "link": "https://epravda.com.ua/energetika/rosiya-za-2026-rik-atakuvala-pidpriyemstva-naftogazu-506-raziv-829313/",
+  "published": "2027-01-01T12:45:00+00:00",
+  "seen": "2027-01-02T05:45:48+00:00"
  },
  {
   "id": "26eab27f9c7a",
@@ -187,6 +341,17 @@
   "seen": "2027-01-01T20:30:14+00:00"
  },
  {
+  "id": "bf300134fefa",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Хто відповідає, коли ШІ платить за нас",
+  "teaser": "Українські банки вже тестують платежі, які здійснюють ШІ-агенти, а Нацбанк затвердив Білу книгу про відповідальне використання штучного інтелекту. Проте вона не відповідає на ключове питання: коли технологічна компанія з ШІ-асистентом стає надавачем фінансових послуг і хто…",
+  "link": "https://epravda.com.ua/tehnologiji/agentniy-banking-i-shi-regulyuvannya-finansovogo-rinku-ukrajini-829306/",
+  "published": "2027-01-01T12:20:00+00:00",
+  "seen": "2027-01-02T05:45:48+00:00"
+ },
+ {
   "id": "1d420d354729",
   "source": "Bloomberg",
   "lang": "en",
@@ -196,6 +361,17 @@
   "link": "https://www.bloomberg.com/news/articles/2027-01-01/indian-companies-raise-33-9-billion-under-rbi-s-swap-window",
   "published": "2027-01-01T12:04:56+00:00",
   "seen": "2027-01-01T17:28:37+00:00"
+ },
+ {
+  "id": "345b1c4a039e",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Польща скоротила кількість дозволів для українських автоперевізників",
+  "teaser": "З 1 січня Польща обмежує кількість дозволів Європейської конференції міністрів транспорту на здійснення міжнародних автомобільних перевезень для компаній із третіх країн, зокрема України.",
+  "link": "https://epravda.com.ua/svit/polshcha-obmezhuye-dozvoli-yekmt-na-vantazhni-perevezennya-dlya-ukrajini-z-2027-829312/",
+  "published": "2027-01-01T11:55:00+00:00",
+  "seen": "2027-01-02T05:45:48+00:00"
  },
  {
   "id": "8da95c1ea2cf",
@@ -209,6 +385,17 @@
   "seen": "2027-01-01T17:28:37+00:00"
  },
  {
+  "id": "f74c609a2960",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "У ЄС набула чинності заборона імпорту російського СПГ",
+  "teaser": "З 1 січня набула чинності заборона імпорту російського скрапленого газу на території Європейського Союзу.",
+  "link": "https://epravda.com.ua/svit/yes-zaboronyaye-import-rosiyskogo-skraplenogo-gazu-reglament-ta-termini-829311/",
+  "published": "2027-01-01T11:23:00+00:00",
+  "seen": "2027-01-02T05:45:48+00:00"
+ },
+ {
   "id": "9b4f7b8553a5",
   "source": "Financial Times",
   "lang": "en",
@@ -218,6 +405,17 @@
   "link": "https://www.ft.com/content/470ddea8-5ff0-41c5-9807-4b1a2f30723d?syn-25a6b1a6=1",
   "published": "2027-01-01T11:17:08+00:00",
   "seen": "2027-01-01T17:28:37+00:00"
+ },
+ {
+  "id": "de72f74b8f97",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Трамп підвищив мита на автомобілі з Канади ще на 10%",
+  "teaser": "Президент США Дональд Трамп підвищив мита на канадські автомобілі ще на 10%, а також на запчастини до них, що розпочало нову ескалацію торгівельної війни між країнами.",
+  "link": "https://epravda.com.ua/svit/mita-ssha-na-kanadski-avtomobili-pidvishcheno-do-35-rishennya-trampa-829310/",
+  "published": "2027-01-01T10:36:00+00:00",
+  "seen": "2027-01-02T05:45:48+00:00"
  },
  {
   "id": "6cee9963e0ce",
@@ -242,6 +440,17 @@
   "seen": "2027-01-01T17:28:37+00:00"
  },
  {
+  "id": "f17d82eaba75",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "У Києві сталась аварія тепломережі по одному з проспектів: як організували об'їзд",
+  "teaser": "У Києві вночі 1 січня утворилось Пошкодження трубопроводу з витоком теплоносія назовні та провалля на проїжджій частині по просп. Лобановського. Подачу опалення тимчасово призупинили до 12 житлових будинків.",
+  "link": "https://epravda.com.ua/infrastruktura/teplomerezha-kiyeva-avariya-na-lobanovskogo-timchasove-vidklyuchennya-opalennya-829309/",
+  "published": "2027-01-01T09:48:00+00:00",
+  "seen": "2027-01-02T05:45:48+00:00"
+ },
+ {
   "id": "aee95da89803",
   "source": "Bloomberg",
   "lang": "en",
@@ -251,6 +460,39 @@
   "link": "https://www.bloomberg.com/news/articles/2027-01-01/the-odd-lots-2026-ama-episode",
   "published": "2027-01-01T09:00:17+00:00",
   "seen": "2027-01-01T17:28:37+00:00"
+ },
+ {
+  "id": "0fc4a987ec6e",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Без електроенергії через негоду більше 200 громад у двох областях – Міненерго",
+  "teaser": "У п'ятницю, 1 січня, графіки погодинних відключень діятимуть в окремих регіонах, але їх застосування залежатиме від поточної ситуації в енергосистемі.",
+  "link": "https://epravda.com.ua/energetika/energosistema-pogodinni-vidklyuchennya-ta-avariyni-vidnovlennya-elektroenergiji-829308/",
+  "published": "2027-01-01T08:54:00+00:00",
+  "seen": "2027-01-02T05:45:48+00:00"
+ },
+ {
+  "id": "0bd0c0689236",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "На Запоріжжі росіяни пошкодили інфраструктуру й будинки, є поранений",
+  "teaser": "Внаслідок російських атак на Запорізький район протягом доби, незважаючи на режим припинення вогню, поранено одну людину.",
+  "link": "https://epravda.com.ua/infrastruktura/vpliv-rosiyskih-atak-na-zaporizkiy-rayon-poshkodzhennya-infrastrukturi-829307/",
+  "published": "2027-01-01T08:00:00+00:00",
+  "seen": "2027-01-02T05:45:48+00:00"
+ },
+ {
+  "id": "a6883c24bff1",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Чому фермеру складно потрапити на полицю",
+  "teaser": "Держава і міжнародні донори виділяють мільярди на підтримку аграріїв, але питання збуту для малих фермерів лишається поза увагою. Великі мережі для них недоступні, а оптові ринки платять удвічі-втричі менше за роздрібну ціну.",
+  "link": "https://epravda.com.ua/biznes/derzhavna-pidtrimka-agrarijiv-finansuvannya-kanali-zbutu-iniciativi-829305/",
+  "published": "2027-01-01T07:20:00+00:00",
+  "seen": "2027-01-02T05:45:48+00:00"
  },
  {
   "id": "edb6b5c48d39",
@@ -361,6 +603,17 @@
   "link": "https://www.bloomberg.com/news/articles/2027-01-01/chinese-court-declares-evergrande-s-main-onshore-unit-bankrupt",
   "published": "2027-01-01T04:35:14+00:00",
   "seen": "2027-01-01T05:45:49+00:00"
+ },
+ {
+  "id": "f271ebff659a",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "В новий рік з новими податками: що у 2027-му зміниться для ФОПів, власників авто та продавців на OLX",
+  "teaser": "",
+  "link": "https://epravda.com.ua/finances/podatki-ta-opodatkuvannya-fop-dohodiv-i-mayna-v-ukrajini-z-2027-roku-829304/",
+  "published": "2027-01-01T04:00:00+00:00",
+  "seen": "2027-01-02T05:45:48+00:00"
  },
  {
   "id": "a8ba9b38e38f",
@@ -3045,258 +3298,5 @@
   "link": "https://www.marketwatch.com/story/the-fed-may-be-finished-hiking-sooner-than-markets-think-why-this-strategist-sees-a-dovish-pivot-coming-ef6173a3?mod=mw_rss_topstories",
   "published": "2026-12-30T11:47:00+00:00",
   "seen": "2026-12-30T12:30:29+00:00"
- },
- {
-  "id": "a1cb11757d3d",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "2027 to Be Good, Perhaps Not Great for Investors, Hennion & Walsh CIO Says",
-  "teaser": "Kevin Mahn, president and CIO at Hennion & Walsh Asset Management, expects volatility to persist in 2027 and urges investors to “broaden out and look to incorporate more diversification” in their portfolios. He speaks on “Bloomberg Surveillance.” (Source: Bloomberg)",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-30/2027-to-be-good-perhaps-not-great-for-investors-mahn-video",
-  "published": "2026-12-30T11:41:58+00:00",
-  "seen": "2026-12-30T12:30:29+00:00"
- },
- {
-  "id": "1d9dc18a6820",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "The Wall Street Again Faces Trillions of Dollars in New Issues",
-  "teaser": "Some of the best analysis and insight on investing, the wealth-management business and more.",
-  "link": "https://www.wsj.com/finance/investing/the-wall-street-again-faces-trillions-of-dollars-in-new-issues-61a7bce6?mod=rss_markets_main",
-  "published": "2026-12-30T11:31:00+00:00",
-  "seen": "2026-12-30T12:30:29+00:00"
- },
- {
-  "id": "e4ce4bc0da1c",
-  "source": "The Economist",
-  "lang": "en",
-  "weight": 9,
-  "title": "In praise of pessimistic newspapers",
-  "teaser": "Why do the media report more bad news than good?",
-  "link": "https://www.economist.com/finance-and-economics/2026/12/30/in-praise-of-pessimistic-newspapers",
-  "published": "2026-12-30T11:23:28+00:00",
-  "seen": "2026-12-30T12:30:29+00:00"
- },
- {
-  "id": "28bb832ea212",
-  "source": "The Economist",
-  "lang": "en",
-  "weight": 9,
-  "title": "Which stock markets did best in 2026?",
-  "teaser": "Eastern European bourses were at the head of the field",
-  "link": "https://www.economist.com/finance-and-economics/2026/12/30/which-stock-markets-did-best-in-2026",
-  "published": "2026-12-30T11:20:53+00:00",
-  "seen": "2026-12-30T12:30:29+00:00"
- },
- {
-  "id": "6f7e66a1062a",
-  "source": "The Economist",
-  "lang": "en",
-  "weight": 9,
-  "title": "China’s modest tax reform reveals a worrying lack of fiscal courage",
-  "teaser": "Local governments need a new source of revenue",
-  "link": "https://www.economist.com/finance-and-economics/2026/12/30/chinas-modest-tax-reform-reveals-a-worrying-lack-of-fiscal-courage",
-  "published": "2026-12-30T11:17:39+00:00",
-  "seen": "2026-12-30T12:30:29+00:00"
- },
- {
-  "id": "3af55f3f44d6",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "Sumitomo Mitsui to Take Control of India’s Yes Bank",
-  "teaser": "Sumitomo Mitsui Banking Corp. plans to take control of Yes Bank through a merger of its Indian branches with the Indian lender and a capital injection of up to $5.7 billion.",
-  "link": "https://www.wsj.com/finance/banking/sumitomo-mitsui-to-take-control-of-indias-yes-bank-4f838dae?mod=rss_markets_main",
-  "published": "2026-12-30T11:09:00+00:00",
-  "seen": "2026-12-30T12:30:29+00:00"
- },
- {
-  "id": "c32fe262a6f0",
-  "source": "The Economist",
-  "lang": "en",
-  "weight": 9,
-  "title": "On the hunt for AI in productivity statistics",
-  "teaser": "Evidence is elusive, even in places that ought to be leading indicators",
-  "link": "https://www.economist.com/finance-and-economics/2026/12/30/on-the-hunt-for-ai-in-productivity-statistics",
-  "published": "2026-12-30T11:08:31+00:00",
-  "seen": "2026-12-30T12:30:29+00:00"
- },
- {
-  "id": "09a5be966a4b",
-  "source": "The Economist",
-  "lang": "en",
-  "weight": 9,
-  "title": "AI doesn’t seem to have lifted productivity",
-  "teaser": "We search high and low. But even in the most promising places, the technology’s impact appears limited",
-  "link": "https://www.economist.com/finance-and-economics/2026/12/30/ai-doesnt-seem-to-have-lifted-productivity",
-  "published": "2026-12-30T11:08:31+00:00",
-  "seen": "2026-12-30T20:30:22+00:00"
- },
- {
-  "id": "8aa1c3a524bd",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "How Wealthy Investors Protect Their Money From Calls to Tax the Rich",
-  "teaser": "In blue-wave America, from New York City Hall to Capitol Hill, a tax-the-rich politics is starting to take hold. As it happens, a rapidly growing Wall Street industry is ready for it.",
-  "link": "https://www.bloomberg.com/news/features/2026-12-30/how-wealthy-investors-protect-their-money-from-calls-to-tax-the-rich",
-  "published": "2026-12-30T11:00:28+00:00",
-  "seen": "2026-12-30T12:30:29+00:00"
- },
- {
-  "id": "b082720de511",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "US debt crisis may be only way to force fiscal reform, warns senator",
-  "teaser": "Outgoing Republican Ron Johnson says Congress must act as deficit balloons",
-  "link": "https://www.ft.com/content/85182ddc-ec1a-43df-a5f3-0d7d9291bbe5?syn-25a6b1a6=1",
-  "published": "2026-12-30T11:00:03+00:00",
-  "seen": "2026-12-30T12:30:29+00:00"
- },
- {
-  "id": "502735fe3c66",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Tech investors power record year for sports team takeovers",
-  "teaser": "Lakers and Seahawks deals lead $62bn M&A boom as the super-rich seek assets immune to AI disruption",
-  "link": "https://www.ft.com/content/236a090e-fb4d-497c-8bac-1222342a4b0e?syn-25a6b1a6=1",
-  "published": "2026-12-30T11:00:03+00:00",
-  "seen": "2026-12-30T16:10:15+00:00"
- },
- {
-  "id": "f6439b7d8cfd",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "All the Reasons the Dollar Kept Its Crown in 2026",
-  "teaser": "The greenback has defied expectations this year.",
-  "link": "https://www.bloomberg.com/news/newsletters/2026-12-30/all-the-reasons-the-dollar-kept-its-crown-in-2026",
-  "published": "2026-12-30T10:39:57+00:00",
-  "seen": "2026-12-30T12:30:29+00:00"
- },
- {
-  "id": "b3d54063f374",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "How Bitcoin Lost Its Mojo",
-  "teaser": "The biggest and oldest cryptocurrency is about to turn 18. It’s already in midlife crisis.",
-  "link": "https://www.wsj.com/finance/currencies/how-bitcoin-lost-its-mojo-3d0c6bd5?mod=rss_markets_main",
-  "published": "2026-12-30T10:30:00+00:00",
-  "seen": "2026-12-30T12:30:29+00:00"
- },
- {
-  "id": "7c32bc895674",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "‘I found him researching a trip to Japan’: My husband, 62, wants to retire. Is it selfish to ask him to wait?",
-  "teaser": "“I don’t like the idea of him being retired while I’m still working.”",
-  "link": "https://www.marketwatch.com/story/i-found-him-researching-a-trip-to-japan-my-husband-62-wants-to-retire-is-it-selfish-to-ask-him-to-wait-b707e43a?mod=mw_rss_topstories",
-  "published": "2026-12-30T10:15:00+00:00",
-  "seen": "2026-12-30T12:30:29+00:00"
- },
- {
-  "id": "aea34f4e500a",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "Stock Market Today: Nasdaq Futures Edge Up Ahead of Fed Minutes",
-  "teaser": "Investors await clues on interest-rate trajectory next year",
-  "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-30-2026?mod=rss_markets_main",
-  "published": "2026-12-30T10:08:56+00:00",
-  "seen": "2026-12-30T12:30:29+00:00"
- },
- {
-  "id": "65bbc4581ef6",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "How NFL star Rob Gronkowski built this $13 million real estate portfolio after frugal lifestyle in his rookie years",
-  "teaser": "Rob Gronkowski may be known for his larger-than-life personality, Super Bowl rings, and party-boy reputation, but the NFL legend has revealed that when it comes to money, he has been surprisingly conservative.",
-  "link": "https://www.marketwatch.com/story/how-nfl-star-rob-gronkowski-built-this-13-million-real-estate-portfolio-after-frugal-lifestyle-in-his-rookie-years-8c405eff?mod=mw_rss_topstories",
-  "published": "2026-12-30T10:03:00+00:00",
-  "seen": "2026-12-30T12:30:29+00:00"
- },
- {
-  "id": "582e96069b55",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Japan’s SMFG to Get Control of Yes Bank in $5.7 Billion Deal",
-  "teaser": "Sumitomo Mitsui Financial Group Inc. agreed to acquire a controlling stake in Yes Bank Ltd. in a $5.7 billion deal, marking a major expansion of the Japanese lender’s presence in India and the biggest foreign investment in the country’s financial sector.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-30/sumitomo-mitsui-to-take-control-of-yes-bank-in-5-7-billion-deal",
-  "published": "2026-12-30T10:00:32+00:00",
-  "seen": "2026-12-30T12:30:29+00:00"
- },
- {
-  "id": "f3e349dba33a",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Indonesia Brokerage CEO Detained in Widening Crackdown on Stock Manipulation",
-  "teaser": "Indonesian police detained the chief executive officer of brokerage firm PT Supra Sekuritas Indonesia as one of 18 suspects in a share manipulation case, widening a crackdown on financial malfeasance in a bid to prevent the country being designated as uninvestable.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-30/indonesia-brokerage-ceo-detained-in-widening-crackdown-on-stock-manipulation",
-  "published": "2026-12-30T09:45:34+00:00",
-  "seen": "2026-12-30T12:30:29+00:00"
- },
- {
-  "id": "11126527adf3",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "SK Hynix to Buy About $7 Billion of Equipment From ASML",
-  "teaser": "SK Hynix said it plans to purchase nearly $7 billion of equipment from ASML Holding to support its memory-chip production.",
-  "link": "https://www.wsj.com/business/deals/sk-hynix-to-buy-about-7-billion-of-equipment-from-asml-ce538762?mod=rss_markets_main",
-  "published": "2026-12-30T09:31:00+00:00",
-  "seen": "2026-12-30T12:30:29+00:00"
- },
- {
-  "id": "20409179f09a",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Hong Kong’s New Yuan Facility Sees Muted Demand in Second Tender",
-  "teaser": "The Hong Kong Monetary Authority lent out less than a fifth of the funds on offer in the second tender under its new offshore yuan liquidity program on Wednesday, a sign of muted demand for short-term cash.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-30/hong-kong-s-new-yuan-facility-sees-muted-demand-in-second-tender",
-  "published": "2026-12-30T09:16:19+00:00",
-  "seen": "2026-12-30T12:30:29+00:00"
- },
- {
-  "id": "cab78f903e83",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Rupee Eyes Worst Run in 25 Years as Refiners Resume Dollar Buys",
-  "teaser": "India’s rupee is headed for its longest losing streak in 25 years as state-owned oil refiners return to the currency market and other importers step up dollar purchases toward year-end.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-30/rupee-eyes-worst-run-in-25-years-as-refiners-resume-dollar-buys",
-  "published": "2026-12-30T08:20:07+00:00",
-  "seen": "2026-12-30T08:30:34+00:00"
- },
- {
-  "id": "7dd0f9aaed05",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Vietnam Allows Local Cryptocurrency Trading After Tough Year for Digital Assets",
-  "teaser": "Vietnam will next week launch its first domestic cryptocurrency exchange, developing the market for digital assets despite a bruising year that has seen Bitcoin almost halve in value.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-30/vietnam-allows-local-cryptocurrency-trading-after-tough-year-for-digital-assets",
-  "published": "2026-12-30T08:16:22+00:00",
-  "seen": "2026-12-30T08:30:34+00:00"
- },
- {
-  "id": "abcce99b6499",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Reckitt Settles Most Baby Formula Claims for Up to $425 Million",
-  "teaser": "Reckitt Benckiser Group Plc will pay up to $425 million to settle most of the lawsuits against its specialized baby formula product, helping to pave the way for an eventual sale of the infant nutrition unit.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-30/reckitt-settles-most-baby-formula-claims-for-up-to-425-million",
-  "published": "2026-12-30T08:16:10+00:00",
-  "seen": "2026-12-30T08:30:34+00:00"
  }
 ]
