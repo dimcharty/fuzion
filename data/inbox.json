@@ -1,5 +1,104 @@
 [
  {
+  "id": "d03fdc5c998c",
+  "source": "MarketWatch",
+  "lang": "en",
+  "weight": 6,
+  "title": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
+  "teaser": "Our home of 30 years isn’t meant for aging in place, but we can’t afford to leave it.",
+  "link": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
+  "published": "2027-01-02T16:16:00+00:00",
+  "seen": "2027-01-02T16:30:59+00:00"
+ },
+ {
+  "id": "6c35a99aebae",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Нацбанк продав 1,42 мільярда доларів валюти",
+  "teaser": "За тиждень з 28 грудня по 1 січня Національний банк України продав на міжбанку 1,42 млрд дол, при цьому купив 400 тисяч доларів.",
+  "link": "https://epravda.com.ua/finances/nacbank-znovu-prodav-ponad-milyard-dolariv-na-mizhbanku-829325/",
+  "published": "2027-01-02T16:00:00+00:00",
+  "seen": "2027-01-02T16:30:59+00:00"
+ },
+ {
+  "id": "650d4b8fa9b4",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Tehran residents brace for prolonged conflict",
+  "teaser": "Renewed US-Israeli strikes on the Iranian capital overnight were the most intense since the first weeks of the war last year",
+  "link": "https://www.ft.com/content/638e5d26-7092-44db-b300-c3bda5804b88?syn-25a6b1a6=1",
+  "published": "2027-01-02T15:44:17+00:00",
+  "seen": "2027-01-02T16:30:59+00:00"
+ },
+ {
+  "id": "28777bb9762d",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Trump Vows to Continue Iran War Until Goals Are Met",
+  "teaser": "Speaking at Mar-a-Lago, President Donald Trump defends renewed US and Israeli strikes on Iran in remarks aired on Bloomberg This Weekend, vowing to continue military operations until the administration’s objectives are met. Trump reiterates his commitment to preventing Iran from…",
+  "link": "https://www.bloomberg.com/news/videos/2027-01-02/trump-vows-to-continue-iran-war-until-goals-are-met-video",
+  "published": "2027-01-02T15:31:19+00:00",
+  "seen": "2027-01-02T16:30:59+00:00"
+ },
+ {
+  "id": "933e85dfdd57",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Rubio Says Now Is the Time for US to ‘Finish the Job’ in Iran",
+  "teaser": "US Secretary of State Marco Rubio says President Donald Trump “has done what should have been done a long time ago” as he sought to justify fresh airstrikes on Iran following months of stalled negotiations. Rubio spoke Saturday during a press briefing at Trump’s Mar-a-Lago…",
+  "link": "https://www.bloomberg.com/news/videos/2027-01-02/rubio-now-is-the-time-to-finish-the-job-in-iran-video",
+  "published": "2027-01-02T15:21:50+00:00",
+  "seen": "2027-01-02T16:30:59+00:00"
+ },
+ {
+  "id": "246bbebf39a6",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Iran Attacks Saudi’s Biggest Oil Refinery at Ras Tanura",
+  "teaser": "Saudi Arabia’s Ras Tanura oil refinery came under attack by Iran, the country’s defense ministry said on Saturday, as the latest escalation in the Middle East war expands to key energy infrastructure sites.",
+  "link": "https://www.bloomberg.com/news/articles/2027-01-02/saudi-arabia-s-ras-tanura-refinery-targeted-in-iran-attack",
+  "published": "2027-01-02T15:13:01+00:00",
+  "seen": "2027-01-02T16:30:59+00:00"
+ },
+ {
+  "id": "1f2021bddcc0",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Tesla posts record sales but fails to reclaim EV crown from BYD",
+  "teaser": "US carmaker delivered 1.84mn fully electric cars in 2026, with sales boosted by rising fuel prices",
+  "link": "https://www.ft.com/content/1aff7b05-fdfb-4e57-bd17-b3e7ee918444?syn-25a6b1a6=1",
+  "published": "2027-01-02T14:57:15+00:00",
+  "seen": "2027-01-02T16:30:59+00:00"
+ },
+ {
+  "id": "f612f5c94611",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Iran’s Nuclear Ambitions Persist Despite Strikes",
+  "teaser": "Spencer Farragasso, senior fellow at the Institute for Science and International Security, tells Bloomberg This Weekend hosts Carol Massar and Nathan Hager that Iran retains a limited capacity to rebuild its nuclear program despite repeated US and Israeli strikes. He explains…",
+  "link": "https://www.bloomberg.com/news/videos/2027-01-02/iran-s-nuclear-ambitions-persist-despite-strikes-video",
+  "published": "2027-01-02T14:53:36+00:00",
+  "seen": "2027-01-02T16:30:59+00:00"
+ },
+ {
+  "id": "9a2bfd0d9f19",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Частина Києва може опинитись без води через аварію в енергосистемі – КМДА",
+  "teaser": "Внаслідок аварії в енергосистемі країни в окремих районах столиці можливе зниження тиску або тимчасова відсутність водопостачання.",
+  "link": "https://epravda.com.ua/energetika/chastina-kiyeva-mozhe-opinitis-bez-vodi-829324/",
+  "published": "2027-01-02T14:52:00+00:00",
+  "seen": "2027-01-02T16:30:59+00:00"
+ },
+ {
   "id": "9318aac55712",
   "source": "Bloomberg",
   "lang": "en",
@@ -31,6 +130,17 @@
   "link": "https://www.bloomberg.com/news/videos/2027-01-02/iran-war-escalation-tests-incoming-democratic-congress-video",
   "published": "2027-01-02T14:02:11+00:00",
   "seen": "2027-01-02T14:32:50+00:00"
+ },
+ {
+  "id": "e2738871e0f3",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "У Литві хакери викрали дані 2,9 мільйона осіб: цифра еквівалентна населенню країни",
+  "teaser": "Внаслідок злому мережі Литовської геологічної служби та підключення через неї до Платформи взаємодії державних інформаційних ресурсів (VIISP), було викрадено дані 2,9 млн користувачів платформи (фізичних та юридичних осіб).",
+  "link": "https://epravda.com.ua/svit/u-litvi-hakeri-vikrali-dani-2-9-milyona-osib-829323/",
+  "published": "2027-01-02T13:55:00+00:00",
+  "seen": "2027-01-02T16:30:59+00:00"
  },
  {
   "id": "314e5f4e95c2",
@@ -86,6 +196,17 @@
   "link": "https://www.bloomberg.com/news/videos/2027-01-02/escalation-in-iran-puts-20-of-global-oil-supply-at-risk-video",
   "published": "2027-01-02T13:14:25+00:00",
   "seen": "2027-01-02T14:32:50+00:00"
+ },
+ {
+  "id": "03a442b9f2a9",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "На ЗАЕС стався черговий блекаут",
+  "teaser": "На Запорізькій атомній електростанції (ЗАЕС) відбулось чергове знеструмлення, станцію переведено на роботу від дизель-генераторів.",
+  "link": "https://epravda.com.ua/energetika/na-zaes-blekaut-829322/",
+  "published": "2027-01-02T13:08:00+00:00",
+  "seen": "2027-01-02T16:30:59+00:00"
  },
  {
   "id": "996e5de03159",
@@ -3177,126 +3298,5 @@
   "link": "https://epravda.com.ua/energetika/masshtabne-znestrumlennya-kiyeva-30-grudnya-yaki-rayoni-bez-svitla-829270/",
   "published": "2026-12-30T16:50:00+00:00",
   "seen": "2026-12-31T04:30:27+00:00"
- },
- {
-  "id": "3f0a8fc67135",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Gucci Parent's CEO Apologizes for Calling Customers 'Crazies'",
-  "teaser": "Kering CEO Luca de Meo apologized for his blunt remarks about clients in a video message published on Linkedin. Deirdre Hipwell has more. (Source: Bloomberg)",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-30/gucci-parent-s-ceo-apologizes-for-remarks-on-customers-video",
-  "published": "2026-12-30T16:45:08+00:00",
-  "seen": "2026-12-30T20:30:22+00:00"
- },
- {
-  "id": "b3e7ba53192f",
-  "source": "Економічна правда",
-  "lang": "uk",
-  "weight": 7,
-  "title": "У Мінекономіки дали роз’яснення щодо подальшого функціонування \"Нацкешбеку\"",
-  "teaser": "З 1 січня 2027 року накопичення коштів за програмою \"Національний кешбек\" припиняється, але весь накопичений кешбек зберігається до виплати.",
-  "link": "https://epravda.com.ua/biznes/u-minekonomiki-dali-roz-yasnennya-shchodo-podalshogo-funkcionuvannya-nackeshbeku-829271/",
-  "published": "2026-12-30T16:43:00+00:00",
-  "seen": "2026-12-31T04:30:27+00:00"
- },
- {
-  "id": "1f2313061813",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "CFTC Clarity to Fuel Prediction-Market Growth",
-  "teaser": "Greater regulatory clarity should expand product listings and trading volume for Kalshi, Robinhood and other prediction-market platforms in 2027 after the CFTC's Dec. 4 final rule established which contracts are contrary to the public interest. Bloomberg SEC & CFTC Reporter,…",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-30/cftc-clarity-to-fuel-prediction-market-growth-video",
-  "published": "2026-12-30T16:41:19+00:00",
-  "seen": "2026-12-30T20:30:22+00:00"
- },
- {
-  "id": "38cdb87433b5",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "How the Democrats Plan to Level Their Sights on Wall Street",
-  "teaser": "Democrats are preparing actions on credit cards, private equity and housing as they take control of Congress.",
-  "link": "https://www.wsj.com/finance/regulation/how-the-democrats-plan-to-level-their-sights-on-wall-street-7f47fce9?mod=rss_markets_main",
-  "published": "2026-12-30T16:29:00+00:00",
-  "seen": "2026-12-30T20:30:22+00:00"
- },
- {
-  "id": "bed414fb60d5",
-  "source": "Економічна правда",
-  "lang": "uk",
-  "weight": 7,
-  "title": "\"До 50 тисяч гривень на місяць\": Зеленський анонсував підвищення зарплат лікарям",
-  "teaser": "",
-  "link": "https://epravda.com.ua/finances/zelenskiy-pidpisav-ukaz-shchodo-pidvishchennya-zarplat-medikam-u-2027-roci-829268/",
-  "published": "2026-12-30T16:25:00+00:00",
-  "seen": "2026-12-31T04:30:27+00:00"
- },
- {
-  "id": "a682eaf77504",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Cybersecurity Stocks Lift Tech After Google Gemini Hack",
-  "teaser": "Jonathan Ferro, Lisa Abramowicz and Annmarie Hordern speak daily with leaders and decision makers from Wall Street to Washington and beyond. No other program better positions investors and executives for the trading day than \"Bloomberg Surveillance.\" (Source: Bloomberg)",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-30/bloomberg-surveillance-12-30-2026-video",
-  "published": "2026-12-30T16:18:29+00:00",
-  "seen": "2026-12-30T20:30:22+00:00"
- },
- {
-  "id": "561d3bcad6da",
-  "source": "Економічна правда",
-  "lang": "uk",
-  "weight": 7,
-  "title": "Укргазвидобування залучить партнерів для розробки чотирьох газових ділянок",
-  "teaser": "Укргазвидобування оголошує міжнародний конкурсний відбір партнерів для спільної розробки чотирьох ділянок.",
-  "link": "https://epravda.com.ua/biznes/ukrgazvidobuvannya-zaluchit-partneriv-dlya-rozrobki-chotiroh-gazovih-dilyanok-829269/",
-  "published": "2026-12-30T16:15:00+00:00",
-  "seen": "2026-12-31T04:30:27+00:00"
- },
- {
-  "id": "a5c5e4567438",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "U.S. Crude Oil Stockpiles Post Large Weekly Increase",
-  "teaser": "Commercial crude oil inventories rose by 5 million barrels, the EIA said. Crude inventories were expected to have fallen by 900,000 barrels, according to a Wall Street Journal survey of analysts.",
-  "link": "https://www.wsj.com/business/energy-oil/u-s-crude-oil-stockpiles-post-large-weekly-increase-d411da78?mod=rss_markets_main",
-  "published": "2026-12-30T16:11:00+00:00",
-  "seen": "2026-12-30T16:30:41+00:00"
- },
- {
-  "id": "1ee9f057a670",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Vast Network of Gulf Oil Transfers Shifts to Evade Iran Attacks",
-  "teaser": "Covert cargo transfers for Middle Eastern oil are finding homes further across the region, as the crucial operation to keep barrels moving expands despite some of the heaviest Iranian attacks on tankers this month.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-30/vast-network-of-gulf-oil-transfers-shifts-to-evade-iran-attacks",
-  "published": "2026-12-30T16:05:06+00:00",
-  "seen": "2026-12-30T16:30:41+00:00"
- },
- {
-  "id": "d6f7c320febe",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "Internet access is an ‘essential tool for life’ — but the cost is keeping older people offline and putting them at risk",
-  "teaser": "One in three older adults lack internet access as affordability becomes the biggest obstacle to getting connected — at a time when more services, from Social Security to banking to medical care, are carried out online.",
-  "link": "https://www.marketwatch.com/story/internet-access-is-an-essential-tool-for-life-but-the-cost-is-keeping-older-people-offline-and-putting-them-at-risk-a2c3bf86?mod=mw_rss_topstories",
-  "published": "2026-12-30T16:04:00+00:00",
-  "seen": "2026-12-30T16:10:15+00:00"
- },
- {
-  "id": "f42713c35bc4",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Record IPO Boom Masks Private Exit Crunch: Freidheim",
-  "teaser": "Isabelle Freidheim, founder and chief executive officer at Athena Capital, says record IPO proceeds mask a lack of liquidity across private markets, with 80% of proceeds concentrated in three companies. “Private investors do need real exits, not just paper value,” Freidheim says…",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-30/record-ipo-boom-masks-private-exit-crunch-freidheim-video",
-  "published": "2026-12-30T16:03:49+00:00",
-  "seen": "2026-12-30T16:30:41+00:00"
  }
 ]
