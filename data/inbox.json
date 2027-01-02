@@ -1,5 +1,126 @@
 [
  {
+  "id": "04c79264eda9",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Trump’s Iran strikes deepen rift with western allies",
+  "teaser": "European and Asian leaders call for restraint as they brace for renewed disruption to shipping and a fresh energy price shock",
+  "link": "https://www.ft.com/content/bd11f3ce-65b6-4442-9604-65edcbbde3c9?syn-25a6b1a6=1",
+  "published": "2027-01-02T12:15:03+00:00",
+  "seen": "2027-01-02T12:30:46+00:00"
+ },
+ {
+  "id": "19f16757bbfe",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "US and Israel launch strikes against Iran to reignite Middle East conflict",
+  "teaser": "Tehran retaliates with strikes against Israel and Gulf countries after Supreme Leader Mojtaba Khamenei is targeted",
+  "link": "https://www.ft.com/content/573a552b-e90b-4888-95d1-1ff81c9b3e56",
+  "published": "2027-01-02T12:10:25+00:00",
+  "seen": "2027-01-02T12:30:46+00:00"
+ },
+ {
+  "id": "6b1b39d56300",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Нафтові брокери очікують зліт ціни вище 100 доларів на тлі нових атак США по Ірану",
+  "teaser": "Авіаудари США та Ізраїлю по Ірану спричинили новий тиск на зростання цін на нафту після їхнього стрибка у 2026 році, при цьому ринки пильно стежать за можливими іранськими атаками на регіональну енергетичну інфраструктуру.",
+  "link": "https://epravda.com.ua/svit/nafta-na-dorozi-do-rizkogo-stribka-cini-pislya-novih-atak-po-iranu-829321/",
+  "published": "2027-01-02T11:58:00+00:00",
+  "seen": "2027-01-02T12:30:46+00:00"
+ },
+ {
+  "id": "dc413a14777e",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Iran Strikes Plunge Middle East Into Fresh Turmoil",
+  "teaser": "Fresh US and Israeli airstrikes on Iran have plunged the Middle East into turmoil after months of stalled diplomacy. Joumanna Bercetche has the latest. (Source: Bloomberg)",
+  "link": "https://www.bloomberg.com/news/videos/2027-01-02/iran-strikes-plunge-middle-east-into-fresh-turmoil-video",
+  "published": "2027-01-02T11:38:37+00:00",
+  "seen": "2027-01-02T12:30:46+00:00"
+ },
+ {
+  "id": "84f6b465f6eb",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "На Дніпропетровщині повний блекаут",
+  "teaser": "У Дніпропетровській області внаслідок російської атаки стався масштабний блекаут, внаслідок чого в області стався блекаут.",
+  "link": "https://epravda.com.ua/energetika/na-dnipropetrovshchini-stavsya-blekaut-829320/",
+  "published": "2027-01-02T11:09:00+00:00",
+  "seen": "2027-01-02T12:30:46+00:00"
+ },
+ {
+  "id": "6a7acf6dbc51",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Attacks severely disrupt Gulf air travel",
+  "teaser": "Emirates and other carriers cancel dozens of flights at height of holiday season",
+  "link": "https://www.ft.com/content/479ba59a-bc23-4b32-9f00-530fb9ad3e40?syn-25a6b1a6=1",
+  "published": "2027-01-02T11:06:48+00:00",
+  "seen": "2027-01-02T12:30:46+00:00"
+ },
+ {
+  "id": "5febd8cc407b",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Modi Calls for Energy Security Measures as Iran War Flares Up",
+  "teaser": "Prime Minister Narendra Modi called for measures to safeguard India’s energy security as renewed hostilities in the Middle East threaten to disrupt global fuel supplies and maritime trade.",
+  "link": "https://www.bloomberg.com/news/articles/2027-01-02/modi-calls-for-energy-security-measures-as-iran-war-flares-up",
+  "published": "2027-01-02T10:35:15+00:00",
+  "seen": "2027-01-02T12:30:46+00:00"
+ },
+ {
+  "id": "cbb0f8b272ba",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Аналітики ставлять під сумнів економічне відновлення Північної Кореї",
+  "teaser": "Північна Корея, здається, переживає період економічного відновлення, яке підкріплюється продажем зброї Росії та торгівлею з Китаєм, але падіння курсу валюти та стрімке зростання цін на продукти харчування свідчать про те, що багато корейців не відчувають цих позитивних змін.",
+  "link": "https://epravda.com.ua/svit/chi-spravdi-ekonomika-pivnichnoji-koreji-vidnovlyuyetsya-829319/",
+  "published": "2027-01-02T10:02:00+00:00",
+  "seen": "2027-01-02T12:30:46+00:00"
+ },
+ {
+  "id": "0d97ff2b5069",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "Oil Perpetual Futures Soar on Crypto Platform After Iran Strikes",
+  "teaser": "Oil-linked contracts surged on crypto derivatives platform Hyperliquid on Saturday after the US and Israel launched fresh strikes on Iran, offering an early indication of how energy markets could react when conventional trading resumes.",
+  "link": "https://www.bloomberg.com/news/articles/2027-01-02/oil-perpetual-futures-soar-on-crypto-platform-after-iran-strikes",
+  "published": "2027-01-02T09:28:11+00:00",
+  "seen": "2027-01-02T12:30:46+00:00"
+ },
+ {
+  "id": "070506a3fc69",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "QatarEnergy Suspends Port Operations After Iranian Threat",
+  "teaser": "QatarEnergy said it has suspended operations at its ports in the Persian Gulf because of the “direct threat” to infrastructure during the latest escalation in the Iran war, raising the risk of supply disruptions as the region plunges back into crisis.",
+  "link": "https://www.bloomberg.com/news/articles/2027-01-02/qatarenergy-suspends-port-operations-after-iranian-threat",
+  "published": "2027-01-02T09:06:58+00:00",
+  "seen": "2027-01-02T12:30:46+00:00"
+ },
+ {
+  "id": "e27aa49eee42",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "У Ірані відключили інтернет після ескалації війни з США",
+  "teaser": "Незабаром після того, як у суботу США та Ізраїль розпочали спільну атаку проти Ірану, організація NetBlocks, що стежить за станом інтернету, заявила, що, згідно з її даними, Іран перебуває \"у стані майже повного відключення інтернету\", що значною мірою відрізає населення країни…",
+  "link": "https://epravda.com.ua/svit/u-irani-vidklyuchili-internet-829318/",
+  "published": "2027-01-02T08:57:00+00:00",
+  "seen": "2027-01-02T12:30:46+00:00"
+ },
+ {
   "id": "25a817fbdbe4",
   "source": "Економічна правда",
   "lang": "uk",
@@ -262,6 +383,17 @@
   "link": "https://www.marketwatch.com/story/my-husband-has-two-kids-should-they-get-a-share-of-his-650-000-401-k-faaa31fd?mod=mw_rss_topstories",
   "published": "2027-01-01T18:04:00+00:00",
   "seen": "2027-01-01T20:30:14+00:00"
+ },
+ {
+  "id": "1b69efb2768b",
+  "source": "MarketWatch",
+  "lang": "en",
+  "weight": 6,
+  "title": "6 stocks that look attractive because they are beaten down by tax-loss selling",
+  "teaser": "January can be a good time for investors to get healthy discounts on quality stocks",
+  "link": "https://www.marketwatch.com/story/6-stocks-that-look-attractive-because-they-are-beaten-down-by-tax-loss-selling-4012b457?mod=mw_rss_topstories",
+  "published": "2027-01-01T18:04:00+00:00",
+  "seen": "2027-01-02T12:30:46+00:00"
  },
  {
   "id": "58b4fca39bfe",
@@ -3165,138 +3297,6 @@
   "teaser": "Codelco’s copper production plunged 21% in November from a year earlier, making it harder for the Chilean state-owned miner to meet an already reduced full-year output estimate.",
   "link": "https://www.bloomberg.com/news/articles/2026-12-30/codelco-s-latest-output-drop-puts-reduced-copper-target-in-doubt",
   "published": "2026-12-30T15:04:01+00:00",
-  "seen": "2026-12-30T16:10:15+00:00"
- },
- {
-  "id": "1e461ed53bb0",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "U.S. Natural Gas Futures Steady With February As Front Month",
-  "teaser": "U.S. natural gas futures were steady with the February contract moving to the front of the curve amid weather forecasts calling for a milder-than-usual start to the new year.",
-  "link": "https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-steady-with-february-as-front-month-b9890fc1?mod=rss_markets_main",
-  "published": "2026-12-30T14:30:00+00:00",
-  "seen": "2026-12-30T16:10:15+00:00"
- },
- {
-  "id": "4a898daf0788",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "CSN Unlocks $1.2 Billion Ahead of Cement Sale to China’s Huaxin",
-  "teaser": "Brazilian steelmaker Cia. Siderurgica Nacional SA secured 6.7 billion reais ($1.2 billion) through transactions tied to the sale of its cement business, easing financial pressure on the heavily indebted conglomerate.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-30/csn-unlocks-1-2-billion-ahead-of-cement-sale-to-china-s-huaxin",
-  "published": "2026-12-30T14:21:27+00:00",
-  "seen": "2026-12-30T16:10:15+00:00"
- },
- {
-  "id": "faaecdd88107",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "How Cuba Fallout Can Impact US-Canada Tariff Negotiations",
-  "teaser": "The leaders of Canada, Brazil and Mexico issued a joint statement calling for restraint and an end to further US military action against Cuba. The move comes just two weeks after the creation of their new regional partnership of middle powers, aimed largely at countering…",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-30/how-cuba-fallout-can-impact-us-canada-tariff-talks-video",
-  "published": "2026-12-30T14:19:10+00:00",
-  "seen": "2026-12-30T16:10:15+00:00"
- },
- {
-  "id": "f3483eb562c5",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "ICE Joins Race With Kalshi to Create Futures Tied to US Jobs, Inflation Data",
-  "teaser": "Intercontinental Exchange Inc. is starting up a new futures market tied to the world’s most important economic data releases, joining the race to attract institutional investors who want to bet directly on US inflation and jobs reports.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-30/ice-joins-race-with-kalshi-to-create-futures-tied-to-us-jobs-inflation-data",
-  "published": "2026-12-30T14:16:54+00:00",
-  "seen": "2026-12-30T16:10:15+00:00"
- },
- {
-  "id": "7ee1dd752715",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Mozambique Vows to Bolster Security After Deadly Terror Attacks",
-  "teaser": "Mozambique’s defense ministry pledged to bolster security in the north of the country after jihadist militants carried out a spate of attacks, including one targeting a Catholic community in Niassa province that Vatican News reported left at least 34 people dead.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-30/mozambique-vows-to-bolster-security-after-deadly-terror-attacks",
-  "published": "2026-12-30T14:01:28+00:00",
-  "seen": "2026-12-30T16:10:15+00:00"
- },
- {
-  "id": "6f29ba373a79",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Documentaries in 2026: you can see everything and still learn nothing",
-  "teaser": "Reactions to three very different confessionals proved a poor guide to what a documentary can and can’t achieve",
-  "link": "https://www.ft.com/content/cb8ee4e3-2adb-4422-a483-51e46065acb3?syn-25a6b1a6=1",
-  "published": "2026-12-30T14:00:03+00:00",
-  "seen": "2026-12-30T16:10:15+00:00"
- },
- {
-  "id": "84c18d9201b0",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Wall Street’s elite investment banks leave rivals in the dust",
-  "teaser": "Goldman Sachs captured a record share of the M&A market during a bumper year for dealmaking",
-  "link": "https://www.ft.com/content/bd04fe55-0173-41f9-b2aa-ca587ab2e596?syn-25a6b1a6=1",
-  "published": "2026-12-30T14:00:03+00:00",
-  "seen": "2026-12-30T16:10:15+00:00"
- },
- {
-  "id": "1433c71f1d72",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "George Soros gives Open Society Foundations control of family office",
-  "teaser": "Billionaire investor says he plans to rename Soros Fund Management in first big change at his organisation in more than a decade",
-  "link": "https://www.ft.com/content/d48689bc-896b-49d0-af7d-1a6423838a2e?syn-25a6b1a6=1",
-  "published": "2026-12-30T14:00:03+00:00",
-  "seen": "2026-12-30T16:10:15+00:00"
- },
- {
-  "id": "c8f5930ae673",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "Should I dip into my 401(k) to pay my credit-card debt? What happens if I lose my job?",
-  "teaser": "Juggling retirement planning with saving and paying off debt can be tough — but not impossible.",
-  "link": "https://www.marketwatch.com/story/should-i-dip-into-my-401-k-to-pay-my-credit-card-debt-what-happens-if-i-lose-my-job-7b7c7327?mod=mw_rss_topstories",
-  "published": "2026-12-30T14:00:00+00:00",
-  "seen": "2026-12-30T16:10:15+00:00"
- },
- {
-  "id": "92a78a72f842",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "Trump Administration Faces Mounting Criticism on Cuba",
-  "teaser": "President Donald Trump suggested Tuesday that Iran was a potential source for the purported “powerful” new weaponry he’s cited as justification for strikes on Cuba. The claim came hours after an emergency session of the United Nations Security Council in which other nations…",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-30/trump-administration-faces-mounting-criticism-on-cuba-video",
-  "published": "2026-12-30T13:56:29+00:00",
-  "seen": "2026-12-30T16:10:15+00:00"
- },
- {
-  "id": "dc19e3183257",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "BMO Bond Market Share Hits 20-Year Low as It Misses AI Debt Boom",
-  "teaser": "In a year of record Canadian corporate bond sales and a windfall in underwriting fees, one bank is missing out.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-30/bmo-s-bond-market-share-hits-20-year-low-amid-hyperscaler-boom",
-  "published": "2026-12-30T13:20:47+00:00",
-  "seen": "2026-12-30T16:10:15+00:00"
- },
- {
-  "id": "c0de5e11ebc5",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "LNG Tankers Avoid Florida Straits After US Strikes Cuba",
-  "teaser": "Two LNG tankers have altered course away from Florida Straits, a major conduit for American LNG exports, and are heading into the Yucatan Channel following US strikes on Cuba. Ellen Wald, senior fellow at Atlantic Council, examines the potential threat to LNG flows in the…",
-  "link": "https://www.bloomberg.com/news/videos/2026-12-30/lng-tankers-avoid-florida-straits-after-us-strikes-cuba-video",
-  "published": "2026-12-30T13:12:30+00:00",
   "seen": "2026-12-30T16:10:15+00:00"
  }
 ]
