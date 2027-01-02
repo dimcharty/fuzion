@@ -1,5 +1,45 @@
 [
  {
+  "id": "43386e39f9de",
+  "source": "Financial Times",
+  "link": "https://www.ft.com/content/c063dd3b-804a-4a0e-bfba-290677cf3e12?syn-25a6b1a6=1",
+  "title_uk": "Західні бренди в Китаї опинилися в нових ринкових умовах",
+  "summary_uk": "Міжнародні компанії в Китаї змушені пристосовуватися до посилення конкуренції з боку місцевих виробників, млявої економіки та дедалі вибагливіших покупців. Financial Times розповідає, як ці зміни позначаються на позиціях західних брендів у країні.",
+  "category": "companies",
+  "published": "2027-01-02T05:00:10+00:00",
+  "added": "2027-01-02T12:30:12+00:00"
+ },
+ {
+  "id": "906249336af3",
+  "source": "Financial Times",
+  "link": "https://www.ft.com/content/03e12bbd-3c16-4a2f-9e9b-d9ab84cca79f?syn-25a6b1a6=1",
+  "title_uk": "Власник Penguin Random House розраховує на прибуток від штучного інтелекту",
+  "summary_uk": "Генеральний директор німецького медіаконцерну Bertelsmann Томас Рабе, який залишає посаду, очікує, що технології штучного інтелекту дадуть компанії значну економію витрат і допоможуть поліпшити фінансові результати. Bertelsmann володіє видавництвом Penguin Random House.",
+  "category": "companies",
+  "published": "2027-01-02T05:00:20+00:00",
+  "added": "2027-01-02T12:30:12+00:00"
+ },
+ {
+  "id": "8c16662357a9",
+  "source": "Bloomberg",
+  "link": "https://www.bloomberg.com/news/articles/2027-01-02/asian-stocks-to-face-pressure-dollar-may-gain-on-iran-analysts",
+  "title_uk": "Аналітики очікують тиску на азійські акції та зміцнення долара через Іран",
+  "summary_uk": "Після нової атаки США та Ізраїлю на Іран аналітики прогнозують розпродаж на азійських фондових ринках із відкриттям торгів у понеділок, а долар може зміцнитися. За їхніми оцінками, тривалість і глибина падіння залежатимуть від того, як удар позначиться на нафтовому ринку.",
+  "category": "markets",
+  "published": "2027-01-02T04:07:10+00:00",
+  "added": "2027-01-02T12:30:12+00:00"
+ },
+ {
+  "id": "b9354bc6c8ef",
+  "source": "Bloomberg",
+  "link": "https://www.bloomberg.com/news/articles/2027-01-02/us-suspends-hormuz-transit-support-as-iran-conflict-reignites",
+  "title_uk": "США припинили безпековий супровід суден в Ормузькій протоці",
+  "summary_uk": "У суботу американські військові повідомили судноплавні компанії, що більше не надаватимуть безпекової підтримки суднам, які намагаються пройти Ормузькою протокою. Рішення ухвалили після нових авіаударів Вашингтона по Ірану. Протока є одним із ключових маршрутів постачання нафти з Перської затоки.",
+  "category": "energy",
+  "published": "2027-01-02T07:44:37+00:00",
+  "added": "2027-01-02T12:30:12+00:00"
+ },
+ {
   "id": "d10beda0b88c",
   "source": "Financial Times",
   "link": "https://www.ft.com/content/cdfa4334-6bc9-40e4-bce1-748165357bf0?syn-25a6b1a6=1",
@@ -1242,66 +1282,5 @@
   "category": "markets",
   "published": "2026-12-29T03:58:23+00:00",
   "added": "2026-12-29T08:30:00+00:00"
- },
- {
-  "id": "digest-2026-12-29",
-  "kind": "digest",
-  "category": "digest",
-  "title_uk": "Ранковий дайджест: 29 грудня",
-  "summary_uk": "Три головні події фінансового світу за минулу добу.",
-  "source": "Fuzion Societe",
-  "link": "https://t.me/fuzionsoc",
-  "items": [
-   {
-    "title_uk": "Удар США по Кубі підштовхнув долар угору, а ф'ючерси на акції вниз",
-    "summary_uk": "Після «точкового» авіаудару США по Кубі інвестори кинулися в захисні активи: долар подорожчав, а ф'ючерси на американські індекси знизилися.",
-    "source": "Bloomberg",
-    "link": "https://www.bloomberg.com/news/newsletters/2026-12-28/us-strike-on-cuba-sends-dollar-higher-equity-futures-lower"
-   },
-   {
-    "title_uk": "Обмеження експорту ШІ-чипів до Китаю зачепили ширший ринок",
-    "summary_uk": "Слова Трампа про законопроєкт щодо експорту ШІ-чипів обвалили акції оптичних компаній і розігнали рідкоземельні: ринок боїться відповіді Китаю.",
-    "source": "MarketWatch",
-    "link": "https://www.marketwatch.com/story/its-not-just-chips-how-new-controls-on-exports-to-china-could-hit-the-broader-ai-trade-7a982943?mod=mw_rss_topstories"
-   },
-   {
-    "title_uk": "Coinbase втратила близько $86 млн унаслідок різдвяного злому",
-    "summary_uk": "За словами директора з безпеки криптобіржі, через програмну помилку хакери вивели корпоративні кошти — збитки оцінюють у $86 млн.",
-    "source": "The Wall Street Journal",
-    "link": "https://www.wsj.com/business/coinbase-loses-estimated-86-million-in-christmas-day-hack-ba64ce06?mod=rss_markets_main"
-   }
-  ],
-  "published": "2026-12-29T05:45:34+00:00",
-  "added": "2026-12-29T05:45:34+00:00"
- },
- {
-  "id": "fe264efaee22",
-  "source": "Bloomberg",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-28/brazil-treasury-projects-rising-gross-debt-in-lula-s-fourth-term",
-  "title_uk": "Мінфін Бразилії прогнозує зростання держборгу до 92% ВВП",
-  "summary_uk": "Казначейство Бразилії очікує, що до кінця четвертого терміну президента Лули да Сілви валовий державний борг сягне 92% ВВП, навіть якщо уряд виконає фіскальні цілі. Це ускладнює завдання для нового міністра фінансів.",
-  "category": "economy",
-  "published": "2026-12-28T20:21:17+00:00",
-  "added": "2026-12-29T04:29:59+00:00"
- },
- {
-  "id": "847469a58ccd",
-  "source": "Bloomberg",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-29/strategists-downplay-intervention-threat-despite-yen-weakness",
-  "title_uk": "Стратеги не чекають швидкої інтервенції Японії попри слабкість єни",
-  "summary_uk": "Після понеділкового падіння єна наблизилася до рівнів, на яких улітку Японія та США проводили валютні інтервенції. Утім, на думку стратегів, японська влада, імовірно, дочекається подальшого послаблення валюти, перш ніж втручатися.",
-  "category": "world",
-  "published": "2026-12-29T02:14:44+00:00",
-  "added": "2026-12-29T04:29:59+00:00"
- },
- {
-  "id": "ee7f01b08f93",
-  "source": "The Wall Street Journal",
-  "link": "https://www.wsj.com/finance/commodities-futures/oil-rises-amid-diminished-prospects-of-u-s-iran-talks-to-end-conflict-d03b22ff?mod=rss_markets_main",
-  "title_uk": "Нафта дорожчає після відмови Ірану від прямих переговорів зі США",
-  "summary_uk": "Ціни на нафту зросли під час азійської сесії. Іран відкинув ініціативу віцепрезидента США Джей Ді Венса щодо прямих переговорів про завершення конфлікту на Близькому Сході, тож шанси на деескалацію зменшилися.",
-  "category": "energy",
-  "published": "2026-12-29T01:53:00+00:00",
-  "added": "2026-12-29T04:29:59+00:00"
  }
 ]
