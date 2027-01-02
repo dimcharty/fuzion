@@ -1,5 +1,36 @@
 [
  {
+  "id": "digest-2027-01-02",
+  "kind": "digest",
+  "category": "digest",
+  "title_uk": "Ранковий дайджест: 2 січня",
+  "summary_uk": "Три головні події фінансового світу за минулу добу.",
+  "source": "Fuzion Societe",
+  "link": "https://t.me/fuzionsoc",
+  "items": [
+   {
+    "title_uk": "США завдали ракетних і дронових ударів по цілях в Ірані",
+    "summary_uk": "За словами Дональда Трампа, США атакували низку цілей в Ірані ракетами й дронами; Ізраїль заявив, що теж брав участь в ударах.",
+    "source": "Bloomberg",
+    "link": "https://www.bloomberg.com/news/articles/2027-01-01/us-israel-launch-major-strikes-against-iran-axios"
+   },
+   {
+    "title_uk": "Мультистратегічні фонди D.E. Shaw заробили до 35,5% у 2026 році",
+    "summary_uk": "Хедж-фонд D.E. Shaw показав один із найкращих річних результатів, тоді як багатьох конкурентів розхитали волатильні ринки облігацій і сумніви щодо ШІ-акцій.",
+    "source": "Bloomberg",
+    "link": "https://www.bloomberg.com/news/articles/2027-01-01/d-e-shaw-s-multistrategy-hedge-funds-soar-up-to-35-5-in-2026"
+   },
+   {
+    "title_uk": "Індійські компанії залучили $33,9 млрд через своп-вікно RBI",
+    "summary_uk": "Держкомпанії та банки Індії за сім місяців скористалися спецмеханізмом центробанку, що здешевив хеджування зовнішніх позик і підживив рекордні запозичення.",
+    "source": "Bloomberg",
+    "link": "https://www.bloomberg.com/news/articles/2027-01-01/indian-companies-raise-33-9-billion-under-rbi-s-swap-window"
+   }
+  ],
+  "published": "2027-01-02T05:45:24+00:00",
+  "added": "2027-01-02T05:45:24+00:00"
+ },
+ {
   "id": "fcd3ba61a920",
   "source": "Bloomberg",
   "link": "https://www.bloomberg.com/news/articles/2027-01-01/ghana-picks-chinese-firm-to-build-3-billion-expressway",
@@ -1271,16 +1302,6 @@
   "summary_uk": "За новим прогнозом Goldman Sachs, Федрезерв до кінця 2027 року встигне знизити ставку після двох підвищень. Водночас банк стриманіше оцінює перспективи ринку праці та житла в США.",
   "category": "economy",
   "published": "2026-12-28T15:01:00+00:00",
-  "added": "2026-12-29T00:30:02+00:00"
- },
- {
-  "id": "9cd4671dfd5f",
-  "source": "Bloomberg",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-28/worst-december-since-1981-hits-munis-as-investors-yank-cash",
-  "title_uk": "Ринок муніципальних облігацій США переживає найгірший грудень із 1981 року",
-  "summary_uk": "Американський ринок муніципальних облігацій обсягом $4,6 трлн зазнає у грудні найбільших втрат за понад чотири десятиліття. Інвестори масово виводять кошти з цього сегмента.",
-  "category": "markets",
-  "published": "2026-12-28T18:13:39+00:00",
   "added": "2026-12-29T00:30:02+00:00"
  }
 ]
