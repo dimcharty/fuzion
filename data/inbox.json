@@ -1,5 +1,38 @@
 [
  {
+  "id": "25a817fbdbe4",
+  "source": "Економічна правда",
+  "lang": "uk",
+  "weight": 7,
+  "title": "Авіакомпанії скасовують рейси до Близького Сходу на тлі ескалації між США та Іраном",
+  "teaser": "Міжнародний аеропорт Дубая повідомив рано в суботу, що деякі рейси були затримані або скасовані внаслідок тимчасового часткового закриття повітряного простору Об'єднаних Арабських Еміратів \"на тлі розвитку подій у регіоні\".",
+  "link": "https://epravda.com.ua/svit/chastinu-reysiv-do-blizkogo-shodu-skasuvali-829317/",
+  "published": "2027-01-02T08:00:00+00:00",
+  "seen": "2027-01-02T08:30:38+00:00"
+ },
+ {
+  "id": "b9354bc6c8ef",
+  "source": "Bloomberg",
+  "lang": "en",
+  "weight": 10,
+  "title": "US Suspends Hormuz Transit Support as Iran Conflict Reignites",
+  "teaser": "The US military informed shipping companies on Saturday that it had suspended security support for vessels seeking to cross the Strait of Hormuz after Washington launched fresh airstrikes against Iran.",
+  "link": "https://www.bloomberg.com/news/articles/2027-01-02/us-suspends-hormuz-transit-support-as-iran-conflict-reignites",
+  "published": "2027-01-02T07:44:37+00:00",
+  "seen": "2027-01-02T08:30:38+00:00"
+ },
+ {
+  "id": "2df169950306",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Trump gambles against battle-hardened Iran",
+  "teaser": "Regime has become more dogmatic and militaristic since the killing of the late supreme leader",
+  "link": "https://www.ft.com/content/01183fa8-c6a2-4106-98cb-d3b879bd9219?syn-25a6b1a6=1",
+  "published": "2027-01-02T06:19:12+00:00",
+  "seen": "2027-01-02T08:30:38+00:00"
+ },
+ {
   "id": "a495198ebe8e",
   "source": "Bloomberg",
   "lang": "en",
@@ -119,6 +152,17 @@
   "link": "https://www.ft.com/content/6bc16f2a-7ec0-4594-aae4-815ec422362e",
   "published": "2027-01-02T03:53:24+00:00",
   "seen": "2027-01-02T05:45:48+00:00"
+ },
+ {
+  "id": "ce11e60d849b",
+  "source": "Financial Times",
+  "lang": "en",
+  "weight": 10,
+  "title": "Congress vs Trump: the battle begins",
+  "teaser": "From Iran to impeachment: the looming disputes between the Democrats and the president",
+  "link": "https://www.ft.com/content/6bc16f2a-7ec0-4594-aae4-815ec422362e?syn-25a6b1a6=1",
+  "published": "2027-01-02T03:53:24+00:00",
+  "seen": "2027-01-02T08:30:38+00:00"
  },
  {
   "id": "e30523b51a17",
@@ -3254,49 +3298,5 @@
   "link": "https://www.bloomberg.com/news/videos/2026-12-30/lng-tankers-avoid-florida-straits-after-us-strikes-cuba-video",
   "published": "2026-12-30T13:12:30+00:00",
   "seen": "2026-12-30T16:10:15+00:00"
- },
- {
-  "id": "55fcf9792044",
-  "source": "Bloomberg",
-  "lang": "en",
-  "weight": 10,
-  "title": "US Stocks Slip With Tech Down on Mounting AI-Related Jitters",
-  "teaser": "US stocks erased slight early session gains, pulled lower by declining tech heavy-weights like Nvidia Corp. Volume was light in a holiday-shortened week. Oil prices slid with rising supplies, signaling potential inflation relief ahead.",
-  "link": "https://www.bloomberg.com/news/articles/2026-12-30/us-futures-steady-after-two-days-of-losses-spurred-death-cross",
-  "published": "2026-12-30T12:48:36+00:00",
-  "seen": "2026-12-30T16:10:15+00:00"
- },
- {
-  "id": "cb9e9a5538ee",
-  "source": "Financial Times",
-  "lang": "en",
-  "weight": 10,
-  "title": "Cuba’s president says he will not ‘kneel before the empire’ after US strikes",
-  "teaser": "Remarks are a defiant indication that the communist government will not capitulate to Washington’s demands",
-  "link": "https://www.ft.com/content/aa5e67e8-2f99-41c6-a0a2-dbecb10d1413?syn-25a6b1a6=1",
-  "published": "2026-12-30T12:31:11+00:00",
-  "seen": "2026-12-30T16:10:15+00:00"
- },
- {
-  "id": "1b69efb2768b",
-  "source": "MarketWatch",
-  "lang": "en",
-  "weight": 6,
-  "title": "6 stocks that look attractive because they are beaten down by tax-loss selling",
-  "teaser": "January can be a good time for investors to get healthy discounts on quality stocks",
-  "link": "https://www.marketwatch.com/story/6-stocks-that-look-attractive-because-they-are-beaten-down-by-tax-loss-selling-4012b457?mod=mw_rss_topstories",
-  "published": "2026-12-30T12:30:00+00:00",
-  "seen": "2026-12-30T16:10:15+00:00"
- },
- {
-  "id": "1c688b44fa24",
-  "source": "The Wall Street Journal",
-  "lang": "en",
-  "weight": 10,
-  "title": "Stock Futures Steady as Investors Look to Fed Minutes",
-  "teaser": "U.S. stock futures were little moved and longer-dated Treasury yields rose ahead of the publication of minutes from the Fed’s December policy meeting later Wednesday.",
-  "link": "https://www.wsj.com/finance/stocks/stock-futures-steady-as-investors-look-to-fed-minutes-1e53561c?mod=rss_markets_main",
-  "published": "2026-12-30T12:17:00+00:00",
-  "seen": "2026-12-30T12:30:29+00:00"
  }
 ]
